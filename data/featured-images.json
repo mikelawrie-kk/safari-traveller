@@ -1,0 +1,1230 @@
+{
+    "database": "safaritrav_stdb",
+    "columns": [
+        "property_id",
+        "url",
+        "alt_text",
+        "image_type",
+        "sort_order",
+        "is_primary"
+    ],
+    "rows": [
+        {
+            "property_id": 91,
+            "url": "https://www.ghanzita.com/gallery_gen/f41ea9f33f7d2cf66f194497fc18960e_172x172_fit.png?ts=1768215339",
+            "alt_text": "Ghanzi Travel and Accommodation \u2014 property",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 0
+        },
+        {
+            "property_id": 91,
+            "url": "https://www.ghanzita.com/gallery/A%209.png?ts=1768215339",
+            "alt_text": "Ghanzi Travel and Accommodation \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 91,
+            "url": "https://www.ghanzita.com/gallery_gen/29826d39c35cc099b2698419fb732ee6_fit.png?ts=1768215339",
+            "alt_text": "Ghanzi Travel and Accommodation \u2014 property",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 91,
+            "url": "https://www.ghanzita.com/gallery_gen/349e38282634f18426d941d80586c50e_fit.png?ts=1768215339",
+            "alt_text": "Ghanzi Travel and Accommodation \u2014 property",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 91,
+            "url": "https://www.ghanzita.com/gallery_gen/edcf5068d8eafd1421e421b21ab0f1d7_fit.png?ts=1768215339",
+            "alt_text": "Ghanzi Travel and Accommodation \u2014 property",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 91,
+            "url": "https://www.ghanzita.com/gallery_gen/b4ef7e5280935e38acc4e1c4d79610b0_fit.png?ts=1768215339",
+            "alt_text": "Ghanzi Travel and Accommodation \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4278,
+            "url": "https://www.amakulaafricansafaris.com/wp-content/uploads/2022/12/ta-300x160.jpg",
+            "alt_text": "Amakula African Safaris | Uganda Safaris | Gorilla Trekking Uganda | Chimpanzee Trekking Uganda | Uganda Birding Tours \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 4278,
+            "url": "https://www.amakulaafricansafaris.com/#primaryimage",
+            "alt_text": "Amakula African Safaris | Uganda Safaris | Gorilla Trekking Uganda | Chimpanzee Trekking Uganda | Uganda Birding Tours \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4278,
+            "url": "https://www.amakulaafricansafaris.com/wp-content/plugins/revslider/sr6/assets/assets/dummy.png",
+            "alt_text": "Amakula African Safaris | Uganda Safaris | Gorilla Trekking Uganda | Chimpanzee Trekking Uganda | Uganda Birding Tours \u2014 Amakila African Safaris - Bwindi-national-park",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4278,
+            "url": "https://www.amakulaafricansafaris.com/wp-content/plugins/revslider/sr6/assets/assets/dummy.png",
+            "alt_text": "Amakula African Safaris | Uganda Safaris | Gorilla Trekking Uganda | Chimpanzee Trekking Uganda | Uganda Birding Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4278,
+            "url": "https://www.amakulaafricansafaris.com/wp-content/plugins/revslider/sr6/assets/assets/dummy.png",
+            "alt_text": "Amakula African Safaris | Uganda Safaris | Gorilla Trekking Uganda | Chimpanzee Trekking Uganda | Uganda Birding Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4658,
+            "url": "https://static.wixstatic.com/media/851897_ab08e0230e7d4a97b91a17c58dfa1248~mv2.jpg/v1/fill/w_2500,h_1405,al_c/851897_ab08e0230e7d4a97b91a17c58dfa1248~mv2.jpg",
+            "alt_text": "Amara Safari | Luxury African Safaris | Tanzania Tours \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 4658,
+            "url": "https://static.wixstatic.com/media/851897_694e6e12ee26460faa2d5481dd13603d~mv2.png",
+            "alt_text": "Amara Safari | Luxury African Safaris | Tanzania Tours \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4658,
+            "url": "https://static.wixstatic.com/media/851897_77eb556fa98247029e060a8c97aa3c4b~mv2.png",
+            "alt_text": "Amara Safari | Luxury African Safaris | Tanzania Tours \u2014 schema",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4661,
+            "url": "https://fullpackageadventures.com/images/banner/whatsapp-image-2025-05-07-at-13.47.15.jpeg",
+            "alt_text": "Full Package Adventures - Best Safari Company in Tanzania \u2014 Best Safari Company in Tanzania",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4661,
+            "url": "https://fullpackageadventures.com/img/containers/images/banner/img_9354.jpg/7f398962b1cdc8b05ad0e5e61fe8e617.jpg",
+            "alt_text": "Full Package Adventures - Best Safari Company in Tanzania \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4661,
+            "url": "https://fullpackageadventures.com/images/experiences/wildlife-safaris.jpg",
+            "alt_text": "Full Package Adventures - Best Safari Company in Tanzania \u2014 Wildlife Safaris",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4661,
+            "url": "https://fullpackageadventures.com/images/packages/3-days-serengeti-safari-tour.jpg",
+            "alt_text": "Full Package Adventures - Best Safari Company in Tanzania \u2014 3-Day Serengeti & Ngorongoro Safari \u2013 Private & Memorable | Full Package Adventures",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4661,
+            "url": "https://fullpackageadventures.com/images/packages/4-days-best-winter-great-migration-trip-serengeti-and-ngorongoro.jpg",
+            "alt_text": "Full Package Adventures - Best Safari Company in Tanzania \u2014 4-Day Winter Great Migration Safari in Serengeti & Ngorongoro | Full Package Adventures",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4661,
+            "url": "https://fullpackageadventures.com/images/packages/arusha-tour.jpg",
+            "alt_text": "Full Package Adventures - Best Safari Company in Tanzania \u2014 4-Day Tanzania Safari to Arusha, Tarangire, Ngorongoro & Manyara | Full Package Adventures",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4666,
+            "url": "https://tanzaniabucketlist.com/wp-content/uploads/2025/06/safari-1.webp",
+            "alt_text": "Tanzania Bucket List | Best Tour Company in Tanzania | Best Tanzania Luxury Safari | Best Tour Operator in Tanzania \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 4666,
+            "url": "https://tanzaniabucketlist.com/#primaryimage",
+            "alt_text": "Tanzania Bucket List | Best Tour Company in Tanzania | Best Tanzania Luxury Safari | Best Tour Operator in Tanzania \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4666,
+            "url": "https://tanzaniabucketlist.com/wp-content/uploads/2025/11/Tanzania-Safari.webp",
+            "alt_text": "Tanzania Bucket List | Best Tour Company in Tanzania | Best Tanzania Luxury Safari | Best Tour Operator in Tanzania \u2014 Tanzania Safari",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4666,
+            "url": "https://tanzaniabucketlist.com/wp-content/uploads/2025/06/Kilimanjaro-Helicopter-Tour.webp",
+            "alt_text": "Tanzania Bucket List | Best Tour Company in Tanzania | Best Tanzania Luxury Safari | Best Tour Operator in Tanzania \u2014 Kilimanjaro Helicopter Tour",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4666,
+            "url": "https://tanzaniabucketlist.com/wp-content/uploads/2025/06/Hiking-on-Kilimanjaro-Slopes-662x1024.webp",
+            "alt_text": "Tanzania Bucket List | Best Tour Company in Tanzania | Best Tanzania Luxury Safari | Best Tour Operator in Tanzania \u2014 Hiking on Kilimanjaro Slopes",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4886,
+            "url": "https://volcanoessafaris.com/storage/media-library/557/Gorillas-25042024_VolcanoesSafaris_1931.jpg",
+            "alt_text": "Virunga Lodge \u2014 10 Night Primates of the Great Rift Valley Safari",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4886,
+            "url": "https://volcanoessafaris.com/storage/media-library/480/Volcanoes-Safaris-Kibale-Lodge-Chimpanzee.jpg",
+            "alt_text": "Virunga Lodge \u2014 7 Night Chimpanzee Safari in Uganda",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4886,
+            "url": "https://volcanoessafaris.com/storage/media-library/616/23-Kibale-Lodge-Chimpanzee-TADEVS_VS_08284-2.jpg",
+            "alt_text": "Virunga Lodge \u2014 7 Night Gorilla and Chimpanzee Safari",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4886,
+            "url": "https://volcanoessafaris.com/storage/media-library/69/Mount-Gahinga-Lodge-Gorilla-1-1-600x400.png",
+            "alt_text": "Virunga Lodge \u2014 7 Night Gorilla, Golden Monkey and Batwa Culture Safari",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4886,
+            "url": "https://volcanoessafaris.com/storage/media-library/681/Gorilla-Trekking25042024_VolcanoesSafaris_2246.jpg",
+            "alt_text": "Virunga Lodge \u2014 7 Night Great Ape Conservation Safari in Uganda",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4887,
+            "url": "https://www.wildernessdestinations.com/media/uxlaotbx/lions-wilderness-botswana-vumbura-plains.jpg?rmode=crop",
+            "alt_text": "Wilderness Bisate \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 4887,
+            "url": "https://www.wildernessdestinations.com/media/d1qj3pev/wilderness-namibia-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Bisate \u2014 Adventure through the desert on a quadbike before a refreshing sundowner",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4887,
+            "url": "https://www.wildernessdestinations.com/media/aisabqpy/wilderness-tanzania-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Bisate \u2014 Wilderness Tanzania Cheetah in Tree",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4887,
+            "url": "https://www.wildernessdestinations.com/media/5donokzk/wilderness-zimbabwe-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Bisate \u2014 A herd of buffaloes in Wilderness Zimbabwe dusk",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4887,
+            "url": "https://www.wildernessdestinations.com/media/edvflyk2/wilderness-bisate-rwanda-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Bisate \u2014 Wilderness Bisate Rwanda Camp Aerial View",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4887,
+            "url": "https://www.wildernessdestinations.com/media/timhcgzu/hero-image-lion.jpg?rmode=crop&rxy=0.4974921630094044%2C0.42798226776429615&height=809",
+            "alt_text": "Wilderness Bisate \u2014 Male lion walking in grassland",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4889,
+            "url": "https://visitakagera.org/wp-content/uploads/2022/11/akagera_hero2.jpg",
+            "alt_text": "Ruzizi Tented Lodge \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 4889,
+            "url": "https://visitakagera.org/#primaryimage",
+            "alt_text": "Ruzizi Tented Lodge \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4889,
+            "url": "https://visitakagera.org/wp-content/uploads/2023/01/fishing.jpg",
+            "alt_text": "Ruzizi Tented Lodge \u2014 A man on a boat throwing a fish net into Lake Shakani.",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4889,
+            "url": "https://visitakagera.org/wp-content/uploads/2023/01/experience_walking_safari.jpg",
+            "alt_text": "Ruzizi Tented Lodge \u2014 a couple on a walking safari with a zebra in view",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4889,
+            "url": "https://visitakagera.org/wp-content/uploads/2023/01/experience_walk_line.jpg",
+            "alt_text": "Ruzizi Tented Lodge \u2014 Camp workers walking the perimeter of the Akagera Campsites",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4891,
+            "url": "https://www.wildernessdestinations.com/media/uxlaotbx/lions-wilderness-botswana-vumbura-plains.jpg?rmode=crop",
+            "alt_text": "Wilderness Magashi Camp \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 4891,
+            "url": "https://www.wildernessdestinations.com/media/d1qj3pev/wilderness-namibia-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Magashi Camp \u2014 Adventure through the desert on a quadbike before a refreshing sundowner",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4891,
+            "url": "https://www.wildernessdestinations.com/media/aisabqpy/wilderness-tanzania-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Magashi Camp \u2014 Wilderness Tanzania Cheetah in Tree",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4891,
+            "url": "https://www.wildernessdestinations.com/media/5donokzk/wilderness-zimbabwe-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Magashi Camp \u2014 A herd of buffaloes in Wilderness Zimbabwe dusk",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4891,
+            "url": "https://www.wildernessdestinations.com/media/edvflyk2/wilderness-bisate-rwanda-hero.jpg?rmode=crop&width=392&height=392",
+            "alt_text": "Wilderness Magashi Camp \u2014 Wilderness Bisate Rwanda Camp Aerial View",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4891,
+            "url": "https://www.wildernessdestinations.com/media/timhcgzu/hero-image-lion.jpg?rmode=crop&rxy=0.4974921630094044%2C0.42798226776429615&height=809",
+            "alt_text": "Wilderness Magashi Camp \u2014 Male lion walking in grassland",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4901,
+            "url": "https://images.ctfassets.net/wds1hqrprqxb/5OQIxoWZfAaCRHniU5gtWE/a0e753751e7e84459b084fdb5b16095d/705e0c0592440c7ca5452b9829ddedab114ced70.jpg?w=800&amp;h=533&amp;fl=progressive&amp;q=90&amp;fm=jpg",
+            "alt_text": "Singita Kwitonda \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 4901,
+            "url": "https://images.ctfassets.net/wds1hqrprqxb/4q0r9tvLJu06cwaBJriXKl/6b0151a77b11141bbc7fea346ac63b3a/Kataza_House_Main_Lounge_Area_Adriaan_Louw__1_.jpg?w=1440&h=760&fl=progressive&q=95&fm=jpg",
+            "alt_text": "Singita Kwitonda \u2014 Kataza House exterior",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4901,
+            "url": "https://images.ctfassets.net/wds1hqrprqxb/4q0r9tvLJu06cwaBJriXKl/6b0151a77b11141bbc7fea346ac63b3a/Kataza_House_Main_Lounge_Area_Adriaan_Louw__1_.jpg?w=1440&h=760&fl=progressive&q=95&fm=jpg",
+            "alt_text": "Singita Kwitonda \u2014 Kataza House exterior",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4901,
+            "url": "https://images.ctfassets.net/wds1hqrprqxb/7yWUBwtD28I2bTYevM3vRh/1fa3d95af2d19a48c06ef33443410298/Singita_Kwitonda_Rain_View_Emma_Jackson.jpg?w=930&h=1000&fl=progressive&q=95&fm=jpg",
+            "alt_text": "Singita Kwitonda \u2014 the forest is coming_Singita Kwitonda Lodge",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4901,
+            "url": "https://images.ctfassets.net/wds1hqrprqxb/7yWUBwtD28I2bTYevM3vRh/1fa3d95af2d19a48c06ef33443410298/Singita_Kwitonda_Rain_View_Emma_Jackson.jpg?w=930&h=1000&fl=progressive&q=95&fm=jpg",
+            "alt_text": "Singita Kwitonda \u2014 the forest is coming_Singita Kwitonda Lodge",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 4901,
+            "url": "https://images.ctfassets.net/wds1hqrprqxb/7wPUjz4ozS1ZZMAJGovLQx/0ec83ae156915dbd67e09784c8410b1f/Singita_Milele_Main_Pool_4_Emma_Jackson.jpg?w=930&h=1200&fl=progressive&q=85&fm=jpg",
+            "alt_text": "Singita Kwitonda \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5376,
+            "url": "https://www.serenityadventuretours.com/wp-content/uploads/2023/11/52751038314_f4554f3bd4_k.jpg",
+            "alt_text": "Serenity Adventure Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5376,
+            "url": "https://www.serenityadventuretours.com/wp-content/uploads/2023/11/uganda-gorilla.jpg",
+            "alt_text": "Serenity Adventure Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5376,
+            "url": "https://www.serenityadventuretours.com/wp-content/uploads/2023/11/35221109576_2ccea6b61b_k.jpg",
+            "alt_text": "Serenity Adventure Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5376,
+            "url": "https://www.serenityadventuretours.com/wp-content/uploads/2023/11/33.jpg",
+            "alt_text": "Serenity Adventure Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5376,
+            "url": "https://www.serenityadventuretours.com/wp-content/uploads/2023/07/rwanda-1.jpg",
+            "alt_text": "Serenity Adventure Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5376,
+            "url": "https://www.serenityadventuretours.com/wp-content/uploads/2023/11/1a.jpg",
+            "alt_text": "Serenity Adventure Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5391,
+            "url": "https://i.imgur.com/538tTEL.jpeg",
+            "alt_text": "VIRUNGA ECOTOURS \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 5391,
+            "url": "https://i.imgur.com/w7CXaXz.png",
+            "alt_text": "VIRUNGA ECOTOURS \u2014 BONUS SITUS288",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5391,
+            "url": "https://i.imgur.com/w7CXaXz.png",
+            "alt_text": "VIRUNGA ECOTOURS \u2014 LOGIN SITUS288",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5391,
+            "url": "https://i.imgur.com/w7CXaXz.png",
+            "alt_text": "VIRUNGA ECOTOURS \u2014 DAFTAR SITUS288",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5391,
+            "url": "https://i.imgur.com/w7CXaXz.png",
+            "alt_text": "VIRUNGA ECOTOURS \u2014 WHATSAPP SITUS288",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5391,
+            "url": "https://i.imgur.com/w7CXaXz.png",
+            "alt_text": "VIRUNGA ECOTOURS \u2014 LIVE CHAT SITUS288",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://yambitours.com/wp-content/uploads/2024/12/Copy-of-rwanda-canopy-walk-way-shalom-safaris-nyungwe-national-park-900x500.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 People walk across a canopy bridge surrounded by lush green forest and distant mountains under a bright blue sky with scattered clouds in Nyungwe National Park, Rwanda.",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://yambitours.com/wp-content/uploads/2024/12/Copy-of-rwanda-canopy-walk-way-shalom-safaris-nyungwe-national-park-900x500.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 People walk across a canopy bridge surrounded by lush green forest and distant mountains under a bright blue sky with scattered clouds in Nyungwe National Park, Rwanda.",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://jengafrica.org/wp-content/uploads/2024/12/Sub3.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Lake Mutanda Boat cruise, Uganda during Bwindi Gorilla trekking and Safari in Queen Elizabeth Park",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://jengafrica.org/wp-content/uploads/2024/12/Sub3.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Lake Mutanda Boat cruise, Uganda during Bwindi Gorilla trekking and Safari in Queen Elizabeth Park",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://jengafrica.org/wp-content/uploads/2024/12/Sub3.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Lake Mutanda Boat cruise, Uganda during Bwindi Gorilla trekking and Safari in Queen Elizabeth Park",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://jengafrica.org/wp-content/uploads/2024/12/Sub3.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Lake Mutanda Boat cruise, Uganda during Bwindi Gorilla trekking and Safari in Queen Elizabeth Park",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://yambitours.com/wp-content/uploads/2025/02/GASC-PqbcAA1Q36-900x500.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Biking or Cycling in Nyandungu Park, Kigali, Rwanda",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://yambitours.com/wp-content/uploads/2025/02/GASC-PqbcAA1Q36-900x500.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Biking or Cycling in Nyandungu Park, Kigali, Rwanda",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://yambitours.com/wp-content/uploads/2023/02/Nyungwe-chimp-trail-1-900x500.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Chimpanzee trekking tracking in Nyungwe National Park or Kibale National Park Uganda",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5398,
+            "url": "https://yambitours.com/wp-content/uploads/2023/02/Nyungwe-chimp-trail-1-900x500.jpg",
+            "alt_text": "YAMBI Tours & Adventures \u2014 Chimpanzee trekking tracking in Nyungwe National Park or Kibale National Park Uganda",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://responsibletravelafrica.com/wp-content/uploads/2021/11/sudan-protected.jpg",
+            "alt_text": "Responsible Travel Africa \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 5415,
+            "url": "https://responsibletravelafrica.com/wp-content/uploads/2021/11/sudan-protected.jpg",
+            "alt_text": "Responsible Travel Africa \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 5415,
+            "url": "https://responsibletravelafrica.com/#primaryimage",
+            "alt_text": "Responsible Travel Africa \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://responsibletravelafrica.com/#primaryimage",
+            "alt_text": "Responsible Travel Africa \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://i0.wp.com/responsibletravelafrica.com/wp-content/plugins/wp-tripadvisor-review-slider/public/partials/imgs/tripadvisor_stars_5.png?ssl=1",
+            "alt_text": "Responsible Travel Africa \u2014 star rating",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://i0.wp.com/responsibletravelafrica.com/wp-content/plugins/wp-tripadvisor-review-slider/public/partials/imgs/tripadvisor_stars_5.png?ssl=1",
+            "alt_text": "Responsible Travel Africa \u2014 star rating",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://i0.wp.com/responsibletravelafrica.com/wp-content/plugins/wp-tripadvisor-review-slider/public/partials/imgs/tripadvisor_stars_5.png?ssl=1",
+            "alt_text": "Responsible Travel Africa \u2014 star rating",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://i0.wp.com/responsibletravelafrica.com/wp-content/plugins/wp-tripadvisor-review-slider/public/partials/imgs/tripadvisor_stars_5.png?ssl=1",
+            "alt_text": "Responsible Travel Africa \u2014 star rating",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://i0.wp.com/responsibletravelafrica.com/wp-content/plugins/wp-tripadvisor-review-slider/public/partials/imgs/tripadvisor_stars_5.png?ssl=1",
+            "alt_text": "Responsible Travel Africa \u2014 star rating",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5415,
+            "url": "https://i0.wp.com/responsibletravelafrica.com/wp-content/plugins/wp-tripadvisor-review-slider/public/partials/imgs/tripadvisor_stars_5.png?ssl=1",
+            "alt_text": "Responsible Travel Africa \u2014 star rating",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/images/rwanda.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 rwanda tours and safaris",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/images/rwanda.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 rwanda tours and safaris",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/images/akagera1.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 Gorilla Exclusive Safaris",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/images/akagera1.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 Gorilla Exclusive Safaris",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/images/Mountaint-G-5-qpvkwts5mcle27thglyauyru8pit1bmjcejupsfllk.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 Gorilla Exclusive Safaris",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/images/Mountaint-G-5-qpvkwts5mcle27thglyauyru8pit1bmjcejupsfllk.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 Gorilla Exclusive Safaris",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/data/pages/tourImage/700018.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 5-Day Rwanda Luxury Honeymoon Safari Best for: Honeymooners & anniversary trips",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/data/pages/tourImage/700018.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 5-Day Rwanda Luxury Honeymoon Safari Best for: Honeymooners & anniversary trips",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/data/pages/tourImage/662653.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 7-Day Ultimate Primates Luxury Safari Best for: Travelers seeking a complete, relaxed primate experi",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5434,
+            "url": "https://gorillaexclusivesafaris.com/data/pages/tourImage/662653.jpg",
+            "alt_text": "Gorilla Exclusive Safaris Ltd | Rwanda Gorilla Trekking | Luxury Safari Tours \u2014 7-Day Ultimate Primates Luxury Safari Best for: Travelers seeking a complete, relaxed primate experi",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5659,
+            "url": "https://lirp.cdn-website.com/982a7b74/dms3rep/multi/opt/ST+Mantra+6-1920w.jpg",
+            "alt_text": "Sausage Tree Safari Camp \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 5659,
+            "url": "https://lirp.cdn-website.com/982a7b74/dms3rep/multi/opt/images-removebg-preview-3ba100a7-f023257b-1920w.png",
+            "alt_text": "Sausage Tree Safari Camp \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5659,
+            "url": "https://lirp.cdn-website.com/982a7b74/dms3rep/multi/opt/2+T4+Deck+%281%29-1920w.jpg",
+            "alt_text": "Sausage Tree Safari Camp \u2014 Sausage TreeSafari Camp | Tent   5 upgrades",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5659,
+            "url": "https://lirp.cdn-website.com/982a7b74/dms3rep/multi/opt/Sausage+Tree+-+Sunset-1920w.png",
+            "alt_text": "Sausage Tree Safari Camp \u2014 Safari vehicle with people driving into the sunset over African savanna.",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5659,
+            "url": "https://lirp.cdn-website.com/982a7b74/dms3rep/multi/opt/TC_thank+you+social_LL_1080+x+1350_2025-1920w.png",
+            "alt_text": "Sausage Tree Safari Camp \u2014 property",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5659,
+            "url": "https://lirp.cdn-website.com/982a7b74/dms3rep/multi/opt/unnamed-1920w.png",
+            "alt_text": "Sausage Tree Safari Camp \u2014 a button with the flag of spain on it",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5664,
+            "url": "https://www.krugerpark.org/images/kruger-park-safaris-jock-safari-sundowners-1280x640.jpg",
+            "alt_text": "Kruger Park Safaris \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 5664,
+            "url": "https://www.krugerpark.org/images/tented-kruger-park-safaris-fp-500x290.jpg",
+            "alt_text": "Kruger Park Safaris \u2014 Lion Sands Narina Lodge is a premier safari lodge.",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5664,
+            "url": "https://www.krugerpark.org/images/luxury-kruger-park-safaris-fp-500x290.jpg",
+            "alt_text": "Kruger Park Safaris \u2014 Sundowners with Kruger Park Safaris.",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5664,
+            "url": "https://www.krugerpark.org/images/kruger-park-safari-co-game-drive-fp-500x290.jpg",
+            "alt_text": "Kruger Park Safaris \u2014 Game drives with Kruger Park Safaris.",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5664,
+            "url": "https://www.krugerpark.org/images/kruger-park-safari-co-bush-walk-fp-500x290.jpg",
+            "alt_text": "Kruger Park Safaris \u2014 Bush walks with Kruger Park Safaris.",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5664,
+            "url": "https://www.krugerpark.org/images/kruger-park-safaris-jock-safari-sundowners-320x160.jpg",
+            "alt_text": "Kruger Park Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5665,
+            "url": "https://www.krugerafricasafaris.co.za/wp-content/uploads/2014/02/Slider2.jpg",
+            "alt_text": "Kruger Africa Safaris in Kruger National Park \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5665,
+            "url": "https://www.krugerafricasafaris.co.za/wp-content/uploads/2014/02/Slider1.jpg",
+            "alt_text": "Kruger Africa Safaris in Kruger National Park \u2014 property",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5665,
+            "url": "https://graph.facebook.com/640613759330567/picture",
+            "alt_text": "Kruger Africa Safaris in Kruger National Park \u2014 Kruger Africa Safaris",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5665,
+            "url": "https://graph.facebook.com/640613759330567/picture",
+            "alt_text": "Kruger Africa Safaris in Kruger National Park \u2014 Kruger Africa Safaris",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5665,
+            "url": "https://graph.facebook.com/640613759330567/picture",
+            "alt_text": "Kruger Africa Safaris in Kruger National Park \u2014 Kruger Africa Safaris",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5685,
+            "url": "https://www.vivasafaris.com/wp/wp-content/uploads/2025/06/25.05.15-Marula-Boma-Drive-92-scaled.jpg",
+            "alt_text": "Viva Safaris \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 5685,
+            "url": "https://www.vivasafaris.com/#primaryimage",
+            "alt_text": "Viva Safaris \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5685,
+            "url": "https://www.vivasafaris.com/wp/wp-content/uploads/2018/06/elias.jpg",
+            "alt_text": "Viva Safaris \u2014 schema",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5685,
+            "url": "https://www.vivasafaris.com/wp/wp-content/uploads/2014/11/slider-11.jpg",
+            "alt_text": "Viva Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5685,
+            "url": "https://www.vivasafaris.com/wp/wp-content/uploads/2025/06/25.05.13-Bush-Walk-65-scaled.jpg",
+            "alt_text": "Viva Safaris \u2014 Armed ranger leads group of guests along Olifants River",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5685,
+            "url": "https://www.vivasafaris.com/wp/wp-content/uploads/2025/06/25.05.15-Bush-Walk-236-scaled.jpg",
+            "alt_text": "Viva Safaris \u2014 Guests on bush walk",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5687,
+            "url": "https://www.safaria.co.za/wp-content/uploads/2019/07/Private-safaris-banner-2.png",
+            "alt_text": "Safaria - Private Kruger National Park Safaris \u2014 Private safaris banner 2",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5687,
+            "url": "https://www.safaria.co.za/wp-content/plugins/revslider/public/assets/assets/dummy.png",
+            "alt_text": "Safaria - Private Kruger National Park Safaris \u2014 property",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5687,
+            "url": "https://www.safaria.co.za/wp-content/uploads/2021/05/Kruger-1-Day-Safaris.png",
+            "alt_text": "Safaria - Private Kruger National Park Safaris \u2014 Kruger Park Day Safaris & Tours",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5687,
+            "url": "https://www.safaria.co.za/wp-content/uploads/2020/08/Kruger-Overnight-Safaris.png",
+            "alt_text": "Safaria - Private Kruger National Park Safaris \u2014 Kruger Overnight Safaris",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5687,
+            "url": "https://www.safaria.co.za/wp-content/uploads/2020/08/Kruger-Birding-Safaris.png",
+            "alt_text": "Safaria - Private Kruger National Park Safaris \u2014 Kruger Birding Safaris",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5709,
+            "url": "https://eofxnoq3c4q.exactdn.com/wp-content/themes/thornybush/img/africa_welcome.png?strip=all&lossy=0&ssl=1",
+            "alt_text": "Thornybush Game Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5709,
+            "url": "https://eofxnoq3c4q.exactdn.com/wp-content/themes/thornybush/img/atta_white.png?strip=all&lossy=0&ssl=1",
+            "alt_text": "Thornybush Game Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5709,
+            "url": "https://eofxnoq3c4q.exactdn.com/wp-content/themes/thornybush/img/close_search.png?strip=all&lossy=0&ssl=1",
+            "alt_text": "Thornybush Game Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 5801,
+            "url": "https://www.garonga.com/wp-content/uploads/2022/02/IMG_5026-1-scaled.jpeg",
+            "alt_text": "Garonga Safari Company \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 5801,
+            "url": "https://www.garonga.com/#primaryimage",
+            "alt_text": "Garonga Safari Company \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 6599,
+            "url": "https://cdn.londolozi.com/wp-content/uploads/2020/08/crossing-scaled.jpg",
+            "alt_text": "Londolozi Game Reserve \u2014 hero",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 1
+        },
+        {
+            "property_id": 6599,
+            "url": "https://cdn.londolozi.com/wp-content/uploads/2020/08/leopard-watermark.jpg",
+            "alt_text": "Londolozi Game Reserve \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7050,
+            "url": "https://chobemarinalodge.com/#primaryimage",
+            "alt_text": "Chobe Marina Lodge \u2014 schema",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7050,
+            "url": "https://chobemarinalodge.com/wp-content/plugins/slider-revolution/public/assets/assets/dummy.png",
+            "alt_text": "Chobe Marina Lodge \u2014 Chobe Marina Lodge - sunrise over the lodge - Chobe - Botswana",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7050,
+            "url": "https://chobemarinalodge.com/wp-content/plugins/slider-revolution/public/assets/assets/dummy.png",
+            "alt_text": "Chobe Marina Lodge \u2014 Chobe Marina Lodge - Guests enjoying a boat safari - Chobe River",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7050,
+            "url": "https://chobemarinalodge.com/wp-content/plugins/slider-revolution/public/assets/assets/dummy.png",
+            "alt_text": "Chobe Marina Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7087,
+            "url": "https://www.centralkhalahariwildtour.com/wp-content/uploads/2023/06/3-days-classic-Tanzania-safari.png",
+            "alt_text": "Central khalahari Wild Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7087,
+            "url": "https://www.centralkhalahariwildtour.com/wp-content/uploads/2023/06/jan-ludwig-tiedemann-ER6g8VWavCw-unsplash.jpg",
+            "alt_text": "Central khalahari Wild Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7087,
+            "url": "https://www.centralkhalahariwildtour.com/wp-content/uploads/2023/06/wynand-uys-4ZCA3xukIso-unsplash.jpg",
+            "alt_text": "Central khalahari Wild Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7087,
+            "url": "https://www.centralkhalahariwildtour.com/wp-content/themes/centralkhalahariwildtours/images/Main/budget-camping (1).jpg",
+            "alt_text": "Central khalahari Wild Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7087,
+            "url": "https://www.centralkhalahariwildtour.com/wp-content/uploads/2023/08/serete-1-1200x900.jpg",
+            "alt_text": "Central khalahari Wild Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7087,
+            "url": "https://www.centralkhalahariwildtour.com/wp-content/uploads/2023/06/lion-2923950_1280.jpg",
+            "alt_text": "Central khalahari Wild Tours \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7200,
+            "url": "https://www.trlmaun.com/assets/images/footer/gallery-01.jpg",
+            "alt_text": "Thamalakane River Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7200,
+            "url": "https://www.trlmaun.com/assets/images/footer/gallery-02.jpg",
+            "alt_text": "Thamalakane River Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7200,
+            "url": "https://www.trlmaun.com/assets/images/footer/gallery-03.jpg",
+            "alt_text": "Thamalakane River Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7200,
+            "url": "https://www.trlmaun.com/assets/images/footer/gallery-04.jpg",
+            "alt_text": "Thamalakane River Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7200,
+            "url": "https://www.trlmaun.com/assets/images/footer/gallery-05.jpg",
+            "alt_text": "Thamalakane River Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7200,
+            "url": "https://www.trlmaun.com/assets/images/footer/gallery-06.jpg",
+            "alt_text": "Thamalakane River Lodge \u2014 property",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7391,
+            "url": "https://b-cdn.springnest.com/media/img/m9/_clb8225-hdr8642690_1.jpg?aspect_ratio=1500%3A750&width=1500",
+            "alt_text": "Mokuti Etosha \u2014 schema",
+            "image_type": "other",
+            "sort_order": 0,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7391,
+            "url": "https://www.mokutietosha.com/media/img/m9/mokuti_etosha_lodge_-_etosha_game_drivebf75d32_crop-1600-890-0-173-width-480.jpg",
+            "alt_text": "Mokuti Etosha \u2014 EXPERIENCES",
+            "image_type": "other",
+            "sort_order": 1,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7391,
+            "url": "https://www.mokutietosha.com/media/img/m9/_clb8400-hdr078fb00_crop-1024-570-0-58-width-480.jpg",
+            "alt_text": "Mokuti Etosha \u2014 ROOMS",
+            "image_type": "other",
+            "sort_order": 2,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7391,
+            "url": "https://www.mokutietosha.com/media/img/m9/_dsc5466524b9fc_crop-1024-570-0-0-width-480.jpg",
+            "alt_text": "Mokuti Etosha \u2014 OMULILO SPA",
+            "image_type": "other",
+            "sort_order": 3,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7391,
+            "url": "https://www.mokutietosha.com/media/img/m9/_dsc491368f4ff5_crop-1024-570-0-55-width-480.jpg",
+            "alt_text": "Mokuti Etosha \u2014 WINE & DINE",
+            "image_type": "other",
+            "sort_order": 4,
+            "is_primary": 0
+        },
+        {
+            "property_id": 7391,
+            "url": "https://www.mokutietosha.com/media/img/m9/_dsc51047327a6f_crop-1024-570-0-55-width-480.jpg",
+            "alt_text": "Mokuti Etosha \u2014 SPECIAL OFFERS",
+            "image_type": "other",
+            "sort_order": 5,
+            "is_primary": 0
+        }
+    ],
+    "count": 152
+}
