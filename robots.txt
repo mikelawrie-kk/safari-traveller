@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://safari-traveller.com/sitemap-index.xml
