@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+tools/.stkey
+.env
+.wrangler/
+
+data/raw/
+__pycache__/
