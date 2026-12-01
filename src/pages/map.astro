@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Safari map of Africa" description="Every safari lodge and guide on Safari Traveller on one map. Featured lodges and guides are shown in orange.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<section class="sec"><div class="wrap">
+  <h1>Explore by map</h1><p class="sub">Orange pins are featured lodges and guides. Green pins are everything else. Select a pin to open the listing.</p>
+  <div id="map" role="application" aria-label="Map of safari lodges and guides"></div>
+  <p class="results" id="mapmsg" aria-live="polite"></p>
+</div></section>
+<script is:inline src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script is:inline>
+(async()=>{const msg=document.getElementById('mapmsg');if(!window.L){msg.innerHTML='The map did not load. <a href="/search/">Search the listings instead.</a>';return}
+const m=L.map('map',{scrollWheelZoom:false}).setView([-12,29],4);L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);
+const d=await (await fetch('/search-index.json')).json();let n=0;const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+d.filter(p=>p.a&&p.o).sort((a,b)=>a.f-b.f).forEach(p=>{n++;L.circleMarker([p.a,p.o],{radius:p.f?8:5,color:p.f?'#8A3F22':'#1E3A2B',weight:1.5,fillColor:p.f?'#D4872A':'#5C6B3C',fillOpacity:.9}).addTo(m).bindPopup('<strong>'+esc(p.n)+'</strong><br>'+esc(p.t)+', '+esc(p.c)+'<br><a href="/'+(p.k==='guide'?'guides':'lodges')+'/'+p.s+'/">Open listing</a>')});
+msg.textContent=n+' listings on the map.'})();
+</script>
+</Base>

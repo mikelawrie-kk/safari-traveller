@@ -1,0 +1,12 @@
+{
+  "siteName": "Safari Traveller",
+  "siteUrl": "https://safari-traveller.com",
+  "tagline": "The easiest way to find a safari lodge or guide in Africa",
+  "whatsapp": "27675660266",
+  "phoneDisplay": "+27 67 566 0266",
+  "email": "mike@safariweb.online",
+  "enquiryEndpoint": "https://safari-traveller.com/api/enquiry.php",
+  "social": { "facebook": "", "instagram": "", "tiktok": "", "youtube": "" },
+  "featuredPerCountry": 5,
+  "countries": ["South Africa", "Botswana", "Kenya", "Tanzania", "Namibia", "Zambia", "Zimbabwe", "Uganda", "Rwanda"]
+}

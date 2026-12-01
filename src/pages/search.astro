@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import { countries } from '../data/index.js';
+---
+<Base title="Search safari lodges and guides" description="Search every safari lodge, camp and guide on Safari Traveller by country, type or name.">
+<section class="sec"><div class="wrap">
+  <h1>Search lodges and guides</h1>
+  <div class="searchbox" style="max-width:none;border:1px solid #ddd2b6;border-top:5px solid var(--ochre)"><form id="sf" onsubmit="return false">
+    <div><label for="f-country">Country</label><select id="f-country"><option value="">Any country</option>{countries.map((c) => <option>{c.name}</option>)}</select></div>
+    <div><label for="f-kind">Looking for</label><select id="f-kind"><option value="">Lodges and guides</option><option value="lodge">A place to stay</option><option value="guide">A safari guide</option></select></div>
+    <div><label for="f-q">Name, reserve or park</label><input id="f-q" type="search" /></div>
+    <button class="btn" type="button" id="f-clear">Clear</button>
+  </form></div>
+  <p class="results" id="count" aria-live="polite">Loading listings</p>
+  <div class="grid four" id="out"></div>
+  <p style="margin-top:22px"><button class="btn ghost" id="more" hidden>Show more</button></p>
+</div></section>
+<script is:inline>
+(async()=>{const $=id=>document.getElementById(id),P=new URLSearchParams(location.search);$('f-country').value=P.get('country')||'';$('f-kind').value=P.get('kind')||'';$('f-q').value=P.get('q')||'';
+let data=[];try{data=await (await fetch('/search-index.json')).json()}catch(e){$('count').textContent='Listings could not be loaded. Refresh the page to try again.';return}
+const lib=['elephant-bull','leopard-portrait','lionesses','zebra-golden','giraffe-road','buffalo','cheetah-lookout','kudu-bull'];let shown=24;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function run(){const c=$('f-country').value,k=$('f-kind').value,q=$('f-q').value.trim().toLowerCase();
+ const r=data.filter(p=>(!c||p.c===c)&&(!k||p.k===k)&&(!q||(p.n+' '+(p.r||'')+' '+p.c).toLowerCase().includes(q))).sort((a,b)=>b.f-a.f||(b.v||0)-(a.v||0));
+ $('count').textContent=r.length?r.length+' listing'+(r.length>1?'s':'')+' found':'Nothing matches that search. Try a country on its own, or clear the name.';
+ $('out').innerHTML=r.slice(0,shown).map((p,i)=>{const fb='/media/'+lib[i%lib.length]+'-900.webp';return '<article class="card">'+(p.f?'<span class="badge">FEATURED</span>':'')+'<div class="pic"><img loading="lazy" src="'+esc(p.i||fb)+'" alt="'+esc(p.i?p.n:'Wildlife photo from the Safari Traveller library')+'" onerror="this.onerror=null;this.src=\''+fb+'\'">'+(p.i?'':'<span class="note">Safari Traveller library photo</span>')+'</div><div class="body"><h3><a href="/'+(p.k==='guide'?'guides':'lodges')+'/'+p.s+'/">'+esc(p.n)+'</a></h3><span class="meta">'+esc(p.t)+' in '+esc([p.r,p.c].filter(Boolean).join(', '))+'</span>'+(p.g?'<span class="rate">'+p.g.toFixed(1)+' out of 5'+(p.v?' from '+p.v.toLocaleString('en')+' Google reviews':'')+'</span>':'')+'</div></article>'}).join('');
+ $('more').hidden=r.length<=shown;const u=new URLSearchParams();if(c)u.set('country',c);if(k)u.set('kind',k);if(q)u.set('q',q);history.replaceState(null,'',u.toString()?'?'+u:location.pathname)}
+['f-country','f-kind'].forEach(i=>$(i).addEventListener('change',()=>{shown=24;run()}));$('f-q').addEventListener('input',()=>{shown=24;run()});
+$('f-clear').addEventListener('click',()=>{$('f-country').value=$('f-kind').value=$('f-q').value='';shown=24;run()});$('more').addEventListener('click',()=>{shown+=24;run()});run()})();
+</script>
+</Base>

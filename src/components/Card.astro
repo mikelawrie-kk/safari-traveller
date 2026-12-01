@@ -1,0 +1,19 @@
+---
+import { libraryFor, hrefFor } from '../data/index.js';
+const { p, badge } = Astro.props;
+const own = p.images?.[0];
+const lib = libraryFor(p);
+const where = [p.reserve, p.country].filter(Boolean).join(', ');
+---
+<article class="card">
+  {badge && <span class="badge">{badge}</span>}
+  <div class="pic">
+    <img src={own || lib.src} alt={own ? `${p.name}, ${where}` : lib.alt} loading="lazy" width="600" height="450" data-fallback={lib.src} />
+    {!own && <span class="note">Safari Traveller library photo</span>}
+  </div>
+  <div class="body">
+    <h3><a href={hrefFor(p)} rel={p.external ? 'noopener' : undefined}>{p.name}</a></h3>
+    <span class="meta">{p.typeLabel} in {where || p.region}</span>
+    {p.rating && <span class="rate">{p.rating.toFixed(1)} out of 5{p.reviews ? ` from ${p.reviews.toLocaleString('en')} Google reviews` : ' on Google'}</span>}
+  </div>
+</article>

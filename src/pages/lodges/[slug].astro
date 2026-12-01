@@ -1,0 +1,6 @@
+---
+import Listing from '../../components/Listing.astro';
+import { listings } from '../../data/index.js';
+export function getStaticPaths() { return listings.filter((p) => p.kind === 'lodge').map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+---
+<Listing p={Astro.props.p} />

@@ -1,0 +1,10 @@
+---
+import Base from '../../layouts/Base.astro';
+import { countries, countryImage, media } from '../../data/index.js';
+---
+<Base title="Safari countries" description={`Safari lodges and guides by country: ${countries.map((c) => c.name).join(', ')}.`}>
+<section class="sec"><div class="wrap">
+  <h1>Safari countries</h1><p class="sub">Each country page shows five featured lodges, five featured guides and every other listing we hold.</p>
+  <div class="grid">{countries.map((c) => <a class="cat" href={`/countries/${c.slug}/`}><img src={`/media/${countryImage[c.slug]}-900.webp`} alt={media[countryImage[c.slug]]?.alt} loading="lazy" width="900" height="675" /><span class="t">{c.name}<small>{c.lodgeCount} places to stay, {c.guideCount} guides</small></span></a>)}</div>
+</div></section>
+</Base>

@@ -1,0 +1,19 @@
+---
+import { settings } from '../data/index.js';
+const { subject = 'Plan my safari', propertyId = '', propertySlug = '', button = 'Send enquiry' } = Astro.props;
+---
+<form class="enq" data-endpoint={settings.enquiryEndpoint} data-wa={settings.whatsapp} novalidate>
+  <input type="hidden" name="subject" value={subject} /><input type="hidden" name="property_id" value={propertyId} /><input type="hidden" name="property_slug" value={propertySlug} />
+  <div class="hp" aria-hidden="true"><label>Leave this empty<input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
+  <div><label for={`n-${propertySlug}`}>Your name</label><input id={`n-${propertySlug}`} name="name" required autocomplete="name" /></div>
+  <div><label for={`e-${propertySlug}`}>Email</label><input id={`e-${propertySlug}`} type="email" name="email" required autocomplete="email" /></div>
+  <div><label for={`p-${propertySlug}`}>Phone or WhatsApp (optional)</label><input id={`p-${propertySlug}`} type="tel" name="phone" autocomplete="tel" /></div>
+  <div class="two">
+    <div><label for={`a-${propertySlug}`}>Arrive</label><input id={`a-${propertySlug}`} type="date" name="arrive" /></div>
+    <div><label for={`d-${propertySlug}`}>Leave</label><input id={`d-${propertySlug}`} type="date" name="depart" /></div>
+  </div>
+  <div><label for={`g-${propertySlug}`}>Guests</label><select id={`g-${propertySlug}`} name="guests">{Array.from({ length: 12 }, (_, i) => <option value={i + 1} selected={i === 1}>{i + 1}</option>)}</select></div>
+  <div><label for={`m-${propertySlug}`}>What would you like to know?</label><textarea id={`m-${propertySlug}`} name="message"></textarea></div>
+  <button class="btn" type="submit">{button}</button>
+  <p class="msg" role="status" aria-live="polite"></p>
+</form>

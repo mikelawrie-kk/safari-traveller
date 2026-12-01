@@ -1,0 +1,71 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { settings, countries, bySlug, listings, countryImage, media } from '../data/index.js';
+const featuredLodges = countries.map((c) => bySlug[c.lodges[0]]).filter(Boolean).slice(0, 6);
+const allGuides = countries.flatMap((c) => c.guides.map((s) => bySlug[s] || c.extraGuides.find((g) => g.slug === s)));
+const featuredGuides = [...countries.map((c) => bySlug[c.guides[0]] || c.extraGuides.find((g) => g.slug === c.guides[0])).filter(Boolean)].slice(0, 5);
+const total = listings.length;
+const schema = { '@context': 'https://schema.org', '@type': 'WebSite', name: settings.siteName, url: settings.siteUrl, potentialAction: { '@type': 'SearchAction', target: `${settings.siteUrl}/search/?q={q}`, 'query-input': 'required name=q' } };
+---
+<Base description={`Find and enquire about ${total} safari lodges, camps and guides across ${countries.length} African countries. Free to use, with help from people who work in the bush.`} schema={schema}>
+<section class="hero">
+  <video autoplay muted loop playsinline poster="/media/hero-elephants-poster.jpg" aria-hidden="true"><source src="/media/hero-elephants.mp4" type="video/mp4" /></video>
+  <div class="wrap">
+    <h1>{settings.tagline}</h1>
+    <p class="lead">{total} lodges, camps and guides in {countries.length} countries. Search, compare and send one enquiry. We answer it ourselves.</p>
+    <div class="searchbox">
+      <h2>Where are you going?</h2>
+      <form action="/search/" method="get">
+        <div><label for="s-country">Country</label><select id="s-country" name="country"><option value="">Any country</option>{countries.map((c) => <option value={c.name}>{c.name}</option>)}</select></div>
+        <div><label for="s-kind">Looking for</label><select id="s-kind" name="kind"><option value="">Lodges and guides</option><option value="lodge">A place to stay</option><option value="guide">A safari guide</option></select></div>
+        <div><label for="s-q">Lodge, reserve or park (optional)</label><input id="s-q" name="q" placeholder="Sabi Sands, Serengeti, Chobe" /></div>
+        <button class="btn" type="submit">Search safaris</button>
+      </form>
+    </div>
+    <p class="maplink"><span>Prefer to look at Africa first?</span><a class="btn light" href="/map/">View the map</a></p>
+  </div>
+</section>
+
+<section class="sec"><div class="wrap">
+  <h2>Featured safari lodges</h2>
+  <p class="sub">One lodge from each country to start with. Open a lodge to see photos, where it is and how it rates, then send an enquiry.</p>
+  <div class="grid">{featuredLodges.map((p) => <Card p={p} badge="FEATURED" />)}</div>
+</div></section>
+
+<section class="sec tint"><div class="wrap">
+  <div class="split">
+    <div>
+      <h2>Why use Safari Traveller</h2>
+      <p>Most safari sites are selling you their own trips. This one lists the lodges and guides themselves, shows how real guests rate them, and puts you in touch.</p>
+      <p>Enquiries come to a small team in Hoedspruit, on the edge of the Greater Kruger, with more than 20 years in the safari business. Ask us which camp suits your dates, your budget and the animals you most want to see.</p>
+      <a class="btn" href="/enquire/">Plan my safari</a>
+    </div>
+    <video controls muted playsinline preload="none" poster="/media/game-drive-elephant-poster.jpg"><source src="/media/game-drive-elephant.mp4" type="video/mp4" /></video>
+  </div>
+  <h2 style="margin-top:48px">Choose a country</h2>
+  <div class="grid">{countries.map((c) => <a class="cat" href={`/countries/${c.slug}/`}><span class="badge fav">FAVOURITE</span><img src={`/media/${countryImage[c.slug]}-900.webp`} alt={media[countryImage[c.slug]]?.alt} loading="lazy" width="900" height="675" /><span class="t">{c.name}<small>{c.lodgeCount} places to stay, {c.guideCount} guides</small></span></a>)}</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <h2>Featured safari guides</h2>
+  <p class="sub">Private guides and guiding companies who plan and lead the safari for you.</p>
+  <div class="grid five">{featuredGuides.map((p) => <Card p={p} badge="FEATURED" />)}</div>
+  <p style="margin-top:22px"><a class="btn ghost" href="/guides/">See all guides</a></p>
+</div></section>
+
+<section class="sec dark"><div class="wrap">
+  <h2>How to book</h2>
+  <div class="how">
+    <div><h3>Free and personal</h3><p>Send an enquiry from any lodge or guide page, or WhatsApp us. There is no fee for using the site.</p></div>
+    <div><h3>Groups and private safaris</h3><p>Families, photographic groups and celebrations. Tell us the numbers and we match the camp and the guide.</p></div>
+    <div><h3>The extra mile</h3><p>Flights, road transfers, park fees and the best month to go. We answer those questions too.</p></div>
+    <div><h3>One reply, clear options</h3><p>You get a short list with prices and what is included, usually within one working day.</p></div>
+  </div>
+</div></section>
+
+<section class="sec tint"><div class="wrap band">
+  <div><h2>Own a lodge or guide safaris?</h2><p>A listing is free. Featured places are limited to five lodges and five guides per country.</p></div>
+  <a class="btn" href="/list-your-property/">Add your place</a>
+</div></section>
+</Base>

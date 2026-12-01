@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from './Card.astro';
+import EnquiryForm from './EnquiryForm.astro';
+import { listings, libraryFor, settings } from '../data/index.js';
+const { p } = Astro.props;
+const lib = libraryFor(p);
+const pics = p.images.length ? p.images.slice(0, 3) : [];
+const where = [p.reserve, p.country].filter(Boolean).join(', ');
+const near = listings.filter((x) => x.country === p.country && x.kind === p.kind && x.slug !== p.slug).sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || (b.reviews || 0) - (a.reviews || 0)).slice(0, 4);
+const base = p.kind === 'guide' ? 'guides' : 'lodges';
+const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ? 'TravelAgency' : 'LodgingBusiness', name: p.name, url: `${settings.siteUrl}/${base}/${p.slug}/`, sameAs: p.website || undefined, telephone: p.phone || undefined, image: pics[0], address: p.address ? { '@type': 'PostalAddress', streetAddress: p.address, addressCountry: p.country } : undefined, geo: p.lat ? { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } : undefined };
+---
+<Base title={`${p.name}, ${where}`} description={`${p.summary} Send an enquiry through Safari Traveller.`} image={pics[0] || lib.src} schema={schema}>
+<div class="wrap">
+  <p class="crumbs"><a href="/">Home</a> / <a href={`/countries/${p.countrySlug}/`}>{p.country}</a> / {p.name}</p>
+  <h1 style="margin-top:10px">{p.name}</h1>
+  <p class="sub" style="color:#55584c">{p.typeLabel} in {where}{p.featured ? '. Featured by Safari Traveller.' : '.'}</p>
+  <div class="detail">
+    <div>
+      {pics.length > 1 ? <div class="gallery"><img src={pics[0]} alt={`${p.name}, ${where}`} data-fallback={lib.src} width="900" height="675" /><div class="side">{pics.slice(1).map((u, i) => <img src={u} alt={`${p.name}, photo ${i + 2}`} loading="lazy" data-fallback={lib.src} width="450" height="338" />)}</div></div>
+        : <div class="gallery one" style="position:relative"><img src={pics[0] || lib.src} alt={pics[0] ? `${p.name}, ${where}` : lib.alt} data-fallback={lib.src} width="1200" height="675" />{!pics[0] && <span class="note">Safari Traveller library photo, not this property</span>}</div>}
+      <h2 style="margin-top:28px">About {p.name}</h2>
+      <p>{p.summary}</p>
+      <ul class="facts">
+        <li><b>Type</b>{p.typeLabel}</li>
+        <li><b>Country</b><a href={`/countries/${p.countrySlug}/`}>{p.country}</a></li>
+        {p.reserve && <li><b>Reserve or park</b>{p.reserve}</li>}
+        {p.address && <li><b>Address</b>{p.address}</li>}
+        {p.rating && <li><b>Google rating</b>{p.rating.toFixed(1)} out of 5{p.reviews ? ` (${p.reviews.toLocaleString('en')} reviews)` : ''}</li>}
+        {p.mapsUrl && <li><b>Location</b><a href={p.mapsUrl} rel="noopener nofollow">Open in Google Maps</a></li>}
+      </ul>
+      <p style="font-size:.9rem;color:#55584c">Listing details are checked against public sources and may change. Photos belong to the property unless marked as a library photo. <a href="/list-your-property/">Is this your business? Update or claim it.</a></p>
+    </div>
+    <aside class="panel"><h2 style="font-size:1.35rem">Enquire about {p.name}</h2><p style="font-size:.95rem">Free, no obligation. We check availability and come back with prices.</p><EnquiryForm subject={p.name} propertyId={p.id} propertySlug={p.slug} button="Check availability" /></aside>
+  </div>
+</div>
+{near.length > 0 && <section class="sec"><div class="wrap"><h2>More {p.kind === 'guide' ? 'guides' : 'places to stay'} in {p.country}</h2><div class="grid four">{near.map((x) => <Card p={x} badge={x.featured ? 'FEATURED' : undefined} />)}</div></div></section>}
+</Base>

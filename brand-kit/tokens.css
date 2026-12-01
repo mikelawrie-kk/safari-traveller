@@ -1,0 +1,12 @@
+:root{
+  --st-bush: #1E3A2B;
+  --st-olive: #5C6B3C;
+  --st-khaki: #C9B88D;
+  --st-canvas: #F3ECDB;
+  --st-bone: #FBF7EC;
+  --st-ochre: #D4872A;
+  --st-soil: #8A3F22;
+  --st-ink: #1A1D17;
+  --st-font-display: 'Zilla Slab', Georgia, serif;
+  --st-font-body: 'Work Sans Variable', 'Work Sans', system-ui, sans-serif;
+}

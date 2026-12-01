@@ -1,0 +1,19 @@
+{
+  "name": "safari-traveller",
+  "type": "module",
+  "version": "3.0.0",
+  "private": true,
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "dev": "npm run data && astro dev",
+    "build": "npm run data && astro build",
+    "preview": "astro preview",
+    "test": "node scripts/check-site.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.7.0",
+    "@astrojs/sitemap": "^3.3.0",
+    "@fontsource/zilla-slab": "^5.2.5",
+    "@fontsource-variable/work-sans": "^5.2.5"
+  }
+}

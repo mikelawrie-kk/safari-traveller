@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import EnquiryForm from '../../components/EnquiryForm.astro';
+import { countries, bySlug, listings, countryImage, media, settings } from '../../data/index.js';
+export function getStaticPaths() { return countries.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
+const { c } = Astro.props;
+const lodges = c.lodges.map((s) => bySlug[s]).filter(Boolean);
+const guides = c.guides.map((s) => bySlug[s] || c.extraGuides.find((g) => g.slug === s)).filter(Boolean);
+const feat = new Set([...c.lodges, ...c.guides]);
+const rest = listings.filter((p) => p.country === c.name && !feat.has(p.slug)).sort((a, b) => (b.reviews || 0) - (a.reviews || 0));
+const openSlots = Math.max(0, settings.featuredPerCountry - guides.length);
+const img = countryImage[c.slug];
+const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Safari lodges and guides in ${c.name}`, url: `${settings.siteUrl}/countries/${c.slug}/`, mainEntity: { '@type': 'ItemList', itemListElement: lodges.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${settings.siteUrl}/lodges/${p.slug}/` })) } };
+---
+<Base title={`Safari lodges and guides in ${c.name}`} description={`Five featured safari lodges and the leading safari guides in ${c.name}, plus ${rest.length} more listings. Send one enquiry and we help you choose.`} image={`/media/${img}-1920.webp`} schema={schema}>
+<section class="hero small"><img src={`/media/${img}-1920.webp`} alt="" width="1920" height="1280" /><div class="wrap"><h1>Safari lodges and guides in {c.name}</h1><p class="lead">{c.lodgeCount} places to stay and {c.guideCount} guides. Start with the five we would look at first.</p></div></section>
+<section class="sec"><div class="wrap">
+  <h2>Five featured lodges in {c.name}</h2>
+  <div class="grid five">{lodges.map((p) => <Card p={p} badge="FEATURED" />)}</div>
+</div></section>
+<section class="sec tint"><div class="wrap">
+  <h2>Featured safari guides in {c.name}</h2>
+  <div class="grid five">
+    {guides.map((p) => <Card p={p} badge="FEATURED" />)}
+    {Array.from({ length: openSlots }, () => <div class="empty"><h3>This place is open</h3><p>We feature five guides per country and are still choosing for {c.name}.</p><a href="/list-your-property/">Apply to be featured</a></div>)}
+  </div>
+</div></section>
+{rest.length > 0 && <section class="sec"><div class="wrap">
+  <h2>More in {c.name}</h2><p class="sub">{rest.length} more lodges, camps and guides, most reviewed first.</p>
+  <div class="grid four">{rest.slice(0, 48).map((p) => <Card p={p} />)}</div>
+  {rest.length > 48 && <p style="margin-top:22px"><a class="btn ghost" href={`/search/?country=${encodeURIComponent(c.name)}`}>See all {rest.length + feat.size} in {c.name}</a></p>}
+</div></section>}
+<section class="sec dark"><div class="wrap split"><div><h2>Not sure where to start in {c.name}?</h2><p>Tell us your dates and who is travelling. We reply with a short list.</p></div><div class="panel" style="position:static"><EnquiryForm subject={`Safari in ${c.name}`} propertySlug={`country-${c.slug}`} /></div></div></section>
+</Base>

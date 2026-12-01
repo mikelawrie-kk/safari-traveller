@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import { settings } from '../data/index.js';
+---
+<Base title="Terms of use" description="Terms for using the Safari Traveller directory and enquiry service.">
+<section class="sec"><div class="wrap"><h1>Terms of use</h1><p>Safari Traveller is a directory and enquiry service. Lodges and guides are independent businesses, and your booking contract is with them.</p><p>We work to keep listing details accurate, but rates, facilities and availability change. Always confirm the details in your quote before paying a deposit.</p><p>Ratings are Google review scores at the time the listing was last checked.</p><p>Questions: <a href={`mailto:${settings.email}`}>{settings.email}</a></p></div></section>
+</Base>

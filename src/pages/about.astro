@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { countries, listings } from '../data/index.js';
+---
+<Base title="About Safari Traveller" description="Safari Traveller is a directory of safari lodges, camps and guides across Africa, run from Hoedspruit on the edge of the Greater Kruger.">
+<section class="sec"><div class="wrap split">
+  <div><h1>About Safari Traveller</h1>
+    <p>Safari Traveller lists {listings.length} safari lodges, camps and guides in {countries.length} African countries. It is run from Hoedspruit, South Africa, by Mike Lawrie, who has worked in the Greater Kruger safari industry for more than 20 years.</p>
+    <p>The site is free for travellers. Where a lodge or guide is a featured partner, we earn a commission from them when you book. That never changes the price you pay.</p>
+    <p>Ratings shown on listings are Google review scores. Photos belong to each property unless a photo is marked as coming from our own library.</p>
+    <a class="btn" href="/enquire/">Plan my safari</a></div>
+  <img src="/media/lion-male-1920.webp" alt="Male lion resting in the Greater Kruger" loading="lazy" width="1920" height="1280" />
+</div></section>
+</Base>

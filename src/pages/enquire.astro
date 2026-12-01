@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import EnquiryForm from '../components/EnquiryForm.astro';
+import { settings } from '../data/index.js';
+---
+<Base title="Plan my safari" description="Tell us your dates, group and budget. Safari Traveller replies with a short list of lodges and guides, usually within one working day.">
+<section class="hero small"><img src="/media/guest-lookout-1920.webp" alt="" width="1920" height="1280" /><div class="wrap"><h1>Plan my safari</h1><p class="lead">Have not picked a lodge yet? Tell us what you have in mind and we do the short-listing.</p></div></section>
+<section class="sec"><div class="wrap split" style="align-items:start">
+  <div><h2>What happens next</h2>
+    <ol><li>You get a reference number straight away.</li><li>We check dates and prices with the lodges or guides that fit.</li><li>You receive a short list with what is included, usually within one working day.</li><li>You choose. We hold the booking and confirm the deposit terms.</li></ol>
+    <p>Prefer to talk? Call or WhatsApp <a href={`https://wa.me/${settings.whatsapp}`}>{settings.phoneDisplay}</a>.</p>
+    <img src="/media/boma-fire-900.webp" alt="Boma fire at dusk at a Greater Kruger lodge" loading="lazy" width="900" height="600" style="border-radius:6px;margin-top:14px" /></div>
+  <div class="panel" style="position:static"><EnquiryForm subject="Plan my safari" propertySlug="plan" button="Send my enquiry" /></div>
+</div></section>
+</Base>

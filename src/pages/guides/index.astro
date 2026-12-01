@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { countries, bySlug, settings } from '../../data/index.js';
+---
+<Base title="Safari guides and tour operators" description="Featured private safari guides and guiding companies in each African safari country, chosen five per country.">
+<section class="hero small"><img src="/media/sundowner-game-drive-1920.webp" alt="" width="1920" height="1280" /><div class="wrap"><h1>Safari guides</h1><p class="lead">A good guide makes the safari. These are the guides and guiding companies we feature, up to five per country.</p></div></section>
+{countries.map((c, i) => { const g = c.guides.map((s) => bySlug[s] || c.extraGuides.find((x) => x.slug === s)).filter(Boolean); const open = Math.max(0, settings.featuredPerCountry - g.length); return (
+<section class={`sec ${i % 2 ? 'tint' : ''}`}><div class="wrap"><h2>{c.name}</h2>
+  <div class="grid five">{g.map((p) => <Card p={p} badge="FEATURED" />)}{Array.from({ length: open }, () => <div class="empty"><h3>This place is open</h3><p>We are still choosing guides for {c.name}.</p><a href="/list-your-property/">Apply to be featured</a></div>)}</div>
+  <p style="margin-top:18px"><a href={`/search/?kind=guide&country=${encodeURIComponent(c.name)}`}>All guides in {c.name}</a></p>
+</div></section>); })}
+</Base>

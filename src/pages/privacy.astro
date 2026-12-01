@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import { settings } from '../data/index.js';
+---
+<Base title="Privacy" description="How Safari Traveller stores and uses the details you send with a safari enquiry.">
+<section class="sec"><div class="wrap"><h1>Privacy</h1><p>When you send an enquiry we store your name, contact details, travel dates and message so that we can reply and pass the enquiry to the lodge or guide you asked about. We do not sell your details or add you to a mailing list without asking.</p><p>You can ask us to show, correct or delete what we hold about you at any time. This site is operated from South Africa and follows the Protection of Personal Information Act (POPIA).</p><p>The map page loads map tiles from OpenStreetMap, and listing photos load from each property's own website.</p><p>Questions: <a href={`mailto:${settings.email}`}>{settings.email}</a></p></div></section>
+</Base>

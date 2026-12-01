@@ -1,0 +1,25 @@
+{
+  "_note": "Edit this file to change which lodges and guides are promoted. Numbers are property IDs from the Safari Traveller database, in display order. 'extraGuides' are guides not yet in the database.",
+  "lodges": {
+    "South Africa": [5659, 1315, 6599, 1545, 5709],
+    "Kenya": [58, 6, 15, 634, 529],
+    "Tanzania": [3039, 3061, 3040, 3079, 3043],
+    "Uganda": [3487, 3483, 3503, 3576, 3544],
+    "Rwanda": [4887, 4901, 4886, 4891, 4889],
+    "Botswana": [75, 7050, 193, 216, 7200],
+    "Namibia": [318, 413, 7391, 397, 950],
+    "Zambia": [1694, 1588, 1593, 1628, 1585],
+    "Zimbabwe": [2092, 2190, 2079, 2074, 2102]
+  },
+  "guides": {
+    "South Africa": [5685, 5664, 5665, 5687],
+    "Tanzania": [4665, 4658, 4661, 4666, 4654],
+    "Uganda": [4278, 4297, 4296, 4290, 4261],
+    "Rwanda": [5398, 5434, 5415, 5376],
+    "Botswana": [120, 7087, 91],
+    "Zimbabwe": [2554, 2524]
+  },
+  "extraGuides": [
+    { "country": "South Africa", "first": true, "name": "Dagga Boys Private Safaris", "slug": "dagga-boys-private-safaris", "region": "Greater Kruger", "website": "https://dagga-boys.co.za", "summary": "Private, expert-hosted Greater Kruger safaris led by Mike Lawrie and Michel Girardin." }
+  ]
+}
