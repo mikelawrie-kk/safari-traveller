@@ -1,0 +1,55 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "south africa safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-27",
+  "thruuu": "https://app.thruuu.com/view/6b30cf25e43e5538e9e6e2ea",
+  "searchVolume": 2900,
+  "cpcUsd": 10.06,
+  "competition": "MEDIUM (37/100)",
+  "intent": "commercial; top 10 formats: 3 guides, 3 lists, 1 category, 1 homepage, 1 landing page, 1 video",
+  "topPages": ["krugerpark.co.za", "go2africa.com", "safaribookings.com", "youtube.com", "gadventures.com", "abercrombiekent.com", "tripadvisor.com", "lonelyplanet.com"],
+  "groups": {
+    "Google AI Overview themes": [
+      { "item": "Big Five wildlife viewing", "pattern": "big five" },
+      { "item": "Self-drive safaris", "pattern": "self-drive|drive yourself" },
+      { "item": "Guided safaris and private reserves", "pattern": "private reserve" },
+      { "item": "Malaria-free reserves", "pattern": "malaria-free" },
+      { "item": "Family-friendly options", "pattern": "famil(y|ies)|children|kids" },
+      { "item": "Seasons: dry winter and the in-between months", "pattern": "(april|september) to (may|october)[^.]*in-between|shoulder" },
+      { "item": "Budget planning: what a safari costs", "pattern": "us\\$\\s?\\d" },
+      { "item": "Luxury lodge accommodation", "pattern": "all-inclusive lodge|five-star|luxury" },
+      { "item": "Comparing places to stay", "pattern": "lodges? (listed|on safari traveller)" },
+      { "item": "Combining safari with Cape Town", "pattern": "add(ing)? cape town|combine[^.]*cape town" }
+    ],
+    "Google People Also Asked": [
+      { "item": "Which is the best South African safari?", "pattern": "which is the best south african safari" },
+      { "item": "What is the average cost of a South African safari?", "pattern": "under us\\$100 a day|average cost" },
+      { "item": "Can I wear red in Africa?", "pattern": "wear red" },
+      { "item": "How much does a safari cost in South Africa?", "pattern": "how much does a safari cost" }
+    ],
+    "Questions the top pages answer": [
+      { "item": "How are days structured on safari?", "pattern": "days structured|game drives a day" },
+      { "item": "What should I pack for safari?", "pattern": "what should i pack|pack for" },
+      { "item": "When is the best time to visit?", "pattern": "best (time|months)" },
+      { "item": "What is the Big Five?", "pattern": "elephant, rhino, leopard, buffalo and lion|lion, leopard, elephant, rhino and buffalo" },
+      { "item": "Is South Africa safe?", "pattern": "safe for|crime" },
+      { "item": "Is there tipping in South Africa?", "pattern": "tip(ping|s)?\\b" },
+      { "item": "What is the weather like?", "pattern": "cool with almost no rain|weather|rain" },
+      { "item": "What type of safari should I book?", "pattern": "type of safari" }
+    ],
+    "Places ChatGPT names": [
+      { "item": "Sabi Sands", "pattern": "sabi sand" },
+      { "item": "Kruger National Park", "pattern": "kruger national park" },
+      { "item": "Madikwe", "pattern": "madikwe" },
+      { "item": "Pilanesberg", "pattern": "pilanesberg" },
+      { "item": "Addo Elephant National Park", "pattern": "addo" }
+    ],
+    "Official sources ChatGPT cites": [
+      { "item": "South African National Parks (sanparks.org)", "pattern": "sanparks\\.org", "in": "sources" },
+      { "item": "NICD malaria map (nicd.ac.za)", "pattern": "nicd\\.ac\\.za", "in": "sources" },
+      { "item": "CDC Yellow Book (cdc.gov)", "pattern": "cdc\\.gov", "in": "sources" },
+      { "item": "South African Tourism (southafrica.net)", "pattern": "southafrica\\.net", "in": "sources" }
+    ]
+  }
+}

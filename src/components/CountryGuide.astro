@@ -5,7 +5,7 @@
 const { g, c, part, reserveRows = [], stopoverCount = 0 } = Astro.props;
 const fill = (t) => String(t).replaceAll('{lodgeCount}', c.lodgeCount).replaceAll('{guideCount}', c.guideCount).replaceAll('{stopoverCount}', stopoverCount);
 // Sources are numbered in the order they are first used on the page
-const used = [g.answerCite, ...g.facts.map((x) => x.cite), ...g.sections.flatMap((s) => s.body.map((b) => b.cite))].flat().filter((id) => id && g.sources[id]);
+const used = [g.answerCite, ...g.facts.map((x) => x.cite), ...g.sections.flatMap((s) => [...s.body.map((b) => b.cite), s.table?.cite]), ...g.faq.map((x) => x.cite)].flat().filter((id) => id && g.sources[id]);
 const order = [...new Set([...used, ...Object.keys(g.sources)])];
 const nums = (ids) => [].concat(ids || []).filter((id) => g.sources[id]).map((id) => order.indexOf(id) + 1);
 const checked = new Date(g.checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -22,11 +22,12 @@ const q = (r) => `/search/?country=${encodeURIComponent(c.name)}&q=${encodeURICo
   {g.sections.map((s) => <div class="gsec">
     <h2>{s.h2}</h2>
     {s.body.map((b) => <p>{fill(b.text)}{nums(b.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>)}
-    {s.table && <table class="gtable"><thead><tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r) => <tr>{r.map((v) => <td>{v}</td>)}</tr>)}</tbody></table>}
+    {s.table && <table class="gtable">{s.table.caption && <caption>{s.table.caption}</caption>}<thead><tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r) => <tr>{r.map((v) => <td>{v}</td>)}</tr>)}</tbody></table>}
+    {s.table?.cite && <p class="checked">Table sources:{nums(s.table.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>}
     {s.auto === 'reserves' && reserveRows.length > 0 && <table class="gtable"><caption>Lodges listed on Safari Traveller in {c.name}, by reserve or park</caption><thead><tr><th scope="col">Reserve or park</th><th scope="col">Lodges listed</th></tr></thead><tbody>{reserveRows.map(([r, n]) => <tr><td><a href={q(r)}>{r}</a></td><td>{n}</td></tr>)}</tbody></table>}
   </div>)}
   <div class="gsec"><h2>Questions people ask about a {c.name} safari</h2>
-    {g.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}</p></div>)}
+    {g.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}{nums(f.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p></div>)}
   </div>
   <div class="gsec sources" id="sources"><h2>Sources</h2><p class="checked">Facts checked on {checked}. Lodge counts come from Safari Traveller's own listings.</p>
     <ol>{order.map((id, i) => <li id={`src-${i + 1}`}><a href={g.sources[id].url} rel="noopener">{g.sources[id].name}</a></li>)}</ol>
