@@ -1,12 +1,13 @@
 :root{
-  --st-bush: #1E3A2B;
-  --st-olive: #5C6B3C;
-  --st-khaki: #C9B88D;
-  --st-canvas: #F3ECDB;
-  --st-bone: #FBF7EC;
-  --st-ochre: #D4872A;
-  --st-soil: #8A3F22;
-  --st-ink: #1A1D17;
-  --st-font-display: 'Zilla Slab', Georgia, serif;
-  --st-font-body: 'Work Sans Variable', 'Work Sans', system-ui, sans-serif;
+  --st-lead: #2B2420;
+  --st-ivory: #F7F2E8;
+  --st-sand: #E6DAC6;
+  --st-brass: #C8A662;
+  --st-bronze: #7A5D29;
+  --st-mopane: #5C654B;
+  --st-soil: #8E4A30;
+  --st-stone: #6A6156;
+  --st-font-label: 'Cinzel', Georgia, serif;
+  --st-font-display: 'Newsreader', Georgia, serif;
+  --st-font-body: 'Jost', 'Century Gothic', sans-serif;
 }

@@ -5,7 +5,7 @@ import { countries } from '../data/index.js';
 <Base title="Search safari lodges and guides" description="Search every safari lodge, camp and guide on Safari Traveller by country, type or name." noindex={true}>
 <section class="sec"><div class="wrap">
   <h1>Search lodges and guides</h1>
-  <div class="searchbox" style="max-width:none;border:1px solid #ddd2b6;border-top:5px solid var(--ochre)"><form id="sf" onsubmit="return false">
+  <div class="searchbox" style="max-width:none;border:1px solid var(--sand);border-top:5px solid var(--brass)"><form id="sf" onsubmit="return false">
     <div><label for="f-country">Country</label><select id="f-country"><option value="">Any country</option>{countries.map((c) => <option>{c.name}</option>)}</select></div>
     <div><label for="f-kind">Looking for</label><select id="f-kind"><option value="">Lodges and guides</option><option value="lodge">A place to stay</option><option value="guide">A safari guide</option></select></div>
     <div><label for="f-q">Name, reserve or park</label><input id="f-q" type="search" /></div>

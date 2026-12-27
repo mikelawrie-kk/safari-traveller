@@ -1,7 +1,7 @@
 ---
-import '@fontsource/zilla-slab/600.css';
-import '@fontsource/zilla-slab/700.css';
-import '@fontsource-variable/work-sans';
+import '@fontsource-variable/cinzel';
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/jost';
 import '../styles/site.css';
 import { settings, countries } from '../data/index.js';
 const { title, description, image = '/og-default.png', schema, noindex = false } = Astro.props;
@@ -17,21 +17,21 @@ const socials = Object.entries(settings.social).filter(([, v]) => v);
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>{full}</title><meta name="description" content={description} /><link rel="canonical" href={canonical} />{noindex && <meta name="robots" content="noindex,follow" />}
 <meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:url" content={canonical} /><meta property="og:image" content={new URL(image, Astro.site).toString()} /><meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="/favicon.ico" sizes="48x48" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><link rel="manifest" href="/site.webmanifest" /><meta name="theme-color" content="#1E3A2B" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><link rel="manifest" href="/site.webmanifest" /><meta name="theme-color" content="#2B2420" />
 {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="util"><div class="wrap"><span>Free to use. Enquiries answered by people who work in the bush.</span><span><a href={`tel:${settings.phoneDisplay.replace(/\s/g, '')}`}>{settings.phoneDisplay}</a><a href={wa}>WhatsApp</a>{socials.map(([k, v]) => <a href={v} rel="noopener">{k[0].toUpperCase() + k.slice(1)}</a>)}</span></div></div>
 <header class="head"><div class="wrap">
-  <a class="logo" href="/" aria-label="Safari Traveller home"><img src="/brand/logo-horizontal-colour.svg" alt="Safari Traveller" width="300" height="52" /></a>
+  <a class="logo" href="/" aria-label="Safari Traveller home"><img src="/brand/logo-horizontal-colour.svg" alt="Safari Traveller" width="335" height="46" /></a>
   <button class="navbtn" aria-expanded="false" aria-controls="nav">Menu</button>
   <nav class="nav" id="nav" aria-label="Main">{nav.map(([h, t]) => <a href={h} class={h === '/enquire/' ? 'cta' : undefined} aria-current={Astro.url.pathname === h ? 'page' : undefined}>{t}</a>)}<a class="cta" href="/enquire/">Plan my safari</a></nav>
 </div></header>
 <main id="main"><slot /></main>
 <footer class="foot"><div class="wrap">
   <div class="cols">
-    <div><img src="/brand/logo-horizontal-reversed.svg" alt="Safari Traveller" width="300" height="54" /><p>Safari lodges, camps and guides across {countries.length} African countries, with a real person to help you choose.</p><p><a href={`tel:${settings.phoneDisplay.replace(/\s/g, '')}`}>{settings.phoneDisplay}</a><br /><a href={`mailto:${settings.email}`}>{settings.email}</a></p></div>
+    <div><img src="/brand/logo-horizontal-reversed.svg" alt="Safari Traveller" width="335" height="46" /><p>Safari lodges, camps and guides across {countries.length} African countries, with a real person to help you choose.</p><p><a href={`tel:${settings.phoneDisplay.replace(/\s/g, '')}`}>{settings.phoneDisplay}</a><br /><a href={`mailto:${settings.email}`}>{settings.email}</a></p></div>
     <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/enquire/">Plan my safari</a></li><li><a href="/list-your-property/">List your property</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
     <div><h2>Countries</h2><ul>{countries.map((c) => <li><a href={`/countries/${c.slug}/`}>{c.name}</a></li>)}</ul></div>
     <div><h2>Find</h2><ul><li><a href="/search/?kind=lodge">Safari lodges</a></li><li><a href="/guides/">Safari guides</a></li><li><a href="/map/">Explore by map</a></li><li><a href="/search/">Search everything</a></li></ul></div>
