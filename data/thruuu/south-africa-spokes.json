@@ -2,7 +2,7 @@
   "country": "south-africa",
   "measured": "2026-12-27",
   "market": "United States, English, google.com, desktop, first page",
-  "creditsSpent": 20,
+  "creditsSpent": 26,
   "note": "One phrase measured per supporting guide. searchesPerMonth null means thruuu returned no figure for that phrase; it does not prove nobody searches the subject in other words.",
   "guides": [
     {
@@ -99,7 +99,18 @@
         "What is the difference between Kruger and Greater Kruger?",
         "What is the biggest private game reserve in South Africa?",
         "Are there private game reserves in Kenya?"
-      ]
+      ],
+      "secondPhrase": {
+        "phrase": "private game reserves near kruger",
+        "searchesPerMonth": 20,
+        "report": "https://app.thruuu.com/view/6b3121703237e0e82f21f0d9",
+        "peopleAlsoAsk": [
+          "Where can I find private safaris in Kruger park?",
+          "What is the most famous private game reserve in South Africa?",
+          "Are there private game reserves in Kenya?",
+          "What are the top 10 private game reserves in South Africa?"
+        ]
+      }
     },
     {
       "guide": "safari-and-cape-town",
@@ -111,7 +122,18 @@
         "How far is Cape Town from a safari?",
         "Can I wear red in Africa?",
         "How do you go to the bathroom on a safari?"
-      ]
+      ],
+      "secondPhrase": {
+        "phrase": "safari near cape town",
+        "searchesPerMonth": 480,
+        "report": "https://app.thruuu.com/view/6b31214f0c71888fdf3618be",
+        "peopleAlsoAsk": [
+          "What is the best safari destination near Cape Town, South Africa?",
+          "What is the nearest safari park to Cape Town?",
+          "Is there a Big 5 safari near Cape Town?",
+          "Can you take a safari from Cape Town?"
+        ]
+      }
     },
     {
       "guide": "kruger-vs-private-reserve",
@@ -123,7 +145,18 @@
         "What is the difference between Kruger National Park and Private game reserves?",
         "Which is better for a safari, Serengeti National Park or Kruger National Park?",
         "Is it better to stay inside the Kruger National Park or outside?"
-      ]
+      ],
+      "secondPhrase": {
+        "phrase": "kruger vs sabi sands",
+        "searchesPerMonth": 90,
+        "report": "https://app.thruuu.com/view/6b312173a2984df2ceae755e",
+        "peopleAlsoAsk": [
+          "What is the difference between Sabi Sands and Kruger?",
+          "What is the most luxurious safari in South Africa?",
+          "Which African safari park is considered the best?",
+          "Why is Sabi Sands so expensive?"
+        ]
+      }
     }
   ]
 }
