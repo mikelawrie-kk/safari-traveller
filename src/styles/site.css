@@ -122,6 +122,7 @@ textarea{min-height:120px}
 .gtable.quick th{width:38%;font-weight:600;color:var(--lead-3)}
 .gtable tr:last-child th,.gtable tr:last-child td{border-bottom:0}
 .guide .checked{font-size:.86rem;color:var(--stone);margin-top:8px}
+.guide .byline{font-size:.95rem;margin-top:14px;padding-left:12px;border-left:3px solid var(--brass)} .guide .byline a{font-weight:600}
 .guide .qa{border-top:1px solid var(--sand);padding:16px 0 4px} .guide .qa h3{font-size:1.12rem;margin:0 0 6px}
 .guide .sources ol{padding-left:1.3em;font-size:.92rem;columns:2;column-gap:36px} .guide .sources li{break-inside:avoid;padding:.2em 0}
 .sec.tint2{border-top:1px solid var(--sand)}

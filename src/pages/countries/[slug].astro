@@ -1,4 +1,5 @@
 ---
+import { person } from '../../data/author.js';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import EnquiryForm from '../../components/EnquiryForm.astro';
@@ -24,7 +25,7 @@ const spokes = Object.entries(spokeFiles).filter(([p]) => p.split('/').at(-2) ==
 const pageTitle = g?.title || `Safari lodges and guides in ${c.name}`;
 const pageDesc = g?.description || `Five featured safari lodges and the leading safari guides in ${c.name}, plus ${rest.length} more listings. Send one enquiry and we help you choose.`;
 const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Safari lodges and guides in ${c.name}`, url: `${settings.siteUrl}/countries/${c.slug}/`, mainEntity: { '@type': 'ItemList', itemListElement: lodges.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${settings.siteUrl}/lodges/${p.slug}/` })) } };
-const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schema, '@context': undefined, name: g.h1, description: g.description, dateModified: g.checked }, { '@type': 'FAQPage', mainEntity: g.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] } : schema;
+const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schema, '@context': undefined, name: g.h1, description: g.description, dateModified: g.checked, author: person }, { '@type': 'FAQPage', mainEntity: g.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] } : schema;
 ---
 <Base title={pageTitle} description={pageDesc} image={`/media/${img}-1920.webp`} schema={fullSchema}>
 <section class="hero small"><img src={`/media/${img}-1920.webp`} alt="" width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay and {c.guideCount} guides. Start with the five we would look at first.</p></div></section>

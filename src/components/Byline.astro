@@ -1,0 +1,5 @@
+---
+// The named author shown on every guide. The words come from settings/author.json and from nowhere else.
+import author from '../../settings/author.json';
+---
+<p class="byline">By <a href={author.url} rel="author noopener">{author.name}</a>. {author.bio}</p>

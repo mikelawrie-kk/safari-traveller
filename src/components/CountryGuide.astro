@@ -2,6 +2,7 @@
 // Renders a country guide from src/guides/countries/<slug>.json.
 // part="top": the short answer and quick facts. part="body": the sections, questions and sources.
 // Every fact in the guide file names its source; the numbers after a paragraph link to the source list.
+import Byline from './Byline.astro';
 const { g, c, part, reserveRows = [], stopoverCount = 0, spokes = [] } = Astro.props;
 const spokeBy = Object.fromEntries(spokes.map((x) => [x.slug, x]));
 const fill = (t) => String(t).replaceAll('{lodgeCount}', c.lodgeCount).replaceAll('{guideCount}', c.guideCount).replaceAll('{stopoverCount}', stopoverCount);
@@ -17,6 +18,7 @@ const q = (r) => `/search/?country=${encodeURIComponent(c.name)}&q=${encodeURICo
   <table class="gtable quick"><caption>{c.name} safari at a glance</caption><tbody>
     {g.facts.map((f) => <tr><th scope="row">{f.label}</th><td>{fill(f.value)}{nums(f.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</td></tr>)}
   </tbody></table>
+  <Byline />
   <p class="checked">Facts checked on {checked}. Sources are listed at the end of the guide.</p>
 </div></section>}
 {part === 'body' && <section class="sec guide"><div class="wrap">
