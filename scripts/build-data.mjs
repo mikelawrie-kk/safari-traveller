@@ -9,6 +9,7 @@ const frec = read('data/featured-records.json').rows || [];
 const fimg = read('data/featured-images.json').rows || [];
 const fog = read('data/featured-og.json');
 const indexing = read('settings/indexing.json');
+const corr = read('data/reserve-corrections.json'); // made by tools/reserve_match.mjs
 
 const slugify = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const countryById = Object.fromEntries(db.countries.map((c) => [c.id, c.name]));
@@ -35,7 +36,9 @@ const norm = (r, extra = {}) => {
   if (seen.has(slug)) slug = `${slug}-${slugify(country || 'africa')}`;
   if (seen.has(slug)) slug = `${slug}-${r.id}`;
   seen.add(slug);
-  const reserve = r.reserve_name || reserveById[r.reserve_park_id] || null;
+  let reserve = r.reserve_name || reserveById[r.reserve_park_id] || null;
+  if (corr.clear[r.id]) reserve = null;
+  if (corr.set[r.id]) reserve = corr.set[r.id].reserve;
   const og = fog[r.id]?.image;
   // Photos already held for the property come first; its website share image is the last resort (it is sometimes just a logo)
   const list = [...new Set([...(imgs[r.id] || []), ...(okUrl(r.og_image) ? [r.og_image] : []), ...(okUrl(og) ? [og] : [])])].slice(0, 4);

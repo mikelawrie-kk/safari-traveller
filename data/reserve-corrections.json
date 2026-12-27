@@ -1,0 +1,354 @@
+{
+ "_note": "Made by tools/reserve_match.mjs. \"set\" gives a lodge its reserve or park; \"clear\" removes a wrong one. Each entry says what the evidence was. Applied by scripts/build-data.mjs. Hand corrections live in settings/reserve-manual.json.",
+ "made": "2026-12-27",
+ "set": {
+  "58": {
+   "name": "Mara Serena Safari Lodge",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "1545": {
+   "name": "Sabi Sabi Earth Lodge",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": "Kruger National Park",
+   "evidence": "checked by hand",
+   "source": "https://www.safari.com/sabi-sabi (describes Sabi Sabi as a property within the Sabi Sand); the listing's own Google address also reads 'Sabi Sabi Private Game Reserve, Sabie Game Reserve'. Was tagged Kruger National Park."
+  },
+  "2190": {
+   "name": "Somalisa Camp",
+   "reserve": "Hwange National Park",
+   "was": null,
+   "evidence": "address",
+   "km": 96
+  },
+  "4830": {
+   "name": "Four Gorillas Lodge, Rubuguri - Rushaga",
+   "reserve": "Bwindi Impenetrable National Park",
+   "was": null,
+   "evidence": "own website title",
+   "source": "https://fourgorillaslodge.com/",
+   "quote": "Four Gorillas Lodge - Finest Accommodation for your Gorilla Tracking Experience in Bwindi",
+   "km": null
+  },
+  "5297": {
+   "name": "Volcanoes National Park",
+   "reserve": "Volcanoes National Park",
+   "was": null,
+   "evidence": "name",
+   "km": null
+  },
+  "5653": {
+   "name": "Klaserie Drift Safari Camps",
+   "reserve": "Klaserie Private Nature Reserve",
+   "was": "Kruger National Park",
+   "evidence": "name and address",
+   "km": null
+  },
+  "5682": {
+   "name": "Kruger Safari Collection Big 5 Safari Lodges",
+   "reserve": "Balule Nature Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5691": {
+   "name": "Pondoro Game Lodge",
+   "reserve": "Balule Nature Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5745": {
+   "name": "Toro Yaka Bush Lodge",
+   "reserve": "Balule Nature Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5915": {
+   "name": "Dulini River",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5921": {
+   "name": "Dulini Moya",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5923": {
+   "name": "Singita Boulders",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5927": {
+   "name": "Dulini Leadwood",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5928": {
+   "name": "Singita Castleton",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "5983": {
+   "name": "Baobab Ridge",
+   "reserve": "Klaserie Private Nature Reserve",
+   "was": "Kruger National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "6349": {
+   "name": "HillsNek Safari Camp – Amakhala Game Reserve",
+   "reserve": "Amakhala Game Reserve",
+   "was": "Addo Elephant National Park",
+   "evidence": "name and address",
+   "km": null
+  },
+  "6356": {
+   "name": "Bukela Game Lodge - Lion Roars Hotels and Lodges",
+   "reserve": "Amakhala Game Reserve",
+   "was": "Addo Elephant National Park",
+   "evidence": "address",
+   "km": null
+  },
+  "6393": {
+   "name": "Leeuwenbosch Country House and Shearers Lodge",
+   "reserve": "Amakhala Game Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "6401": {
+   "name": "Sindile at Shamwari Private Game Reserve",
+   "reserve": "Shamwari Private Game Reserve",
+   "was": null,
+   "evidence": "name and address",
+   "km": null
+  },
+  "6553": {
+   "name": "Sediba Luxury Safari Lodge - Rock Lodge",
+   "reserve": "Welgevonden Game Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "6599": {
+   "name": "Londolozi Game Reserve",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": null,
+   "evidence": "name and address",
+   "km": null
+  },
+  "6612": {
+   "name": "Clifftop Exclusive Safari Hideaway",
+   "reserve": "Welgevonden Game Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "6669": {
+   "name": "makalali game lodge reserve",
+   "reserve": "Makalali Private Game Reserve",
+   "was": null,
+   "evidence": "name and address",
+   "km": null
+  },
+  "6671": {
+   "name": "Welgevonden Game Reserve",
+   "reserve": "Welgevonden Game Reserve",
+   "was": null,
+   "evidence": "name",
+   "km": null
+  },
+  "6691": {
+   "name": "Motswari Private Game Reserve",
+   "reserve": "Timbavati Private Nature Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "6773": {
+   "name": "Bateleur Safari Camp",
+   "reserve": "Timbavati Private Nature Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "6775": {
+   "name": "Chisomo Safari Camp",
+   "reserve": "Karongwe Private Game Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "6786": {
+   "name": "Honeyguide Mantobeni Camp - Reception",
+   "reserve": "Manyeleti Game Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "7003": {
+   "name": "Xidulu Safari Lodge",
+   "reserve": "Makalali Private Game Reserve",
+   "was": null,
+   "evidence": "own website title",
+   "source": "https://www.xidulu.com/",
+   "quote": "Xidulu Private Game Lodge - Makalali Private Game Reserve | SAFARI HIDEAWAY",
+   "km": null
+  },
+  "7835": {
+   "name": "Mara Olapa Camp",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "7837": {
+   "name": "Cottar's Safaris",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "7841": {
+   "name": "Lorian safari camp",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "7852": {
+   "name": "Enkewa Camp, Maasai Mara",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "name and address",
+   "km": null
+  },
+  "7853": {
+   "name": "Entumoto Safari Camp, Maasai Mara",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "name",
+   "km": null
+  },
+  "7869": {
+   "name": "Porini Lion Camp",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "7889": {
+   "name": "The Drunken Elephant Mara",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "own website title",
+   "source": "https://drunkenelephantmara.com/",
+   "quote": "Luxury Safari Camp in Masai Mara | Drunken Elephant Mara | Welcome to the Drunken Elephant Mara - A Bush Experience Like No Other",
+   "km": null
+  },
+  "7890": {
+   "name": "Aruba Mara Camp & Safaris",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "own website title",
+   "source": "https://www.aruba-safaris.com/",
+   "quote": "Ihre Safari Kenia - Reise Sie mit uns in die  Masai Mara | Ihre Safari in der Masai Mara - Ihr Traum von Kenia",
+   "km": null
+  },
+  "7902": {
+   "name": "Entumoto Safari Camp",
+   "reserve": "Masai Mara National Reserve",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "7919": {
+   "name": "Soroi Samburu Lodge",
+   "reserve": "Samburu National Reserve",
+   "was": null,
+   "evidence": "name",
+   "km": null
+  },
+  "7922": {
+   "name": "Samburu National Reserve",
+   "reserve": "Samburu National Reserve",
+   "was": null,
+   "evidence": "name and address",
+   "km": null
+  },
+  "7932": {
+   "name": "Samburu Dik-Dik Lodge",
+   "reserve": "Samburu National Reserve",
+   "was": null,
+   "evidence": "name",
+   "km": null
+  },
+  "7974": {
+   "name": "SUNGURA SAFARI CAMP",
+   "reserve": "Amboseli National Park",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "7985": {
+   "name": "Samburu Trails | Samburu National Reserve",
+   "reserve": "Samburu National Reserve",
+   "was": null,
+   "evidence": "name and address",
+   "km": null
+  },
+  "8034": {
+   "name": "Ol Bobongi House",
+   "reserve": "Laikipia Plateau",
+   "was": null,
+   "evidence": "address",
+   "km": null
+  },
+  "8432": {
+   "name": "Selous Mapumziko Lodge",
+   "reserve": "Nyerere National Park",
+   "was": null,
+   "evidence": "name",
+   "km": null
+  }
+ },
+ "clear": {
+  "4854": {
+   "name": "Volcanoes Safaris",
+   "was": "Volcanoes National Park",
+   "why": "reserve is in Rwanda, listing is in Uganda"
+  },
+  "5132": {
+   "name": "Emirambi Gorilla Safari Lodge",
+   "was": "Bwindi Impenetrable National Park",
+   "why": "reserve is in Uganda, listing is in Rwanda"
+  },
+  "7148": {
+   "name": "MAKUMUTU LODGE & CAMPSITE",
+   "was": "Klaserie Private Nature Reserve",
+   "why": "reserve is in South Africa, listing is in Botswana"
+  }
+ },
+ "review": [
+  {
+   "id": 8452,
+   "name": "Roho Ya Selous",
+   "issue": "matches more than one reserve: Ngorongoro Conservation Area, Nyerere National Park",
+   "address": "84F2+VFM, Ngorongoro Road, Dar es Salaam"
+  }
+ ]
+}

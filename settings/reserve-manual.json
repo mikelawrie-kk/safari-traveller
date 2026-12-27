@@ -1,0 +1,13 @@
+{
+ "1545": {
+  "name": "Sabi Sabi Earth Lodge",
+  "reserve": "Sabi Sands Game Reserve",
+  "source": "https://www.safari.com/sabi-sabi (describes Sabi Sabi as a property within the Sabi Sand); the listing's own Google address also reads 'Sabi Sabi Private Game Reserve, Sabie Game Reserve'. Was tagged Kruger National Park."
+ },
+ "7975": {
+  "name": "Atua Enkop Africa Luxury Camps",
+  "reserve": null,
+  "source": "Its website title lists camps in several areas (Masai Mara, Amboseli, Samburu, Soysambu), so no single reserve applies."
+ },
+ "_note": "Hand corrections to a lodge's reserve or park, keyed by the listing's ID in the Safari Traveller database. Each needs a source. Use \"reserve\": null to stop the automatic matcher tagging a listing. After editing run: node tools/reserve_match.mjs"
+}
