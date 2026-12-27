@@ -1,0 +1,4 @@
+{
+  "_note": "Which lodge and guide pages Google may index. The featured lodges and guides in featured.json are always indexed. Every other listing stays on the site for visitors but carries noindex and is left out of the sitemap, until its slug is added to alsoIndex below. Add a slug only when the listing passes the bar: own photos, correct reserve, 50+ Google reviews or owner-confirmed, 5 sourced facts, a checked-on date. Decided by Mike, 26 Dec 2026.",
+  "alsoIndex": []
+}

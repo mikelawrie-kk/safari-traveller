@@ -4,7 +4,7 @@ import '@fontsource/zilla-slab/700.css';
 import '@fontsource-variable/work-sans';
 import '../styles/site.css';
 import { settings, countries } from '../data/index.js';
-const { title, description, image = '/og-default.png', schema } = Astro.props;
+const { title, description, image = '/og-default.png', schema, noindex = false } = Astro.props;
 const full = title ? `${title} | ${settings.siteName}` : `${settings.siteName} | Safari lodges and guides in Africa`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const nav = [['/', 'Home'], ['/search/?kind=lodge', 'Lodges'], ['/guides/', 'Guides'], ['/countries/', 'Countries'], ['/map/', 'Map'], ['/about/', 'About'], ['/list-your-property/', 'List your property']];
@@ -15,7 +15,7 @@ const socials = Object.entries(settings.social).filter(([, v]) => v);
 <html lang="en">
 <head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>{full}</title><meta name="description" content={description} /><link rel="canonical" href={canonical} />
+<title>{full}</title><meta name="description" content={description} /><link rel="canonical" href={canonical} />{noindex && <meta name="robots" content="noindex,follow" />}
 <meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:url" content={canonical} /><meta property="og:image" content={new URL(image, Astro.site).toString()} /><meta name="twitter:card" content="summary_large_image" />
 <link rel="icon" href="/favicon.ico" sizes="48x48" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" /><link rel="apple-touch-icon" href="/apple-touch-icon.png" /><link rel="manifest" href="/site.webmanifest" /><meta name="theme-color" content="#1E3A2B" />
 {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}

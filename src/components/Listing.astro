@@ -11,7 +11,7 @@ const near = listings.filter((x) => x.country === p.country && x.kind === p.kind
 const base = p.kind === 'guide' ? 'guides' : 'lodges';
 const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ? 'TravelAgency' : 'LodgingBusiness', name: p.name, url: `${settings.siteUrl}/${base}/${p.slug}/`, sameAs: p.website || undefined, telephone: p.phone || undefined, image: pics[0], address: p.address ? { '@type': 'PostalAddress', streetAddress: p.address, addressCountry: p.country } : undefined, geo: p.lat ? { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } : undefined };
 ---
-<Base title={`${p.name}, ${where}`} description={`${p.summary} Send an enquiry through Safari Traveller.`} image={pics[0] || lib.src} schema={schema}>
+<Base title={`${p.name}, ${where}`} description={`${p.summary} Send an enquiry through Safari Traveller.`} image={pics[0] || lib.src} schema={schema} noindex={!p.indexable}>
 <div class="wrap">
   <p class="crumbs"><a href="/">Home</a> / <a href={`/countries/${p.countrySlug}/`}>{p.country}</a> / {p.name}</p>
   <h1 style="margin-top:10px">{p.name}</h1>

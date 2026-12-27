@@ -8,6 +8,7 @@ const media = read('data/media.json');
 const frec = read('data/featured-records.json').rows || [];
 const fimg = read('data/featured-images.json').rows || [];
 const fog = read('data/featured-og.json');
+const indexing = read('settings/indexing.json');
 
 const slugify = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const countryById = Object.fromEntries(db.countries.map((c) => [c.id, c.name]));
@@ -66,6 +67,11 @@ const countries = settings.countries.map((name) => {
   return { name, slug, lodges: lodges.map((p) => p.slug), guides: guides.map((g) => g.slug), extraGuides: extra,
     lodgeCount: listings.filter((p) => p.kind === 'lodge').length, guideCount: listings.filter((p) => p.kind === 'guide').length + extra.length };
 });
+
+// Only the chosen featured listings, plus any slug in settings/indexing.json, may be indexed by search engines
+const chosen = new Set([...countries.flatMap((c) => [...c.lodges, ...c.guides]), ...(indexing.alsoIndex || [])]);
+for (const p of all) p.indexable = chosen.has(p.slug);
+console.log(`indexable listings ${all.filter((p) => p.indexable).length} of ${all.length}`);
 
 const out = { settings, media, countries, listings: all, builtAt: new Date().toISOString().slice(0, 10) };
 fs.mkdirSync(new URL('../src/data/', import.meta.url), { recursive: true });
