@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
 import EnquiryForm from '../../components/EnquiryForm.astro';
+import CountryGuide from '../../components/CountryGuide.astro';
 import { countries, bySlug, listings, countryImage, media, settings } from '../../data/index.js';
 export function getStaticPaths() { return countries.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
 const { c } = Astro.props;
@@ -14,10 +15,18 @@ const stops = listings.filter((p) => p.country === c.name && !feat.has(p.slug) &
 const towns = [...new Set(stops.map((p) => p.hub))].map((hub) => [hub, stops.filter((p) => p.hub === hub)]).sort((a, b) => b[1].length - a[1].length);
 const openSlots = Math.max(0, settings.featuredPerCountry - guides.length);
 const img = countryImage[c.slug];
+// A country gets its guide from src/guides/countries/<slug>.json. Without that file the page shows listings only.
+const guideFiles = import.meta.glob('../../guides/countries/*.json', { eager: true });
+const g = guideFiles[`../../guides/countries/${c.slug}.json`]?.default;
+const reserveRows = Object.entries(listings.filter((p) => p.country === c.name && p.kind === 'lodge' && p.reserve).reduce((a, p) => { a[p.reserve] = (a[p.reserve] || 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1]);
+const pageTitle = g?.title || `Safari lodges and guides in ${c.name}`;
+const pageDesc = g?.description || `Five featured safari lodges and the leading safari guides in ${c.name}, plus ${rest.length} more listings. Send one enquiry and we help you choose.`;
 const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Safari lodges and guides in ${c.name}`, url: `${settings.siteUrl}/countries/${c.slug}/`, mainEntity: { '@type': 'ItemList', itemListElement: lodges.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${settings.siteUrl}/lodges/${p.slug}/` })) } };
+const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schema, '@context': undefined, name: g.h1, description: g.description, dateModified: g.checked }, { '@type': 'FAQPage', mainEntity: g.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] } : schema;
 ---
-<Base title={`Safari lodges and guides in ${c.name}`} description={`Five featured safari lodges and the leading safari guides in ${c.name}, plus ${rest.length} more listings. Send one enquiry and we help you choose.`} image={`/media/${img}-1920.webp`} schema={schema}>
-<section class="hero small"><img src={`/media/${img}-1920.webp`} alt="" width="1920" height="1280" /><div class="wrap"><h1>Safari lodges and guides in {c.name}</h1><p class="lead">{c.lodgeCount} places to stay and {c.guideCount} guides. Start with the five we would look at first.</p></div></section>
+<Base title={pageTitle} description={pageDesc} image={`/media/${img}-1920.webp`} schema={fullSchema}>
+<section class="hero small"><img src={`/media/${img}-1920.webp`} alt="" width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay and {c.guideCount} guides. Start with the five we would look at first.</p></div></section>
+{g && <CountryGuide g={g} c={c} part="top" />}
 <section class="sec"><div class="wrap">
   <h2>Five featured lodges in {c.name}</h2>
   <div class="grid five">{lodges.map((p) => <Card p={p} badge="FEATURED" />)}</div>
@@ -29,7 +38,8 @@ const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
     {Array.from({ length: openSlots }, () => <div class="empty"><h3>This place is open</h3><p>We feature five guides per country and are still choosing for {c.name}.</p><a href="/list-your-property/">Apply to be featured</a></div>)}
   </div>
 </div></section>
-{rest.length > 0 && <section class="sec"><div class="wrap">
+{g && <CountryGuide g={g} c={c} part="body" reserveRows={reserveRows} stopoverCount={stops.length} />}
+{rest.length > 0 && <section class="sec tint2"><div class="wrap">
   <h2>More in {c.name}</h2><p class="sub">{rest.length} more lodges, camps and guides, most reviewed first.</p>
   <div class="grid four">{rest.slice(0, 48).map((p) => <Card p={p} />)}</div>
   {rest.length > 48 && <p style="margin-top:22px"><a class="btn ghost" href={`/search/?country=${encodeURIComponent(c.name)}`}>See all {rest.length + feat.size} in {c.name}</a></p>}

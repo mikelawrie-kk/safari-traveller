@@ -108,3 +108,21 @@ textarea{min-height:120px}
 .foot .legal{border-top:1px solid var(--lead-3);margin-top:28px;padding-top:16px;font-size:.85rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .wa{position:fixed;right:16px;bottom:16px;z-index:50;background:#1f8f4e;color:#fff;border-radius:999px;padding:.75rem 1.1rem;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)} .wa:hover{background:#17703d;color:#fff}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .pic img{transition:none}}
+
+/* Country guide */
+.guide .wrap{max-width:900px}
+.guide .answer{font-size:1.18rem;line-height:1.6;margin:0 0 22px}
+.guide p{max-width:72ch}
+.guide sup{font-size:.68em;margin-left:2px} .guide sup a{color:var(--bronze);text-decoration:none;padding:0 1px}
+.guide .gsec{margin-top:44px} .guide .gsec:first-child{margin-top:0}
+.gtable{width:100%;border-collapse:collapse;margin:18px 0 6px;font-size:.98rem;background:#fff;border:1px solid var(--sand);border-radius:var(--r);overflow:hidden}
+.gtable caption{text-align:left;font-family:var(--label);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);padding:0 0 8px}
+.gtable th,.gtable td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--sand);vertical-align:top}
+.gtable thead th{background:var(--sand);font-weight:600;color:var(--lead)}
+.gtable.quick th{width:38%;font-weight:600;color:var(--lead-3)}
+.gtable tr:last-child th,.gtable tr:last-child td{border-bottom:0}
+.guide .checked{font-size:.86rem;color:var(--stone);margin-top:8px}
+.guide .qa{border-top:1px solid var(--sand);padding:16px 0 4px} .guide .qa h3{font-size:1.12rem;margin:0 0 6px}
+.guide .sources ol{padding-left:1.3em;font-size:.92rem;columns:2;column-gap:36px} .guide .sources li{break-inside:avoid;padding:.2em 0}
+.sec.tint2{border-top:1px solid var(--sand)}
+@media (max-width:700px){.guide .sources ol{columns:1}.gtable.quick th{width:44%}.gtable th,.gtable td{padding:9px 10px}}

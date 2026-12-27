@@ -1,0 +1,101 @@
+{
+  "_note": "Country guide for the South Africa page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked.",
+  "checked": "2026-12-27",
+  "title": "South Africa safari guide: where to go, when to go, where to stay",
+  "description": "A plain guide to a South Africa safari: the best months, Kruger and the private reserves, malaria, flights, park fees and entry rules, with lodges and guides listed by reserve.",
+  "h1": "South Africa safari guide",
+  "answer": "South Africa is the easiest country in Africa for a first safari. The Big Five live in and around the Kruger National Park, you can fly from Johannesburg or Cape Town to an airport beside the reserves, and the best game viewing is in the dry winter months from May to September. This guide covers where to go, when to go, how to get there and what it costs to enter the parks. Safari Traveller is run from Hoedspruit, beside the Greater Kruger reserves, and lists {lodgeCount} places to stay and {guideCount} guides in South Africa.",
+  "answerCite": ["go2africa", "safaribookings", "airlink-hds"],
+  "facts": [
+    { "label": "Best months for game viewing", "value": "May to September (dry winter)", "cite": "safaribookings" },
+    { "label": "Main safari area", "value": "Kruger National Park, nearly 20,000 square kilometres, and the private reserves beside it", "cite": "businesstech" },
+    { "label": "Kruger daily fee, international adult", "value": "R692 a day, 1 November 2026 to 31 October 2027", "cite": "atta" },
+    { "label": "Malaria", "value": "Present in the Kruger lowveld; season September to May", "cite": "govza" },
+    { "label": "Flights to the reserves", "value": "Direct from Johannesburg and Cape Town to Hoedspruit", "cite": "airlink-hds" },
+    { "label": "Passport", "value": "Valid 30 days after you leave, with 2 blank pages", "cite": "govuk" }
+  ],
+  "sections": [
+    {
+      "h2": "Where to go on safari in South Africa",
+      "body": [
+        { "text": "Most safaris in South Africa happen in the north-east, in and around the Kruger National Park. Kruger is the largest of the 21 national parks run by South African National Parks and covers nearly 20,000 square kilometres across Limpopo and Mpumalanga.", "cite": ["businesstech"] },
+        { "text": "You have two ways to do it. Inside Kruger you can drive yourself, which is the main reason South Africa costs less than other safari countries. In a private reserve you stay at a lodge and go out with its guide. The best known private reserve is the Sabi Sand, about 65,000 hectares, which shares a 50 kilometre unfenced border with Kruger.", "cite": ["inyourpocket", "safaricom"] },
+        { "text": "If you want to avoid malaria areas, South Africa also has malaria-free reserves. Madikwe, on the Botswana border, and Shamwari, in the Eastern Cape, are two of them.", "cite": ["swain", "travelbutlers"] },
+        { "text": "The table shows where the lodges on Safari Traveller are, by reserve or park." }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        { "text": "Go between May and September for the best game viewing. These are the dry winter months, when the bush thins out and animals gather at rivers and waterholes.", "cite": ["safaribookings"] },
+        { "text": "The wet summer months bring full waterholes, thick green bush, newborn animals and the summer migrant birds. Game is harder to see, but the park is at its greenest.", "cite": ["krugerpark"] },
+        { "text": "Try to avoid South African school holidays and long weekends. Kruger gets crowded then, most of all south of the Sabie River.", "cite": ["safaribookings"] }
+      ],
+      "table": {
+        "head": ["Months", "Season", "What to expect"],
+        "rows": [
+          ["May to September", "Dry winter", "Thin bush, animals at water, best game viewing"],
+          ["October to April", "Wet summer", "Green bush, newborn animals, migrant birds, harder to spot game"]
+        ]
+      }
+    },
+    {
+      "h2": "How to get there",
+      "body": [
+        { "text": "Airlink flies direct to Hoedspruit from both Johannesburg and Cape Town. Hoedspruit's Eastgate Airport is the one to use for the private reserves around the town, and for Kruger through the Orpen Gate.", "cite": ["airlink-hds", "getaway"] },
+        { "text": "Airlink also flies from Johannesburg to Skukuza, the airport inside the Kruger National Park, and to Kruger Mpumalanga International Airport near Mbombela (Nelspruit). From those two airports it runs short connecting flights to some lodge airstrips.", "cite": ["airlink-lodgelink", "engnews"] },
+        { "text": "Most international visitors land in Johannesburg or Cape Town first, so a night in town before or after the safari is common. Safari Traveller lists {stopoverCount} places to stay in the gateway towns, further down this page." }
+      ]
+    },
+    {
+      "h2": "Malaria and health",
+      "body": [
+        { "text": "Malaria occurs in parts of Limpopo and Mpumalanga, which includes the Kruger lowveld, and in north-eastern KwaZulu-Natal. The malaria season runs from September to May. Speak to a doctor or travel clinic before you go; this page is not medical advice.", "cite": ["govza"] },
+        { "text": "A yellow fever certificate is needed only if your journey starts in or passes through a country with yellow fever.", "cite": ["wtg"] }
+      ]
+    },
+    {
+      "h2": "Passports and visas",
+      "body": [
+        { "text": "Your passport must be valid for at least 30 days after the date you leave South Africa and have at least 2 blank pages.", "cite": ["govuk"] },
+        { "text": "Many nationalities do not need a visa for a holiday. British passport holders, for example, can visit for up to 90 days without one. The South African government publishes the full list of visa-exempt countries, and it can change without notice, so check it for your own passport before you book.", "cite": ["govuk", "dirco"] }
+      ]
+    },
+    {
+      "h2": "What the parks charge",
+      "body": [
+        { "text": "National parks charge a daily conservation fee for each person, for each day inside the park. In Kruger, from 1 November 2026 to 31 October 2027, an international adult pays R692 a day, up from R602 the year before. South African citizens and residents pay R140.", "cite": ["atta", "iol"] },
+        { "text": "The fee covers entry only. Accommodation, guided drives and other activities cost extra. Private reserves set their own charges, so ask the lodge.", "cite": ["getaway-fees"] }
+      ]
+    }
+  ],
+  "faq": [
+    { "q": "What is the best month for a safari in South Africa?", "a": "Any month from May to September. These are the dry winter months, when the bush is thin and animals gather at water, so game is easiest to see." },
+    { "q": "Is there malaria in the Kruger National Park?", "a": "Yes. Kruger lies in the malaria area of Limpopo and Mpumalanga, and the season runs from September to May. Madikwe and Shamwari are malaria-free reserves." },
+    { "q": "What is the difference between Kruger and a private reserve?", "a": "Kruger is a public national park where you can drive yourself and pay a daily conservation fee. A private reserve, such as the Sabi Sand, is private land beside the park where you stay at a lodge and go out with its guide." },
+    { "q": "Which airport is closest to the Greater Kruger private reserves?", "a": "Hoedspruit's Eastgate Airport, with direct Airlink flights from Johannesburg and Cape Town. Skukuza Airport is inside the Kruger National Park itself." },
+    { "q": "Do I need a visa for a South Africa safari?", "a": "It depends on your passport. Many nationalities are exempt for a holiday, and British passport holders can stay up to 90 days. Check the official list for your country before you book." }
+  ],
+  "sources": {
+    "safaribookings": { "name": "SafariBookings: best time to visit Kruger", "url": "https://www.safaribookings.com/kruger/best-time" },
+    "krugerpark": { "name": "KrugerPark.co.za: best time to visit Kruger", "url": "https://krugerpark.co.za/Kruger_Park_Travel_Advisory-travel/best-time-to-visit-kruger-park.html" },
+    "businesstech": { "name": "BusinessTech: the biggest national parks in South Africa", "url": "https://businesstech.co.za/news/lifestyle/883311/the-biggest-national-parks-in-south-africa-and-what-it-costs-to-visit-them/" },
+    "atta": { "name": "ATTA, 8 October 2026: SANParks conservation fees from 1 November 2026", "url": "https://atta.travel/resource/sanparks-raises-international-conservation-fees-by-up-to-15-from-november.html" },
+    "iol": { "name": "IOL, 22 December 2026: what it costs to visit Kruger", "url": "https://iol.co.za/the-star/lifestyle/2026-12-22-how-much-does-it-cost-to-visit-kruger-national-park-a-johannesburg-visitors-guide/" },
+    "getaway-fees": { "name": "Getaway: SANParks daily conservation fees", "url": "https://www.getaway.co.za/travel-news/sanparks-raises-daily-conservation-fees/" },
+    "govza": { "name": "South African Government: where malaria occurs", "url": "https://www.gov.za/faq/health/where-does-malaria-occur-south-africa-and-how-can-i-prevent-infection" },
+    "wtg": { "name": "World Travel Guide: South Africa passport and visa", "url": "https://worldtravelguide.net/guides/africa/south-africa/passport-visa" },
+    "govuk": { "name": "UK Government travel advice: South Africa entry requirements", "url": "https://www.gov.uk/foreign-travel-advice/south-africa/entry-requirements" },
+    "dirco": { "name": "South African Government (DIRCO): passport holders exempt from visas", "url": "https://dirco.gov.za/canberra/visa-countries/" },
+    "airlink-hds": { "name": "Airlink: flights to Hoedspruit", "url": "https://www.flyairlink.com/en-za/flights-to-hoedspruit" },
+    "airlink-lodgelink": { "name": "Airlink: Lodge Link brochure", "url": "https://www.flyairlink.com/sites/default/files/inline-files/44282%20Airlink%20Lodge%20Link%20Brochure%20Digital%20%281%29.pdf" },
+    "engnews": { "name": "Engineering News: Airlink services to game lodges", "url": "https://www.engineeringnews.co.za/article/airlink-restarts-services-to-game-lodges-2021-05-03" },
+    "getaway": { "name": "Getaway: Airlink flights between Cape Town and Hoedspruit", "url": "https://www.getaway.co.za/travel-news/airlink-to-introduce-more-flights-between-cape-town-and-hoedspruit/" },
+    "inyourpocket": { "name": "In Your Pocket: South Africa, a safari guide", "url": "https://www.inyourpocket.com/global/africa/articles/south-africa-a-safari-guide" },
+    "safaricom": { "name": "Safari.com: Sabi Sand Private Game Reserve", "url": "https://www.safari.com/lodges/ulusaba-safari-lodge" },
+    "swain": { "name": "Swain Destinations: planning a safari in South Africa", "url": "https://www.swaindestinations.com/blog/best-south-africa-safari" },
+    "travelbutlers": { "name": "Travel Butlers: South Africa safari guide", "url": "https://travelbutlers.com/south-africa/safari/" },
+    "go2africa": { "name": "Go2Africa: a beginner's guide to a South Africa safari", "url": "https://www.go2africa.com/african-travel-blog/a-guide-to-your-first-south-africa-safari" }
+  }
+}
