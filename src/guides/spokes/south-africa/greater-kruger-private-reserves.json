@@ -1,0 +1,222 @@
+{
+ "checked": "2026-12-27",
+ "order": 8,
+ "hero": "lionesses",
+ "keyword": "greater kruger private reserves",
+ "title": "Greater Kruger private reserves compared: Sabi Sand to Balule",
+ "h1": "The Greater Kruger private reserves compared",
+ "description": "Sabi Sand, Timbavati, Klaserie, Balule, Manyeleti, Thornybush and Kapama compared by size, with the airport for each and the lodges listed on Safari Traveller.",
+ "card": "Seven reserves beside Kruger compared by size, with lodges for each.",
+ "answer": "The Greater Kruger is the name for the private and community reserves along the western boundary of the Kruger National Park. The best known are the Sabi Sand, Timbavati, Klaserie, Balule, Thornybush and Manyeleti. Most removed their fences with Kruger in 1993, so wildlife moves freely across all of them. Safari Traveller is run from Hoedspruit, the town these reserves surround.",
+ "answerCite": [
+  "ag-gk"
+ ],
+ "blocks": [
+  {
+   "type": "bars",
+   "title": "Size of the reserves beside Kruger (hectares)",
+   "unit": "ha",
+   "items": [
+    [
+     "Sabi Sand",
+     65000
+    ],
+    [
+     "Klaserie",
+     60080
+    ],
+    [
+     "Balule",
+     55000
+    ],
+    [
+     "Timbavati",
+     53395
+    ],
+    [
+     "Manyeleti",
+     23000
+    ],
+    [
+     "Umbabat",
+     17910
+    ],
+    [
+     "Kapama",
+     13000
+    ],
+    [
+     "Thornybush",
+     11500
+    ]
+   ],
+   "note": "Sizes as published; other sources give slightly different figures for some reserves.",
+   "cite": [
+    "safaricom-sabi",
+    "ag-apnr",
+    "safaricom-regions"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The reserves one by one"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "t": "Sabi Sand.",
+     "d": "About 65,000 hectares on a 50 kilometre unfenced border with Kruger. Noted for lion and leopard, with limited accommodation and night drives."
+    },
+    {
+     "t": "Timbavati.",
+     "d": "53,395 hectares. It has 15 lodges and allows only two vehicles at a sighting. Herds of hundreds of buffalo are seen here and in the Sabi Sand."
+    },
+    {
+     "t": "Klaserie.",
+     "d": "60,080 hectares, one of the largest privately owned reserves in South Africa."
+    },
+    {
+     "t": "Balule.",
+     "d": "55,000 hectares."
+    },
+    {
+     "t": "Manyeleti.",
+     "d": "23,000 hectares, founded in 1963 and community-owned. It sits between Kruger, the Sabi Sand and Timbavati with no fences in between."
+    },
+    {
+     "t": "Thornybush.",
+     "d": "11,500 hectares."
+    },
+    {
+     "t": "Kapama.",
+     "d": "About 13,000 hectares, with the Kapama and Klaserie rivers running through it."
+    }
+   ],
+   "cite": [
+    "safaricom-sabi",
+    "lp",
+    "ag-apnr",
+    "yas",
+    "audley",
+    "safaricom-regions",
+    "ag-gk"
+   ]
+  },
+  {
+   "type": "image",
+   "media": "lionesses",
+   "caption": "Lionesses. Photo from the Safari Traveller library, taken in the Greater Kruger."
+  },
+  {
+   "type": "h2",
+   "text": "Which airport"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Airport",
+    "Use it for",
+    "Flights"
+   ],
+   "rows": [
+    [
+     "Hoedspruit (Eastgate)",
+     "Timbavati, Thornybush, Klaserie, Manyeleti, Kapama",
+     "Direct from Johannesburg and Cape Town"
+    ],
+    [
+     "Skukuza",
+     "The Sabi Sand and Kruger itself",
+     "From Johannesburg"
+    ],
+    [
+     "Kruger Mpumalanga International",
+     "Mbombela (Nelspruit)",
+     "From Johannesburg and Cape Town"
+    ]
+   ],
+   "cite": [
+    "travelnews",
+    "airlink-hds",
+    "airlink-lodgelink"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lodges on Safari Traveller, by reserve"
+  },
+  {
+   "type": "lodges",
+   "title": "Sabi Sand",
+   "reserves": [
+    "Sabi Sands Game Reserve"
+   ],
+   "more": {
+    "href": "/search/?country=South%20Africa&q=Sabi%20Sands",
+    "text": "See all Sabi Sand lodges"
+   }
+  },
+  {
+   "type": "lodges",
+   "title": "Timbavati",
+   "reserves": [
+    "Timbavati Private Nature Reserve"
+   ],
+   "more": {
+    "href": "/search/?country=South%20Africa&q=Timbavati",
+    "text": "See all Timbavati lodges"
+   }
+  },
+  {
+   "type": "lodges",
+   "title": "Klaserie",
+   "reserves": [
+    "Klaserie Private Nature Reserve"
+   ],
+   "more": {
+    "href": "/search/?country=South%20Africa&q=Klaserie",
+    "text": "See all Klaserie lodges"
+   }
+  },
+  {
+   "type": "lodges",
+   "title": "Balule",
+   "reserves": [
+    "Balule Nature Reserve"
+   ],
+   "more": {
+    "href": "/search/?country=South%20Africa&q=Balule",
+    "text": "See all Balule lodges"
+   }
+  },
+  {
+   "type": "p",
+   "text": "Not sure a private reserve is for you? Read [Kruger or a private reserve](/countries/south-africa/kruger-vs-private-reserve/). For when to come, see [the month-by-month guide](/countries/south-africa/best-time-to-visit/)."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which is the biggest private reserve next to Kruger?",
+   "a": "The Sabi Sand, at about 65,000 hectares, followed by Klaserie at 60,080 hectares.",
+   "cite": [
+    "safaricom-sabi",
+    "ag-apnr"
+   ]
+  },
+  {
+   "q": "When were the fences with Kruger removed?",
+   "a": "In 1993, when many of the private owners agreed to remove the fences between their reserves and the national park.",
+   "cite": [
+    "ag-gk"
+   ]
+  },
+  {
+   "q": "Can I drive myself in the Greater Kruger private reserves?",
+   "a": "No. Only guests of a private reserve may enter, and they go out with the lodge's guides.",
+   "cite": [
+    "lp"
+   ]
+  }
+ ]
+}

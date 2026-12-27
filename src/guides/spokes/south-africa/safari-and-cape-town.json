@@ -1,0 +1,139 @@
+{
+ "checked": "2026-12-27",
+ "order": 10,
+ "hero": "bushveld-sunset",
+ "keyword": "south africa safari and cape town",
+ "title": "South Africa safari and Cape Town: how to combine them",
+ "h1": "How to combine a safari with Cape Town",
+ "description": "Three ways to combine a South Africa safari with Cape Town: fly direct to Hoedspruit for the Greater Kruger, use the Eastern Cape reserves, or pick the months that suit both.",
+ "card": "Three ways to do both, with flights and the months that work.",
+ "answer": "Cape Town is about as far from the main safari areas as you can get inside South Africa, so fly. Airlink flies direct from Cape Town to Hoedspruit, beside the Greater Kruger reserves, in about two and a half hours. The other way is to stay in the south: the malaria-free reserves of the Eastern Cape also have direct flights from Cape Town.",
+ "answerCite": [
+  "tb-guide",
+  "airlink-hds",
+  "kayak",
+  "audley"
+ ],
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    [
+     "2 h 30 min",
+     "Cape Town to Hoedspruit, direct"
+    ],
+    [
+     "About 1 h",
+     "Johannesburg to Hoedspruit, direct"
+    ],
+    [
+     "2",
+     "seasons to balance: bush and beach"
+    ]
+   ],
+   "cite": [
+    "kayak",
+    "sb-tours"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Three ways to do it"
+  },
+  {
+   "type": "steps",
+   "title": "Pick one",
+   "items": [
+    {
+     "t": "Cape Town, then fly to the Greater Kruger",
+     "d": "Direct to Hoedspruit for Timbavati, Klaserie, Thornybush, Kapama and Manyeleti, and for Kruger through the Orpen Gate."
+    },
+    {
+     "t": "Cape Town, then the Eastern Cape",
+     "d": "Malaria-free reserves such as Shamwari and Lalibela, with direct flights from Cape Town. Rated the best area for families."
+    },
+    {
+     "t": "Cape Town, Johannesburg, then drive",
+     "d": "Pilanesberg is 2 to 3 hours from Johannesburg by road and malaria-free."
+    }
+   ],
+   "cite": [
+    "airlink-hds",
+    "travelnews",
+    "getaway-hds",
+    "audley",
+    "lp"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The months that suit both"
+  },
+  {
+   "type": "months",
+   "title": "Bush and beach through the year",
+   "legend": {
+    "1": "Fair",
+    "2": "Good",
+    "3": "Best"
+   },
+   "rows": [
+    [
+     "Kruger game viewing",
+     "112233333221"
+    ],
+    [
+     "Cape Town beaches",
+     "333111111133"
+    ]
+   ],
+   "note": "Kruger ratings as published by SafariBookings. Beach months: November to March marked best, the rest fair.",
+   "cite": [
+    "sb-besttime",
+    "sb-tours"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Safaris are best from May to September and the beaches from November to March, so the two peak at opposite ends of the year. April to May and September to October are the usual compromise. The Eastern Cape reserves have their best weather from October to March, which lines up with Cape Town's summer.",
+   "cite": [
+    "sb-tours",
+    "mba",
+    "audley"
+   ]
+  },
+  {
+   "type": "image",
+   "media": "bushveld-sunset",
+   "caption": "Sunset over the bushveld. Photo from the Safari Traveller library, taken in the Greater Kruger."
+  },
+  {
+   "type": "p",
+   "text": "Read next: [the Greater Kruger private reserves compared](/countries/south-africa/greater-kruger-private-reserves/), [malaria-free safari reserves](/countries/south-africa/malaria-free-safari/) and [what a safari costs](/countries/south-africa/safari-cost/)."
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I get from Cape Town to Kruger?",
+   "a": "Fly. Airlink flies direct from Cape Town to Hoedspruit in about two and a half hours.",
+   "cite": [
+    "airlink-hds",
+    "kayak"
+   ]
+  },
+  {
+   "q": "Can I do a safari near Cape Town without malaria?",
+   "a": "The Eastern Cape private reserves are malaria-free and have direct flights from Cape Town.",
+   "cite": [
+    "audley"
+   ]
+  },
+  {
+   "q": "What is the best month for both Cape Town and a safari?",
+   "a": "April, May, September and October are the usual compromise months.",
+   "cite": [
+    "mba"
+   ]
+  }
+ ]
+}

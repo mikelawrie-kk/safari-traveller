@@ -1,0 +1,129 @@
+{
+ "checked": "2026-12-27",
+ "order": 9,
+ "hero": "sundowner-game-drive",
+ "keyword": "what to pack for safari south africa",
+ "title": "What to pack for a South Africa safari, and what to wear",
+ "h1": "What to pack and wear on a South Africa safari",
+ "description": "A short packing list for a South Africa safari: neutral colours, warm layers for cold morning drives, sun protection, the right bag for small aircraft, and what to leave behind.",
+ "card": "A short packing list, what colours to wear and the bag to bring.",
+ "answer": "Pack neutral-coloured clothes, a warm jacket and beanie for cold early mornings, a hat and sunscreen, light long sleeves, comfortable walking shoes and sandals for camp. In the dry winter, when game viewing is best, early-morning drives are cold, so layers matter more than people expect.",
+ "answerCite": [
+  "lp",
+  "sb-besttime"
+ ],
+ "blocks": [
+  {
+   "type": "steps",
+   "title": "The packing list",
+   "items": [
+    {
+     "t": "Neutral colours",
+     "d": "Shirts, trousers and a fleece in neutral tones."
+    },
+    {
+     "t": "Warm layers",
+     "d": "A warm jacket and a beanie for chilly early mornings."
+    },
+    {
+     "t": "Sun protection",
+     "d": "A hat, sunscreen and light UV-protective clothing."
+    },
+    {
+     "t": "Long sleeves",
+     "d": "They also help against mosquitoes."
+    },
+    {
+     "t": "Two pairs of shoes",
+     "d": "Comfortable walking shoes, plus sandals or flip-flops for camp."
+    },
+    {
+     "t": "A soft bag",
+     "d": "Flights to lodge airstrips allow 8 kg of cabin baggage in a soft bag."
+    }
+   ],
+   "cite": [
+    "lp",
+    "airlink-lodgelink"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why the mornings are cold"
+  },
+  {
+   "type": "p",
+   "text": "A safari day has two drives: one from around sunrise to mid-morning and one from mid-afternoon until sunset. From May to September the weather is dry and sunny but the early-morning drives are cold. September mornings are milder.",
+   "cite": [
+    "lp",
+    "sb-besttime"
+   ]
+  },
+  {
+   "type": "image",
+   "media": "sundowner-game-drive",
+   "caption": "A sundowner stop on a game drive. Photo from the Safari Traveller library, taken in the Greater Kruger."
+  },
+  {
+   "type": "h2",
+   "text": "Health items"
+  },
+  {
+   "type": "list",
+   "ordered": false,
+   "items": [
+    {
+     "t": "Malaria:",
+     "d": "Kruger and the reserves beside it are in the malaria area. Check precautions with a doctor or travel clinic before you go."
+    },
+    {
+     "t": "Mosquitoes and ticks:",
+     "d": "Take precautions against both if you camp or hike in rural areas."
+    },
+    {
+     "t": "Yellow fever certificate:",
+     "d": "Needed only if you arrive from, or spend more than 12 hours in transit in, a country with yellow fever."
+    }
+   ],
+   "cite": [
+    "cdc",
+    "lp"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Documents"
+  },
+  {
+   "type": "p",
+   "text": "Bring your passport and, if you will drive into Kruger, identification for every adult in the car: visitors aged 18 and over must show an identity document at the gate. See [how to plan a Kruger self-drive](/countries/south-africa/kruger-self-drive-safari/) and [the best months to go](/countries/south-africa/best-time-to-visit/).",
+   "cite": [
+    "tb-selfdrive"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "What should I pack for a safari?",
+   "a": "Neutral-coloured clothes, a warm jacket and beanie, a hat and sunscreen, light long sleeves, walking shoes and sandals.",
+   "cite": [
+    "lp"
+   ]
+  },
+  {
+   "q": "Can I wear red on safari?",
+   "a": "The usual advice is to wear neutral colours, so keep bright colours such as red for the lodge.",
+   "cite": [
+    "lp",
+    "saga"
+   ]
+  },
+  {
+   "q": "How much luggage can I take on a small safari flight?",
+   "a": "Airlink's flights to lodge airstrips allow 8 kg of cabin baggage in a soft bag. Check your own ticket for the full allowance.",
+   "cite": [
+    "airlink-lodgelink"
+   ]
+  }
+ ]
+}

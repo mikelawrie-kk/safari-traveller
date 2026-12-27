@@ -2,7 +2,8 @@
 // Renders a country guide from src/guides/countries/<slug>.json.
 // part="top": the short answer and quick facts. part="body": the sections, questions and sources.
 // Every fact in the guide file names its source; the numbers after a paragraph link to the source list.
-const { g, c, part, reserveRows = [], stopoverCount = 0 } = Astro.props;
+const { g, c, part, reserveRows = [], stopoverCount = 0, spokes = [] } = Astro.props;
+const spokeBy = Object.fromEntries(spokes.map((x) => [x.slug, x]));
 const fill = (t) => String(t).replaceAll('{lodgeCount}', c.lodgeCount).replaceAll('{guideCount}', c.guideCount).replaceAll('{stopoverCount}', stopoverCount);
 // Sources are numbered in the order they are first used on the page
 const used = [g.answerCite, ...g.facts.map((x) => x.cite), ...g.sections.flatMap((s) => [...s.body.map((b) => b.cite), s.table?.cite]), ...g.faq.map((x) => x.cite)].flat().filter((id) => id && g.sources[id]);
@@ -24,8 +25,12 @@ const q = (r) => `/search/?country=${encodeURIComponent(c.name)}&q=${encodeURICo
     {s.body.map((b) => <p>{fill(b.text)}{nums(b.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>)}
     {s.table && <table class="gtable">{s.table.caption && <caption>{s.table.caption}</caption>}<thead><tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r) => <tr>{r.map((v) => <td>{v}</td>)}</tr>)}</tbody></table>}
     {s.table?.cite && <p class="checked">Table sources:{nums(s.table.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>}
+    {(s.more || []).filter((m) => spokeBy[m]).length > 0 && <p class="more">Read more: {(s.more || []).filter((m) => spokeBy[m]).map((m, i) => <>{i > 0 && ' · '}<a href={`/countries/${c.slug}/${m}/`}>{spokeBy[m].h1}</a></>)}</p>}
     {s.auto === 'reserves' && reserveRows.length > 0 && <table class="gtable"><caption>Lodges listed on Safari Traveller in {c.name}, by reserve or park</caption><thead><tr><th scope="col">Reserve or park</th><th scope="col">Lodges listed</th></tr></thead><tbody>{reserveRows.map(([r, n]) => <tr><td><a href={q(r)}>{r}</a></td><td>{n}</td></tr>)}</tbody></table>}
   </div>)}
+  {spokes.length > 0 && <div class="gsec" id="guides"><h2>{c.name} safari planning guides</h2><p>Each of these goes deeper into one part of this guide.</p>
+    <ul class="spokes">{spokes.map((x) => <li><a href={`/countries/${c.slug}/${x.slug}/`}><img src={`/media/${x.hero}-900.webp`} alt="" width="900" height="600" loading="lazy" /><b>{x.h1}</b><span>{x.card}</span></a></li>)}</ul>
+  </div>}
   <div class="gsec"><h2>Questions people ask about a {c.name} safari</h2>
     {g.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}{nums(f.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p></div>)}
   </div>

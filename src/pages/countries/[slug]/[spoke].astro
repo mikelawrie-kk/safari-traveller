@@ -1,0 +1,50 @@
+---
+// A supporting guide ("spoke") under a country guide ("pillar"), for example /countries/south-africa/safari-cost/.
+// Each one is a file in src/guides/spokes/<country>/<name>.json. Sources live once in src/guides/sources.json.
+// Every spoke links up to its country guide and across to the other spokes; the country guide links down to all of them.
+import Base from '../../../layouts/Base.astro';
+import GuideBlocks from '../../../components/GuideBlocks.astro';
+import EnquiryForm from '../../../components/EnquiryForm.astro';
+import lib from '../../../guides/sources.json';
+import { countries, settings, media } from '../../../data/index.js';
+export function getStaticPaths() {
+  const files = import.meta.glob('../../../guides/spokes/*/*.json', { eager: true });
+  const all = Object.entries(files).map(([path, m]) => ({ ...m.default, country: path.split('/').at(-2), slug: path.split('/').at(-1).replace('.json', '') }));
+  return all.map((s) => ({ params: { slug: s.country, spoke: s.slug }, props: { s, siblings: all.filter((x) => x.country === s.country && x.slug !== s.slug).sort((a, b) => (a.order || 99) - (b.order || 99)) } }));
+}
+const { s, siblings } = Astro.props;
+const c = countries.find((x) => x.slug === s.country);
+const used = [s.answerCite, ...s.blocks.map((b) => b.cite), ...(s.faq || []).map((f) => f.cite)].flat().filter((id) => id && lib[id]);
+const order = [...new Set(used)];
+const nums = (ids) => [].concat(ids || []).filter((id) => lib[id]).map((id) => order.indexOf(id) + 1);
+const checked = new Date(s.checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const url = `${settings.siteUrl}/countries/${c.slug}/${s.slug}/`;
+const pillar = `/countries/${c.slug}/`;
+const schema = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'Article', headline: s.h1, description: s.description, url, dateModified: s.checked, image: `${settings.siteUrl}/media/${s.hero}-1920.webp`, isPartOf: { '@type': 'CollectionPage', url: `${settings.siteUrl}${pillar}` }, publisher: { '@type': 'Organization', name: 'Safari Traveller', url: settings.siteUrl } },
+  { '@type': 'BreadcrumbList', itemListElement: [['Countries', '/countries/'], [`${c.name} safari guide`, pillar], [s.h1, `/countries/${c.slug}/${s.slug}/`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${settings.siteUrl}${path}` })) },
+  ...(s.faq?.length ? [{ '@type': 'FAQPage', mainEntity: s.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : []),
+] };
+---
+<Base title={s.title} description={s.description} image={`/media/${s.hero}-1920.webp`} schema={schema}>
+<section class="hero small"><img src={`/media/${s.hero}-1920.webp`} alt={media[s.hero]?.alt || ''} width="1920" height="1280" /><div class="wrap">
+  <p class="crumbs"><a href="/countries/">Countries</a> <span>/</span> <a href={pillar}>{c.name} safari guide</a></p>
+  <h1>{s.h1}</h1>
+</div></section>
+<section class="sec guide spoke"><div class="wrap">
+  <p class="answer">{s.answer}{nums(s.answerCite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>
+  <p class="checked">Facts checked on {checked}. Part of the <a href={pillar}>{c.name} safari guide</a>.</p>
+  <GuideBlocks blocks={s.blocks} nums={nums} country={c.name} />
+  {s.faq?.length > 0 && <div class="gsec"><h2>Questions people ask</h2>{s.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}{nums(f.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p></div>)}</div>}
+  <div class="gsec"><h2>More {c.name} safari guides</h2>
+    <ul class="spokes">
+      <li class="up"><a href={pillar}><b>{c.name} safari guide</b><span>The main guide: where to go, cost, best time, and lodges by reserve.</span></a></li>
+      {siblings.map((x) => <li><a href={`/countries/${c.slug}/${x.slug}/`}><b>{x.h1}</b><span>{x.card}</span></a></li>)}
+    </ul>
+  </div>
+  <div class="gsec sources" id="sources"><h2>Sources</h2><p class="checked">Facts checked on {checked}. Lodge counts and listings come from Safari Traveller's own data.</p>
+    <ol>{order.map((id, i) => <li id={`src-${i + 1}`}><a href={lib[id].url} rel="noopener">{lib[id].name}</a></li>)}</ol>
+  </div>
+</div></section>
+<section class="sec dark"><div class="wrap split"><div><h2>Planning a safari in {c.name}?</h2><p>Tell us your dates and who is travelling. We reply with a short list.</p></div><div class="panel" style="position:static"><EnquiryForm subject={`Safari in ${c.name}: ${s.h1}`} propertySlug={`guide-${c.slug}-${s.slug}`} /></div></div></section>
+</Base>

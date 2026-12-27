@@ -126,3 +126,31 @@ textarea{min-height:120px}
 .guide .sources ol{padding-left:1.3em;font-size:.92rem;columns:2;column-gap:36px} .guide .sources li{break-inside:avoid;padding:.2em 0}
 .sec.tint2{border-top:1px solid var(--sand)}
 @media (max-width:700px){.guide .sources ol{columns:1}.gtable.quick th{width:44%}.gtable th,.gtable td{padding:9px 10px}}
+
+/* Guide pages: figures, graphs, lists, infographics, links between guides */
+.hero .crumbs{font-family:var(--label);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px;color:#e9dfc9} .hero .crumbs a{color:#f1ead9;text-decoration:none} .hero .crumbs span{opacity:.6;margin:0 6px}
+.guide.spoke h2{margin-top:44px} .guide .gfig{margin:22px 0 26px} .guide .gfig h3{font-size:1.15rem;margin:0 0 10px}
+.guide figure{margin-inline:0} .guide figcaption{font-family:var(--label);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone);margin-bottom:10px}
+.guide .chart svg{width:100%;height:auto;display:block;background:#fff;border:1px solid var(--sand);border-radius:var(--r);padding:10px 6px}
+.guide .chart .bar{fill:var(--bronze)} .guide .chart g:hover .bar{fill:var(--lead)} .guide .chart .lab{font:500 13px var(--body);fill:var(--lead-3)} .guide .chart .val{font:600 13px var(--body);fill:var(--lead)}
+.guide .glist{padding-left:0;list-style:none;counter-reset:g;display:grid;gap:10px;margin:0}
+.guide .glist li{counter-increment:g;background:#fff;border:1px solid var(--sand);border-radius:var(--r);padding:14px 16px 14px 58px;position:relative}
+.guide .glist li::before{content:counter(g);position:absolute;left:14px;top:12px;width:30px;height:30px;border-radius:50%;background:var(--lead);color:var(--ivory);display:grid;place-items:center;font:600 .9rem var(--body)}
+.guide .glist.plain li{padding-left:16px} .guide .glist.plain li::before{display:none}
+.guide .glist b{display:block;margin-bottom:2px} .guide .glist span{color:var(--lead-3)}
+.guide .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.guide .steps li{background:var(--lead);color:var(--ivory);border-radius:var(--r);padding:16px 16px 18px} .guide .steps .n{display:block;font-family:var(--label);font-size:.78rem;letter-spacing:.14em;color:var(--brass);margin-bottom:6px}
+.guide .steps b{display:block;font-family:var(--display);font-size:1.12rem;font-weight:500;margin-bottom:4px} .guide .steps span:not(.n){font-size:.93rem;color:#e9dfc9}
+.guide .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px} .guide .stats div{background:var(--sand);border-radius:var(--r);padding:16px}
+.guide .stats b{display:block;font-family:var(--display);font-size:1.7rem;font-weight:500;color:var(--lead);line-height:1.15} .guide .stats span{font-size:.9rem;color:var(--lead-3)}
+.guide .months .mrow{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:center;margin-bottom:8px} .guide .months .mlab{font-size:.9rem;font-weight:600;color:var(--lead-3)}
+.guide .months .mcells{display:grid;grid-template-columns:repeat(12,1fr);gap:2px} .guide .months .m{padding:8px 2px;text-align:center;border-radius:4px;line-height:1.15}
+.guide .months .m b{display:block;font-size:.78rem} .guide .months .m i{display:block;font-style:normal;font-size:.62rem}
+.guide .months .m1{background:#EFE6D4;color:var(--lead-3)} .guide .months .m2{background:var(--brass);color:var(--lead)} .guide .months .m3{background:var(--bronze);color:#fff}
+.guide .photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:var(--r);display:block} .guide .photo figcaption{font-family:var(--body);text-transform:none;letter-spacing:0;font-size:.86rem;margin:8px 0 0}
+.guide .gfig.wide .grid{margin-top:12px} .guide .more{margin-top:12px;font-size:.96rem} .guide .more a,.guide p a{color:var(--bronze)}
+.guide .spokes{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.guide .spokes a{display:block;height:100%;background:#fff;border:1px solid var(--sand);border-radius:var(--r);overflow:hidden;text-decoration:none;color:var(--lead)} .guide .spokes a:hover{border-color:var(--brass)}
+.guide .spokes img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block} .guide .spokes b{display:block;font-family:var(--display);font-weight:500;font-size:1.08rem;padding:12px 14px 2px} .guide .spokes span{display:block;font-size:.9rem;color:var(--lead-3);padding:0 14px 14px}
+.guide .spokes .up a{background:var(--sand)} .guide .spokes .up b{padding-top:14px}
+@media (max-width:700px){.guide .months .mrow{grid-template-columns:1fr}.guide .months .m i{display:none}.guide .chart .lab,.guide .chart .val{font-size:15px}}

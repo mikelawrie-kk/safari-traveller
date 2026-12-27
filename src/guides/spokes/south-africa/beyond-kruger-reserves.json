@@ -1,0 +1,159 @@
+{
+ "checked": "2026-12-27",
+ "order": 4,
+ "hero": "cheetah-lookout",
+ "keyword": "south africa game reserves",
+ "title": "South Africa safari beyond Kruger: 7 reserves worth knowing",
+ "h1": "Beyond Kruger: 7 South African reserves worth knowing",
+ "description": "Seven South African safari areas outside the Kruger National Park, from Madikwe and Phinda to Tswalu in the Kalahari: what each is known for and how to reach it.",
+ "card": "Seven reserves outside Kruger, from Phinda to Tswalu.",
+ "answer": "Kruger and its neighbours take most of the attention, but South Africa has well-regarded reserves elsewhere. One long-serving guidebook author, pushed to name the best safari park in the country, called it a toss-up between Phinda in KwaZulu-Natal and Tswalu in the Kalahari. This list covers seven, with what each is known for.",
+ "answerCite": [
+  "horizon"
+ ],
+ "blocks": [
+  {
+   "type": "h2",
+   "text": "The seven"
+  },
+  {
+   "type": "list",
+   "items": [
+    {
+     "t": "Phinda Private Game Reserve, KwaZulu-Natal.",
+     "d": "Known for rhino and a strong cheetah population, and for several habitats including a rare dry sand forest. The dry months in KwaZulu-Natal run from May to September."
+    },
+    {
+     "t": "Tswalu Kalahari Reserve, Northern Cape.",
+     "d": "Describes itself as South Africa's largest private reserve. It lies in the Kalahari, far from the malaria areas of the north-east."
+    },
+    {
+     "t": "Madikwe Game Reserve, North West.",
+     "d": "Malaria-free, with about 1,000 elephants, wild dog and over 400 bird species. Fewer vehicles than the better known reserves."
+    },
+    {
+     "t": "Pilanesberg National Park, North West.",
+     "d": "A malaria-free Big Five park in an extinct volcanic crater, 2 to 3 hours from Johannesburg."
+    },
+    {
+     "t": "Eastern Cape private reserves.",
+     "d": "Shamwari and Lalibela are malaria-free, have direct flights from Cape Town and are rated the best area for families."
+    },
+    {
+     "t": "Addo Elephant National Park, Eastern Cape.",
+     "d": "Elephants on land, and whales and great white sharks offshore: the Big 7."
+    },
+    {
+     "t": "Hluhluwe-iMfolozi Park, KwaZulu-Natal.",
+     "d": "We list 9 lodges here on Safari Traveller, the third highest count of any reserve or park in the country."
+    }
+   ],
+   "cite": [
+    "audley",
+    "tswalu",
+    "cdc",
+    "lp",
+    "go2africa",
+    "st"
+   ]
+  },
+  {
+   "type": "table",
+   "caption": "At a glance",
+   "head": [
+    "Reserve",
+    "Province",
+    "Malaria",
+    "Known for"
+   ],
+   "rows": [
+    [
+     "Phinda",
+     "KwaZulu-Natal",
+     "Check with a travel clinic",
+     "Rhino, cheetah, sand forest"
+    ],
+    [
+     "Tswalu",
+     "Northern Cape",
+     "Outside the malaria areas",
+     "The Kalahari, the largest private reserve"
+    ],
+    [
+     "Madikwe",
+     "North West",
+     "Malaria-free",
+     "Elephants, wild dog"
+    ],
+    [
+     "Pilanesberg",
+     "North West",
+     "Malaria-free",
+     "Easy access, families"
+    ],
+    [
+     "Shamwari, Lalibela",
+     "Eastern Cape",
+     "Malaria-free",
+     "Families, Cape Town link"
+    ],
+    [
+     "Addo",
+     "Eastern Cape",
+     "Outside the malaria areas",
+     "Elephants, the Big 7"
+    ],
+    [
+     "Hluhluwe-iMfolozi",
+     "KwaZulu-Natal",
+     "Check with a travel clinic",
+     "9 lodges listed on Safari Traveller"
+    ]
+   ],
+   "cite": [
+    "audley",
+    "lp",
+    "cdc",
+    "tswalu",
+    "go2africa"
+   ]
+  },
+  {
+   "type": "image",
+   "media": "cheetah-lookout",
+   "caption": "A cheetah on a lookout. Photo from the Safari Traveller library, taken in the Greater Kruger."
+  },
+  {
+   "type": "p",
+   "text": "Parts of northern KwaZulu-Natal are in the malaria area, so check for the reserve you choose. If avoiding malaria is the aim, start with [malaria-free safari reserves](/countries/south-africa/malaria-free-safari/). For the reserves beside Kruger, see [the Greater Kruger private reserves compared](/countries/south-africa/greater-kruger-private-reserves/).",
+   "cite": [
+    "cdc"
+   ]
+  },
+  {
+   "type": "lodges",
+   "title": "Lodges in these reserves on Safari Traveller",
+   "reserves": [
+    "Hluhluwe-iMfolozi Park",
+    "Madikwe Game Reserve",
+    "Tswalu Kalahari Reserve",
+    "Phinda Private Game Reserve",
+    "Welgevonden Game Reserve"
+   ],
+   "more": {
+    "href": "/search/?country=South%20Africa&q=Hluhluwe",
+    "text": "See all Hluhluwe-iMfolozi lodges"
+   }
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the best safari in South Africa outside Kruger?",
+   "a": "There is no agreed answer. One guidebook author calls it a toss-up between Phinda and Tswalu; for a malaria-free Big Five safari, Madikwe and Pilanesberg are the usual choices.",
+   "cite": [
+    "horizon",
+    "lp"
+   ]
+  }
+ ]
+}

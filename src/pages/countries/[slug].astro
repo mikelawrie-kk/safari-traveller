@@ -19,6 +19,8 @@ const img = countryImage[c.slug];
 const guideFiles = import.meta.glob('../../guides/countries/*.json', { eager: true });
 const g = guideFiles[`../../guides/countries/${c.slug}.json`]?.default;
 const reserveRows = Object.entries(listings.filter((p) => p.country === c.name && p.kind === 'lodge' && p.reserve).reduce((a, p) => { a[p.reserve] = (a[p.reserve] || 0) + 1; return a; }, {})).sort((a, b) => b[1] - a[1]);
+const spokeFiles = import.meta.glob('../../guides/spokes/*/*.json', { eager: true });
+const spokes = Object.entries(spokeFiles).filter(([p]) => p.split('/').at(-2) === c.slug).map(([p, m]) => ({ ...m.default, slug: p.split('/').at(-1).replace('.json', '') })).sort((a, b) => (a.order || 99) - (b.order || 99));
 const pageTitle = g?.title || `Safari lodges and guides in ${c.name}`;
 const pageDesc = g?.description || `Five featured safari lodges and the leading safari guides in ${c.name}, plus ${rest.length} more listings. Send one enquiry and we help you choose.`;
 const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Safari lodges and guides in ${c.name}`, url: `${settings.siteUrl}/countries/${c.slug}/`, mainEntity: { '@type': 'ItemList', itemListElement: lodges.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${settings.siteUrl}/lodges/${p.slug}/` })) } };
@@ -38,7 +40,7 @@ const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schem
     {Array.from({ length: openSlots }, () => <div class="empty"><h3>This place is open</h3><p>We feature five guides per country and are still choosing for {c.name}.</p><a href="/list-your-property/">Apply to be featured</a></div>)}
   </div>
 </div></section>
-{g && <CountryGuide g={g} c={c} part="body" reserveRows={reserveRows} stopoverCount={stops.length} />}
+{g && <CountryGuide g={g} c={c} part="body" reserveRows={reserveRows} stopoverCount={stops.length} spokes={spokes} />}
 {rest.length > 0 && <section class="sec tint2"><div class="wrap">
   <h2>More in {c.name}</h2><p class="sub">{rest.length} more lodges, camps and guides, most reviewed first.</p>
   <div class="grid four">{rest.slice(0, 48).map((p) => <Card p={p} />)}</div>
