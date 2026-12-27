@@ -23,6 +23,13 @@
    "evidence": "address",
    "km": 96
   },
+  "3487": {
+   "name": "Mweya Safari Lodge",
+   "reserve": "Queen Elizabeth National Park",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "https://www.go2africa.com/accommodation/mweya-safari-lodge places it in Queen Elizabeth National Park."
+  },
   "4830": {
    "name": "Four Gorillas Lodge, Rubuguri - Rushaga",
    "reserve": "Bwindi Impenetrable National Park",
@@ -109,6 +116,20 @@
    "evidence": "address",
    "km": null
   },
+  "6015": {
+   "name": "Tambuti Lodge",
+   "reserve": "Pilanesberg National Park",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "Google address reads \"Black Rhino Reserve ... Sun City\"; the other two Black Rhino Reserve lodges in the database (Mbazo, Dzombo) are filed under Pilanesberg National Park."
+  },
+  "6308": {
+   "name": "Motse Lodge",
+   "reserve": "Tswalu Kalahari Reserve",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "Its own website is tswalu.com, title \"Private Game Reserve & Luxury Safaris | Tswalu Kalahari Reserve\"."
+  },
   "6349": {
    "name": "HillsNek Safari Camp – Amakhala Game Reserve",
    "reserve": "Amakhala Game Reserve",
@@ -137,12 +158,26 @@
    "evidence": "name and address",
    "km": null
   },
+  "6528": {
+   "name": "Kwena Lodge",
+   "reserve": "Gondwana Game Reserve",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "Its own website is gondwanagr.co.za, title \"Gondwana Home - Safari Lodge Accommodation | Gondwana Private Game Reserve\"."
+  },
   "6553": {
    "name": "Sediba Luxury Safari Lodge - Rock Lodge",
    "reserve": "Welgevonden Game Reserve",
    "was": null,
    "evidence": "address",
    "km": null
+  },
+  "6596": {
+   "name": "Ulusaba Private Game Reserve - Safari Lodge",
+   "reserve": "Sabi Sands Game Reserve",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "https://www.virginlimitededition.com/ulusaba/ says Ulusaba is in the western sector of the Sabi Sand."
   },
   "6599": {
    "name": "Londolozi Game Reserve",
@@ -208,6 +243,13 @@
    "source": "https://www.xidulu.com/",
    "quote": "Xidulu Private Game Lodge - Makalali Private Game Reserve | SAFARI HIDEAWAY",
    "km": null
+  },
+  "7006": {
+   "name": "Lodge 23",
+   "reserve": "Kruger National Park",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "Its own website lodge23.co.za describes it as \"on the banks of the Sabie River in the Kruger National Park\"."
   },
   "7835": {
    "name": "Mara Olapa Camp",

@@ -4,6 +4,36 @@
   "reserve": "Sabi Sands Game Reserve",
   "source": "https://www.safari.com/sabi-sabi (describes Sabi Sabi as a property within the Sabi Sand); the listing's own Google address also reads 'Sabi Sabi Private Game Reserve, Sabie Game Reserve'. Was tagged Kruger National Park."
  },
+ "3487": {
+  "name": "Mweya Safari Lodge",
+  "reserve": "Queen Elizabeth National Park",
+  "source": "https://www.go2africa.com/accommodation/mweya-safari-lodge places it in Queen Elizabeth National Park."
+ },
+ "6015": {
+  "name": "Tambuti Lodge",
+  "reserve": "Pilanesberg National Park",
+  "source": "Google address reads \"Black Rhino Reserve ... Sun City\"; the other two Black Rhino Reserve lodges in the database (Mbazo, Dzombo) are filed under Pilanesberg National Park."
+ },
+ "6308": {
+  "name": "Motse Lodge",
+  "reserve": "Tswalu Kalahari Reserve",
+  "source": "Its own website is tswalu.com, title \"Private Game Reserve & Luxury Safaris | Tswalu Kalahari Reserve\"."
+ },
+ "6528": {
+  "name": "Kwena Lodge",
+  "reserve": "Gondwana Game Reserve",
+  "source": "Its own website is gondwanagr.co.za, title \"Gondwana Home - Safari Lodge Accommodation | Gondwana Private Game Reserve\"."
+ },
+ "6596": {
+  "name": "Ulusaba Private Game Reserve - Safari Lodge",
+  "reserve": "Sabi Sands Game Reserve",
+  "source": "https://www.virginlimitededition.com/ulusaba/ says Ulusaba is in the western sector of the Sabi Sand."
+ },
+ "7006": {
+  "name": "Lodge 23",
+  "reserve": "Kruger National Park",
+  "source": "Its own website lodge23.co.za describes it as \"on the banks of the Sabie River in the Kruger National Park\"."
+ },
  "7975": {
   "name": "Atua Enkop Africa Luxury Camps",
   "reserve": null,

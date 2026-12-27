@@ -12,12 +12,13 @@ const indexing = read('settings/indexing.json');
 const corr = read('data/reserve-corrections.json'); // made by tools/reserve_match.mjs
 const hubs = read('settings/hubs.json'); // gateway towns where a night before or after a safari is conceivable
 const hubOf = (country, address) => { for (const [hub, words] of Object.entries(hubs[country] || {})) if (words.some((w) => new RegExp('(^|[^a-z])' + w + '([^a-z]|$)', 'i').test(address || ''))) return hub; return null; };
-const STAY = ['hotel', 'guesthouse', 'resort'];
+const STAY = ['hotel', 'guesthouse', 'resort', 'beach_resort'];
+const tman = read('settings/type-manual.json'); // type corrections read from each listing's own website
 
 const slugify = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const countryById = Object.fromEntries(db.countries.map((c) => [c.id, c.name]));
 const reserveById = Object.fromEntries(db.reserves.map((r) => [r.id, r.name]));
-const TYPE = { lodge: 'Safari lodge', tented_camp: 'Tented camp', hotel: 'Hotel', guesthouse: 'Guesthouse', resort: 'Resort', tour_operator: 'Safari guide', guide: 'Safari guide', '': 'Safari stay' };
+const TYPE = { lodge: 'Safari lodge', tented_camp: 'Tented camp', hotel: 'Hotel', guesthouse: 'Guesthouse', resort: 'Resort', camp: 'Safari camp', country_lodge: 'Lodge', beach_resort: 'Beach resort', villa: 'Villa', tour_operator: 'Safari guide', guide: 'Safari guide', '': 'Safari stay' };
 const cleanName = (n) => {
   let s = String(n || '').split(/\s[|:]\s|\s[-–—]\s(?=best|luxury|tanzania|uganda|rwanda|kenya)/i)[0].split(/[|:]/)[0].trim();
   if (s === s.toUpperCase() && s.length > 6) s = s.toLowerCase().replace(/\b[a-z]/g, (m) => m.toUpperCase());
@@ -34,6 +35,7 @@ const seen = new Set();
 const norm = (r, extra = {}) => {
   const country = countryById[r.country_id];
   const isGuide = ['tour_operator', 'guide'].includes(r.property_type);
+  const ptype = tman[r.id]?.type || r.property_type;
   const name = cleanName(r.name);
   let slug = slugify(name) || `listing-${r.id}`;
   if (seen.has(slug)) slug = `${slug}-${slugify(country || 'africa')}`;
@@ -50,8 +52,8 @@ const norm = (r, extra = {}) => {
   const hub = hubOf(country, r.formatted_address);
   // A hotel, guesthouse or resort in a gateway town (and not in a reserve) is a stopover stay.
   // The same type inside a reserve is not a town hotel, so it gets the neutral label.
-  const stopover = !isGuide && !reserve && !!hub && STAY.includes(r.property_type);
-  const typeLabel = STAY.includes(r.property_type) && reserve ? 'Safari stay' : TYPE[r.property_type] ?? 'Safari stay';
+  const stopover = !isGuide && !reserve && !!hub && STAY.includes(ptype);
+  const typeLabel = STAY.includes(ptype) && reserve ? 'Safari stay' : TYPE[ptype] ?? 'Safari stay';
   const where = reserve ? `${reserve}, ${country}` : hub && !isGuide ? `${hub}, ${country}` : country;
   const summary = `${typeLabel} in ${where}.` + (rating && reviews ? ` Rated ${rating.toFixed(1)} out of 5 from ${reviews.toLocaleString('en')} Google reviews.` : rating ? ` Rated ${rating.toFixed(1)} out of 5 on Google.` : '');
   return {
