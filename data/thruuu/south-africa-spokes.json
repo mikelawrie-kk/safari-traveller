@@ -1,0 +1,129 @@
+{
+  "country": "south-africa",
+  "measured": "2026-12-27",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide. searchesPerMonth null means thruuu returned no figure for that phrase; it does not prove nobody searches the subject in other words.",
+  "guides": [
+    {
+      "guide": "kruger-self-drive-safari",
+      "phrase": "kruger self drive safari",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b311f1afa158cbe3c7a6761",
+      "peopleAlsoAsk": [
+        "Can you self drive through Kruger National Park?",
+        "What is the best self-drive safari in South Africa?",
+        "What are the best self-drive routes in Kruger Park?",
+        "Which gate to avoid at Kruger?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time for safari in south africa",
+      "searchesPerMonth": 1000,
+      "report": "https://app.thruuu.com/view/6b311f009970c81bd05c4248",
+      "peopleAlsoAsk": [
+        "What are the top 3 safari destinations in Africa?",
+        "What is the average cost of a South African safari?",
+        "Is it safe for US citizens to travel to South Africa right now?",
+        "Which is better, Serengeti or Kruger?"
+      ]
+    },
+    {
+      "guide": "beyond-kruger-reserves",
+      "phrase": "south africa game reserves",
+      "searchesPerMonth": 480,
+      "report": "https://app.thruuu.com/view/6b311f0c586af397a6addbff",
+      "peopleAlsoAsk": [
+        "Which game reserve is best in South Africa?",
+        "How many game reserves does South Africa have?",
+        "How much would it cost to go on a safari in South Africa?",
+        "What is the best alternative to Kruger National Park?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "south africa safari cost",
+      "searchesPerMonth": 170,
+      "report": "https://app.thruuu.com/view/6b311f3aa2984df2ceae7546",
+      "peopleAlsoAsk": [
+        "How much does a 7 day African safari cost?",
+        "Why not wear white on safari?",
+        "Is it safe for US citizens to travel to South Africa right now?",
+        "What is the best month to go on a safari in South Africa?"
+      ]
+    },
+    {
+      "guide": "malaria-free-safari",
+      "phrase": "malaria free safari south africa",
+      "searchesPerMonth": 90,
+      "report": "https://app.thruuu.com/view/6b311f2471bf1a0dd80695de",
+      "peopleAlsoAsk": [
+        "Which safaris are malaria free?",
+        "What are the odds of getting malaria in South Africa?",
+        "Is Kruger Park malaria free?",
+        "Do I need malaria pills for Kruger National Park?"
+      ]
+    },
+    {
+      "guide": "what-to-pack",
+      "phrase": "what to pack for safari in south africa",
+      "searchesPerMonth": 50,
+      "report": "https://app.thruuu.com/view/6b311f1ea8bef49e1fbc75ce",
+      "peopleAlsoAsk": [
+        "What not to bring on African safari?",
+        "How do you go to the bathroom on a safari?",
+        "How much money should I bring to South Africa for 2 weeks?",
+        "What can I not bring into South Africa?"
+      ]
+    },
+    {
+      "guide": "budget-safari",
+      "phrase": "budget safari south africa",
+      "searchesPerMonth": 40,
+      "report": "https://app.thruuu.com/view/6b311f01f00b1620cd4c712d",
+      "peopleAlsoAsk": [
+        "What is the average cost of a safari in South Africa?",
+        "Can you wear red in Africa?",
+        "What are the best affordable safari lodges in South Africa?",
+        "What is the best affordable safari destination in Africa?"
+      ]
+    },
+    {
+      "guide": "greater-kruger-private-reserves",
+      "phrase": "greater kruger private reserves",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b311f539ee88d8471ad565f",
+      "peopleAlsoAsk": [
+        "What are the best private game reserves near Kruger National Park?",
+        "What is the difference between Kruger and Greater Kruger?",
+        "What is the biggest private game reserve in South Africa?",
+        "Are there private game reserves in Kenya?"
+      ]
+    },
+    {
+      "guide": "safari-and-cape-town",
+      "phrase": "south africa safari and cape town",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b311f673237e0e82f21f0c3",
+      "peopleAlsoAsk": [
+        "Is it safe for US citizens to travel to South Africa right now?",
+        "How far is Cape Town from a safari?",
+        "Can I wear red in Africa?",
+        "How do you go to the bathroom on a safari?"
+      ]
+    },
+    {
+      "guide": "kruger-vs-private-reserve",
+      "phrase": "kruger national park vs private game reserve",
+      "searchesPerMonth": null,
+      "report": "https://app.thruuu.com/view/6b311f690c71888fdf3618a8",
+      "peopleAlsoAsk": [
+        "Which game reserve is best in Kruger?",
+        "What is the difference between Kruger National Park and Private game reserves?",
+        "Which is better for a safari, Serengeti National Park or Kruger National Park?",
+        "Is it better to stay inside the Kruger National Park or outside?"
+      ]
+    }
+  ]
+}
