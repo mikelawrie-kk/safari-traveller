@@ -8,7 +8,8 @@
     "dev": "npm run data && astro dev",
     "build": "npm run data && astro build",
     "preview": "astro preview",
-    "test": "node scripts/check-site.mjs"
+    "test": "node scripts/check-site.mjs",
+    "check:guides": "node tools/check_sources.mjs --all"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.3.0",
