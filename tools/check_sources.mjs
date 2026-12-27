@@ -1,5 +1,6 @@
 // The source check for guides. A guide passes when:
 //   1. every source it cites exists in its source list, with a name and an https address;
+//   3. the country has at least the minimum number of supporting guides (settings/guides.json);
 //   2. every block that states a number names a source, unless the number is our own count
 //      (the text says "Safari Traveller" or uses a {token}) or the block is only links to our own pages.
 // Run: node tools/check_sources.mjs <country> [path-to-check.md]     (or --all)
@@ -9,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const read = (p) => JSON.parse(fs.readFileSync(ROOT + p, 'utf8'));
 const lib = read('src/guides/sources.json');
+const rules = read('settings/guides.json');
 const arg = process.argv[2]; const outFile = process.argv[3];
 const countries = arg === '--all' ? fs.readdirSync(ROOT + 'src/guides/countries').map((f) => f.replace('.json', '')) : [arg];
 const problems = []; let blocks = 0, cited = 0, files = 0;
@@ -32,6 +34,8 @@ for (const c of countries) {
     for (const [id, s] of Object.entries(g.sources)) if (!okSource(s)) problems.push(`${c} guide: source "${id}" has no name or https address`);
   } else problems.push(`${c}: no country guide file`);
   const sd = `src/guides/spokes/${c}/`;
+  const have = fs.existsSync(ROOT + sd) ? fs.readdirSync(ROOT + sd).filter((x) => x.endsWith('.json')).length : 0;
+  if (have < rules.minSupportingGuides) problems.push(`${c}: has ${have} supporting guide(s); a country guide needs at least ${rules.minSupportingGuides} (aim for ${rules.targetSupportingGuides})`);
   if (fs.existsSync(ROOT + sd)) for (const f of fs.readdirSync(ROOT + sd)) { files++; const s = read(sd + f); const n = f.replace('.json', '');
     check(`${n}, answer`, { text: s.answer, cite: s.answerCite }, lib);
     s.blocks.forEach((b, i) => check(`${n}, block ${i + 1} (${b.type})`, b, lib));

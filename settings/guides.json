@@ -1,0 +1,5 @@
+{
+  "_note": "Rules the source check enforces for every country guide. A country guide is not finished without its supporting guides (Mike, 27 Dec 2026).",
+  "minSupportingGuides": 8,
+  "targetSupportingGuides": 10
+}
