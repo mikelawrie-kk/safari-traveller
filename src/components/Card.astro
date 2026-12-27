@@ -3,7 +3,7 @@ import { libraryFor, hrefFor } from '../data/index.js';
 const { p, badge } = Astro.props;
 const own = p.images?.[0];
 const lib = libraryFor(p);
-const where = [p.reserve, p.country].filter(Boolean).join(', ');
+const where = [p.reserve || p.hub, p.country].filter(Boolean).join(', ');
 ---
 <article class="card">
   {badge && <span class="badge">{badge}</span>}

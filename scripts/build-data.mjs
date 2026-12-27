@@ -10,6 +10,9 @@ const fimg = read('data/featured-images.json').rows || [];
 const fog = read('data/featured-og.json');
 const indexing = read('settings/indexing.json');
 const corr = read('data/reserve-corrections.json'); // made by tools/reserve_match.mjs
+const hubs = read('settings/hubs.json'); // gateway towns where a night before or after a safari is conceivable
+const hubOf = (country, address) => { for (const [hub, words] of Object.entries(hubs[country] || {})) if (words.some((w) => new RegExp('(^|[^a-z])' + w + '([^a-z]|$)', 'i').test(address || ''))) return hub; return null; };
+const STAY = ['hotel', 'guesthouse', 'resort'];
 
 const slugify = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
 const countryById = Object.fromEntries(db.countries.map((c) => [c.id, c.name]));
@@ -44,12 +47,16 @@ const norm = (r, extra = {}) => {
   const list = [...new Set([...(imgs[r.id] || []), ...(okUrl(r.og_image) ? [r.og_image] : []), ...(okUrl(og) ? [og] : [])])].slice(0, 4);
   const rating = r.google_rating ? Number(r.google_rating) : null;
   const reviews = r.google_review_count ? Number(r.google_review_count) : null;
-  const typeLabel = TYPE[r.property_type] ?? 'Safari stay';
-  const where = reserve ? `${reserve}, ${country}` : country;
+  const hub = hubOf(country, r.formatted_address);
+  // A hotel, guesthouse or resort in a gateway town (and not in a reserve) is a stopover stay.
+  // The same type inside a reserve is not a town hotel, so it gets the neutral label.
+  const stopover = !isGuide && !reserve && !!hub && STAY.includes(r.property_type);
+  const typeLabel = STAY.includes(r.property_type) && reserve ? 'Safari stay' : TYPE[r.property_type] ?? 'Safari stay';
+  const where = reserve ? `${reserve}, ${country}` : hub && !isGuide ? `${hub}, ${country}` : country;
   const summary = `${typeLabel} in ${where}.` + (rating && reviews ? ` Rated ${rating.toFixed(1)} out of 5 from ${reviews.toLocaleString('en')} Google reviews.` : rating ? ` Rated ${rating.toFixed(1)} out of 5 on Google.` : '');
   return {
     id: r.id, slug, name, kind: isGuide ? 'guide' : 'lodge', typeLabel, country, countrySlug: slugify(country || ''),
-    reserve, address: r.formatted_address || null, lat: r.latitude ? Number(r.latitude) : null, lng: r.longitude ? Number(r.longitude) : null,
+    reserve, hub: isGuide ? null : hub, stopover, address: r.formatted_address || null, lat: r.latitude ? Number(r.latitude) : null, lng: r.longitude ? Number(r.longitude) : null,
     website: website(r.website), phone: r.international_phone || r.phone || null, mapsUrl: r.google_maps_url || null,
     rating, reviews, grade: r.external_grade || null, summary, images: list, ...extra,
   };
@@ -74,13 +81,14 @@ const countries = settings.countries.map((name) => {
 // Only the chosen featured listings, plus any slug in settings/indexing.json, may be indexed by search engines
 const chosen = new Set([...countries.flatMap((c) => [...c.lodges, ...c.guides]), ...(indexing.alsoIndex || [])]);
 for (const p of all) p.indexable = chosen.has(p.slug);
+console.log(`stopover stays in gateway towns ${all.filter((p) => p.stopover).length}; listings with a gateway town ${all.filter((p) => p.hub).length}`);
 console.log(`indexable listings ${all.filter((p) => p.indexable).length} of ${all.length}`);
 
 const out = { settings, media, countries, listings: all, builtAt: new Date().toISOString().slice(0, 10) };
 fs.mkdirSync(new URL('../src/data/', import.meta.url), { recursive: true });
 fs.writeFileSync(new URL('../src/data/site.json', import.meta.url), JSON.stringify(out));
 // Slim search index served to the browser
-const idx = all.map((p) => ({ s: p.slug, n: p.name, k: p.kind, t: p.typeLabel, c: p.country, r: p.reserve, g: p.rating, v: p.reviews, i: p.images[0] || null, f: p.featured ? 1 : 0, a: p.lat, o: p.lng }));
+const idx = all.map((p) => ({ s: p.slug, n: p.name, k: p.kind, t: p.typeLabel, c: p.country, r: p.reserve, h: p.hub, g: p.rating, v: p.reviews, i: p.images[0] || null, f: p.featured ? 1 : 0, a: p.lat, o: p.lng }));
 fs.writeFileSync(new URL('../public/search-index.json', import.meta.url), JSON.stringify(idx));
 console.log(`listings ${all.length}; ` + countries.map((c) => `${c.name} ${c.lodges.length}L/${c.guides.length}G`).join(', '));
 const short = countries.filter((c) => c.lodges.length < settings.featuredPerCountry || c.guides.length < settings.featuredPerCountry);

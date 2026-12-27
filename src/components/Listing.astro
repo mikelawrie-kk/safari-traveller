@@ -6,7 +6,7 @@ import { listings, libraryFor, settings } from '../data/index.js';
 const { p } = Astro.props;
 const lib = libraryFor(p);
 const pics = p.images.length ? p.images.slice(0, 3) : [];
-const where = [p.reserve, p.country].filter(Boolean).join(', ');
+const where = [p.reserve || p.hub, p.country].filter(Boolean).join(', ');
 const near = listings.filter((x) => x.country === p.country && x.kind === p.kind && x.slug !== p.slug).sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || (b.reviews || 0) - (a.reviews || 0)).slice(0, 4);
 const base = p.kind === 'guide' ? 'guides' : 'lodges';
 const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ? 'TravelAgency' : 'LodgingBusiness', name: p.name, url: `${settings.siteUrl}/${base}/${p.slug}/`, sameAs: p.website || undefined, telephone: p.phone || undefined, image: pics[0], address: p.address ? { '@type': 'PostalAddress', streetAddress: p.address, addressCountry: p.country } : undefined, geo: p.lat ? { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } : undefined };
@@ -26,6 +26,8 @@ const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ?
         <li><b>Type</b>{p.typeLabel}</li>
         <li><b>Country</b><a href={`/countries/${p.countrySlug}/`}>{p.country}</a></li>
         {p.reserve && <li><b>Reserve or park</b>{p.reserve}</li>}
+        {!p.reserve && p.hub && <li><b>Town</b>{p.hub}</li>}
+        {p.stopover && <li><b>Good for</b>A night before or after a safari</li>}
         {p.address && <li><b>Address</b>{p.address}</li>}
         {p.rating && <li><b>Google rating</b>{p.rating.toFixed(1)} out of 5{p.reviews ? ` (${p.reviews.toLocaleString('en')} reviews)` : ''}</li>}
         {p.mapsUrl && <li><b>Location</b><a href={p.mapsUrl} rel="noopener nofollow">Open in Google Maps</a></li>}

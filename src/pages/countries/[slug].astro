@@ -8,7 +8,10 @@ const { c } = Astro.props;
 const lodges = c.lodges.map((s) => bySlug[s]).filter(Boolean);
 const guides = c.guides.map((s) => bySlug[s] || c.extraGuides.find((g) => g.slug === s)).filter(Boolean);
 const feat = new Set([...c.lodges, ...c.guides]);
-const rest = listings.filter((p) => p.country === c.name && !feat.has(p.slug)).sort((a, b) => (b.reviews || 0) - (a.reviews || 0));
+const byReviews = (a, b) => (b.reviews || 0) - (a.reviews || 0);
+const rest = listings.filter((p) => p.country === c.name && !feat.has(p.slug) && !p.stopover).sort(byReviews);
+const stops = listings.filter((p) => p.country === c.name && !feat.has(p.slug) && p.stopover).sort(byReviews);
+const towns = [...new Set(stops.map((p) => p.hub))].map((hub) => [hub, stops.filter((p) => p.hub === hub)]).sort((a, b) => b[1].length - a[1].length);
 const openSlots = Math.max(0, settings.featuredPerCountry - guides.length);
 const img = countryImage[c.slug];
 const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Safari lodges and guides in ${c.name}`, url: `${settings.siteUrl}/countries/${c.slug}/`, mainEntity: { '@type': 'ItemList', itemListElement: lodges.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${settings.siteUrl}/lodges/${p.slug}/` })) } };
@@ -30,6 +33,10 @@ const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
   <h2>More in {c.name}</h2><p class="sub">{rest.length} more lodges, camps and guides, most reviewed first.</p>
   <div class="grid four">{rest.slice(0, 48).map((p) => <Card p={p} />)}</div>
   {rest.length > 48 && <p style="margin-top:22px"><a class="btn ghost" href={`/search/?country=${encodeURIComponent(c.name)}`}>See all {rest.length + feat.size} in {c.name}</a></p>}
+</div></section>}
+{towns.length > 0 && <section class="sec tint"><div class="wrap">
+  <h2>Before and after your safari in {c.name}</h2><p class="sub">Places to stay in the gateway towns, for a night on the way in or out.</p>
+  {towns.map(([hub, list]) => <div><h3 style="margin-top:30px">{hub}</h3><div class="grid four" style="margin-top:14px">{list.slice(0, 8).map((p) => <Card p={p} />)}</div>{list.length > 8 && <p style="margin-top:14px"><a href={`/search/?country=${encodeURIComponent(c.name)}&q=${encodeURIComponent(hub.split(' (')[0])}`}>See everything listed in {hub}</a></p>}</div>)}
 </div></section>}
 <section class="sec dark"><div class="wrap split"><div><h2>Not sure where to start in {c.name}?</h2><p>Tell us your dates and who is travelling. We reply with a short list.</p></div><div class="panel" style="position:static"><EnquiryForm subject={`Safari in ${c.name}`} propertySlug={`country-${c.slug}`} /></div></div></section>
 </Base>
