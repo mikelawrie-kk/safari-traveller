@@ -7,7 +7,7 @@
  "h1": "How to plan a Kruger self-drive safari",
  "description": "The rules, speed limits and gate times for driving yourself in the Kruger National Park, how far the gates are from Johannesburg, and how much ground to cover in a day.",
  "card": "Rules, gate times, drive times and how far to go in a day.",
- "answer": "You can drive your own or a hired car through the Kruger National Park and stay in the park's camps. The speed limit is 50 km/h on tar and 40 km/h on gravel, you must stay in the vehicle outside marked areas, and you must be in camp or out of the gate by the times on your gate permit. Plan on covering no more than about 25 kilometres in an hour.",
+ "answer": "You can drive your own or a hired car through the Kruger National Park and stay in the park's camps. The speed limit is 50 km/h on tar and 40 km/h on gravel. Stay in the vehicle outside marked areas, and be in camp or out of the gate by the times on your gate permit. Plan on covering no more than about 25 kilometres in an hour.",
  "answerCite": [
   "sanparks-code",
   "sanparks-vital",
@@ -62,7 +62,7 @@
     },
     {
      "t": "Stay on the roads.",
-     "d": "You may not drive off-road or on a road marked no entry. Off-road driving is something only the guides in private reserves may do."
+     "d": "Stay on the road. No off-road driving, and no roads marked no entry. Off-road is for the guides in the private reserves, not for you in a hired car."
     },
     {
      "t": "Bring identification.",
@@ -190,7 +190,7 @@
  "faq": [
   {
    "q": "Can I drive my own car in Kruger?",
-   "a": "Yes. Kruger is frequented by visitors in their own vehicles, and you can drive yourself around and stay overnight in the park.",
+   "a": "Yes. Plenty of visitors drive their own vehicles in Kruger, and you can stay overnight in the park.",
    "cite": [
     "sanparks-warn"
    ]
