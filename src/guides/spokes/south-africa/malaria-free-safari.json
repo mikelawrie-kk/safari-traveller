@@ -1,177 +1,185 @@
 {
- "checked": "2026-12-27",
- "order": 1,
- "hero": "elephant-close",
- "keyword": "malaria free safari south africa",
- "title": "Malaria-free safari in South Africa: the reserves compared",
- "h1": "Malaria-free safari reserves in South Africa",
- "description": "Madikwe, Pilanesberg, Addo and the Eastern Cape reserves compared: what each is best for, how to reach it, and who a malaria-free safari suits.",
- "card": "Madikwe, Pilanesberg, Addo and the Eastern Cape compared.",
- "answer": "You can do a Big Five safari in South Africa without entering a malaria area. Madikwe and Pilanesberg, north-west of Johannesburg, are both malaria-free Big Five reserves, and so are the private reserves of the Eastern Cape. Malaria in South Africa is limited to the north-east, along the Zimbabwe and Mozambique borders, which is where Kruger lies.",
- "answerCite": [
-  "lp",
-  "audley",
-  "cdc"
- ],
- "blocks": [
-  {
-   "type": "stats",
-   "items": [
-    [
-     "4",
-     "malaria-free safari areas compared here"
-    ],
-    [
-     "2 to 3 hours",
-     "drive from Johannesburg to Pilanesberg"
-    ],
-    [
-     "About 1,000",
-     "elephants in Madikwe"
-    ]
-   ],
-   "cite": [
+  "checked": "2026-12-27",
+  "order": 1,
+  "hero": "elephant-close",
+  "keyword": "malaria free safari south africa",
+  "title": "Malaria-free safari in South Africa: the reserves compared",
+  "h1": "Malaria-free safari reserves in South Africa",
+  "description": "Madikwe, Pilanesberg, Addo and the Eastern Cape reserves compared: what each is best for, how to reach it, and who a malaria-free safari suits.",
+  "card": "Madikwe, Pilanesberg, Addo and the Eastern Cape compared.",
+  "answer": "You can do a Big Five safari in South Africa without entering a malaria area. Madikwe and Pilanesberg, north-west of Johannesburg, are both malaria-free Big Five reserves, and so are the private reserves of the Eastern Cape. Malaria in South Africa is limited to the north-east, along the Zimbabwe and Mozambique borders, which is where Kruger lies.",
+  "answerCite": [
     "lp",
-    "audley"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "The four malaria-free areas compared"
-  },
-  {
-   "type": "table",
-   "caption": "Malaria-free safari areas in South Africa",
-   "head": [
-    "Area",
-    "Best for",
-    "Wildlife",
-    "Getting there"
-   ],
-   "rows": [
-    [
-     "Madikwe Game Reserve",
-     "A remote safari with fewer vehicles",
-     "Big Five, wild dog, about 1,000 elephants, over 400 bird species",
-     "About 1 hour by light aircraft from Johannesburg, or a 4 to 5 hour drive"
-    ],
-    [
-     "Pilanesberg National Park",
-     "A first safari, and families",
-     "Big Five, in an extinct volcanic crater",
-     "2 to 3 hours by road from Johannesburg, next to Sun City"
-    ],
-    [
-     "Eastern Cape private reserves (Shamwari, Lalibela)",
-     "Families",
-     "Lion, leopard, rhino, elephant and buffalo; leopard is the hardest to find",
-     "Direct flights from Cape Town"
-    ],
-    [
-     "Addo Elephant National Park",
-     "Elephants, and the Big 7 with whales and great white sharks",
-     "Elephant herds, plus marine wildlife",
-     "In the Eastern Cape"
-    ]
-   ],
-   "cite": [
     "audley",
-    "lp",
-    "go2africa"
-   ]
-  },
-  {
-   "type": "image",
-   "media": "elephant-bull",
-   "caption": "An elephant bull. Photo from the Safari Traveller library, taken in the Greater Kruger."
-  },
-  {
-   "type": "h2",
-   "text": "Where malaria is, and is not"
-  },
-  {
-   "type": "p",
-   "text": "Malaria occurs along the Zimbabwe and Mozambique borders, in parts of Limpopo, Mpumalanga and KwaZulu-Natal. The Kruger National Park is in that area and its season runs from September to May. The rest of the country, including Johannesburg, Pretoria and Cape Town, is malaria-free. Speak to a doctor or travel clinic before you travel; this page is not medical advice.",
-   "cite": [
-    "cdc",
-    "govza"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "Who a malaria-free safari suits"
-  },
-  {
-   "type": "list",
-   "items": [
-    {
-     "t": "Families with young children.",
-     "d": "One safari specialist recommends the malaria-free private reserves for anyone travelling with young children, and rates the Eastern Cape as the best area for families."
-    },
-    {
-     "t": "Short trips from Johannesburg.",
-     "d": "Pilanesberg is one of the most accessible reserves in Africa, 2 to 3 hours from the city by road."
-    },
-    {
-     "t": "Trips that start or end in Cape Town.",
-     "d": "The Eastern Cape reserves have direct flights from Cape Town and their best weather runs from October to March."
-    },
-    {
-     "t": "Anyone who would rather not take malaria tablets.",
-     "d": "All four areas sit outside the malaria zone."
-    }
-   ],
-   "cite": [
-    "go2africa",
-    "audley",
-    "lp",
     "cdc"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "If you do want Kruger, read [Kruger or a private reserve](/countries/south-africa/kruger-vs-private-reserve/) and the [month-by-month guide](/countries/south-africa/best-time-to-visit/), because malaria risk is seasonal."
-  },
-  {
-   "type": "lodges",
-   "title": "Malaria-free lodges on Safari Traveller",
-   "reserves": [
-    "Madikwe Game Reserve",
-    "Pilanesberg National Park",
-    "Addo Elephant National Park",
-    "Shamwari Private Game Reserve",
-    "Amakhala Game Reserve"
-   ],
-   "more": {
-    "href": "/search/?country=South%20Africa&q=Madikwe",
-    "text": "See all Madikwe lodges"
-   }
-  }
- ],
- "faq": [
-  {
-   "q": "Is Kruger malaria-free?",
-   "a": "No. Kruger is in the malaria area and its season runs from September to May.",
-   "cite": [
-    "cdc",
-    "govza"
-   ]
-  },
-  {
-   "q": "Which malaria-free reserve is closest to Johannesburg?",
-   "a": "Pilanesberg National Park, about 2 to 3 hours by road. Madikwe is 4 to 5 hours by road, or about an hour by light aircraft.",
-   "cite": [
-    "lp",
-    "audley"
-   ]
-  },
-  {
-   "q": "Can you see the Big Five in a malaria-free reserve?",
-   "a": "Yes. Madikwe and Pilanesberg are both Big Five reserves, and the Eastern Cape reserves hold lion, leopard, rhino, elephant and buffalo.",
-   "cite": [
-    "lp",
-    "audley"
-   ]
-  }
- ]
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "4",
+          "malaria-free safari areas compared here"
+        ],
+        [
+          "2 to 3 hours",
+          "drive from Johannesburg to Pilanesberg"
+        ],
+        [
+          "About 1,000",
+          "elephants in Madikwe"
+        ]
+      ],
+      "cite": [
+        "lp",
+        "audley"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The four malaria-free areas compared"
+    },
+    {
+      "type": "table",
+      "caption": "Malaria-free safari areas in South Africa",
+      "head": [
+        "Area",
+        "Best for",
+        "Wildlife",
+        "Getting there"
+      ],
+      "rows": [
+        [
+          "Madikwe Game Reserve",
+          "A remote safari with fewer vehicles",
+          "Big Five, wild dog, about 1,000 elephants, over 400 bird species",
+          "About 1 hour by light aircraft from Johannesburg, or a 4 to 5 hour drive"
+        ],
+        [
+          "Pilanesberg National Park",
+          "A first safari, and families",
+          "Big Five, in an extinct volcanic crater",
+          "2 to 3 hours by road from Johannesburg, next to Sun City"
+        ],
+        [
+          "Eastern Cape private reserves (Shamwari, Lalibela)",
+          "Families",
+          "Lion, leopard, rhino, elephant and buffalo; leopard is the hardest to find",
+          "Direct flights from Cape Town"
+        ],
+        [
+          "Addo Elephant National Park",
+          "Elephants, and the Big 7 with whales and great white sharks",
+          "Elephant herds, plus marine wildlife",
+          "In the Eastern Cape"
+        ]
+      ],
+      "cite": [
+        "audley",
+        "lp",
+        "go2africa"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "elephant-bull",
+      "caption": "An elephant bull. Photo from the Safari Traveller library, taken in the Greater Kruger."
+    },
+    {
+      "type": "h2",
+      "text": "Where malaria is, and is not"
+    },
+    {
+      "type": "p",
+      "text": "Malaria occurs along the Zimbabwe and Mozambique borders, in parts of Limpopo, Mpumalanga and KwaZulu-Natal. The Kruger National Park is in that area and its season runs from September to May. The rest of the country, including Johannesburg, Pretoria and Cape Town, is malaria-free. Speak to a doctor or travel clinic before you travel; this page is not medical advice.",
+      "cite": [
+        "cdc",
+        "govza"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Who a malaria-free safari suits"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Families with young children.",
+          "d": "One safari specialist recommends the malaria-free private reserves for anyone travelling with young children, and rates the Eastern Cape as the best area for families."
+        },
+        {
+          "t": "Short trips from Johannesburg.",
+          "d": "Pilanesberg is one of the most accessible reserves in Africa, 2 to 3 hours from the city by road."
+        },
+        {
+          "t": "Trips that start or end in Cape Town.",
+          "d": "The Eastern Cape reserves have direct flights from Cape Town and their best weather runs from October to March."
+        },
+        {
+          "t": "Anyone who would rather not take malaria tablets.",
+          "d": "All four areas sit outside the malaria zone."
+        }
+      ],
+      "cite": [
+        "go2africa",
+        "audley",
+        "lp",
+        "cdc"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you do want Kruger, read [Kruger or a private reserve](/countries/south-africa/kruger-vs-private-reserve/) and the [month-by-month guide](/countries/south-africa/best-time-to-visit/), because malaria risk is seasonal."
+    },
+    {
+      "type": "lodges",
+      "title": "Malaria-free lodges on Safari Traveller",
+      "reserves": [
+        "Madikwe Game Reserve",
+        "Pilanesberg National Park",
+        "Addo Elephant National Park",
+        "Shamwari Private Game Reserve",
+        "Amakhala Game Reserve"
+      ],
+      "more": {
+        "href": "/search/?country=South%20Africa&q=Madikwe",
+        "text": "See all Madikwe lodges"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Kruger malaria-free?",
+      "a": "No. Kruger is in the malaria area and its season runs from September to May.",
+      "cite": [
+        "cdc",
+        "govza"
+      ]
+    },
+    {
+      "q": "Which malaria-free reserve is closest to Johannesburg?",
+      "a": "Pilanesberg National Park, about 2 to 3 hours by road. Madikwe is 4 to 5 hours by road, or about an hour by light aircraft.",
+      "cite": [
+        "lp",
+        "audley"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in a malaria-free reserve?",
+      "a": "Yes. Madikwe and Pilanesberg are both Big Five reserves, and the Eastern Cape reserves hold lion, leopard, rhino, elephant and buffalo.",
+      "cite": [
+        "lp",
+        "audley"
+      ]
+    },
+    {
+      "q": "Do I need malaria tablets for Kruger?",
+      "a": "Kruger is in the malaria area and its season runs from September to May. Whether you take tablets is a question for a doctor or travel clinic, not for a website. If you would rather avoid the question, the four areas on this page are outside the malaria zone.",
+      "cite": [
+        "cdc",
+        "govza"
+      ]
+    }
+  ]
 }

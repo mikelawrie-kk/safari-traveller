@@ -1,213 +1,222 @@
 {
- "checked": "2026-12-27",
- "order": 2,
- "hero": "giraffe-road",
- "keyword": "kruger self-drive safari",
- "title": "Kruger self-drive safari: rules, gates, drive times, how to plan",
- "h1": "How to plan a Kruger self-drive safari",
- "description": "The rules, speed limits and gate times for driving yourself in the Kruger National Park, how far the gates are from Johannesburg, and how much ground to cover in a day.",
- "card": "Rules, gate times, drive times and how far to go in a day.",
- "answer": "You can drive your own or a hired car through the Kruger National Park and stay in the park's camps. The speed limit is 50 km/h on tar and 40 km/h on gravel. Stay in the vehicle outside marked areas, and be in camp or out of the gate by the times on your gate permit. Plan on covering no more than about 25 kilometres in an hour.",
- "answerCite": [
-  "sanparks-code",
-  "sanparks-vital",
-  "saco"
- ],
- "blocks": [
-  {
-   "type": "stats",
-   "items": [
-    [
-     "50 km/h",
-     "speed limit on tar roads"
-    ],
-    [
-     "40 km/h",
-     "speed limit on gravel roads"
-    ],
-    [
-     "25 km",
-     "realistic distance to cover in an hour"
-    ],
-    [
-     "9",
-     "entrance gates"
-    ]
-   ],
-   "cite": [
-    "sanparks-gates",
+  "checked": "2026-12-27",
+  "order": 2,
+  "hero": "giraffe-road",
+  "keyword": "kruger self-drive safari",
+  "title": "Kruger self-drive safari: rules, gates, drive times, how to plan",
+  "h1": "How to plan a Kruger self-drive safari",
+  "description": "The rules, speed limits and gate times for driving yourself in the Kruger National Park, how far the gates are from Johannesburg, and how much ground to cover in a day.",
+  "card": "Rules, gate times, drive times and how far to go in a day.",
+  "answer": "You can drive your own or a hired car through the Kruger National Park and stay in the park's camps. The speed limit is 50 km/h on tar and 40 km/h on gravel. Stay in the vehicle outside marked areas, and be in camp or out of the gate by the times on your gate permit. Plan on covering no more than about 25 kilometres in an hour.",
+  "answerCite": [
     "sanparks-code",
-    "saco",
-    "tb-selfdrive"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "The rules that catch people out"
-  },
-  {
-   "type": "list",
-   "items": [
-    {
-     "t": "Stay in your vehicle.",
-     "d": "You may get out only in marked areas. No part of your body may stick out of a window or sunroof, and doors stay closed."
-    },
-    {
-     "t": "Keep to the speed limit.",
-     "d": "50 km/h on tar, 40 km/h on gravel and 20 km/h in the rest camps. There are speed traps in the park."
-    },
-    {
-     "t": "Watch the gate times.",
-     "d": "You must be inside a camp or out of the gate before closing time. Latecomers can be fined, and private cars may not drive after sunset or before sunrise. In December and January the gates open at 05:30 and close at 18:30."
-    },
-    {
-     "t": "Stay on the roads.",
-     "d": "Stay on the road. No off-road driving, and no roads marked no entry. Off-road is for the guides in the private reserves, not for you in a hired car."
-    },
-    {
-     "t": "Bring identification.",
-     "d": "Every visitor aged 18 or over must show an identity document at the gate."
-    },
-    {
-     "t": "Read the green gate permit.",
-     "d": "The park prints its rules and your gate times on the permit you get at the gate."
-    }
-   ],
-   "cite": [
-    "sanparks-rules",
-    "sanparks-code",
-    "frommers",
-    "kp-rules",
-    "tb-selfdrive",
-    "sanparks-vital"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "How far the gates are from Johannesburg"
-  },
-  {
-   "type": "bars",
-   "title": "Drive time from Johannesburg to four Kruger gates (hours)",
-   "unit": "hours",
-   "items": [
-    [
-     "Phabeni Gate (415 km)",
-     4.67,
-     "4 h 40 min"
-    ],
-    [
-     "Paul Kruger Gate (450 km)",
-     5,
-     "5 h"
-    ],
-    [
-     "Punda Maria Gate (550 km)",
-     6.17,
-     "6 h 10 min"
-    ],
-    [
-     "Pafuri Gate (617 km)",
-     6.75,
-     "6 h 45 min"
-    ]
-   ],
-   "note": "Approximate road distances and drive times.",
-   "cite": [
-    "wikivoyage"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "The Paul Kruger Gate is the busiest. It is about 40 kilometres from Hazyview and about 12 kilometres from Skukuza, the park headquarters. If you stay in Hazyview, the Phabeni Gate is less than 15 kilometres from town.",
-   "cite": [
-    "tb-selfdrive"
-   ]
-  },
-  {
-   "type": "image",
-   "media": "giraffe-road",
-   "caption": "A giraffe on a bush road. Photo from the Safari Traveller library, taken in the Greater Kruger."
-  },
-  {
-   "type": "h2",
-   "text": "Planning a day"
-  },
-  {
-   "type": "steps",
-   "title": "A self-drive day in five steps",
-   "items": [
-    {
-     "t": "Leave at gate opening",
-     "d": "Game drives run from around sunrise to mid-morning."
-    },
-    {
-     "t": "Cover about 25 km an hour",
-     "d": "That allows for slow driving and short stops, not long ones."
-    },
-    {
-     "t": "Rest in the midday heat",
-     "d": "The hot middle of the day is for camp."
-    },
-    {
-     "t": "Go out again mid-afternoon",
-     "d": "The second drive runs until sunset."
-    },
-    {
-     "t": "Be in camp before gate closing",
-     "d": "Do not rely on speeding to make up time: you will be fined."
-    }
-   ],
-   "cite": [
-    "lp",
+    "sanparks-vital",
     "saco"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "What it costs"
-  },
-  {
-   "type": "p",
-   "text": "Self-drive is the cheapest way to do a safari in South Africa. Camping in Kruger can cost under US$100 a day for a couple, and every visitor also pays the daily conservation fee: R692 for an international adult from 1 November 2026. See [what a South Africa safari costs](/countries/south-africa/safari-cost/) and [budget safari options](/countries/south-africa/budget-safari/).",
-   "cite": [
-    "sb-tours",
-    "sanparks-fees"
-   ]
-  },
-  {
-   "type": "lodges",
-   "title": "Places to stay in and around Kruger on Safari Traveller",
-   "reserves": [
-    "Kruger National Park"
-   ],
-   "more": {
-    "href": "/search/?country=South%20Africa&q=Kruger",
-    "text": "See everything listed for Kruger"
-   }
-  }
- ],
- "faq": [
-  {
-   "q": "Can I drive my own car in Kruger?",
-   "a": "Yes. Plenty of visitors drive their own vehicles in Kruger, and you can stay overnight in the park.",
-   "cite": [
-    "sanparks-warn"
-   ]
-  },
-  {
-   "q": "What is the speed limit in Kruger?",
-   "a": "50 km/h on tar roads and 40 km/h on gravel roads.",
-   "cite": [
-    "sanparks-code"
-   ]
-  },
-  {
-   "q": "Can I drive from Kruger into a private reserve such as the Sabi Sand?",
-   "a": "Generally, no. The fences are down so animals move freely, but visitors cannot drive between Kruger and the private reserves.",
-   "cite": [
-    "abs"
-   ]
-  }
- ]
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "50 km/h",
+          "speed limit on tar roads"
+        ],
+        [
+          "40 km/h",
+          "speed limit on gravel roads"
+        ],
+        [
+          "25 km",
+          "realistic distance to cover in an hour"
+        ],
+        [
+          "9",
+          "entrance gates"
+        ]
+      ],
+      "cite": [
+        "sanparks-gates",
+        "sanparks-code",
+        "saco",
+        "tb-selfdrive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The rules that catch people out"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Stay in your vehicle.",
+          "d": "You may get out only in marked areas. No part of your body may stick out of a window or sunroof, and doors stay closed."
+        },
+        {
+          "t": "Keep to the speed limit.",
+          "d": "50 km/h on tar, 40 km/h on gravel and 20 km/h in the rest camps. There are speed traps in the park."
+        },
+        {
+          "t": "Watch the gate times.",
+          "d": "You must be inside a camp or out of the gate before closing time. Latecomers can be fined, and private cars may not drive after sunset or before sunrise. In December and January the gates open at 05:30 and close at 18:30."
+        },
+        {
+          "t": "Stay on the roads.",
+          "d": "Stay on the road. No off-road driving, and no roads marked no entry. Off-road is for the guides in the private reserves, not for you in a hired car."
+        },
+        {
+          "t": "Bring identification.",
+          "d": "Every visitor aged 18 or over must show an identity document at the gate."
+        },
+        {
+          "t": "Read the green gate permit.",
+          "d": "The park prints its rules and your gate times on the permit you get at the gate."
+        }
+      ],
+      "cite": [
+        "sanparks-rules",
+        "sanparks-code",
+        "frommers",
+        "kp-rules",
+        "tb-selfdrive",
+        "sanparks-vital"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How far the gates are from Johannesburg"
+    },
+    {
+      "type": "bars",
+      "title": "Drive time from Johannesburg to four Kruger gates (hours)",
+      "unit": "hours",
+      "items": [
+        [
+          "Phabeni Gate (415 km)",
+          4.67,
+          "4 h 40 min"
+        ],
+        [
+          "Paul Kruger Gate (450 km)",
+          5,
+          "5 h"
+        ],
+        [
+          "Punda Maria Gate (550 km)",
+          6.17,
+          "6 h 10 min"
+        ],
+        [
+          "Pafuri Gate (617 km)",
+          6.75,
+          "6 h 45 min"
+        ]
+      ],
+      "note": "Approximate road distances and drive times.",
+      "cite": [
+        "wikivoyage"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Paul Kruger Gate is the busiest. It is about 40 kilometres from Hazyview and about 12 kilometres from Skukuza, the park headquarters. If you stay in Hazyview, the Phabeni Gate is less than 15 kilometres from town.",
+      "cite": [
+        "tb-selfdrive"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "giraffe-road",
+      "caption": "A giraffe on a bush road. Photo from the Safari Traveller library, taken in the Greater Kruger."
+    },
+    {
+      "type": "h2",
+      "text": "Planning a day"
+    },
+    {
+      "type": "steps",
+      "title": "A self-drive day in five steps",
+      "items": [
+        {
+          "t": "Leave at gate opening",
+          "d": "Game drives run from around sunrise to mid-morning."
+        },
+        {
+          "t": "Cover about 25 km an hour",
+          "d": "That allows for slow driving and short stops, not long ones."
+        },
+        {
+          "t": "Rest in the midday heat",
+          "d": "The hot middle of the day is for camp."
+        },
+        {
+          "t": "Go out again mid-afternoon",
+          "d": "The second drive runs until sunset."
+        },
+        {
+          "t": "Be in camp before gate closing",
+          "d": "Do not rely on speeding to make up time: you will be fined."
+        }
+      ],
+      "cite": [
+        "lp",
+        "saco"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "p",
+      "text": "Self-drive is the cheapest way to do a safari in South Africa. Camping in Kruger can cost under US$100 a day for a couple, and every visitor also pays the daily conservation fee: R692 for an international adult from 1 November 2026. See [what a South Africa safari costs](/countries/south-africa/safari-cost/) and [budget safari options](/countries/south-africa/budget-safari/).",
+      "cite": [
+        "sb-tours",
+        "sanparks-fees"
+      ]
+    },
+    {
+      "type": "lodges",
+      "title": "Places to stay in and around Kruger on Safari Traveller",
+      "reserves": [
+        "Kruger National Park"
+      ],
+      "more": {
+        "href": "/search/?country=South%20Africa&q=Kruger",
+        "text": "See everything listed for Kruger"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I drive my own car in Kruger?",
+      "a": "Yes. Plenty of visitors drive their own vehicles in Kruger, and you can stay overnight in the park.",
+      "cite": [
+        "sanparks-warn"
+      ]
+    },
+    {
+      "q": "What is the speed limit in Kruger?",
+      "a": "50 km/h on tar roads and 40 km/h on gravel roads.",
+      "cite": [
+        "sanparks-code"
+      ]
+    },
+    {
+      "q": "Can I drive from Kruger into a private reserve such as the Sabi Sand?",
+      "a": "Generally, no. The fences are down so animals move freely, but visitors cannot drive between Kruger and the private reserves.",
+      "cite": [
+        "abs"
+      ]
+    },
+    {
+      "q": "Which Kruger gate is the busiest?",
+      "a": "The Paul Kruger Gate. Crowding in the park is worst south of the Sabie River, most of all in South African school holidays and long weekends.",
+      "cite": [
+        "tb-selfdrive",
+        "sb-besttime",
+        "lp"
+      ]
+    }
+  ]
 }

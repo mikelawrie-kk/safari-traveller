@@ -1,148 +1,189 @@
 {
- "checked": "2026-12-27",
- "order": 7,
- "hero": "leopard-dusk",
- "keyword": "kruger national park vs private game reserve",
- "title": "Kruger National Park vs private game reserve: the difference",
- "h1": "Kruger National Park or a private reserve?",
- "description": "The real differences between the Kruger National Park and the private reserves beside it: who may enter, off-road and night drives, vehicles at a sighting, and cost.",
- "card": "Who may enter, off-road and night drives, and cost, side by side.",
- "answer": "The Kruger National Park is public: anyone can pay the daily fee, drive themselves on its roads and stay in its camps. A private reserve admits only its own guests, who go out with the lodge's guides. Those guides may drive off-road and at night, which nobody in a private car may do in Kruger. The animals are the same, because the fences between Kruger and most of the private reserves beside it came down in 1993.",
- "answerCite": [
-  "lp",
-  "frommers",
-  "ag-gk"
- ],
- "blocks": [
-  {
-   "type": "table",
-   "caption": "Kruger National Park and a private reserve, side by side",
-   "head": [
-    "",
-    "Kruger National Park",
-    "Private reserve"
-   ],
-   "rows": [
-    [
-     "Who may enter",
-     "Anyone who pays the daily fee",
-     "Only guests of the reserve"
-    ],
-    [
-     "Who drives",
-     "You, or a guide on a tour",
-     "The lodge's guide"
-    ],
-    [
-     "Off-road driving",
-     "Not allowed",
-     "Allowed for the guides"
-    ],
-    [
-     "Night drives",
-     "Private cars may not drive after sunset",
-     "Allowed"
-    ],
-    [
-     "Other vehicles",
-     "Can get busy",
-     "Limited; Timbavati allows two vehicles at a sighting"
-    ],
-    [
-     "Cost",
-     "Lowest: from under US$100 a day for two, camping",
-     "Higher: a 5-day lodge stay was listed at US$1,460 to US$1,620 a person"
-    ]
-   ],
-   "cite": [
+  "checked": "2026-12-27",
+  "order": 7,
+  "hero": "leopard-dusk",
+  "keyword": "kruger national park vs private game reserve",
+  "title": "Kruger National Park vs private game reserve: the difference",
+  "h1": "Kruger National Park or a private reserve?",
+  "description": "The real differences between the Kruger National Park and the private reserves beside it: who may enter, off-road and night drives, vehicles at a sighting, and cost.",
+  "card": "Who may enter, off-road and night drives, and cost, side by side.",
+  "answer": "The Kruger National Park is public: anyone can pay the daily fee, drive themselves on its roads and stay in its camps. A private reserve admits only its own guests, who go out with the lodge's guides. Those guides may drive off-road and at night, which nobody in a private car may do in Kruger. The animals are the same, because the fences between Kruger and most of the private reserves beside it came down in 1993.",
+  "answerCite": [
     "lp",
     "frommers",
-    "saco",
-    "yas",
-    "sb-tours"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "Why the wildlife is the same"
-  },
-  {
-   "type": "p",
-   "text": "In 1993 many of the private owners along Kruger's western boundary agreed to remove the fences between their land and the park. The result is called the Greater Kruger. It takes in the Sabi Sand, MalaMala, Timbavati, Klaserie, Umbabat, Balule, Thornybush and the community-owned Manyeleti, among others.",
-   "cite": [
     "ag-gk"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "Open fences are for animals, not cars. Visitors generally cannot drive between Kruger and the private reserves.",
-   "cite": [
-    "abs"
-   ]
-  },
-  {
-   "type": "image",
-   "media": "leopard-dusk",
-   "caption": "A leopard at dusk. Photo from the Safari Traveller library, taken in the Greater Kruger."
-  },
-  {
-   "type": "h2",
-   "text": "Which one suits you"
-  },
-  {
-   "type": "steps",
-   "title": "Three quick tests",
-   "items": [
+  ],
+  "blocks": [
     {
-     "t": "Budget first?",
-     "d": "Choose Kruger and drive yourself."
+      "type": "table",
+      "caption": "Kruger National Park and a private reserve, side by side",
+      "head": [
+        "",
+        "Kruger National Park",
+        "Private reserve"
+      ],
+      "rows": [
+        [
+          "Who may enter",
+          "Anyone who pays the daily fee",
+          "Only guests of the reserve"
+        ],
+        [
+          "Who drives",
+          "You, or a guide on a tour",
+          "The lodge's guide"
+        ],
+        [
+          "Off-road driving",
+          "Not allowed",
+          "Allowed for the guides"
+        ],
+        [
+          "Night drives",
+          "Private cars may not drive after sunset",
+          "Allowed"
+        ],
+        [
+          "Other vehicles",
+          "Can get busy",
+          "Limited; Timbavati allows two vehicles at a sighting"
+        ],
+        [
+          "Cost",
+          "Lowest: from under US$100 a day for two, camping",
+          "Higher: a 5-day lodge stay was listed at US$1,460 to US$1,620 a person"
+        ]
+      ],
+      "cite": [
+        "lp",
+        "frommers",
+        "saco",
+        "yas",
+        "sb-tours"
+      ]
     },
     {
-     "t": "Want night drives and off-road tracking?",
-     "d": "Choose a private reserve."
+      "type": "h2",
+      "text": "Why the wildlife is the same"
     },
     {
-     "t": "Want both?",
-     "d": "Stay at a lodge outside the park and go in as a day visitor, or split your nights."
+      "type": "p",
+      "text": "In 1993 many of the private owners along Kruger's western boundary agreed to remove the fences between their land and the park. The result is called the Greater Kruger. It takes in the Sabi Sand, MalaMala, Timbavati, Klaserie, Umbabat, Balule, Thornybush and the community-owned Manyeleti, among others.",
+      "cite": [
+        "ag-gk"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Open fences are for animals, not cars. Visitors generally cannot drive between Kruger and the private reserves.",
+      "cite": [
+        "abs"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "leopard-dusk",
+      "caption": "A leopard at dusk. Photo from the Safari Traveller library, taken in the Greater Kruger."
+    },
+    {
+      "type": "h2",
+      "text": "Which one suits you"
+    },
+    {
+      "type": "steps",
+      "title": "Three quick tests",
+      "items": [
+        {
+          "t": "Budget first?",
+          "d": "Choose Kruger and drive yourself."
+        },
+        {
+          "t": "Want night drives and off-road tracking?",
+          "d": "Choose a private reserve."
+        },
+        {
+          "t": "Want both?",
+          "d": "Stay at a lodge outside the park and go in as a day visitor, or split your nights."
+        }
+      ],
+      "cite": [
+        "lp"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the Greater Kruger private reserves compared](/countries/south-africa/greater-kruger-private-reserves/), [how to plan a Kruger self-drive](/countries/south-africa/kruger-self-drive-safari/) and [what a safari costs](/countries/south-africa/safari-cost/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Private reserve lodges on Safari Traveller",
+      "reserves": [
+        "Sabi Sands Game Reserve",
+        "Timbavati Private Nature Reserve",
+        "Klaserie Private Nature Reserve"
+      ],
+      "more": {
+        "href": "/search/?country=South%20Africa&q=Sabi%20Sands",
+        "text": "See all Sabi Sand lodges"
+      }
     }
-   ],
-   "cite": [
-    "lp"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "Next: [the Greater Kruger private reserves compared](/countries/south-africa/greater-kruger-private-reserves/), [how to plan a Kruger self-drive](/countries/south-africa/kruger-self-drive-safari/) and [what a safari costs](/countries/south-africa/safari-cost/)."
-  },
-  {
-   "type": "lodges",
-   "title": "Private reserve lodges on Safari Traveller",
-   "reserves": [
-    "Sabi Sands Game Reserve",
-    "Timbavati Private Nature Reserve",
-    "Klaserie Private Nature Reserve"
-   ],
-   "more": {
-    "href": "/search/?country=South%20Africa&q=Sabi%20Sands",
-    "text": "See all Sabi Sand lodges"
-   }
-  }
- ],
- "faq": [
-  {
-   "q": "What is the difference between Kruger National Park and Greater Kruger?",
-   "a": "Kruger is the national park. Greater Kruger is the park plus the private and community reserves along its western boundary that removed their fences with it.",
-   "cite": [
-    "ag-gk"
-   ]
-  },
-  {
-   "q": "Is a private reserve worth the extra cost?",
-   "a": "You are paying for three things Kruger does not allow: off-road driving, night drives and fewer vehicles at a sighting. Fewer vehicles means you can stay with the animal instead of being moved on. Whether that is worth it comes down to your budget.",
-   "cite": [
-    "lp",
-    "frommers"
-   ]
-  }
- ]
+  ],
+  "faq": [
+    {
+      "q": "What is the difference between Kruger National Park and Greater Kruger?",
+      "a": "Kruger is the national park. Greater Kruger is the park plus the private and community reserves along its western boundary that removed their fences with it.",
+      "cite": [
+        "ag-gk"
+      ]
+    },
+    {
+      "q": "Is a private reserve worth the extra cost?",
+      "a": "You are paying for three things Kruger does not allow: off-road driving, night drives and fewer vehicles at a sighting. Fewer vehicles means you can stay with the animal instead of being moved on. Whether that is worth it comes down to your budget.",
+      "cite": [
+        "lp",
+        "frommers"
+      ]
+    },
+    {
+      "q": "What is the difference between the Sabi Sand and Kruger?",
+      "a": "The animals are the same: the Sabi Sand is a private reserve of about 65,000 hectares on a 50 kilometre unfenced border with Kruger. The difference is who may go in. Only guests of the Sabi Sand's lodges may enter, and they go out with the lodge's guides, off-road and at night. In Kruger anyone can pay the daily fee and drive themselves.",
+      "cite": [
+        "safaricom-sabi",
+        "ag-apnr",
+        "lp",
+        "frommers",
+        "ag-gk"
+      ]
+    },
+    {
+      "q": "Is it better to stay inside Kruger or outside?",
+      "a": "Both work. Inside, you stay in the park's camps. Outside, you stay at a lodge and go in as a day visitor, and you must be out of the gate before closing time. Neither gives you night drives in your own car or off-road tracking. For those, choose a private reserve.",
+      "cite": [
+        "lp",
+        "frommers",
+        "ag-gk",
+        "sanparks-warn",
+        "sanparks-rules",
+        "sanparks-code",
+        "kp-rules",
+        "tb-selfdrive",
+        "sanparks-vital"
+      ]
+    },
+    {
+      "q": "Why is the Sabi Sand so expensive?",
+      "a": "The sources we use do not give one reason. What sets it apart is that only its own guests may enter, accommodation is limited, and the guides may drive off-road and at night. Of the private reserves beside Kruger it costs the most.",
+      "cite": [
+        "safaricom-sabi",
+        "ag-apnr",
+        "lp",
+        "yas",
+        "audley",
+        "safaricom-regions",
+        "ag-gk",
+        "sb-tours",
+        "frommers"
+      ]
+    }
+  ]
 }
