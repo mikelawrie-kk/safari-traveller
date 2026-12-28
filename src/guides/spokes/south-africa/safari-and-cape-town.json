@@ -2,17 +2,20 @@
   "checked": "2026-12-27",
   "order": 10,
   "hero": "bushveld-sunset",
-  "keyword": "south africa safari and cape town",
-  "title": "South Africa safari and Cape Town: how to combine them",
-  "h1": "How to combine a safari with Cape Town",
-  "description": "Three ways to combine a South Africa safari with Cape Town: fly direct to Hoedspruit for the Greater Kruger, use the Eastern Cape reserves, or pick the months that suit both.",
-  "card": "Three ways to do both, with flights and the months that work.",
-  "answer": "Cape Town is about as far from the main safari areas as you can get inside South Africa, so fly. Airlink flies direct from Cape Town to Hoedspruit, beside the Greater Kruger reserves, in about two and a half hours. The other way is to stay in the south: the malaria-free reserves of the Eastern Cape also have direct flights from Cape Town.",
+  "keyword": "safari near cape town",
+  "title": "Safari near Cape Town: the nearest reserves, and flying to Kruger",
+  "h1": "Safari near Cape Town, and how to add Kruger",
+  "description": "The Big Five reserves within a drive of Cape Town (Aquila, Inverdoorn, Sanbona), and three ways to combine Cape Town with Kruger or the Eastern Cape, with flights and the months that work.",
+  "card": "Reserves within a drive of the city, plus three ways to add Kruger.",
+  "answer": "You do not have to fly to see the Big Five from Cape Town. Aquila, Inverdoorn and Sanbona are private reserves in the Western Cape, about two to three and a half hours from the city by road, in a malaria-free area. For Kruger and the reserves beside it, fly: Airlink goes direct from Cape Town to Hoedspruit in about two and a half hours. The malaria-free reserves of the Eastern Cape also have direct flights from Cape Town.",
   "answerCite": [
     "tb-guide",
     "airlink-hds",
     "kayak",
-    "audley"
+    "audley",
+    "ct-official",
+    "sb-capetown",
+    "abs-capetown"
   ],
   "blocks": [
     {
@@ -38,7 +41,58 @@
     },
     {
       "type": "h2",
-      "text": "Three ways to do it"
+      "text": "Safari near Cape Town: the reserves within a drive"
+    },
+    {
+      "type": "table",
+      "caption": "Big Five reserves within a drive of Cape Town",
+      "head": [
+        "Reserve",
+        "Drive from Cape Town",
+        "Known for",
+        "Day trip?"
+      ],
+      "rows": [
+        [
+          "Aquila Private Game Reserve",
+          "About 2 hours",
+          "The Big Five on a 10,000 hectare reserve; the best known safari near the city",
+          "Yes: half-day and full-day safaris"
+        ],
+        [
+          "Inverdoorn Game Reserve",
+          "2 to 3 hours",
+          "The Big Five in the Karoo, and a cheetah rescue and rehabilitation programme",
+          "Transfers from Cape Town are available"
+        ],
+        [
+          "Sanbona Wildlife Reserve",
+          "3 to 3 and a half hours",
+          "The Big Five in the Little Karoo, with rare white lions",
+          "No: you stay overnight"
+        ]
+      ],
+      "note": "Drive times as published. The sources differ by up to an hour for the same reserve.",
+      "cite": [
+        "ct-official",
+        "sb-capetown",
+        "timeout-ct",
+        "freedom-ct",
+        "bookmundi-ct",
+        "ewe-ct"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These are private reserves in the Karoo, not the bushveld of the north-east. Cape Town's own tourism office says the Cape's climate does not lend itself to the traditional African bush experience. What you get is the Big Five close to the city, in a malaria-free area. If the bush is what you came for, fly north.",
+      "cite": [
+        "ct-official",
+        "abs-capetown"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three ways to add Kruger or the Eastern Cape"
     },
     {
       "type": "steps",
@@ -123,9 +177,10 @@
     },
     {
       "q": "Can I do a safari near Cape Town without malaria?",
-      "a": "The Eastern Cape private reserves are malaria-free and have direct flights from Cape Town.",
+      "a": "Yes. The Western Cape reserves near the city, Aquila, Inverdoorn and Sanbona, are in a malaria-free area. So are the Eastern Cape private reserves, which have direct flights from Cape Town.",
       "cite": [
-        "audley"
+        "audley",
+        "abs-capetown"
       ]
     },
     {
@@ -142,6 +197,33 @@
         "airlink-hds",
         "kayak",
         "audley"
+      ]
+    },
+    {
+      "q": "What is the nearest safari park to Cape Town?",
+      "a": "The best known is Aquila, about two hours by road. There are smaller game reserves closer to the city; check which animals each one has before you book.",
+      "cite": [
+        "sb-capetown",
+        "ct-official",
+        "ewe-ct"
+      ]
+    },
+    {
+      "q": "Is there a Big Five safari near Cape Town?",
+      "a": "Yes. Aquila, Inverdoorn and Sanbona are all described as Big Five reserves, and all are within about three and a half hours of the city by road.",
+      "cite": [
+        "ct-official",
+        "sb-capetown",
+        "timeout-ct"
+      ]
+    },
+    {
+      "q": "Can you do a safari as a day trip from Cape Town?",
+      "a": "Yes, at Aquila, which runs half-day and full-day safaris. Sanbona does not take day visitors, so plan a night there.",
+      "cite": [
+        "freedom-ct",
+        "sb-capetown",
+        "bookmundi-ct"
       ]
     }
   ]

@@ -409,6 +409,14 @@
         "airlink-hds",
         "airlink-lodgelink"
       ]
+    },
+    {
+      "q": "Is there tipping on safari in South Africa?",
+      "a": "Yes. Tipping is customary but voluntary. The usual guideline for a guide is about US$10 to US$20 a person a day, given at the end of the stay. The full breakdown is in our guide to what a South Africa safari costs.",
+      "cite": [
+        "expertafrica-tipping",
+        "yz-tipping"
+      ]
     }
   ],
   "sources": {
@@ -507,6 +515,14 @@
     "saga": {
       "name": "Saga: South Africa safari guide",
       "url": "https://holiday.saga.co.uk/blog/south-africa-safari-guide"
+    },
+    "expertafrica-tipping": {
+      "name": "Expert Africa: tipping in South Africa",
+      "url": "https://expertafrica.com/south-africa/info/tipping-in-south-africa"
+    },
+    "yz-tipping": {
+      "name": "Yellow Zebra Safaris: tipping in Africa",
+      "url": "https://yellowzebrasafaris.com/ca/faqs/tipping-in-africa/"
     }
   }
 }

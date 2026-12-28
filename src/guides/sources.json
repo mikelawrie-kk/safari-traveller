@@ -1,170 +1,234 @@
 {
- "lp": {
-  "name": "Lonely Planet: Southern Africa safaris, the complete planning guide",
-  "url": "https://www.lonelyplanet.com/articles/guide-to-southern-africa-safari"
- },
- "sb-tours": {
-  "name": "SafariBookings: South Africa safari tours, prices and questions (read 27 December 2026)",
-  "url": "https://www.safaribookings.com/tours/south-africa"
- },
- "sb-besttime": {
-  "name": "SafariBookings: best time to visit Kruger",
-  "url": "https://www.safaribookings.com/kruger/best-time"
- },
- "sb-private": {
-  "name": "SafariBookings: private game reserves bordering Kruger",
-  "url": "https://safaribookings.com/blog/best-private-game-reserves-bordering-kruger-national-park"
- },
- "sanparks-fees": {
-  "name": "South African National Parks: Kruger rates and entry fees, 1 November 2026 to 31 October 2027",
-  "url": "https://www.sanparks.org/parks/kruger/rates-entry-fees"
- },
- "sanparks-rules": {
-  "name": "South African National Parks: rules and regulations",
-  "url": "https://www.sanparks.org/travel/plan/useful-information/rules-regulations"
- },
- "sanparks-code": {
-  "name": "South African National Parks: Kruger code of conduct",
-  "url": "https://www.sanparks.org/parks/kruger/tourism/code.php"
- },
- "sanparks-vital": {
-  "name": "South African National Parks: Kruger vital information",
-  "url": "https://www.sanparks.org/parks/kruger/useful-information/vital-information"
- },
- "atta": {
-  "name": "ATTA, 8 October 2026: SANParks conservation fees from 1 November 2026",
-  "url": "https://atta.travel/resource/sanparks-raises-international-conservation-fees-by-up-to-15-from-november.html"
- },
- "getaway-fees": {
-  "name": "Getaway, 20 October 2025: SANParks raises daily conservation fees",
-  "url": "https://www.getaway.co.za/travel-news/sanparks-raises-daily-conservation-fees/"
- },
- "kp-fees": {
-  "name": "KrugerPark.co.za: conservation fees, 2022 to 2023",
-  "url": "https://www.krugerpark.co.za/Kruger_Park_Travel_Advisory-travel/conservation-fees.html"
- },
- "kp-rules": {
-  "name": "KrugerPark.co.za: rules and regulations of the Kruger National Park",
-  "url": "https://www.krugerpark.co.za/krugerpark-times-e-11-rules-and-regulations-of-the-KNP-25407.html"
- },
- "kp-besttime": {
-  "name": "KrugerPark.co.za: best time to visit Kruger",
-  "url": "https://krugerpark.co.za/Kruger_Park_Travel_Advisory-travel/best-time-to-visit-kruger-park.html"
- },
- "cdc": {
-  "name": "US Centers for Disease Control, Yellow Book: South Africa (reviewed 16 April 2025)",
-  "url": "https://cdc.gov/yellow-book/hcp/africa-middle-east/south-africa.html"
- },
- "govza": {
-  "name": "South African Government: where malaria occurs",
-  "url": "https://www.gov.za/faq/health/where-does-malaria-occur-south-africa-and-how-can-i-prevent-infection"
- },
- "go2africa": {
-  "name": "Go2Africa: a guide to a South Africa safari",
-  "url": "https://www.go2africa.com/african-travel-blog/a-guide-to-your-first-south-africa-safari"
- },
- "audley": {
-  "name": "Audley Travel: South Africa safaris, a guide to the parks and reserves",
-  "url": "https://www.audleytravel.com/us/south-africa/country-guides/south-africa-safaris"
- },
- "ag-apnr": {
-  "name": "Africa Geographic: the private reserves open to Kruger and their sizes",
-  "url": "https://africageographic.com/?p=120830"
- },
- "ag-gk": {
-  "name": "Africa Geographic, 5 March 2026: Greater Kruger",
-  "url": "https://africageographic.com/stories/greater-kruger-south-africa/"
- },
- "safaricom-regions": {
-  "name": "Safari.com: the regions of the Greater Kruger",
-  "url": "https://www.safari.com/travel-blog/different-regions-of-the-greater-kruger-park/"
- },
- "safaricom-sabi": {
-  "name": "Safari.com: Sabi Sand Private Game Reserve",
-  "url": "https://www.safari.com/lodges/ulusaba-safari-lodge"
- },
- "yas": {
-  "name": "Your African Safari: Greater Kruger",
-  "url": "https://www.yourafricansafari.com/parks/greater-kruger"
- },
- "abs": {
-  "name": "African Budget Safaris: Kruger National Park and Greater Kruger, the difference",
-  "url": "https://www.africanbudgetsafaris.com/blog/why-choose-the-greater-kruger-national-park/"
- },
- "frommers": {
-  "name": "Frommer's: Kruger National Park fast facts",
-  "url": "https://www.frommers.com/destinations/kruger-national-park/planning-a-trip/fast-facts"
- },
- "tb-selfdrive": {
-  "name": "Travel Butlers: facts for self-drive and day visitors to Kruger",
-  "url": "https://www.travelbutlers.com/south-africa/safari/greater-kruger-park/self-drive/facts-for-the-visitor"
- },
- "tb-guide": {
-  "name": "Travel Butlers: South Africa safari guide",
-  "url": "https://travelbutlers.com/south-africa/safari/"
- },
- "saco": {
-  "name": "SouthAfrica.co.za: Kruger ins and outs",
-  "url": "https://southafrica.co.za/kruger-ins-and-outs.html"
- },
- "wikivoyage": {
-  "name": "Wikivoyage: Kruger National Park, distances and drive times to the gates",
-  "url": "https://en.wikivoyage.org/wiki/Kruger_National_Park/Pretoriuskop"
- },
- "inyourpocket": {
-  "name": "In Your Pocket: South Africa, a safari guide",
-  "url": "https://www.inyourpocket.com/global/africa/articles/south-africa-a-safari-guide"
- },
- "airlink-hds": {
-  "name": "Airlink: flights to Hoedspruit",
-  "url": "https://www.flyairlink.com/en-za/flights-to-hoedspruit"
- },
- "airlink-lodgelink": {
-  "name": "Airlink: Lodge Link brochure",
-  "url": "https://www.flyairlink.com/sites/default/files/inline-files/44282%20Airlink%20Lodge%20Link%20Brochure%20Digital%20%281%29.pdf"
- },
- "kayak": {
-  "name": "Kayak: Airlink timetable, Cape Town to Hoedspruit",
-  "url": "https://kayak.co.uk/Airlink.4Z.airline.html"
- },
- "travelnews": {
-  "name": "Travel News: Airlink routes to Hoedspruit and Skukuza",
-  "url": "https://www.travelnews.co.za/article/airlink-expands-routes-frequencies?page=3"
- },
- "getaway-hds": {
-  "name": "Getaway: Airlink flights between Cape Town and Hoedspruit",
-  "url": "https://www.getaway.co.za/travel-news/airlink-to-introduce-more-flights-between-cape-town-and-hoedspruit/"
- },
- "horizon": {
-  "name": "Horizon Guides: South Africa safari, by Anthony Ham",
-  "url": "https://horizonguides.com/guides/south-africa-safari"
- },
- "tswalu": {
-  "name": "Tswalu Kalahari Reserve: official website",
-  "url": "https://tswalu.com"
- },
- "saga": {
-  "name": "Saga: South Africa safari guide",
-  "url": "https://holiday.saga.co.uk/blog/south-africa-safari-guide"
- },
- "mba": {
-  "name": "Much Better Adventures: best time for a South Africa safari",
-  "url": "https://muchbetteradventures.com/magazine/best-time-safari-south-africa"
- },
- "citizen": {
-  "name": "The Citizen: the high-risk malaria areas in South Africa",
-  "url": "https://citizen.co.za/travel/high-risk-malaria-areas-south-africa"
- },
- "st": {
-  "name": "Safari Traveller: our own listings, counted when this page was built",
-  "url": "https://safari-traveller.com/countries/south-africa/"
- },
- "sanparks-warn": {
-  "name": "South African National Parks: Kruger visitor information",
-  "url": "https://www.sanparks.org/parks/kruger/tourism/warnings.php"
- },
- "sanparks-gates": {
-  "name": "South African National Parks: Kruger entrance gates (read 28 December 2026)",
-  "url": "https://www.sanparks.org/parks/kruger/travel/entrance-gates"
- }
+  "lp": {
+    "name": "Lonely Planet: Southern Africa safaris, the complete planning guide",
+    "url": "https://www.lonelyplanet.com/articles/guide-to-southern-africa-safari"
+  },
+  "sb-tours": {
+    "name": "SafariBookings: South Africa safari tours, prices and questions (read 27 December 2026)",
+    "url": "https://www.safaribookings.com/tours/south-africa"
+  },
+  "sb-besttime": {
+    "name": "SafariBookings: best time to visit Kruger",
+    "url": "https://www.safaribookings.com/kruger/best-time"
+  },
+  "sb-private": {
+    "name": "SafariBookings: private game reserves bordering Kruger",
+    "url": "https://safaribookings.com/blog/best-private-game-reserves-bordering-kruger-national-park"
+  },
+  "sanparks-fees": {
+    "name": "South African National Parks: Kruger rates and entry fees, 1 November 2026 to 31 October 2027",
+    "url": "https://www.sanparks.org/parks/kruger/rates-entry-fees"
+  },
+  "sanparks-rules": {
+    "name": "South African National Parks: rules and regulations",
+    "url": "https://www.sanparks.org/travel/plan/useful-information/rules-regulations"
+  },
+  "sanparks-code": {
+    "name": "South African National Parks: Kruger code of conduct",
+    "url": "https://www.sanparks.org/parks/kruger/tourism/code.php"
+  },
+  "sanparks-vital": {
+    "name": "South African National Parks: Kruger vital information",
+    "url": "https://www.sanparks.org/parks/kruger/useful-information/vital-information"
+  },
+  "atta": {
+    "name": "ATTA, 8 October 2026: SANParks conservation fees from 1 November 2026",
+    "url": "https://atta.travel/resource/sanparks-raises-international-conservation-fees-by-up-to-15-from-november.html"
+  },
+  "getaway-fees": {
+    "name": "Getaway, 20 October 2025: SANParks raises daily conservation fees",
+    "url": "https://www.getaway.co.za/travel-news/sanparks-raises-daily-conservation-fees/"
+  },
+  "kp-fees": {
+    "name": "KrugerPark.co.za: conservation fees, 2022 to 2023",
+    "url": "https://www.krugerpark.co.za/Kruger_Park_Travel_Advisory-travel/conservation-fees.html"
+  },
+  "kp-rules": {
+    "name": "KrugerPark.co.za: rules and regulations of the Kruger National Park",
+    "url": "https://www.krugerpark.co.za/krugerpark-times-e-11-rules-and-regulations-of-the-KNP-25407.html"
+  },
+  "kp-besttime": {
+    "name": "KrugerPark.co.za: best time to visit Kruger",
+    "url": "https://krugerpark.co.za/Kruger_Park_Travel_Advisory-travel/best-time-to-visit-kruger-park.html"
+  },
+  "cdc": {
+    "name": "US Centers for Disease Control, Yellow Book: South Africa (reviewed 16 April 2025)",
+    "url": "https://cdc.gov/yellow-book/hcp/africa-middle-east/south-africa.html"
+  },
+  "govza": {
+    "name": "South African Government: where malaria occurs",
+    "url": "https://www.gov.za/faq/health/where-does-malaria-occur-south-africa-and-how-can-i-prevent-infection"
+  },
+  "go2africa": {
+    "name": "Go2Africa: a guide to a South Africa safari",
+    "url": "https://www.go2africa.com/african-travel-blog/a-guide-to-your-first-south-africa-safari"
+  },
+  "audley": {
+    "name": "Audley Travel: South Africa safaris, a guide to the parks and reserves",
+    "url": "https://www.audleytravel.com/us/south-africa/country-guides/south-africa-safaris"
+  },
+  "ag-apnr": {
+    "name": "Africa Geographic: the private reserves open to Kruger and their sizes",
+    "url": "https://africageographic.com/?p=120830"
+  },
+  "ag-gk": {
+    "name": "Africa Geographic, 5 March 2026: Greater Kruger",
+    "url": "https://africageographic.com/stories/greater-kruger-south-africa/"
+  },
+  "safaricom-regions": {
+    "name": "Safari.com: the regions of the Greater Kruger",
+    "url": "https://www.safari.com/travel-blog/different-regions-of-the-greater-kruger-park/"
+  },
+  "safaricom-sabi": {
+    "name": "Safari.com: Sabi Sand Private Game Reserve",
+    "url": "https://www.safari.com/lodges/ulusaba-safari-lodge"
+  },
+  "yas": {
+    "name": "Your African Safari: Greater Kruger",
+    "url": "https://www.yourafricansafari.com/parks/greater-kruger"
+  },
+  "abs": {
+    "name": "African Budget Safaris: Kruger National Park and Greater Kruger, the difference",
+    "url": "https://www.africanbudgetsafaris.com/blog/why-choose-the-greater-kruger-national-park/"
+  },
+  "frommers": {
+    "name": "Frommer's: Kruger National Park fast facts",
+    "url": "https://www.frommers.com/destinations/kruger-national-park/planning-a-trip/fast-facts"
+  },
+  "tb-selfdrive": {
+    "name": "Travel Butlers: facts for self-drive and day visitors to Kruger",
+    "url": "https://www.travelbutlers.com/south-africa/safari/greater-kruger-park/self-drive/facts-for-the-visitor"
+  },
+  "tb-guide": {
+    "name": "Travel Butlers: South Africa safari guide",
+    "url": "https://travelbutlers.com/south-africa/safari/"
+  },
+  "saco": {
+    "name": "SouthAfrica.co.za: Kruger ins and outs",
+    "url": "https://southafrica.co.za/kruger-ins-and-outs.html"
+  },
+  "wikivoyage": {
+    "name": "Wikivoyage: Kruger National Park, distances and drive times to the gates",
+    "url": "https://en.wikivoyage.org/wiki/Kruger_National_Park/Pretoriuskop"
+  },
+  "inyourpocket": {
+    "name": "In Your Pocket: South Africa, a safari guide",
+    "url": "https://www.inyourpocket.com/global/africa/articles/south-africa-a-safari-guide"
+  },
+  "airlink-hds": {
+    "name": "Airlink: flights to Hoedspruit",
+    "url": "https://www.flyairlink.com/en-za/flights-to-hoedspruit"
+  },
+  "airlink-lodgelink": {
+    "name": "Airlink: Lodge Link brochure",
+    "url": "https://www.flyairlink.com/sites/default/files/inline-files/44282%20Airlink%20Lodge%20Link%20Brochure%20Digital%20%281%29.pdf"
+  },
+  "kayak": {
+    "name": "Kayak: Airlink timetable, Cape Town to Hoedspruit",
+    "url": "https://kayak.co.uk/Airlink.4Z.airline.html"
+  },
+  "travelnews": {
+    "name": "Travel News: Airlink routes to Hoedspruit and Skukuza",
+    "url": "https://www.travelnews.co.za/article/airlink-expands-routes-frequencies?page=3"
+  },
+  "getaway-hds": {
+    "name": "Getaway: Airlink flights between Cape Town and Hoedspruit",
+    "url": "https://www.getaway.co.za/travel-news/airlink-to-introduce-more-flights-between-cape-town-and-hoedspruit/"
+  },
+  "horizon": {
+    "name": "Horizon Guides: South Africa safari, by Anthony Ham",
+    "url": "https://horizonguides.com/guides/south-africa-safari"
+  },
+  "tswalu": {
+    "name": "Tswalu Kalahari Reserve: official website",
+    "url": "https://tswalu.com"
+  },
+  "saga": {
+    "name": "Saga: South Africa safari guide",
+    "url": "https://holiday.saga.co.uk/blog/south-africa-safari-guide"
+  },
+  "mba": {
+    "name": "Much Better Adventures: best time for a South Africa safari",
+    "url": "https://muchbetteradventures.com/magazine/best-time-safari-south-africa"
+  },
+  "citizen": {
+    "name": "The Citizen: the high-risk malaria areas in South Africa",
+    "url": "https://citizen.co.za/travel/high-risk-malaria-areas-south-africa"
+  },
+  "st": {
+    "name": "Safari Traveller: our own listings, counted when this page was built",
+    "url": "https://safari-traveller.com/countries/south-africa/"
+  },
+  "sanparks-warn": {
+    "name": "South African National Parks: Kruger visitor information",
+    "url": "https://www.sanparks.org/parks/kruger/tourism/warnings.php"
+  },
+  "sanparks-gates": {
+    "name": "South African National Parks: Kruger entrance gates (read 28 December 2026)",
+    "url": "https://www.sanparks.org/parks/kruger/travel/entrance-gates"
+  },
+  "ct-official": {
+    "name": "Cape Town Tourism: where to see the Big Five near Cape Town (last updated June 2023)",
+    "url": "https://www.capetown.travel/?p=140978"
+  },
+  "sb-capetown": {
+    "name": "SafariBookings: best game reserves for safaris near Cape Town",
+    "url": "https://safaribookings.com/blog/best-game-reserves-for-safaris-near-cape-town"
+  },
+  "timeout-ct": {
+    "name": "Time Out Cape Town: best safari day trips and weekends from Cape Town",
+    "url": "https://timeout.com/cape-town/things-to-do/best-safari-day-trips-and-weekends-from-cape-town"
+  },
+  "abs-capetown": {
+    "name": "African Budget Safaris: Big Five game reserves near Cape Town",
+    "url": "https://www.africanbudgetsafaris.com/blog/safaris-near-cape-town-options-for-the-budget-traveller/"
+  },
+  "freedom-ct": {
+    "name": "Freedom Destinations: your guide to safaris near Cape Town",
+    "url": "https://freedomdestinations.co.uk/blog/safaris-near-cape-town"
+  },
+  "bookmundi-ct": {
+    "name": "Bookmundi: best safaris near Cape Town",
+    "url": "https://www.bookmundi.com/ng/5-best-safaris-near-cape-town"
+  },
+  "ewe-ct": {
+    "name": "EatWanderExplore: game reserves in the Western Cape, with drive times",
+    "url": "https://eatwanderexplore.squarespace.com/blog/2018/12/25/safaris-near-cape-town-south-africa-a-safari-gallery"
+  },
+  "expertafrica-tipping": {
+    "name": "Expert Africa: tipping in South Africa",
+    "url": "https://expertafrica.com/south-africa/info/tipping-in-south-africa"
+  },
+  "yz-tipping": {
+    "name": "Yellow Zebra Safaris: tipping in Africa",
+    "url": "https://yellowzebrasafaris.com/ca/faqs/tipping-in-africa/"
+  },
+  "da-tipping": {
+    "name": "Discover Africa: South Africa food and tipping practices",
+    "url": "https://www.discoverafrica.com/safaris/south-africa/south-africa-food-and-tipping-practices/"
+  },
+  "lp-tipping": {
+    "name": "Lonely Planet: tipping customs in Africa",
+    "url": "https://www.lonelyplanet.com/articles/tipping-customs-africa"
+  },
+  "bi-tipping": {
+    "name": "Business Insider (via AOL): a safari planner on tipping in Africa",
+    "url": "https://www.aol.com/news/safari-planning-expert-shares-navigate-172935005.html"
+  },
+  "sanparks-activities": {
+    "name": "South African National Parks: questions and answers, activities",
+    "url": "https://www.sanparks.org/contact/faq/activities"
+  },
+  "safaricom-children": {
+    "name": "Safari.com: child policies at Kruger and Sabi Sand lodges (reviewed May 2026)",
+    "url": "https://www.safari.com/blog/safari-child-policies-kruger-park-sabi-sands"
+  },
+  "ag-ages": {
+    "name": "Africa Geographic Travel: minimum ages for safari activities",
+    "url": "https://travel.africageographic.com/experiences/family-safari/safari-age-limits-what-kids-can-do"
+  },
+  "worldstandards-za": {
+    "name": "WorldStandards: plugs, sockets and voltage in South Africa (updated 12 July 2025)",
+    "url": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/south-africa/"
+  }
 }

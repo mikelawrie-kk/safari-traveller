@@ -1,249 +1,260 @@
 {
- "checked": "2026-12-27",
- "order": 5,
- "hero": "lion-male",
- "keyword": "south africa safari cost",
- "title": "South Africa safari cost: prices by trip type and park fees",
- "h1": "What a South Africa safari costs",
- "description": "What a South Africa safari costs: self-drive, budget tours and lodges compared, listed prices from 27 December 2026, and Kruger park fees with their rise over four years.",
- "card": "Prices by trip type, plus Kruger park fees over four years.",
- "answer": "A South Africa safari costs from under US$100 a day for a couple on a self-drive camping trip in Kruger to 10 to 20 times that at the top all-inclusive lodges. A 3-day budget Kruger tour was listed at US$571 a person and a 5-day stay at a Greater Kruger lodge at US$1,460 to US$1,620 a person on 27 December 2026, both without international flights.",
- "answerCite": [
-  "sb-tours"
- ],
- "blocks": [
-  {
-   "type": "h2",
-   "text": "Prices by type of trip"
-  },
-  {
-   "type": "table",
-   "caption": "Listed prices per person, 27 December 2026, without international flights",
-   "head": [
-    "Level",
-    "Trip",
-    "Listed price per person"
-   ],
-   "rows": [
-    [
-     "Budget",
-     "3-day Kruger self-drive",
-     "US$388 to US$423"
-    ],
-    [
-     "Budget",
-     "3-day budget Kruger tour",
-     "US$571"
-    ],
-    [
-     "Budget",
-     "5-day tented camp",
-     "US$891 to US$948"
-    ],
-    [
-     "Mid-range",
-     "3-day tented camp",
-     "US$690"
-    ],
-    [
-     "Mid-range",
-     "5-day Kruger with the Panorama Route",
-     "US$1,730"
-    ],
-    [
-     "Mid-range",
-     "4-day private Kruger safari",
-     "US$1,856"
-    ],
-    [
-     "Luxury",
-     "5-day Greater Kruger lodge",
-     "US$1,460 to US$1,620"
-    ],
-    [
-     "Luxury",
-     "6-day Greater Kruger luxury lodge",
-     "US$2,187 to US$2,373"
-    ],
-    [
-     "Top end",
-     "4-day Sabi Sand treehouse",
-     "US$10,204 to US$11,021"
-    ]
-   ],
-   "cite": [
+  "checked": "2026-12-27",
+  "order": 5,
+  "hero": "lion-male",
+  "keyword": "south africa safari cost",
+  "title": "South Africa safari cost: prices by trip type and park fees",
+  "h1": "What a South Africa safari costs",
+  "description": "What a South Africa safari costs: self-drive, budget tours and lodges compared, listed prices from 27 December 2026, and Kruger park fees with their rise over four years.",
+  "card": "Prices by trip type, plus Kruger park fees over four years.",
+  "answer": "A South Africa safari costs from under US$100 a day for a couple on a self-drive camping trip in Kruger to 10 to 20 times that at the top all-inclusive lodges. A 3-day budget Kruger tour was listed at US$571 a person and a 5-day stay at a Greater Kruger lodge at US$1,460 to US$1,620 a person on 27 December 2026, both without international flights.",
+  "answerCite": [
     "sb-tours"
-   ]
-  },
-  {
-   "type": "bars",
-   "title": "What that works out to per person per day (US dollars)",
-   "prefix": "US$",
-   "items": [
-    [
-     "3-day Kruger self-drive",
-     129
-    ],
-    [
-     "3-day budget Kruger tour",
-     190
-    ],
-    [
-     "3-day mid-range tented camp",
-     230
-    ],
-    [
-     "5-day Greater Kruger lodge",
-     292
-    ],
-    [
-     "5-day Kruger with Panorama Route",
-     346
-    ],
-    [
-     "6-day luxury lodge",
-     365
-    ],
-    [
-     "4-day private Kruger safari",
-     464
-    ]
-   ],
-   "note": "Our arithmetic: the lowest listed price divided by the number of days. The Sabi Sand treehouse, at about US$2,551 a day, is left off so the other bars can be read.",
-   "cite": [
-    "sb-tours"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "One safari specialist gives a guideline of about US$500 to US$1,850 a person a night for four- and five-star lodges, across low and high season. Across Southern Africa, a tented camp or all-inclusive lodge runs from US$100 to US$5,000 a night.",
-   "cite": [
-    "go2africa",
-    "lp"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "Kruger park fees"
-  },
-  {
-   "type": "table",
-   "caption": "Kruger daily conservation fee, 1 November 2026 to 31 October 2027",
-   "head": [
-    "Visitor",
-    "Adult (12 and over)",
-    "Child (2 to 11)"
-   ],
-   "rows": [
-    [
-     "South African citizens and residents",
-     "R140",
-     "R70"
-    ],
-    [
-     "Nationals of SADC countries",
-     "R296",
-     "R147"
-    ],
-    [
-     "International visitors",
-     "R692",
-     "R345"
-    ]
-   ],
-   "cite": [
-    "sanparks-fees"
-   ]
-  },
-  {
-   "type": "bars",
-   "title": "Kruger daily fee for an international adult, by fee year (rand)",
-   "prefix": "R",
-   "items": [
-    [
-     "Nov 2022 to Oct 2023",
-     460
-    ],
-    [
-     "Nov 2024 to Oct 2025",
-     535
-    ],
-    [
-     "Nov 2025 to Oct 2026",
-     602
-    ],
-    [
-     "Nov 2026 to Oct 2027",
-     692
-    ]
-   ],
-   "note": "The fee year runs from 1 November. We found no figure for November 2023 to October 2024, so it is left out.",
-   "cite": [
-    "kp-fees",
-    "getaway-fees",
-    "atta",
-    "sanparks-fees"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "The fee is charged for each person for each day in the park and covers entry only. The park also adds a 1% community fund charge to accommodation and activity bookings. Members of the park loyalty programme, the Wild Card, do not pay the daily fee.",
-   "cite": [
-    "sanparks-fees",
-    "atta"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "What changes the price"
-  },
-  {
-   "type": "list",
-   "items": [
+  ],
+  "blocks": [
     {
-     "t": "How you travel.",
-     "d": "Self-drive is cheapest, a shared group tour is next, a private guide and vehicle costs more, and flying between parks costs most."
+      "type": "h2",
+      "text": "Prices by type of trip"
     },
     {
-     "t": "Where you stay.",
-     "d": "Park camps cost least. Private reserves beside Kruger cost more, and the Sabi Sand most of all."
+      "type": "table",
+      "caption": "Listed prices per person, 27 December 2026, without international flights",
+      "head": [
+        "Level",
+        "Trip",
+        "Listed price per person"
+      ],
+      "rows": [
+        [
+          "Budget",
+          "3-day Kruger self-drive",
+          "US$388 to US$423"
+        ],
+        [
+          "Budget",
+          "3-day budget Kruger tour",
+          "US$571"
+        ],
+        [
+          "Budget",
+          "5-day tented camp",
+          "US$891 to US$948"
+        ],
+        [
+          "Mid-range",
+          "3-day tented camp",
+          "US$690"
+        ],
+        [
+          "Mid-range",
+          "5-day Kruger with the Panorama Route",
+          "US$1,730"
+        ],
+        [
+          "Mid-range",
+          "4-day private Kruger safari",
+          "US$1,856"
+        ],
+        [
+          "Luxury",
+          "5-day Greater Kruger lodge",
+          "US$1,460 to US$1,620"
+        ],
+        [
+          "Luxury",
+          "6-day Greater Kruger luxury lodge",
+          "US$2,187 to US$2,373"
+        ],
+        [
+          "Top end",
+          "4-day Sabi Sand treehouse",
+          "US$10,204 to US$11,021"
+        ]
+      ],
+      "cite": [
+        "sb-tours"
+      ]
     },
     {
-     "t": "When you go.",
-     "d": "Prices rise in high season, about May or June to October, and peak in South African school holidays."
+      "type": "bars",
+      "title": "What that works out to per person per day (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "3-day Kruger self-drive",
+          129
+        ],
+        [
+          "3-day budget Kruger tour",
+          190
+        ],
+        [
+          "3-day mid-range tented camp",
+          230
+        ],
+        [
+          "5-day Greater Kruger lodge",
+          292
+        ],
+        [
+          "5-day Kruger with Panorama Route",
+          346
+        ],
+        [
+          "6-day luxury lodge",
+          365
+        ],
+        [
+          "4-day private Kruger safari",
+          464
+        ]
+      ],
+      "note": "Our arithmetic: the lowest listed price divided by the number of days. The Sabi Sand treehouse, at about US$2,551 a day, is left off so the other bars can be read.",
+      "cite": [
+        "sb-tours"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One safari specialist gives a guideline of about US$500 to US$1,850 a person a night for four- and five-star lodges, across low and high season. Across Southern Africa, a tented camp or all-inclusive lodge runs from US$100 to US$5,000 a night.",
+      "cite": [
+        "go2africa",
+        "lp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Kruger park fees"
+    },
+    {
+      "type": "table",
+      "caption": "Kruger daily conservation fee, 1 November 2026 to 31 October 2027",
+      "head": [
+        "Visitor",
+        "Adult (12 and over)",
+        "Child (2 to 11)"
+      ],
+      "rows": [
+        [
+          "South African citizens and residents",
+          "R140",
+          "R70"
+        ],
+        [
+          "Nationals of SADC countries",
+          "R296",
+          "R147"
+        ],
+        [
+          "International visitors",
+          "R692",
+          "R345"
+        ]
+      ],
+      "cite": [
+        "sanparks-fees"
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Kruger daily fee for an international adult, by fee year (rand)",
+      "prefix": "R",
+      "items": [
+        [
+          "Nov 2022 to Oct 2023",
+          460
+        ],
+        [
+          "Nov 2024 to Oct 2025",
+          535
+        ],
+        [
+          "Nov 2025 to Oct 2026",
+          602
+        ],
+        [
+          "Nov 2026 to Oct 2027",
+          692
+        ]
+      ],
+      "note": "The fee year runs from 1 November. We found no figure for November 2023 to October 2024, so it is left out.",
+      "cite": [
+        "kp-fees",
+        "getaway-fees",
+        "atta",
+        "sanparks-fees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The fee is charged for each person for each day in the park and covers entry only. The park also adds a 1% community fund charge to accommodation and activity bookings. Members of the park loyalty programme, the Wild Card, do not pay the daily fee.",
+      "cite": [
+        "sanparks-fees",
+        "atta"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What changes the price"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "How you travel.",
+          "d": "Self-drive is cheapest, a shared group tour is next, a private guide and vehicle costs more, and flying between parks costs most."
+        },
+        {
+          "t": "Where you stay.",
+          "d": "Park camps cost least. Private reserves beside Kruger cost more, and the Sabi Sand most of all."
+        },
+        {
+          "t": "When you go.",
+          "d": "Prices rise in high season, about May or June to October, and peak in South African school holidays."
+        }
+      ],
+      "cite": [
+        "lp",
+        "sb-tours"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "To spend less, read [budget safari in South Africa](/countries/south-africa/budget-safari/). To see what the extra money buys, read [Kruger or a private reserve](/countries/south-africa/kruger-vs-private-reserve/)."
     }
-   ],
-   "cite": [
-    "lp",
-    "sb-tours"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "To spend less, read [budget safari in South Africa](/countries/south-africa/budget-safari/). To see what the extra money buys, read [Kruger or a private reserve](/countries/south-africa/kruger-vs-private-reserve/)."
-  }
- ],
- "faq": [
-  {
-   "q": "What is the average cost of a South African safari?",
-   "a": "There is no single average, because the range is so wide. Listed trips on 27 December 2026 worked out at about US$130 to US$470 a person a day for budget to private mid-range trips, and far more at the top lodges.",
-   "cite": [
-    "sb-tours"
-   ]
-  },
-  {
-   "q": "How much does a safari cost in South Africa?",
-   "a": "From under US$100 a day for a couple on a self-drive camping trip in Kruger, to 10 to 20 times more at the top all-inclusive lodges.",
-   "cite": [
-    "sb-tours"
-   ]
-  },
-  {
-   "q": "How much is the Kruger entry fee in 2027?",
-   "a": "R692 a day for an international adult and R345 for a child aged 2 to 11, from 1 November 2026 to 31 October 2027.",
-   "cite": [
-    "sanparks-fees"
-   ]
-  }
- ]
+  ],
+  "faq": [
+    {
+      "q": "What is the average cost of a South African safari?",
+      "a": "There is no single average, because the range is so wide. Listed trips on 27 December 2026 worked out at about US$130 to US$470 a person a day for budget to private mid-range trips, and far more at the top lodges.",
+      "cite": [
+        "sb-tours"
+      ]
+    },
+    {
+      "q": "How much does a safari cost in South Africa?",
+      "a": "From under US$100 a day for a couple on a self-drive camping trip in Kruger, to 10 to 20 times more at the top all-inclusive lodges.",
+      "cite": [
+        "sb-tours"
+      ]
+    },
+    {
+      "q": "How much is the Kruger entry fee in 2027?",
+      "a": "R692 a day for an international adult and R345 for a child aged 2 to 11, from 1 November 2026 to 31 October 2027.",
+      "cite": [
+        "sanparks-fees"
+      ]
+    },
+    {
+      "q": "Do you tip on safari in South Africa, and how much?",
+      "a": "Tipping is customary but voluntary. Published guidelines vary: about US$10 to US$20 a person a day for the guide, US$5 to US$15 for the tracker, and a similar amount for the lodge staff box. The guide is usually tipped separately and the rest of the staff together, at the end of the stay. Rand is preferred in South Africa.",
+      "cite": [
+        "expertafrica-tipping",
+        "yz-tipping",
+        "da-tipping",
+        "lp-tipping",
+        "bi-tipping"
+      ]
+    }
+  ]
 }
