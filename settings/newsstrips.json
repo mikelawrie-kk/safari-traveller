@@ -1,0 +1,17 @@
+{
+  "_about": "News strips shown on guide pages. Each strip is run on the Hub (hub.safariweb.online/newsstrip, settings in its feeds.json) and read here in the visitor's browser. 'pages' lists spoke pages as <country>/<spoke> and country guides as <country>. Add or move a strip here; no code changes.",
+  "api": "https://hub.safariweb.online/newsstrip/api.php",
+  "strips": [
+    {
+      "strip": "kruger-park-status",
+      "heading": "Kruger news: roads, gates and camps",
+      "note": "Recent news from the press and from SANParks, gathered every few hours. Roads and gates change at short notice: always check with SANParks or at camp reception before you drive.",
+      "pages": [
+        "south-africa/kruger-self-drive-safari",
+        "south-africa/kruger-vs-private-reserve",
+        "south-africa/greater-kruger-private-reserves",
+        "south-africa/best-time-to-visit"
+      ]
+    }
+  ]
+}

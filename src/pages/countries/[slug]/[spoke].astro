@@ -6,6 +6,7 @@ import Base from '../../../layouts/Base.astro';
 import GuideBlocks from '../../../components/GuideBlocks.astro';
 import EnquiryForm from '../../../components/EnquiryForm.astro';
 import Byline from '../../../components/Byline.astro';
+import NewsStrip from '../../../components/NewsStrip.astro';
 import { person } from '../../../data/author.js';
 import lib from '../../../guides/sources.json';
 import { countries, settings, media } from '../../../data/index.js';
@@ -37,6 +38,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
   <p class="answer">{s.answer}{nums(s.answerCite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>
   <Byline />
   <p class="checked">Facts checked on {checked}. Part of the <a href={pillar}>{c.name} safari guide</a>.</p>
+  <NewsStrip page={`${c.slug}/${s.slug}`} />
   <GuideBlocks blocks={s.blocks} nums={nums} country={c.name} />
   {s.faq?.length > 0 && <div class="gsec"><h2>Questions people ask</h2>{s.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}{nums(f.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p></div>)}</div>}
   <div class="gsec"><h2>More {c.name} safari guides</h2>
