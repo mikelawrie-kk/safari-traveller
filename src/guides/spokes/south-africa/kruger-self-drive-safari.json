@@ -30,11 +30,12 @@
      "realistic distance to cover in an hour"
     ],
     [
-     "8",
-     "main entrance gates"
+     "9",
+     "entrance gates"
     ]
    ],
    "cite": [
+    "sanparks-gates",
     "sanparks-code",
     "saco",
     "tb-selfdrive"

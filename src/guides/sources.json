@@ -162,5 +162,9 @@
  "sanparks-warn": {
   "name": "South African National Parks: Kruger visitor information",
   "url": "https://www.sanparks.org/parks/kruger/tourism/warnings.php"
+ },
+ "sanparks-gates": {
+  "name": "South African National Parks: Kruger entrance gates (read 28 December 2026)",
+  "url": "https://www.sanparks.org/parks/kruger/travel/entrance-gates"
  }
 }
