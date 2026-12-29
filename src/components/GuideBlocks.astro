@@ -2,6 +2,7 @@
 // Draws the building blocks of a guide page from its JSON file: text, tables, numbered lists, bar graphs,
 // a month-by-month strip, step and number infographics, photos, and cards of our own listings.
 // Graphs are plain SVG drawn when the site is built, so the numbers are in the page itself.
+import notStay from '../../settings/not-a-place-to-stay.json';
 import Card from './Card.astro';
 import PhotoCredit from './PhotoCredit.astro';
 import { listings, media, focus } from '../data/index.js';
@@ -10,7 +11,7 @@ const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', '
 // Turns [words](/path/) inside a paragraph into a link
 const rich = (t) => String(t).split(/(\[[^\]]+\]\([^)]+\))/).map((part) => { const m = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/); return m ? { text: m[1], href: m[2] } : { text: part }; });
 const fmt = (v, b) => `${b.prefix || ''}${Number(v).toLocaleString('en')}${b.unit ? ' ' + b.unit : ''}`;
-const pick = (b) => listings.filter((p) => p.kind === 'lodge' && p.country === country && (b.reserves || []).includes(p.reserve)).sort((a, z) => (z.indexable ? 1 : 0) - (a.indexable ? 1 : 0) || (z.reviews || 0) - (a.reviews || 0)).slice(0, b.max || 4);
+const pick = (b) => listings.filter((p) => p.kind === 'lodge' && p.country === country && p.name !== p.reserve && !notStay.ids[p.id] && (b.reserves || []).includes(p.reserve)).sort((a, z) => (z.indexable ? 1 : 0) - (a.indexable ? 1 : 0) || (z.reviews || 0) - (a.reviews || 0)).slice(0, b.max || 4);
 const ROW = 34;
 // Everything a block needs is worked out here, so the page below only prints it
 const view = blocks.map((b) => {

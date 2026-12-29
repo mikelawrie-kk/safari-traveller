@@ -1,0 +1,8 @@
+{
+ "_note": "Listings filed as lodges that are not places to stay. They keep their own page and stay in search. The guide pages do not show them under \"places to stay\". Removing them from the site is Mike's decision. Any listing whose name is the name of its own park is left out without being named here.",
+ "ids": {
+  "7561": "MikangoSafari.com: a tour operator",
+  "7594": "Conservation Lower Zambezi: a conservation organisation",
+  "7630": "Northern Kafue Safaris: a tour operator"
+ }
+}
