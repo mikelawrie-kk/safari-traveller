@@ -10,7 +10,7 @@ import Byline from '../../../components/Byline.astro';
 import NewsStrip from '../../../components/NewsStrip.astro';
 import { person } from '../../../data/author.js';
 import lib from '../../../guides/sources.json';
-import { countries, settings, media, imageObject } from '../../../data/index.js';
+import { countries, settings, media, imageObject, focus } from '../../../data/index.js';
 export function getStaticPaths() {
   const files = import.meta.glob('../../../guides/spokes/*/*.json', { eager: true });
   const all = Object.entries(files).map(([path, m]) => ({ ...m.default, country: path.split('/').at(-2), slug: path.split('/').at(-1).replace('.json', '') }));
@@ -31,7 +31,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
 ] };
 ---
 <Base title={s.title} description={s.description} image={`/media/${s.hero}-1920.webp`} schema={schema}>
-<section class="hero small"><img src={`/media/${s.hero}-1920.webp`} alt={media[s.hero]?.alt || ''} width="1920" height="1280" /><div class="wrap">
+<section class="hero small place"><img style={focus(s.hero)} src={`/media/${s.hero}-1920.webp`} alt={media[s.hero]?.alt || ''} width="1920" height="1280" /><div class="wrap">
   <p class="crumbs"><a href="/countries/">Countries</a> <span>/</span> <a href={pillar}>{c.name} safari guide</a></p>
   <h1>{s.h1}</h1>
 </div><PhotoCredit slug={s.hero} over /></section>

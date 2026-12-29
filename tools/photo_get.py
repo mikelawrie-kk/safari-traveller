@@ -7,7 +7,8 @@ For each pick this reads the photographer and licence from Wikimedia Commons (ne
 any licence that does not allow commercial use, saves <slug>-1920.webp and <slug>-900.webp in public/media,
 and writes src/data/photos.json. The site prints the credit from that file, so a photo cannot appear uncredited.
 A pick is: slug, file (the Commons file name), countries (slugs it may be used for,
-where it was taken first), place, area (true if it may stand in, labelled, for a listing without a photo), alt, caption, by.
+where it was taken first), place, area (true if it may stand in, labelled, for a listing without a photo), alt, caption, by,
+focus (how far down the photo the subject is, 0 top to 100 bottom, so wide headers do not cut it off).
 """
 import io, json, os, re, sys, time, urllib.parse
 from PIL import Image, ImageOps
@@ -25,7 +26,7 @@ def main():
     for k in picks:
         slug, have = k['slug'], old.get(k['slug'])
         files = [path('public', 'media', f'{slug}-{w}.webp') for w in (1920, 900)]
-        own = {'slug': slug, 'countries': k['countries'], 'place': k['place'], 'area': k.get('area', False), 'alt': k['alt'], 'caption': k['caption']}
+        own = {'slug': slug, 'countries': k['countries'], 'place': k['place'], 'area': k.get('area', False), 'focus': k.get('focus', 50), 'alt': k['alt'], 'caption': k['caption']}
         if have and have['file'] == k['file'] and all(map(os.path.exists, files)) and '--all' not in sys.argv:
             out.append({**have, **own}); continue
         q = {'action': 'query', 'format': 'json', 'titles': 'File:' + k['file'], 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': 1920}

@@ -44,7 +44,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'WebSite', name: set
     <video controls muted playsinline preload="none" poster="/media/game-drive-elephant-poster.jpg"><source src="/media/game-drive-elephant.mp4" type="video/mp4" /></video>
   </div>
   <h2 style="margin-top:48px">Choose a country</h2>
-  <div class="grid">{countries.map((c) => <a class="cat" href={`/countries/${c.slug}/`}><span class="badge fav">FAVOURITE</span><img src={`/media/${countryImage[c.slug]}-900.webp`} alt={media[countryImage[c.slug]]?.alt} loading="lazy" width="900" height="675" /><span class="t">{c.name}<small>{c.lodgeCount} places to stay, {c.guideCount} guides</small></span></a>)}</div>
+  <div class="grid">{countries.map((c) => <a class="cat" href={`/countries/${c.slug}/`}><span class="badge fav">FAVOURITE</span><img src={`/media/${countryImage[c.slug]}-900.webp`} alt={media[countryImage[c.slug]]?.alt} loading="lazy" width="900" height="675" /><span class="t">{c.name}<small>{c.lodgeCount} places to stay{c.guideCount > 0 ? `, ${c.guideCount} guides` : ''}</small></span></a>)}</div>
 </div></section>
 
 <section class="sec"><div class="wrap">

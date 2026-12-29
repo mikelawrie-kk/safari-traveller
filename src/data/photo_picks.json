@@ -9,7 +9,8 @@
   "area": true,
   "alt": "Lioness sitting in the grass of the Masai Mara with a safari vehicle behind her",
   "caption": "A lioness in the Masai Mara, with company.",
-  "by": "Daniel Case"
+  "by": "Daniel Case",
+  "focus": 70
  },
  {
   "slug": "mara-balloons",
@@ -21,7 +22,8 @@
   "area": true,
   "alt": "Two hot air balloons over golden grass in the Masai Mara with a long ridge behind",
   "caption": "Balloons over the Masai Mara.",
-  "by": "Nina R"
+  "by": "Nina R",
+  "focus": 22
  },
  {
   "slug": "mara-vehicles-crowd",
@@ -57,7 +59,8 @@
   "area": false,
   "alt": "Thousands of wildebeest packed on the bank of the Mara River in Kenya, with hippos in the water",
   "caption": "Wildebeest on the bank of the Mara River in August, with hippos in the water below them.",
-  "by": "Weldon Kennedy"
+  "by": "Weldon Kennedy",
+  "focus": 60
  },
  {
   "slug": "mara-wildebeest-queue",
@@ -81,7 +84,8 @@
   "area": true,
   "alt": "Elephants on green grass in Amboseli National Park with Mount Kilimanjaro behind them",
   "caption": "Elephants in Amboseli in Kenya. The mountain behind them is in Tanzania.",
-  "by": "Ninaras"
+  "by": "Ninaras",
+  "focus": 45
  },
  {
   "slug": "amboseli-kilimanjaro",
@@ -96,6 +100,19 @@
   "by": "Nina R"
  },
  {
+  "slug": "nairobi-ostrich",
+  "file": "Male maasai Ostrich facing the Nairobi Skyline from the Nairobi National park.jpg",
+  "countries": [
+   "kenya"
+  ],
+  "place": "Nairobi National Park, Kenya",
+  "area": true,
+  "alt": "A male ostrich among small acacias in Nairobi National Park with the city skyline behind",
+  "caption": "A Masai ostrich in Nairobi National Park, looking at the city.",
+  "by": "Shadychiri",
+  "focus": 58
+ },
+ {
   "slug": "nairobi-buffalo",
   "file": "Buffalo Nairobi Skyline Savannah Kenya May19 R1600769.jpg",
   "countries": [
@@ -105,7 +122,8 @@
   "area": true,
   "alt": "A buffalo grazing in Nairobi National Park with the city skyline behind",
   "caption": "A buffalo in Nairobi National Park. That really is the city behind it.",
-  "by": "Timothy A. Gonsalves"
+  "by": "Timothy A. Gonsalves",
+  "focus": 60
  },
  {
   "slug": "nairobi-zebra",
@@ -129,7 +147,8 @@
   "area": true,
   "alt": "Reticulated giraffes wading at the edge of a river in Samburu National Reserve",
   "caption": "Reticulated giraffe at the river in Samburu.",
-  "by": "Panegyrics of Granovetter"
+  "by": "Panegyrics of Granovetter",
+  "focus": 35
  },
  {
   "slug": "samburu-grevys",
@@ -153,7 +172,8 @@
   "area": true,
   "alt": "A group of elephants stained red-brown by the soil running through mud in Tsavo",
   "caption": "Tsavo elephants take on the colour of the soil.",
-  "by": "Byrdyak"
+  "by": "Byrdyak",
+  "focus": 25
  },
  {
   "slug": "tsavo-lava",
@@ -177,7 +197,8 @@
   "area": true,
   "alt": "Dark clouds over a muddy track in the Masai Mara with zebras grazing beside it",
   "caption": "Rain clouds and a wet track in the Masai Mara.",
-  "by": "Antony Trivet"
+  "by": "Antony Trivet",
+  "focus": 75
  },
  {
   "slug": "mara-green",
@@ -201,7 +222,8 @@
   "area": false,
   "alt": "Open-sided safari vehicles parked in the grass of the Masai Mara under a blue sky",
   "caption": "Safari vehicles watching a pair of lions in the Masai Mara.",
-  "by": "Daniel Case"
+  "by": "Daniel Case",
+  "focus": 45
  },
  {
   "slug": "mara-from-plane",
@@ -237,7 +259,8 @@
   "area": false,
   "alt": "White sand and deep blue sky on a quiet part of Diani Beach",
   "caption": "A quiet part of Diani Beach.",
-  "by": "Wedding-Hendrik"
+  "by": "Wedding-Hendrik",
+  "focus": 50
  },
  {
   "slug": "lamu-dhow",
@@ -273,7 +296,8 @@
   "area": true,
   "alt": "Six mokoro canoes crossing open water in the Okavango Delta, seen from the air",
   "caption": "Mokoros crossing the Okavango Delta, from the air.",
-  "by": "Diego Delso"
+  "by": "Diego Delso",
+  "focus": 55
  },
  {
   "slug": "okavango-air",
@@ -285,7 +309,8 @@
   "area": true,
   "alt": "Channels, islands and floodplain of the Okavango Delta from the air with canoes on the water",
   "caption": "The Okavango Delta from the air, first day of August.",
-  "by": "Diego Delso"
+  "by": "Diego Delso",
+  "focus": 55
  },
  {
   "slug": "okavango-from-space",
@@ -321,7 +346,8 @@
   "area": true,
   "alt": "A pack of African wild dogs resting in the shade in Moremi Game Reserve",
   "caption": "Wild dogs sleeping it off in Moremi.",
-  "by": "Gregory \"Slobirdr\" Smith"
+  "by": "Gregory \"Slobirdr\" Smith",
+  "focus": 45
  },
  {
   "slug": "moremi-gate",
@@ -345,7 +371,8 @@
   "area": true,
   "alt": "Bare baobab trees on the rocks of Kubu Island with the white salt pan behind",
   "caption": "Baobabs on Kubu Island, with the salt pan behind.",
-  "by": "abi.bhattachan"
+  "by": "abi.bhattachan",
+  "focus": 55
  },
  {
   "slug": "makgadikgadi-meerkats",
@@ -369,7 +396,8 @@
   "area": true,
   "alt": "Elephants and a calf drinking at the edge of the Chobe River",
   "caption": "Elephants drinking at the Chobe River.",
-  "by": "25-south.com"
+  "by": "25-south.com",
+  "focus": 35
  },
  {
   "slug": "chobe-boats",
@@ -393,7 +421,8 @@
   "area": true,
   "alt": "A lion leaping over the edge of a pool in the Mababe Depression",
   "caption": "The flood arriving in the Mababe Depression in July. This lion stopped for a drink and then jumped.",
-  "by": "Eric Kilby"
+  "by": "Eric Kilby",
+  "focus": 35
  },
  {
   "slug": "maun-river",
@@ -441,7 +470,8 @@
   "area": false,
   "alt": "Two small tents, a vehicle and a campfire at night on the open salt pan",
   "caption": "Camping out on the Makgadikgadi.",
-  "by": "abi.bhattachan"
+  "by": "abi.bhattachan",
+  "focus": 75
  },
  {
   "slug": "moremi-camp-elephant",
@@ -465,7 +495,8 @@
   "area": false,
   "alt": "A white double cab driving towards the camera across a pale salt pan",
   "caption": "Driving across the pan near Baines' Baobabs in Nxai Pan National Park, in August.",
-  "by": "Fabio Achilli"
+  "by": "Fabio Achilli",
+  "focus": 45
  },
  {
   "slug": "chobe-sand",
@@ -514,7 +545,8 @@
   "area": true,
   "alt": "Ostrich, zebra and springbok on the white ground of Etosha with a dust cloud behind",
   "caption": "Dust at a waterhole in Etosha, Namibia.",
-  "by": "Yathin S Krishnappa"
+  "by": "Yathin S Krishnappa",
+  "focus": 75
  },
  {
   "slug": "victoria-falls-air",
@@ -528,7 +560,8 @@
   "area": true,
   "alt": "Victoria Falls and the Victoria Falls Bridge from the air",
   "caption": "Victoria Falls and the bridge from the air. One bank is Zimbabwe, the other is Zambia.",
-  "by": "Diego Delso"
+  "by": "Diego Delso",
+  "focus": 45
  },
  {
   "slug": "victoria-falls-bridge",
@@ -553,7 +586,8 @@
   "area": true,
   "alt": "Three giraffes crossing the rocks and shallow water of the Mara River in Tanzania",
   "caption": "Giraffe crossing the Mara River on the Tanzanian side.",
-  "by": "Timothy A. Gonsalves"
+  "by": "Timothy A. Gonsalves",
+  "focus": 45
  },
  {
   "slug": "serengeti-rocks",
@@ -566,7 +600,8 @@
   "area": true,
   "alt": "Granite rocks and acacia trees under rain clouds in the northern Serengeti",
   "caption": "Rain clouds over the northern Serengeti in Tanzania, just across the border from the Masai Mara.",
-  "by": "Timothy A. Gonsalves"
+  "by": "Timothy A. Gonsalves",
+  "focus": 80
  },
  {
   "slug": "serengeti-lion",
@@ -602,7 +637,8 @@
   "area": true,
   "alt": "The curved ridge of Dune 45 at sunrise, one side red and the other in shadow",
   "caption": "Dune 45 at Sossusvlei at sunrise.",
-  "by": "Giles Laurent"
+  "by": "Giles Laurent",
+  "focus": 25
  },
  {
   "slug": "etosha-springbok",
@@ -626,7 +662,8 @@
   "area": true,
   "alt": "A family of elephants crossing the Luangwa River in single file",
   "caption": "Elephants crossing the Luangwa River.",
-  "by": "Geoff Gallice"
+  "by": "Geoff Gallice",
+  "focus": 90
  },
  {
   "slug": "luangwa-hippos",
@@ -662,7 +699,8 @@
   "area": true,
   "alt": "An elephant wading in the Zambezi River at Mana Pools with mountains behind",
   "caption": "An elephant in the Zambezi at Mana Pools.",
-  "by": "Babakathy"
+  "by": "Babakathy",
+  "focus": 75
  },
  {
   "slug": "hwange",
@@ -686,7 +724,8 @@
   "area": true,
   "alt": "A mountain gorilla eating a root in Bwindi forest",
   "caption": "A mountain gorilla eating a root in Bwindi.",
-  "by": "Charles J. Sharp"
+  "by": "Charles J. Sharp",
+  "focus": 45
  },
  {
   "slug": "bwindi-gorilla-family",
@@ -722,7 +761,8 @@
   "area": true,
   "alt": "Close view of a female mountain gorilla looking at the camera in Volcanoes National Park",
   "caption": "A female mountain gorilla in Volcanoes National Park.",
-  "by": "Charles J. Sharp"
+  "by": "Charles J. Sharp",
+  "focus": 35
  },
  {
   "slug": "volcanoes-gorilla-leaves",
@@ -758,7 +798,8 @@
   "area": false,
   "alt": "Lion's Head and the edge of Table Mountain above blue sea in Cape Town",
   "caption": "Lion's Head and Table Mountain from down the coast.",
-  "by": "warrenski"
+  "by": "warrenski",
+  "focus": 45
  },
  {
   "slug": "boulders-penguins",
@@ -806,7 +847,8 @@
   "area": false,
   "alt": "An elephant eating thorn bush in Hluhluwe-iMfolozi Park",
   "caption": "An elephant in Hluhluwe-iMfolozi, KwaZulu-Natal.",
-  "by": "C. Brück"
+  "by": "C. Brück",
+  "focus": 35
  },
  {
   "slug": "madikwe-dam",

@@ -15,7 +15,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lioness_and_safari_vehicle_in_Maasai_Mara_National_Reserve,_Kenya.jpg",
   "taken": "2025-08-20",
   "w": 1920,
-  "h": 1094
+  "h": 1094,
+  "focus": 70
  },
  {
   "slug": "mara-balloons",
@@ -33,7 +34,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Maasai_Mara_National_Reserve,_Kenya_(53337843878).jpg",
   "taken": "Taken on 29 September 2022 06:44",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 22
  },
  {
   "slug": "mara-vehicles-crowd",
@@ -51,7 +53,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Safari_vehicles_in_Maasai_Mara_National_Reserve,_Kenya.jpg",
   "taken": "2025-08-20",
   "w": 1920,
-  "h": 1281
+  "h": 1281,
+  "focus": 50
  },
  {
   "slug": "mara-acacia",
@@ -69,7 +72,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Maasai_Mara_National_Reserve_-_52479473038.jpg",
   "taken": "Taken on 28 September 2022 09:43:10",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "mara-wildebeest-bank",
@@ -87,7 +91,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:202008-_Porini_Mara_Trip-68_(50232722832).jpg",
   "taken": "2020-08-07 11:17",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 60
  },
  {
   "slug": "mara-wildebeest-queue",
@@ -105,7 +110,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:202008-_Porini_Mara_Trip-71_(50232498471).jpg",
   "taken": "2020-08-07 11:19",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "amboseli-elephants",
@@ -123,7 +129,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg",
   "taken": "2023-12-05 05:51:22",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 45
  },
  {
   "slug": "amboseli-kilimanjaro",
@@ -141,7 +148,27 @@
   "page": "https://commons.wikimedia.org/wiki/File:Amboseli_National_Park,_Kenya_(54113513312).jpg",
   "taken": "Taken on 28 October 2023, 17:27",
   "w": 1920,
-  "h": 1240
+  "h": 1240,
+  "focus": 50
+ },
+ {
+  "slug": "nairobi-ostrich",
+  "countries": [
+   "kenya"
+  ],
+  "place": "Nairobi National Park, Kenya",
+  "area": true,
+  "focus": 58,
+  "alt": "A male ostrich among small acacias in Nairobi National Park with the city skyline behind",
+  "caption": "A Masai ostrich in Nairobi National Park, looking at the city.",
+  "file": "Male maasai Ostrich facing the Nairobi Skyline from the Nairobi National park.jpg",
+  "by": "Shadychiri",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Male_maasai_Ostrich_facing_the_Nairobi_Skyline_from_the_Nairobi_National_park.jpg",
+  "taken": "2025-09-27 09:08:07",
+  "w": 1920,
+  "h": 1280
  },
  {
   "slug": "nairobi-buffalo",
@@ -159,7 +186,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Buffalo_Nairobi_Skyline_Savannah_Kenya_May19_R1600769.jpg",
   "taken": "2019-05-04 16:22:57",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 60
  },
  {
   "slug": "nairobi-zebra",
@@ -177,7 +205,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Up_close_(29591950757).jpg",
   "taken": "2018-09-02 16:48",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "samburu-giraffes",
@@ -195,7 +224,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:33035-_amphibious_reticulated_giraffes.jpg",
   "taken": "2018-08-09 09:58:43",
   "w": 1920,
-  "h": 1137
+  "h": 1137,
+  "focus": 35
  },
  {
   "slug": "samburu-grevys",
@@ -213,7 +243,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Reserve_samburu_faune.jpg",
   "taken": "2009-10-12",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "tsavo-elephants",
@@ -231,7 +262,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Elephant_running.jpg",
   "taken": "2015-08-21 12:01:46",
   "w": 1920,
-  "h": 1449
+  "h": 1449,
+  "focus": 25
  },
  {
   "slug": "tsavo-lava",
@@ -249,7 +281,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Chyulu_Hills_and_Shetani_Lava_Flow_in_Kenya_02.jpg",
   "taken": "2023-12-06 11:22:12",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "mara-storm-road",
@@ -267,7 +300,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Zebras_Grazing_Grassland_Savannah.jpg",
   "taken": "2020-08-24 08:23:08",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 75
  },
  {
   "slug": "mara-green",
@@ -285,7 +319,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Maasai_Mara_National_Reserve,_Kenya_(53337952609).jpg",
   "taken": "Taken on 29 September 2022 06:35",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "mara-game-drive",
@@ -303,7 +338,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Safari_vehicles_watching_lion_couple_in_Maasai_Mara,_Kenya.jpg",
   "taken": "2025-08-20",
   "w": 1920,
-  "h": 1227
+  "h": 1227,
+  "focus": 45
  },
  {
   "slug": "mara-from-plane",
@@ -321,7 +357,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mara_-_Porini_Lions_2016-12_(23552623159).jpg",
   "taken": "2015-12-18 10:37",
   "w": 1920,
-  "h": 1440
+  "h": 1440,
+  "focus": 50
  },
  {
   "slug": "mara-boundary-stone",
@@ -339,7 +376,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:IMAGES-5801_19.jpg",
   "taken": "2020-08-25 12:29:38",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "diani-beach",
@@ -357,7 +395,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Diani_Beach_2018_2.jpg",
   "taken": "2018-04-06",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "lamu-dhow",
@@ -375,7 +414,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lamu_easter_2016_(112_of_120)_(44317977741).jpg",
   "taken": "2016-03-28 18:14",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "watamu-beach",
@@ -393,7 +433,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Watamu_Beach,_Kenya_05.jpg",
   "taken": "2020-02-21 13:22:57",
   "w": 1920,
-  "h": 1080
+  "h": 1080,
+  "focus": 50
  },
  {
   "slug": "okavango-mokoro-air",
@@ -411,7 +452,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_42.jpg",
   "taken": "2018-08-01 10:29:39",
   "w": 1920,
-  "h": 1149
+  "h": 1149,
+  "focus": 55
  },
  {
   "slug": "okavango-air",
@@ -429,7 +471,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Vista_a%C3%A9rea_del_delta_del_Okavango,_Botsuana,_2018-08-01,_DD_24.jpg",
   "taken": "2018-08-01 10:12:52",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 55
  },
  {
   "slug": "okavango-from-space",
@@ -447,7 +490,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:ISS063-E-95400_-_View_of_Botswana_-_Okavango_Delta_-_Lake_Ngami_-_Selinda_-_Khwai_river_delta_-_Boteti_River_(cropped).jpg",
   "taken": "2020-09-24 11:33:56",
   "w": 1920,
-  "h": 1398
+  "h": 1398,
+  "focus": 50
  },
  {
   "slug": "okavango-mokoro",
@@ -465,7 +509,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Traves%C3%ADa_del_delta_del_Okavango_en_makoro,_Botsuana,_2018-07-31,_DD_07.jpg",
   "taken": "2018-07-31 10:33:14",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "moremi-wild-dogs",
@@ -483,7 +528,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:African_Wild_Dog_(Lycaon_pictus_pictus)_(21513301410).jpg",
   "taken": "2015-09-06 21:37",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 45
  },
  {
   "slug": "moremi-gate",
@@ -501,7 +547,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Moremi_Gate1.jpeg",
   "taken": "2019-11-19",
   "w": 1920,
-  "h": 1279
+  "h": 1279,
+  "focus": 50
  },
  {
   "slug": "kubu-island",
@@ -519,7 +566,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Baobabs_on_Kubu_island,_Botswana.jpg",
   "taken": "2010-08-22 06:31:48",
   "w": 1920,
-  "h": 1276
+  "h": 1276,
+  "focus": 55
  },
  {
   "slug": "makgadikgadi-meerkats",
@@ -537,7 +585,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Suricatos_(Suricata_suricatta),_parque_nacional_Makgadikgadi_Pans,_Botsuana,_2018-07-30,_DD_29.jpg",
   "taken": "2018-07-30 09:26:58",
   "w": 1920,
-  "h": 1353
+  "h": 1353,
+  "focus": 50
  },
  {
   "slug": "chobe-elephants",
@@ -555,7 +604,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:African_bush_elephant_(Loxodonta_africana)_Chobe_River_Botswana.jpg",
   "taken": "2026-05-07 16:41:52",
   "w": 1920,
-  "h": 1440
+  "h": 1440,
+  "focus": 35
  },
  {
   "slug": "chobe-boats",
@@ -573,7 +623,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Cuando_River,_Botswana.jpg",
   "taken": "2017-11-21",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "mababe-lion",
@@ -591,7 +642,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Leaping_Lion.jpg",
   "taken": "Taken on 18 July 2025",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 35
  },
  {
   "slug": "maun-river",
@@ -609,7 +661,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Maun_-_Botswana_-_panoramio.jpg",
   "taken": "Taken on 26 September 2014",
   "w": 1920,
-  "h": 1272
+  "h": 1272,
+  "focus": 50
  },
  {
   "slug": "okavango-tented-lodge",
@@ -627,7 +680,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Tented_Lodge_in_the_Okavango_Delta.jpg",
   "taken": "2017-07-21 16:52:28",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "maun-planes",
@@ -645,7 +699,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Apron_Maun.jpg",
   "taken": "2014-07-08 10:01:06",
   "w": 1920,
-  "h": 1275
+  "h": 1275,
+  "focus": 50
  },
  {
   "slug": "pan-camp",
@@ -663,7 +718,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Abi.bhattachan_-_4954705447.jpg",
   "taken": "2010-08-21 13:14:39",
   "w": 1920,
-  "h": 1276
+  "h": 1276,
+  "focus": 75
  },
  {
   "slug": "moremi-camp-elephant",
@@ -681,7 +737,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Elephant_visiting_our_camp_in_Moremi_Game_Reserve_-_Botswana_-_panoramio.jpg",
   "taken": "Taken on 12 November 2011",
   "w": 1920,
-  "h": 1285
+  "h": 1285,
+  "focus": 50
  },
  {
   "slug": "nxai-pan-drive",
@@ -699,7 +756,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Baines_Baobabs,_Nxai_Pan_(48591731081).jpg",
   "taken": "Taken on 9 August 2019, 16:24",
   "w": 1920,
-  "h": 1080
+  "h": 1080,
+  "focus": 45
  },
  {
   "slug": "chobe-sand",
@@ -717,7 +775,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Chobe_N.P._50.jpg",
   "taken": "2011-08-18 08:27:09",
   "w": 1920,
-  "h": 1275
+  "h": 1275,
+  "focus": 50
  },
  {
   "slug": "boteti-ferry",
@@ -735,7 +794,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Auto-_und_Personenf%C3%A4hre_%C3%BCber_den_Boteti.jpg",
   "taken": "2018-12-06",
   "w": 1920,
-  "h": 1282
+  "h": 1282,
+  "focus": 50
  },
  {
   "slug": "botswana-lions-dusk",
@@ -753,7 +813,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Attentive_Lion_Pride.jpg",
   "taken": "Taken on 17 July 2025",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "etosha-dust",
@@ -772,7 +833,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Dust_Cloud_in_Etosha_National_Park.jpg",
   "taken": "Taken on 16 November 2012, 13:32:28",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 75
  },
  {
   "slug": "victoria-falls-air",
@@ -792,7 +854,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Cataratas_Victoria,_Zambia-Zimbabue,_2018-07-27,_DD_21.jpg",
   "taken": "2018-07-27 15:52:20",
   "w": 1920,
-  "h": 1033
+  "h": 1033,
+  "focus": 45
  },
  {
   "slug": "victoria-falls-bridge",
@@ -811,7 +874,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Victoria_Falls_Bridge_from_gardens_of_Victoria_Falls_Hotel,_Zimbabwe.jpg",
   "taken": "2018-03-17 16:01:15",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "mara-river-giraffes",
@@ -829,7 +893,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:3_Giraffes_Mara_Serengeti_Oct26_A7CR_15757.jpg",
   "taken": "2026-10-31 17:59:43",
   "w": 1920,
-  "h": 1440
+  "h": 1440,
+  "focus": 45
  },
  {
   "slug": "serengeti-rocks",
@@ -848,7 +913,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Clouds_Rocks_Acacia_Savanna_Serengeti_Nov26_A7R_07403.jpg",
   "taken": "2026-11-01 16:50:49",
   "w": 1920,
-  "h": 1200
+  "h": 1200,
+  "focus": 80
  },
  {
   "slug": "serengeti-lion",
@@ -866,7 +932,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
   "taken": "2020-07-09 10:21:59",
   "w": 1920,
-  "h": 1281
+  "h": 1281,
+  "focus": 50
  },
  {
   "slug": "serengeti-wildebeest",
@@ -884,7 +951,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Herd_Wildebeest_Grazing_Balloon_Serengeti_Nov26_A7R_07280.jpg",
   "taken": "2026-11-01 07:44:14",
   "w": 1920,
-  "h": 1281
+  "h": 1281,
+  "focus": 50
  },
  {
   "slug": "sossusvlei-dunes",
@@ -902,7 +970,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg",
   "taken": "Taken on 24 July 2025, 08:39:30",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 25
  },
  {
   "slug": "etosha-springbok",
@@ -920,7 +989,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Springbok_(Antidorcas_marsupialis_hofmeyri)_in_the_road.jpg",
   "taken": "2018-03-06 12:54:16",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "luangwa",
@@ -938,7 +1008,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Loxodonta_africana_South_Luangwa_National_Park_(1).jpg",
   "taken": "2011-07-09 07:20:28",
   "w": 1920,
-  "h": 960
+  "h": 960,
+  "focus": 90
  },
  {
   "slug": "luangwa-hippos",
@@ -956,7 +1027,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Juvenile_Hippos_Running_Stream1_Lupande_Jul23_A7R_06411.jpg",
   "taken": "2023-07-11 14:34:12",
   "w": 1920,
-  "h": 1080
+  "h": 1080,
+  "focus": 50
  },
  {
   "slug": "luangwa-sunset",
@@ -974,7 +1046,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sunset_Luangwa_River_Wide_Zambia_Jul23_A7C_05776.jpg",
   "taken": "2023-07-09 17:29:04",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "mana-pools",
@@ -992,7 +1065,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Zambezi-at-Mutsango.JPG",
   "taken": "2010-02-11",
   "w": 1920,
-  "h": 1440
+  "h": 1440,
+  "focus": 75
  },
  {
   "slug": "hwange",
@@ -1010,7 +1084,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Hwange_National_Park,_Zimbabwe_(Unsplash).jpg",
   "taken": "2017-02-26",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "bwindi-gorilla",
@@ -1028,7 +1103,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_eating_root.jpg",
   "taken": "Taken on 23 October 2016, 11:37:18",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 45
  },
  {
   "slug": "bwindi-gorilla-family",
@@ -1046,7 +1122,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Gorila_de_monta%C3%B1a_(Gorilla_beringei_beringei),_parque_nacional_de_la_Selva_Impenetrable_de_Bwindi,_Uganda,_2024-02-02,_DD_51.jpg",
   "taken": "2024-02-02 08:36:50",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "bwindi-forest",
@@ -1064,7 +1141,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Bwindi_Impenetrable_National_Park_10.jpg",
   "taken": "2015-09-15 12:56:46",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "volcanoes-gorilla",
@@ -1082,7 +1160,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_3.jpg",
   "taken": "2016-10-26 11:06:48",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 35
  },
  {
   "slug": "volcanoes-gorilla-leaves",
@@ -1100,7 +1179,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_2.jpg",
   "taken": "2016-10-26 10:23:26",
   "w": 1920,
-  "h": 1354
+  "h": 1354,
+  "focus": 50
  },
  {
   "slug": "golden-monkey",
@@ -1118,7 +1198,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Golden_monkey_(Cercopithecus_kandti)_eating.jpg",
   "taken": "2016-10-27 09:32:23",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "cape-town-lions-head",
@@ -1136,7 +1217,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Cape_Town_(2158540867).jpg",
   "taken": "2007-12-26 16:52",
   "w": 1920,
-  "h": 1088
+  "h": 1088,
+  "focus": 45
  },
  {
   "slug": "boulders-penguins",
@@ -1154,7 +1236,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Penguins_at_Boulders_Beach_2018_05.jpg",
   "taken": "2018-07-25 07:50:59",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "addo-elephants",
@@ -1172,7 +1255,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Addo_elephants.jpg",
   "taken": "2021-06-22",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "pilanesberg",
@@ -1190,7 +1274,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Pilanesberg_National_Park_Hills_northwest_of_Kubu_Drive_02.jpg",
   "taken": "31 March 2025, 06:53:29 +01:00",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 50
  },
  {
   "slug": "hluhluwe-elephant",
@@ -1208,7 +1293,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Afrikanischer_Elefant_(Loxodonta_africana)_in_Hluluwe_Imfoluzi_NP.jpg",
   "taken": "2019-02-22 10:58:33",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "focus": 35
  },
  {
   "slug": "madikwe-dam",
@@ -1226,6 +1312,7 @@
   "page": "https://commons.wikimedia.org/wiki/File:Madikwe_Game_Reserve,_North_West,_South_Africa_(20343492150).jpg",
   "taken": "2015-07-26 06:21",
   "w": 1920,
-  "h": 1282
+  "h": 1282,
+  "focus": 50
  }
 ]

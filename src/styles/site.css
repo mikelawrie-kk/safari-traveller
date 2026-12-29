@@ -159,3 +159,7 @@ textarea{min-height:120px}
 /* Photo credits */
 .credit{font-size:.8rem;color:var(--stone);display:inline} .credit a{color:inherit}
 .credit.over{position:absolute;right:10px;bottom:8px;z-index:1;font-size:.7rem;color:#f1ead9;background:rgba(43,36,32,.55);padding:2px 7px;border-radius:3px;max-width:calc(100% - 20px)} .credit.over a{color:#fff}
+/* Country and guide headers: tall enough to see the place, words at the bottom */
+.hero.place{min-height:clamp(300px,34vw,500px);display:flex;align-items:flex-end} .hero.place>.wrap{width:100%}
+.hero.place::after{background:linear-gradient(180deg,rgba(43,36,32,.08) 0%,rgba(43,36,32,.18) 45%,rgba(43,36,32,.8) 100%)}
+@media (max-width:700px){.hero.place{min-height:340px}.hero.place .wrap{padding-bottom:44px}}

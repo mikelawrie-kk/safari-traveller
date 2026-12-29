@@ -5,7 +5,7 @@ import Card from '../../components/Card.astro';
 import PhotoCredit from '../../components/PhotoCredit.astro';
 import EnquiryForm from '../../components/EnquiryForm.astro';
 import CountryGuide from '../../components/CountryGuide.astro';
-import { countries, bySlug, listings, countryImage, media, settings, imageObject } from '../../data/index.js';
+import { countries, bySlug, listings, countryImage, media, settings, imageObject, focus } from '../../data/index.js';
 export function getStaticPaths() { return countries.map((c) => ({ params: { slug: c.slug }, props: { c } })); }
 const { c } = Astro.props;
 const lodges = c.lodges.map((s) => bySlug[s]).filter(Boolean);
@@ -29,7 +29,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
 const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schema, '@context': undefined, name: g.h1, description: g.description, dateModified: g.checked, author: person, primaryImageOfPage: imageObject(img) }, { '@type': 'FAQPage', mainEntity: g.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] } : schema;
 ---
 <Base title={pageTitle} description={pageDesc} image={`/media/${img}-1920.webp`} schema={fullSchema}>
-<section class="hero small"><img src={`/media/${img}-1920.webp`} alt={media[img]?.alt || ''} width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay{c.guideCount > 0 ? ` and ${c.guideCount} guides` : ''}. Start with the five we would look at first.</p></div><PhotoCredit slug={img} over /></section>
+<section class="hero small place"><img style={focus(img)} src={`/media/${img}-1920.webp`} alt={media[img]?.alt || ''} width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay{c.guideCount > 0 ? ` and ${c.guideCount} guides` : ''}. Start with the five we would look at first.</p></div><PhotoCredit slug={img} over /></section>
 {g && <CountryGuide g={g} c={c} part="top" />}
 <section class="sec"><div class="wrap">
   <h2>Five featured lodges in {c.name}</h2>

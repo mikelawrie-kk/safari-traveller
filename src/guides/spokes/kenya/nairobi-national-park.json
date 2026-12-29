@@ -1,206 +1,206 @@
 {
-  "checked": "2026-12-29",
-  "order": 4,
-  "hero": "nairobi-buffalo",
-  "keyword": "nairobi national park",
-  "title": "Nairobi National Park: is it worth it, fees, hours and animals",
-  "h1": "Nairobi National Park: a game drive between flights",
-  "description": "Nairobi National Park: whether it is worth your half day, the entry fee, opening hours, what you will and will not see, and how to fit it in around a flight.",
-  "card": "Half a day, on the edge of the city. Lion, giraffe, no elephants.",
-  "answer": "Yes, it is worth it if you have half a day in Nairobi. The park is 7 to 10 km from the city centre and has lion, leopard, buffalo, giraffe and hippo, with the city on the skyline. It has no elephants. It costs US$80 for an adult from abroad and is open from 06:00 to 18:00. It does not replace the Masai Mara.",
-  "answerCite": [
-    "ke-nnp2",
+ "checked": "2026-12-29",
+ "order": 4,
+ "hero": "nairobi-ostrich",
+ "keyword": "nairobi national park",
+ "title": "Nairobi National Park: is it worth it, fees, hours and animals",
+ "h1": "Nairobi National Park: a game drive between flights",
+ "description": "Nairobi National Park: whether it is worth your half day, the entry fee, opening hours, what you will and will not see, and how to fit it in around a flight.",
+ "card": "Half a day, on the edge of the city. Lion, giraffe, no elephants.",
+ "answer": "Yes, it is worth it if you have half a day in Nairobi. The park is 7 to 10 km from the city centre and has lion, leopard, buffalo, giraffe and hippo, with the city on the skyline. It has no elephants. It costs US$80 for an adult from abroad and is open from 06:00 to 18:00. It does not replace the Masai Mara.",
+ "answerCite": [
+  "ke-nnp2",
+  "ke-nnp",
+  "ke-nnp4",
+  "ke-kws",
+  "ke-kwsnnp"
+ ],
+ "blocks": [
+  {
+   "type": "stats",
+   "items": [
+    [
+     "117 km²",
+     "size of the park"
+    ],
+    [
+     "7 to 10 km",
+     "from the city centre"
+    ],
+    [
+     "US$80",
+     "adult fee"
+    ],
+    [
+     "06:00 to 18:00",
+     "opening hours"
+    ]
+   ],
+   "cite": [
+    "ke-kwsnnp",
     "ke-nnp",
-    "ke-nnp4",
+    "ke-nnp2",
+    "ke-kws"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What you will see, and what you will not"
+  },
+  {
+   "type": "table",
+   "caption": "Animals in Nairobi National Park",
+   "head": [
+    "Good chance",
+    "With luck",
+    "Not here"
+   ],
+   "rows": [
+    [
+     "Giraffe, zebra, buffalo, hippo, wildebeest",
+     "Lion, leopard, cheetah",
+     "Elephant"
+    ]
+   ],
+   "cite": [
+    "ke-nnp2",
+    "ke-nnp4"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The park is fenced on three sides. The south is open to the plains, so animals come and go with the seasons.",
+   "cite": [
+    "ke-nnp"
+   ]
+  },
+  {
+   "type": "image",
+   "media": "nairobi-buffalo",
+   "caption": "A buffalo in Nairobi National Park. That really is the city behind it."
+  },
+  {
+   "type": "h2",
+   "text": "How to fit it around a flight"
+  },
+  {
+   "type": "steps",
+   "title": "A half day that works",
+   "items": [
+    {
+     "t": "Allow four to five hours",
+     "d": "That includes getting in and out."
+    },
+    {
+     "t": "Go at 06:00",
+     "d": "The animals are moving and the traffic is not yet."
+    },
+    {
+     "t": "Know which airport",
+     "d": "The main gate is about 20 minutes from Wilson Airport and 30 to 45 minutes from the international airport, without traffic."
+    },
+    {
+     "t": "Pay before you go",
+     "d": "Tickets are bought online and the gate takes no cash."
+    }
+   ],
+   "cite": [
+    "ke-nnp",
+    "ke-nnp3",
+    "ke-nnp2"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Nairobi traffic is the risk. Do not book this on the morning of an international flight unless you have plenty of hours in hand.",
+   "cite": [
+    "ke-nnp"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fees"
+  },
+  {
+   "type": "table",
+   "caption": "Nairobi National Park fees for visitors from abroad",
+   "head": [
+    "Ticket",
+    "Adult",
+    "Child"
+   ],
+   "rows": [
+    [
+     "The park, 24 hours",
+     "US$80",
+     "US$40"
+    ],
+    [
+     "Park, Animal Orphanage and Safari Walk",
+     "US$105",
+     "US$55"
+    ]
+   ],
+   "cite": [
+    "ke-kwsnnp",
+    "ke-kws"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "With a guide or on your own"
+  },
+  {
+   "type": "p",
+   "text": "You may drive yourself, and an ordinary car can manage the main roads. But a guide knows where the lion were this morning, and you have only half a day.",
+   "cite": [
+    "ke-nnp3"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Going further? See [how to plan a Masai Mara safari](/countries/kenya/masai-mara-safari/) or [Amboseli](/countries/kenya/amboseli-national-park/) for the elephants."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Is it worth going to Nairobi National Park?",
+   "a": "Yes, if you have a spare half day in the city. If it means one night less in the Mara, no.",
+   "cite": [
+    "ke-nnp2",
+    "ke-nnp4"
+   ]
+  },
+  {
+   "q": "How much is the entrance fee at Nairobi National Park?",
+   "a": "US$80 for an adult and US$40 for a child from abroad, good for 24 hours. Older pages still show US$43.",
+   "cite": [
+    "ke-kwsnnp",
     "ke-kws",
-    "ke-kwsnnp"
-  ],
-  "blocks": [
-    {
-      "type": "stats",
-      "items": [
-        [
-          "117 km²",
-          "size of the park"
-        ],
-        [
-          "7 to 10 km",
-          "from the city centre"
-        ],
-        [
-          "US$80",
-          "adult fee"
-        ],
-        [
-          "06:00 to 18:00",
-          "opening hours"
-        ]
-      ],
-      "cite": [
-        "ke-kwsnnp",
-        "ke-nnp",
-        "ke-nnp2",
-        "ke-kws"
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "What you will see, and what you will not"
-    },
-    {
-      "type": "table",
-      "caption": "Animals in Nairobi National Park",
-      "head": [
-        "Good chance",
-        "With luck",
-        "Not here"
-      ],
-      "rows": [
-        [
-          "Giraffe, zebra, buffalo, hippo, wildebeest",
-          "Lion, leopard, cheetah",
-          "Elephant"
-        ]
-      ],
-      "cite": [
-        "ke-nnp2",
-        "ke-nnp4"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "The park is fenced on three sides. The south is open to the plains, so animals come and go with the seasons.",
-      "cite": [
-        "ke-nnp"
-      ]
-    },
-    {
-      "type": "image",
-      "media": "nairobi-zebra",
-      "caption": "Zebra drinking in Nairobi National Park."
-    },
-    {
-      "type": "h2",
-      "text": "How to fit it around a flight"
-    },
-    {
-      "type": "steps",
-      "title": "A half day that works",
-      "items": [
-        {
-          "t": "Allow four to five hours",
-          "d": "That includes getting in and out."
-        },
-        {
-          "t": "Go at 06:00",
-          "d": "The animals are moving and the traffic is not yet."
-        },
-        {
-          "t": "Know which airport",
-          "d": "The main gate is about 20 minutes from Wilson Airport and 30 to 45 minutes from the international airport, without traffic."
-        },
-        {
-          "t": "Pay before you go",
-          "d": "Tickets are bought online and the gate takes no cash."
-        }
-      ],
-      "cite": [
-        "ke-nnp",
-        "ke-nnp3",
-        "ke-nnp2"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "Nairobi traffic is the risk. Do not book this on the morning of an international flight unless you have plenty of hours in hand.",
-      "cite": [
-        "ke-nnp"
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Fees"
-    },
-    {
-      "type": "table",
-      "caption": "Nairobi National Park fees for visitors from abroad",
-      "head": [
-        "Ticket",
-        "Adult",
-        "Child"
-      ],
-      "rows": [
-        [
-          "The park, 24 hours",
-          "US$80",
-          "US$40"
-        ],
-        [
-          "Park, Animal Orphanage and Safari Walk",
-          "US$105",
-          "US$55"
-        ]
-      ],
-      "cite": [
-        "ke-kwsnnp",
-        "ke-kws"
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "With a guide or on your own"
-    },
-    {
-      "type": "p",
-      "text": "You may drive yourself, and an ordinary car can manage the main roads. But a guide knows where the lion were this morning, and you have only half a day.",
-      "cite": [
-        "ke-nnp3"
-      ]
-    },
-    {
-      "type": "p",
-      "text": "Going further? See [how to plan a Masai Mara safari](/countries/kenya/masai-mara-safari/) or [Amboseli](/countries/kenya/amboseli-national-park/) for the elephants."
-    }
-  ],
-  "faq": [
-    {
-      "q": "Is it worth going to Nairobi National Park?",
-      "a": "Yes, if you have a spare half day in the city. If it means one night less in the Mara, no.",
-      "cite": [
-        "ke-nnp2",
-        "ke-nnp4"
-      ]
-    },
-    {
-      "q": "How much is the entrance fee at Nairobi National Park?",
-      "a": "US$80 for an adult and US$40 for a child from abroad, good for 24 hours. Older pages still show US$43.",
-      "cite": [
-        "ke-kwsnnp",
-        "ke-kws",
-        "ke-nnp2"
-      ]
-    },
-    {
-      "q": "Is the Masai Mara better than Nairobi National Park?",
-      "a": "Yes, by a long way, for the number of animals and the space. Nairobi is for people who are short of time.",
-      "cite": [
-        "ke-nnp4",
-        "ke-asm-mara"
-      ]
-    },
-    {
-      "q": "Can I visit Nairobi National Park without a guide?",
-      "a": "Yes. You can drive your own or a hired car on the main roads. Stay in the vehicle.",
-      "cite": [
-        "ke-nnp3"
-      ]
-    },
-    {
-      "q": "Why are there no elephants in Nairobi National Park?",
-      "a": "The park is small and next to a city, and they were moved out years ago. For elephants go to Amboseli or Tsavo.",
-      "cite": [
-        "ke-nnp4"
-      ]
-    }
-  ]
+    "ke-nnp2"
+   ]
+  },
+  {
+   "q": "Is the Masai Mara better than Nairobi National Park?",
+   "a": "Yes, by a long way, for the number of animals and the space. Nairobi is for people who are short of time.",
+   "cite": [
+    "ke-nnp4",
+    "ke-asm-mara"
+   ]
+  },
+  {
+   "q": "Can I visit Nairobi National Park without a guide?",
+   "a": "Yes. You can drive your own or a hired car on the main roads. Stay in the vehicle.",
+   "cite": [
+    "ke-nnp3"
+   ]
+  },
+  {
+   "q": "Why are there no elephants in Nairobi National Park?",
+   "a": "The park is small and next to a city, and they were moved out years ago. For elephants go to Amboseli or Tsavo.",
+   "cite": [
+    "ke-nnp4"
+   ]
+  }
+ ]
 }

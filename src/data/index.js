@@ -23,3 +23,5 @@ export const hrefFor = (p) => p.external ? p.website : `/${p.kind === 'guide' ? 
 export const countryImage = { 'south-africa': 'leopard-portrait', botswana: 'okavango-mokoro-air', kenya: 'mara-lioness-vehicle', tanzania: 'mara-river-giraffes', namibia: 'sossusvlei-dunes', zambia: 'luangwa', zimbabwe: 'mana-pools', uganda: 'bwindi-gorilla', rwanda: 'volcanoes-gorilla' };
 // Search engines read the photographer and licence of a photo from this (schema.org ImageObject)
 export const imageObject = (slug) => { const m = media[slug]; const url = `${raw.settings.siteUrl}/media/${slug}-1920.webp`; return { '@type': 'ImageObject', url, contentUrl: url, caption: m?.caption || m?.alt, ...(m?.by ? { creator: { '@type': 'Person', name: m.by }, creditText: `${m.by}, via Wikimedia Commons`, copyrightNotice: `${m.by}, ${m.licence}`, license: m.licenceUrl || m.page, acquireLicensePage: m.page, contentLocation: { '@type': 'Place', name: m.place } } : { creditText: 'Safari Traveller' }) }; };
+// Keeps the subject of a photo in view when a wide header or a 16:9 frame crops it
+export const focus = (slug) => `object-position:50% ${media[slug]?.focus ?? 50}%`;
