@@ -1314,5 +1314,385 @@
   "w": 1920,
   "h": 1282,
   "focus": 50
+ },
+ {
+  "slug": "serengeti-elephant-zebra",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Serengeti National Park, Tanzania",
+  "area": true,
+  "focus": 60,
+  "alt": "Zebras and an elephant on the Serengeti plains with acacia trees and safari vehicles behind them",
+  "caption": "Elephant, zebra and a few vehicles in the Serengeti.",
+  "file": "Safari en Tanzanie.jpg",
+  "by": "Sara-jade03",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Safari_en_Tanzanie.jpg",
+  "taken": "2019-06-30",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "serengeti-balloon",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kogatende, Serengeti, Tanzania",
+  "area": true,
+  "focus": 45,
+  "alt": "Hot air balloon over the northern Serengeti at sunrise",
+  "caption": "A balloon at sunrise over Kogatende, in the north of the park.",
+  "file": "Sunrise Balloon 5H-MYK Kogatende Nov26 A7CR 17403.jpg",
+  "by": "Timothy A. Gonsalves",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunrise_Balloon_5H-MYK_Kogatende_Nov26_A7CR_17403.jpg",
+  "taken": "2026-11-03 06:35:28",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "ngorongoro-elephant",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ngorongoro Conservation Area, Tanzania",
+  "area": true,
+  "focus": 55,
+  "alt": "Elephant walking across a road in front of safari vehicles in the Ngorongoro Conservation Area",
+  "caption": "An elephant crossing the road at Ngorongoro. He has right of way.",
+  "file": "Nature of Ngorongoro Conservation Area (129).jpg",
+  "by": "Zenith4237",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nature_of_Ngorongoro_Conservation_Area_(129).jpg",
+  "taken": "2018-08-19 11:10",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "ngorongoro-view",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ngorongoro Crater, Tanzania",
+  "area": true,
+  "focus": 45,
+  "alt": "Rays of sun falling through cloud onto the floor of the Ngorongoro Crater",
+  "caption": "Sun through the cloud onto the crater floor.",
+  "file": "016 Divine light illuminating the Ngorongoro Crater Photo by Giles Laurent.jpg",
+  "by": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:016_Divine_light_illuminating_the_Ngorongoro_Crater_Photo_by_Giles_Laurent.jpg",
+  "taken": "2020-07-11 05:00:31",
+  "w": 1920,
+  "h": 1281
+ },
+ {
+  "slug": "ngorongoro-lions",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ngorongoro Crater, Tanzania",
+  "area": true,
+  "focus": 65,
+  "alt": "Lionesses resting beside the water on the floor of the Ngorongoro Crater with the crater wall behind",
+  "caption": "Lionesses at the water in the Ngorongoro Crater, with the wall behind them.",
+  "file": "2024-06-09 Ngorongoro mammals 0076.JPG",
+  "by": "Bärbel Miemietz",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:2024-06-09_Ngorongoro_mammals_0076.JPG",
+  "taken": "2024-06-09",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "serengeti-crossing",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Mara River, Serengeti National Park, Tanzania",
+  "area": false,
+  "focus": 50,
+  "alt": "A large herd of wildebeest crossing the Mara River in the Serengeti National Park",
+  "caption": "Wildebeest crossing the Mara River on the Serengeti side.",
+  "file": "Western white-bearded wildebeest (Connochaetes taurinus mearnsi) Mara River crossing 2c.jpg",
+  "by": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Western_white-bearded_wildebeest_(Connochaetes_taurinus_mearnsi)_Mara_River_crossing_2c.jpg",
+  "taken": "2026-08-05 12:07:50",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "serengeti-wildebeest-mara",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Mara River, northern Serengeti, Tanzania",
+  "area": false,
+  "focus": 50,
+  "alt": "Wildebeest on the bank of the Mara River in the northern Serengeti seen from a hot air balloon",
+  "caption": "Wildebeest on the bank of the Mara River, from a balloon.",
+  "file": "Herd Wildebeest Mara Bank Serengeti Nov26 A7R 07193.jpg",
+  "by": "Timothy A. Gonsalves",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Herd_Wildebeest_Mara_Bank_Serengeti_Nov26_A7R_07193.jpg",
+  "taken": "2026-11-01 06:30:02",
+  "w": 1920,
+  "h": 1200
+ },
+ {
+  "slug": "serengeti-calf",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Serengeti National Park, Tanzania",
+  "area": false,
+  "focus": 45,
+  "alt": "Young blue wildebeest covered in mud running in the Serengeti National Park",
+  "caption": "A young wildebeest in the Serengeti, muddy and in a hurry.",
+  "file": "039 Juvenile blue wildebeest covered in mud running in the Serengeti National Park Photo by Giles Laurent.jpg",
+  "by": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:039_Juvenile_blue_wildebeest_covered_in_mud_running_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
+  "taken": "2024-07-10 09:54:46",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "tarangire-waterhole",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Tarangire National Park, Tanzania",
+  "area": true,
+  "focus": 60,
+  "alt": "Zebras drinking at a waterhole in Tarangire National Park",
+  "caption": "Zebra at the water in Tarangire.",
+  "file": "Zebras drinking in Tarangire National Park.JPG",
+  "by": "Jorge Láscar",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Zebras_drinking_in_Tarangire_National_Park.JPG",
+  "taken": "Taken on 8 August 2019, 15:45",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "tarangire-baobab",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Tarangire National Park, Tanzania",
+  "area": true,
+  "focus": 50,
+  "alt": "Large baobab tree in Tarangire National Park",
+  "caption": "One of Tarangire’s baobabs.",
+  "file": "Baobab (Adansonia digitata), parque nacional de Tarangire, Tanzania, 2024-05-24, DD 78.jpg",
+  "by": "Diego Delso",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baobab_(Adansonia_digitata),_parque_nacional_de_Tarangire,_Tanzania,_2024-05-24,_DD_78.jpg",
+  "taken": "2024-05-24 12:07:21",
+  "w": 1920,
+  "h": 1358
+ },
+ {
+  "slug": "tarangire-plane",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kuro airstrip, Tarangire National Park, Tanzania",
+  "area": false,
+  "focus": 50,
+  "alt": "Small Cessna Caravan aircraft parked on the Kuro airstrip in Tarangire National Park",
+  "caption": "A light aircraft at Kuro airstrip in Tarangire. This is why the bag must be soft.",
+  "file": "Parked Right Regional Air 5H-BYO Kuro Tarangire Oct26 A7CR 15574.jpg",
+  "by": "Timothy A. Gonsalves",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Parked_Right_Regional_Air_5H-BYO_Kuro_Tarangire_Oct26_A7CR_15574.jpg",
+  "taken": "2026-10-31 10:31:57",
+  "w": 1920,
+  "h": 1080
+ },
+ {
+  "slug": "nyerere-lake",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Selous Game Reserve, now Nyerere National Park, Tanzania",
+  "area": false,
+  "focus": 55,
+  "alt": "Lake with dead tree trunks standing in the water in the Selous, now Nyerere National Park",
+  "caption": "Lake country in Nyerere, photographed when it was still called the Selous.",
+  "file": "Selous Game Reserve (3) (28986810231).jpg",
+  "by": "Richard Mortel",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Selous_Game_Reserve_(3)_(28986810231).jpg",
+  "taken": "Taken on 23 June 2016, 10:35",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "ruaha-baobab",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ruaha National Park, Tanzania",
+  "area": true,
+  "focus": 45,
+  "alt": "Baobab tree in Ruaha National Park",
+  "caption": "A baobab in Ruaha.",
+  "file": "Baobab tree, Ruaha National Park (1) (28645686611).jpg",
+  "by": "Richard Mortel",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baobab_tree,_Ruaha_National_Park_(1)_(28645686611).jpg",
+  "taken": "Taken on 19 June 2016, 11:58",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "serengeti-camp-tent",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kogatende, Serengeti, Tanzania",
+  "area": false,
+  "focus": 45,
+  "alt": "Path leading to a large safari tent at a camp at Kogatende in the northern Serengeti",
+  "caption": "The path to a tent at a luxury camp at Kogatende.",
+  "file": "Path Simba Ole Serai Kogatende Nov26 A7R 07553.jpg",
+  "by": "Timothy A. Gonsalves",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Path_Simba_Ole_Serai_Kogatende_Nov26_A7R_07553.jpg",
+  "taken": "2026-11-02 16:02:10",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "manyara-view",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Lake Manyara, Tanzania",
+  "area": false,
+  "focus": 50,
+  "alt": "View over Lake Manyara National Park from the top of the escarpment",
+  "caption": "Lake Manyara from the top of the escarpment, on the road to the crater.",
+  "file": "Lake Manyara National Park seen from Escarpment Lodge (1) (28581222315).jpg",
+  "by": "Richard Mortel",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg",
+  "taken": "Taken on 5 June 2016, 16:19",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "zanzibar-beach",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kizimkazi, Zanzibar, Tanzania",
+  "area": false,
+  "focus": 55,
+  "alt": "Small beach with coconut palms and thatched huts near Kizimkazi in the south of Zanzibar",
+  "caption": "A small beach south of Kizimkazi, Zanzibar.",
+  "file": "Beach Coconut Kizimkazi Zanzibar Nov26 A7CR 17906.jpg",
+  "by": "Timothy A. Gonsalves",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg",
+  "taken": "2026-11-13 08:01:54",
+  "w": 1920,
+  "h": 1080
+ },
+ {
+  "slug": "zanzibar-dhow",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Zanzibar, Tanzania",
+  "area": false,
+  "focus": 55,
+  "alt": "Sailing boat on the sea at sunset off Zanzibar",
+  "caption": "Boats off Zanzibar at sunset.",
+  "file": "Sunset on zanzibar.jpg",
+  "by": "Thomas Fuhrmann",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_zanzibar.jpg",
+  "taken": "2015-08-30 18:12:41",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "zanzibar-dongwe",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Dongwe, Zanzibar, Tanzania",
+  "area": false,
+  "focus": 55,
+  "alt": "Footprints on an empty white beach at Dongwe, Zanzibar",
+  "caption": "The beach at Dongwe, Zanzibar.",
+  "file": "Following the footsteps (43236732551).jpg",
+  "by": "Roberto Faccenda",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Following_the_footsteps_(43236732551).jpg",
+  "taken": "2018-03-27 13:38",
+  "w": 1920,
+  "h": 1282
+ },
+ {
+  "slug": "kilimanjaro-climb",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Mount Kilimanjaro, Tanzania",
+  "area": false,
+  "focus": 55,
+  "alt": "Climbers with backpacks walking up the rocky slope of Kilimanjaro towards the Lava Tower",
+  "caption": "On the way up to the Lava Tower, Kilimanjaro.",
+  "file": "Climbing toward the Lava Tower site, Kilimanjaro, -25 Aug. 2009 a.jpg",
+  "by": "Masa Sakano",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Climbing_toward_the_Lava_Tower_site,_Kilimanjaro,_-25_Aug._2009_a.jpg",
+  "taken": "2009-08-25 11:27",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "kilimanjaro-camp",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Barafu Camp, Mount Kilimanjaro, Tanzania",
+  "area": false,
+  "focus": 55,
+  "alt": "Coloured tents on the rocks at Barafu Camp with the snowy top of Kilimanjaro behind",
+  "caption": "Tents at Barafu Camp.",
+  "file": "DSCN8622 Barafu Camp.jpg",
+  "by": "Markventure Tour Guide",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:DSCN8622_Barafu_Camp.jpg",
+  "taken": "2024-06-24 12:36:04",
+  "w": 1920,
+  "h": 1440
  }
 ]

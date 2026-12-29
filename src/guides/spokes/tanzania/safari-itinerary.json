@@ -148,11 +148,11 @@
     },
     {
       "type": "h2",
-      "text": "The drives, honestly"
+      "text": "How long the drives take"
     },
     {
       "type": "table",
-      "caption": "How long it really takes",
+      "caption": "Driving times on the northern route",
       "head": [
         "From",
         "To",
