@@ -1,0 +1,9 @@
+---
+// Who took a photo, where, and under which licence. Used under or on top of every photo that is not our own.
+// The details come from src/data/photos.json, which tools/photo_get.py fills from Wikimedia Commons.
+import { media } from '../data/index.js';
+const { slug, over = false } = Astro.props;
+const m = media[slug];
+---
+{m?.by && <span class={over ? 'credit over' : 'credit'}>{over && `${m.place}. `}Photo: <a href={m.page} rel="noopener">{m.by}</a>, {m.licenceUrl ? <a href={m.licenceUrl} rel="noopener license">{m.licence}</a> : m.licence}</span>}
+{m && !m.by && <span class={over ? 'credit over' : 'credit'}>Photo: Safari Traveller library, Greater Kruger, South Africa</span>}

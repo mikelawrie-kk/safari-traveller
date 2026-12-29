@@ -32,7 +32,7 @@ const socials = Object.entries(settings.social).filter(([, v]) => v);
 <footer class="foot"><div class="wrap">
   <div class="cols">
     <div><img src="/brand/logo-horizontal-reversed.svg" alt="Safari Traveller" width="335" height="46" /><p>Safari lodges, camps and guides across {countries.length} African countries, with a real person to help you choose.</p><p><a href={`tel:${settings.phoneDisplay.replace(/\s/g, '')}`}>{settings.phoneDisplay}</a><br /><a href={`mailto:${settings.email}`}>{settings.email}</a></p></div>
-    <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/enquire/">Plan my safari</a></li><li><a href="/list-your-property/">List your property</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
+    <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/enquire/">Plan my safari</a></li><li><a href="/list-your-property/">List your property</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/photo-credits/">Photo credits</a></li></ul></div>
     <div><h2>Countries</h2><ul class="split2">{countries.map((c) => <li><a href={`/countries/${c.slug}/`}>{c.name}</a></li>)}</ul></div>
     <div><h2>Find</h2><ul><li><a href="/search/?kind=lodge">Safari lodges</a></li><li><a href="/guides/">Safari guides</a></li><li><a href="/map/">Explore by map</a></li><li><a href="/search/">Search everything</a></li></ul></div>
   </div>
@@ -41,7 +41,7 @@ const socials = Object.entries(settings.social).filter(([, v]) => v);
 <a class="wa" href={wa} aria-label="Chat to us on WhatsApp">WhatsApp us</a>
 <script is:inline>
 document.querySelector('.navbtn')?.addEventListener('click',e=>{const n=document.getElementById('nav');const o=n.classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
-document.querySelectorAll('img[data-fallback]').forEach(i=>{const f=()=>{if(i.dataset.done)return;i.dataset.done=1;i.src=i.dataset.fallback;const n=document.createElement('span');n.className='note';n.textContent='Safari Traveller library photo';i.parentElement.appendChild(n)};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f()});
+document.querySelectorAll('img[data-fallback]').forEach(i=>{const f=()=>{if(i.dataset.done)return;i.dataset.done=1;i.src=i.dataset.fallback;const n=document.createElement('span');n.className='note';n.textContent=i.dataset.note||'Library photo, not this property';i.parentElement.appendChild(n)};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f()});
 document.querySelectorAll('form.enq').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();const m=f.querySelector('.msg'),b=f.querySelector('button');const d=Object.fromEntries(new FormData(f));m.className='msg';
  if(!d.name.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){m.textContent='Please add your name and a valid email address so we can reply.';m.className='msg err';return}
  d.page=location.href;b.disabled=true;b.dataset.t=b.textContent;b.textContent='Sending';

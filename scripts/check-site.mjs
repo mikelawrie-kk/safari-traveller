@@ -13,5 +13,13 @@ for (const need of ['index.html', 'search/index.html', 'map/index.html', 'enquir
 const sm = fs.readdirSync(dist).filter((f) => /^sitemap-\d+\.xml$/.test(f)).map((f) => fs.readFileSync(path.join(dist, f), 'utf8')).join('');
 let idx = 0, hid = 0;
 for (const p of site.listings) { const rel = `${p.kind === 'guide' ? 'guides' : 'lodges'}/${p.slug}/`; const f = path.join(dist, rel, 'index.html'); if (!fs.existsSync(f)) continue; const has = /name="robots" content="noindex/.test(fs.readFileSync(f, 'utf8')); const inMap = sm.includes(`/${rel}<`); if (p.indexable) { idx++; if (has || !inMap) { console.log('FAIL should be indexable:', rel); fail++; } } else { hid++; if (!has || inMap) { console.log('FAIL should be hidden:', rel); fail++; } } }
+// Photo rule: a country page or guide shows photos taken in that country, every outside photo is credited on the page, and no photo is a stand-in
+const photos = Object.fromEntries(JSON.parse(fs.readFileSync(new URL('../src/data/photos.json', import.meta.url))).map((m) => [m.slug, m])); const ownPhotos = new Set(site.media.map((m) => m.slug)); let shots = 0;
+for (const c of site.countries) { const root = path.join(dist, 'countries', c.slug); const files = [path.join(root, 'index.html'), ...fs.readdirSync(root, { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => path.join(root, d.name, 'index.html'))];
+  for (const f of files) { const html = fs.readFileSync(f, 'utf8'); const rel = f.replace(dist, '/');
+    for (const slug of new Set([...html.matchAll(/\/media\/([a-z0-9-]+)-(?:1920|900)\.webp/g)].map((m) => m[1]))) { shots++; const m = photos[slug];
+      if (m ? !m.countries.includes(c.slug) : !(ownPhotos.has(slug) && c.slug === 'south-africa')) { console.log(`FAIL photo "${slug}" was not taken in ${c.name}: ${rel}`); fail++; }
+      if (m && html.includes(`/media/${slug}-1920.webp" alt`) && !html.includes(m.page.replaceAll('&', '&#38;')) && !html.includes(m.page) && !html.includes(m.page.replaceAll("'", '&#39;'))) { console.log(`FAIL photo "${slug}" has no credit: ${rel}`); fail++; } } } }
+console.log(`photos: ${shots} uses on country pages checked for the right country and a credit`);
 console.log(`indexing: ${idx} listing pages open to search engines, ${hid} hidden`);
 console.log(`${pages.length} pages checked, ${fail} problem(s)`); process.exit(fail ? 1 : 0);

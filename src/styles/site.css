@@ -155,3 +155,7 @@ textarea{min-height:120px}
 .guide .spokes img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block} .guide .spokes b{display:block;font-family:var(--display);font-weight:500;font-size:1.08rem;padding:12px 14px 2px} .guide .spokes span{display:block;font-size:.9rem;color:var(--lead-3);padding:0 14px 14px}
 .guide .spokes .up a{background:var(--sand)} .guide .spokes .up b{padding-top:14px}
 @media (max-width:700px){.guide .months .mrow{grid-template-columns:1fr}.guide .months .m i{display:none}.guide .chart .lab,.guide .chart .val{font-size:15px}}
+
+/* Photo credits */
+.credit{font-size:.8rem;color:var(--stone);display:inline} .credit a{color:inherit}
+.credit.over{position:absolute;right:10px;bottom:8px;z-index:1;font-size:.7rem;color:#f1ead9;background:rgba(43,36,32,.55);padding:2px 7px;border-radius:3px;max-width:calc(100% - 20px)} .credit.over a{color:#fff}

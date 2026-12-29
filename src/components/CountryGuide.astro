@@ -3,6 +3,8 @@
 // part="top": the short answer and quick facts. part="body": the sections, questions and sources.
 // Every fact in the guide file names its source; the numbers after a paragraph link to the source list.
 import Byline from './Byline.astro';
+import PhotoCredit from './PhotoCredit.astro';
+import { media } from '../data/index.js';
 const { g, c, part, reserveRows = [], stopoverCount = 0, spokes = [] } = Astro.props;
 const spokeBy = Object.fromEntries(spokes.map((x) => [x.slug, x]));
 const fill = (t) => String(t).replaceAll('{lodgeCount}', c.lodgeCount).replaceAll('{guideCount}', c.guideCount).replaceAll('{stopoverCount}', stopoverCount);
@@ -24,6 +26,7 @@ const q = (r) => `/search/?country=${encodeURIComponent(c.name)}&q=${encodeURICo
 {part === 'body' && <section class="sec guide"><div class="wrap">
   {g.sections.map((s) => <div class="gsec">
     <h2>{s.h2}</h2>
+    {s.image && <figure class="gfig photo"><img src={`/media/${s.image}-1920.webp`} alt={media[s.image]?.alt || ''} width="1920" height="1280" loading="lazy" /><figcaption>{media[s.image]?.caption} <PhotoCredit slug={s.image} /></figcaption></figure>}
     {s.body.map((b) => <p>{fill(b.text)}{nums(b.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>)}
     {s.table && <table class="gtable">{s.table.caption && <caption>{s.table.caption}</caption>}<thead><tr>{s.table.head.map((h) => <th scope="col">{h}</th>)}</tr></thead><tbody>{s.table.rows.map((r) => <tr>{r.map((v) => <td>{v}</td>)}</tr>)}</tbody></table>}
     {s.table?.cite && <p class="checked">Table sources:{nums(s.table.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>}

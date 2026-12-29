@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from './Card.astro';
+import PhotoCredit from './PhotoCredit.astro';
 import EnquiryForm from './EnquiryForm.astro';
 import { listings, libraryFor, settings } from '../data/index.js';
 const { p } = Astro.props;
@@ -18,8 +19,9 @@ const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ?
   <p class="sub" style="color:var(--stone)">{p.typeLabel} in {where}{p.featured ? '. Featured by Safari Traveller.' : '.'}</p>
   <div class="detail">
     <div>
-      {pics.length > 1 ? <div class="gallery"><img src={pics[0]} alt={`${p.name}, ${where}`} data-fallback={lib.src} width="900" height="675" /><div class="side">{pics.slice(1).map((u, i) => <img src={u} alt={`${p.name}, photo ${i + 2}`} loading="lazy" data-fallback={lib.src} width="450" height="338" />)}</div></div>
-        : <div class="gallery one" style="position:relative"><img src={pics[0] || lib.src} alt={pics[0] ? `${p.name}, ${where}` : lib.alt} data-fallback={lib.src} width="1200" height="675" />{!pics[0] && <span class="note">Safari Traveller library photo, not this property</span>}</div>}
+      {pics.length > 1 ? <div class="gallery"><img src={pics[0]} alt={`${p.name}, ${where}`} data-fallback={lib.src} data-note={lib.note} width="900" height="675" /><div class="side">{pics.slice(1).map((u, i) => <img src={u} alt={`${p.name}, photo ${i + 2}`} loading="lazy" data-fallback={lib.src} data-note={lib.note} width="450" height="338" />)}</div></div>
+        : <div class="gallery one" style="position:relative"><img src={pics[0] || lib.src} alt={pics[0] ? `${p.name}, ${where}` : lib.alt} data-fallback={lib.src} data-note={lib.note} width="1200" height="675" />{!pics[0] && <span class="note">{lib.note}</span>}</div>}
+      {!pics[0] && <PhotoCredit slug={lib.slug} />}
       <h2 style="margin-top:28px">About {p.name}</h2>
       <p>{p.summary}</p>
       <ul class="facts">
@@ -32,7 +34,7 @@ const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ?
         {p.rating && <li><b>Google rating</b>{p.rating.toFixed(1)} out of 5{p.reviews ? ` (${p.reviews.toLocaleString('en')} reviews)` : ''}</li>}
         {p.mapsUrl && <li><b>Location</b><a href={p.mapsUrl} rel="noopener nofollow">Open in Google Maps</a></li>}
       </ul>
-      <p style="font-size:.9rem;color:var(--stone)">Listing details are checked against public sources and may change. Photos belong to the property unless marked as a library photo. <a href="/list-your-property/">Is this your business? Update or claim it.</a></p>
+      <p style="font-size:.9rem;color:var(--stone)">Listing details are checked against public sources and may change. Photos belong to the property unless marked as an area or library photo (<a href="/photo-credits/">photo credits</a>). <a href="/list-your-property/">Is this your business? Update or claim it.</a></p>
     </div>
     <aside class="panel"><h2 style="font-size:1.35rem">Enquire about {p.name}</h2><p style="font-size:.95rem">Free, no obligation. We check availability and come back with prices.</p><EnquiryForm subject={p.name} propertyId={p.id} propertySlug={p.slug} button="Check availability" /></aside>
   </div>

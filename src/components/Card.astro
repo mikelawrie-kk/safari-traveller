@@ -8,8 +8,8 @@ const where = [p.reserve || p.hub, p.country].filter(Boolean).join(', ');
 <article class="card">
   {badge && <span class="badge">{badge}</span>}
   <div class="pic">
-    <img src={own || lib.src} alt={own ? `${p.name}, ${where}` : lib.alt} loading="lazy" width="600" height="450" data-fallback={lib.src} />
-    {!own && <span class="note">Safari Traveller library photo</span>}
+    <img src={own || lib.src} alt={own ? `${p.name}, ${where}` : lib.alt} loading="lazy" width="600" height="450" data-fallback={lib.src} data-note={lib.note} />
+    {!own && <span class="note">{lib.note}</span>}
   </div>
   <div class="body">
     <h3><a href={hrefFor(p)} rel={p.external ? 'noopener' : undefined}>{p.name}</a></h3>

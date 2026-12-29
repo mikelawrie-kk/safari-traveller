@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { photos, countries } from '../data/index.js';
+const groups = countries.map((c) => [c, photos.filter((m) => m.countries[0] === c.slug)]).filter(([, l]) => l.length);
+---
+<Base title="Photo credits" description="Who took the photos on Safari Traveller, where each one was taken, and the licence it is shared under.">
+<section class="sec guide"><div class="wrap">
+  <h1>Photo credits</h1>
+  <p>We would rather show you the real place than a stand-in. Photos of the Greater Kruger are mostly our own. The photos below were taken by other people, who share them under open licences. We have resized them and saved them in a smaller file format, and some are cropped on the page. The licence of each photo still applies to our copy.</p>
+  {groups.map(([c, list]) => <div class="gsec"><h2>{c.name}</h2><ul class="spokes credits">{list.map((m) => <li><img src={`/media/${m.slug}-900.webp`} alt={m.alt} width="900" height="600" loading="lazy" /><b>{m.place}</b><span>{m.caption}</span><span>By <a href={m.page} rel="noopener">{m.by}</a>, {m.licenceUrl ? <a href={m.licenceUrl} rel="noopener license">{m.licence}</a> : m.licence}</span></li>)}</ul></div>)}
+</div></section>
+</Base>

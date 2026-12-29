@@ -5,11 +5,12 @@
 import Base from '../../../layouts/Base.astro';
 import GuideBlocks from '../../../components/GuideBlocks.astro';
 import EnquiryForm from '../../../components/EnquiryForm.astro';
+import PhotoCredit from '../../../components/PhotoCredit.astro';
 import Byline from '../../../components/Byline.astro';
 import NewsStrip from '../../../components/NewsStrip.astro';
 import { person } from '../../../data/author.js';
 import lib from '../../../guides/sources.json';
-import { countries, settings, media } from '../../../data/index.js';
+import { countries, settings, media, imageObject } from '../../../data/index.js';
 export function getStaticPaths() {
   const files = import.meta.glob('../../../guides/spokes/*/*.json', { eager: true });
   const all = Object.entries(files).map(([path, m]) => ({ ...m.default, country: path.split('/').at(-2), slug: path.split('/').at(-1).replace('.json', '') }));
@@ -24,7 +25,7 @@ const checked = new Date(s.checked + 'T12:00:00Z').toLocaleDateString('en-GB', {
 const url = `${settings.siteUrl}/countries/${c.slug}/${s.slug}/`;
 const pillar = `/countries/${c.slug}/`;
 const schema = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'Article', headline: s.h1, description: s.description, url, dateModified: s.checked, image: `${settings.siteUrl}/media/${s.hero}-1920.webp`, isPartOf: { '@type': 'CollectionPage', url: `${settings.siteUrl}${pillar}` }, author: person, publisher: { '@type': 'Organization', name: 'Safari Traveller', url: settings.siteUrl } },
+  { '@type': 'Article', headline: s.h1, description: s.description, url, dateModified: s.checked, image: imageObject(s.hero), isPartOf: { '@type': 'CollectionPage', url: `${settings.siteUrl}${pillar}` }, author: person, publisher: { '@type': 'Organization', name: 'Safari Traveller', url: settings.siteUrl } },
   { '@type': 'BreadcrumbList', itemListElement: [['Countries', '/countries/'], [`${c.name} safari guide`, pillar], [s.h1, `/countries/${c.slug}/${s.slug}/`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${settings.siteUrl}${path}` })) },
   ...(s.faq?.length ? [{ '@type': 'FAQPage', mainEntity: s.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : []),
 ] };
@@ -33,7 +34,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
 <section class="hero small"><img src={`/media/${s.hero}-1920.webp`} alt={media[s.hero]?.alt || ''} width="1920" height="1280" /><div class="wrap">
   <p class="crumbs"><a href="/countries/">Countries</a> <span>/</span> <a href={pillar}>{c.name} safari guide</a></p>
   <h1>{s.h1}</h1>
-</div></section>
+</div><PhotoCredit slug={s.hero} over /></section>
 <section class="sec guide spoke"><div class="wrap">
   <p class="answer">{s.answer}{nums(s.answerCite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p>
   <Byline />
