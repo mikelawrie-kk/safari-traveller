@@ -165,3 +165,5 @@ textarea{min-height:120px}
 @media (max-width:700px){.hero.place{min-height:340px}.hero.place .wrap{padding-bottom:44px}}
 /* Photo credits page */
 .creditlist{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px 16px} .creditlist li{margin:0;font-size:.92rem;line-height:1.45} .creditlist img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);display:block;margin-bottom:8px} .creditlist b,.creditlist span{display:block}
+.spokes img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.credit:not(.over){display:block;margin-top:2px}
