@@ -1,157 +1,160 @@
 {
- "_note": "Gateway towns: where safari travellers commonly land, change planes or break the journey, so a night there before or after a safari is conceivable (Mike, 27 Dec 2026). A hotel, guesthouse or resort whose address is in one of these towns is kept on the site as a stopover stay. Each entry lists the spellings to look for in an address. Add or remove towns here; nothing else needs changing.",
- "South Africa": {
-  "Johannesburg": [
-   "Johannesburg",
-   "Sandton",
-   "Kempton Park",
-   "Rosebank",
-   "Midrand"
-  ],
-  "Pretoria": [
-   "Pretoria",
-   "Centurion"
-  ],
-  "Cape Town": [
-   "Cape Town"
-  ],
-  "Hoedspruit": [
-   "Hoedspruit"
-  ],
-  "Mbombela (Nelspruit)": [
-   "Nelspruit",
-   "Mbombela"
-  ],
-  "Hazyview": [
-   "Hazyview"
-  ],
-  "White River": [
-   "White River"
-  ],
-  "Phalaborwa": [
-   "Phalaborwa"
-  ],
-  "Durban": [
-   "Durban",
-   "Umhlanga"
-  ],
-  "Gqeberha (Port Elizabeth)": [
-   "Gqeberha",
-   "Port Elizabeth"
-  ],
-  "St Lucia": [
-   "St Lucia",
-   "Saint Lucia"
-  ]
- },
- "Botswana": {
-  "Maun": [
-   "Maun"
-  ],
-  "Kasane": [
-   "Kasane"
-  ],
-  "Gaborone": [
-   "Gaborone"
-  ]
- },
- "Kenya": {
-  "Nairobi": [
-   "Nairobi"
-  ],
-  "Nanyuki": [
-   "Nanyuki"
-  ],
-  "Naivasha": [
-   "Naivasha"
-  ],
-  "Mombasa": [
-   "Mombasa"
-  ]
- },
- "Tanzania": {
-  "Arusha": [
-   "Arusha"
-  ],
-  "Moshi": [
-   "Moshi"
-  ],
-  "Karatu": [
-   "Karatu"
-  ],
-  "Dar es Salaam": [
-   "Dar es Salaam",
-   "Dar es Salam"
-  ],
-  "Zanzibar": [
-   "Zanzibar",
-   "Kiwengwa",
-   "Bweleo",
-   "Dongwe",
-   "Bwejuu"
-  ],
-  "Pemba Island": [
-   "Pemba"
-  ]
- },
- "Namibia": {
-  "Windhoek": [
-   "Windhoek"
-  ],
-  "Swakopmund": [
-   "Swakopmund"
-  ],
-  "Walvis Bay": [
-   "Walvis Bay"
-  ]
- },
- "Zambia": {
-  "Lusaka": [
-   "Lusaka"
-  ],
-  "Livingstone": [
-   "Livingstone"
-  ],
-  "Mfuwe": [
-   "Mfuwe"
-  ]
- },
- "Zimbabwe": {
-  "Victoria Falls": [
-   "Victoria Falls"
-  ],
-  "Harare": [
-   "Harare"
-  ],
-  "Bulawayo": [
-   "Bulawayo"
-  ]
- },
- "Uganda": {
-  "Entebbe": [
-   "Entebbe"
-  ],
-  "Kampala": [
-   "Kampala"
-  ],
-  "Fort Portal": [
-   "Fort Portal"
-  ],
-  "Kisoro": [
-   "Kisoro"
-  ]
- },
- "Rwanda": {
-  "Kigali": [
-   "Kigali"
-  ],
-  "Musanze (Ruhengeri)": [
-   "Musanze",
-   "Ruhengeri"
-  ],
-  "Rubavu (Gisenyi)": [
-   "Rubavu",
-   "Gisenyi"
-  ]
- }
+  "_note": "Gateway towns: where safari travellers commonly land, change planes or break the journey, so a night there before or after a safari is conceivable (Mike, 27 Dec 2026). A hotel, guesthouse or resort whose address is in one of these towns is kept on the site as a stopover stay. Each entry lists the spellings to look for in an address. Add or remove towns here; nothing else needs changing.",
+  "South Africa": {
+    "Johannesburg": [
+      "Johannesburg",
+      "Sandton",
+      "Kempton Park",
+      "Rosebank",
+      "Midrand"
+    ],
+    "Pretoria": [
+      "Pretoria",
+      "Centurion"
+    ],
+    "Cape Town": [
+      "Cape Town"
+    ],
+    "Hoedspruit": [
+      "Hoedspruit"
+    ],
+    "Mbombela (Nelspruit)": [
+      "Nelspruit",
+      "Mbombela"
+    ],
+    "Hazyview": [
+      "Hazyview"
+    ],
+    "White River": [
+      "White River"
+    ],
+    "Phalaborwa": [
+      "Phalaborwa"
+    ],
+    "Durban": [
+      "Durban",
+      "Umhlanga"
+    ],
+    "Gqeberha (Port Elizabeth)": [
+      "Gqeberha",
+      "Port Elizabeth"
+    ],
+    "St Lucia": [
+      "St Lucia",
+      "Saint Lucia"
+    ]
+  },
+  "Botswana": {
+    "Maun": [
+      "Maun"
+    ],
+    "Kasane": [
+      "Kasane"
+    ],
+    "Gaborone": [
+      "Gaborone"
+    ]
+  },
+  "Kenya": {
+    "Nairobi": [
+      "Nairobi"
+    ],
+    "Nanyuki": [
+      "Nanyuki"
+    ],
+    "Naivasha": [
+      "Naivasha"
+    ],
+    "Mombasa": [
+      "Mombasa"
+    ]
+  },
+  "Tanzania": {
+    "Arusha": [
+      "Arusha"
+    ],
+    "Moshi": [
+      "Moshi"
+    ],
+    "Karatu": [
+      "Karatu"
+    ],
+    "Dar es Salaam": [
+      "Dar es Salaam",
+      "Dar es Salam"
+    ],
+    "Zanzibar": [
+      "Zanzibar",
+      "Kiwengwa",
+      "Bweleo",
+      "Dongwe",
+      "Bwejuu"
+    ],
+    "Pemba Island": [
+      "Pemba"
+    ]
+  },
+  "Namibia": {
+    "Windhoek": [
+      "Windhoek"
+    ],
+    "Swakopmund": [
+      "Swakopmund"
+    ],
+    "Walvis Bay": [
+      "Walvis Bay"
+    ]
+  },
+  "Zambia": {
+    "Lusaka": [
+      "Lusaka"
+    ],
+    "Livingstone": [
+      "Livingstone"
+    ],
+    "Mfuwe": [
+      "Mfuwe"
+    ]
+  },
+  "Zimbabwe": {
+    "Victoria Falls": [
+      "Victoria Falls"
+    ],
+    "Harare": [
+      "Harare"
+    ],
+    "Bulawayo": [
+      "Bulawayo"
+    ]
+  },
+  "Uganda": {
+    "Entebbe": [
+      "Entebbe"
+    ],
+    "Kampala": [
+      "Kampala"
+    ],
+    "Fort Portal": [
+      "Fort Portal"
+    ],
+    "Kabale": [
+      "Kabale"
+    ],
+    "Kisoro": [
+      "Kisoro"
+    ]
+  },
+  "Rwanda": {
+    "Kigali": [
+      "Kigali"
+    ],
+    "Musanze (Ruhengeri)": [
+      "Musanze",
+      "Ruhengeri"
+    ],
+    "Rubavu (Gisenyi)": [
+      "Rubavu",
+      "Gisenyi"
+    ]
+  }
 }

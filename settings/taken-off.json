@@ -1,6 +1,54 @@
 {
- "_note": "Listings taken off the site. Mike said yes on 29 December 2026 to these nine: each was filed as a lodge but is the park itself. They stay in the database export. To put one back, delete its line and rebuild. \"goesTo\" is where its old address on the live site will point after the move.",
+ "_note": "Listings taken off the site, each with Mike's yes: nine parks on 29 December 2026, and eight more later that day (see \"why\"). They stay in the database export. To put one back, delete its line and rebuild. \"slug\" is the slug on the live site. \"goesTo\" is where its old address on the live site will point after the move.",
  "ids": {
+  "3829": {
+   "name": "Murchison Falls Safari Packages - Safari Uganda Murchison Falls - Murchison Falls Tours & Holidays - Travelmonke Limited",
+   "slug": "murchison-falls-safari-packages-safari-uganda-murchison-falls-murchison-falls-tours-holidays-travelmonke-limited",
+   "goesTo": "/countries/uganda/murchison-falls-national-park/",
+   "why": "a tour advert, not a guide"
+  },
+  "4851": {
+   "name": "3 Days Murchison Falls Safari in Uganda",
+   "slug": "3-days-murchison-falls-safari-in-uganda",
+   "goesTo": "/countries/uganda/murchison-falls-national-park/",
+   "why": "a tour advert, not a guide"
+  },
+  "4882": {
+   "name": "Gorilla Heights Lodge",
+   "slug": "gorilla-heights-lodge",
+   "goesTo": "/lodges/gorilla-heights-lodge/",
+   "why": "listed twice, 4875 stays"
+  },
+  "4930": {
+   "name": "Akagera National Park",
+   "slug": "akagera-national-park",
+   "goesTo": "/countries/rwanda/akagera-national-park/",
+   "why": "the park itself, not a lodge"
+  },
+  "4965": {
+   "name": "Mikeno Lodge",
+   "slug": "mikeno-lodge",
+   "goesTo": "/countries/rwanda/",
+   "why": "in the Congo, not in Rwanda"
+  },
+  "5190": {
+   "name": "Nyungwe National Park",
+   "slug": "nyungwe-national-park",
+   "goesTo": "/countries/rwanda/nyungwe-national-park/",
+   "why": "the park itself, not a lodge"
+  },
+  "5199": {
+   "name": "Visit Akagera National Park",
+   "slug": "visit-akagera-national-park",
+   "goesTo": "/countries/rwanda/akagera-national-park/",
+   "why": "the park itself, not a lodge"
+  },
+  "5289": {
+   "name": "Gishwati-Mukura National Park and Biosphere Reserve",
+   "slug": "gishwati-mukura-national-park-and-biosphere-reserve",
+   "goesTo": "/countries/rwanda/",
+   "why": "the park itself, not a lodge"
+  },
   "5297": {
    "name": "Volcanoes National Park",
    "slug": "volcanoes-national-park",

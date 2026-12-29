@@ -1,0 +1,35 @@
+{
+ "_note": "Listings filed in the wrong country on the live site. The country here wins. Each was checked against its own address, and Mike said yes on 29 December 2026. To undo one, delete its line and rebuild. The live database still has the old country.",
+ "ids": {
+  "4983": {
+   "name": "Kabale Safari Club",
+   "country": "Uganda",
+   "was": "Rwanda",
+   "source": "Its own address: Kabale - Kisoro Rd, Kabale, Uganda"
+  },
+  "5132": {
+   "name": "Emirambi Gorilla Safari Lodge",
+   "country": "Uganda",
+   "was": "Rwanda",
+   "source": "Its own address: Bwindi Impenetrable National Park, Rushaga - Rubuguri, Uganda"
+  },
+  "5323": {
+   "name": "Orugano Bwindi Lodge: Bwindi Impenetrable National Park",
+   "country": "Uganda",
+   "was": "Rwanda",
+   "source": "Its own address: Nkuringo, Bwindi Impenetrable, Uganda"
+  },
+  "5328": {
+   "name": "Bwindi National Park Lodges",
+   "country": "Uganda",
+   "was": "Rwanda",
+   "source": "Its own address: Rubuguri Town, Uganda"
+  },
+  "5496": {
+   "name": "Safari 2 Gorilla Tours – Gorilla Trekking & Wildlife Safaris in East Africa",
+   "country": "Uganda",
+   "was": "Rwanda",
+   "source": "Its own address: Plot 2, Cohen A, Road, Kabale, Uganda"
+  }
+ }
+}

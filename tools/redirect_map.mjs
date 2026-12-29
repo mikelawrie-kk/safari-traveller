@@ -31,7 +31,7 @@ for (const u of urls) {
   if (pathname === '/public/property.php') {
     const s = searchParams.get('slug') || '';
     const byId = pathById[idByOld[s]];
-    if (gone[s]) { to = gone[s]; why = 'park, not a lodge: goes to its guide'; }
+    if (gone[s]) { to = gone[s]; why = 'taken off the site: goes to the nearest page'; }
     else if (byId && has(byId)) { to = byId; why = 'same listing, new address'; }
     else if (has(`/lodges/${s}/`)) { to = `/lodges/${s}/`; why = 'same place, new address'; }
     else if (has(`/guides/${s}/`)) { to = `/guides/${s}/`; why = 'same guide, new address'; }

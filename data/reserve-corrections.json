@@ -102,12 +102,26 @@
    "evidence": "checked by hand",
    "source": "Its own address is Akagera National Park."
   },
+  "5132": {
+   "name": "Emirambi Gorilla Safari Lodge",
+   "reserve": "Bwindi Impenetrable National Park",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "Its own address says Bwindi Impenetrable: Bwindi Impenetrable National Park, Rushaga - Rubuguri, Uganda"
+  },
   "5297": {
    "name": "Volcanoes National Park",
    "reserve": "Volcanoes National Park",
    "was": null,
    "evidence": "name",
    "km": null
+  },
+  "5323": {
+   "name": "Orugano Bwindi Lodge: Bwindi Impenetrable National Park",
+   "reserve": "Bwindi Impenetrable National Park",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "Its own address says Bwindi Impenetrable: Nkuringo, Bwindi Impenetrable, Uganda"
   },
   "5653": {
    "name": "Klaserie Drift Safari Camps",

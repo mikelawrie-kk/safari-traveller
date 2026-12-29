@@ -10,6 +10,7 @@ const fimg = read('data/featured-images.json').rows || [];
 const fog = read('data/featured-og.json');
 const indexing = read('settings/indexing.json');
 const takenOff = read('settings/taken-off.json').ids; // listings Mike has taken off the site
+const inCountry = read('settings/country-manual.json').ids; // listings filed in the wrong country on the live site
 const corr = read('data/reserve-corrections.json'); // made by tools/reserve_match.mjs
 const hubs = read('settings/hubs.json'); // gateway towns where a night before or after a safari is conceivable
 const hubOf = (country, address) => { for (const [hub, words] of Object.entries(hubs[country] || {})) if (words.some((w) => new RegExp('(^|[^a-z])' + w + '([^a-z]|$)', 'i').test(address || ''))) return hub; return null; };
@@ -34,7 +35,7 @@ for (const [id, list] of Object.entries(db.images || {})) for (const u of list) 
 
 const seen = new Set();
 const norm = (r, extra = {}) => {
-  const country = countryById[r.country_id];
+  const country = inCountry[r.id]?.country || countryById[r.country_id];
   const isGuide = ['tour_operator', 'guide'].includes(r.property_type);
   const ptype = tman[r.id]?.type || r.property_type;
   const name = cleanName(r.name);
