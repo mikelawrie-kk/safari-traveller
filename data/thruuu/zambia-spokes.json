@@ -1,0 +1,127 @@
+{
+  "country": "zambia",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all.",
+  "guides": [
+    {
+      "guide": "south-luangwa",
+      "phrase": "south luangwa national park",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b33ff9f8ae0c8065bf1bd44",
+      "peopleAlsoAsk": [
+        "Is South Luangwa worth visiting?",
+        "What's the worst rated national park?",
+        "When to go to South Luangwa?",
+        "How much does a safari in Zambia cost?"
+      ]
+    },
+    {
+      "guide": "kafue-national-park",
+      "phrase": "kafue national park",
+      "searchesPerMonth": 1000,
+      "report": "https://app.thruuu.com/view/6b33ffabb68d878be6024b7d",
+      "peopleAlsoAsk": [
+        "Is Kafue National Park worth visiting?",
+        "Can you self drive in Kafue National Park?",
+        "How much is the entry fee at Kafue National Park?",
+        "What is Kafue National Park known for?"
+      ]
+    },
+    {
+      "guide": "lower-zambezi",
+      "phrase": "lower zambezi national park",
+      "searchesPerMonth": 590,
+      "report": "https://app.thruuu.com/view/6b33ff72f3c50c6b20bc9997",
+      "peopleAlsoAsk": [
+        "Where is the Lower Zambezi National Park?",
+        "Where to stay in Lower Zambezi National Park?",
+        "What to do in Lower Zambezi?",
+        "What is the entrance fee for Lower Zambezi National Park?"
+      ]
+    },
+    {
+      "guide": "victoria-falls",
+      "phrase": "victoria falls zambia",
+      "searchesPerMonth": 1900,
+      "report": "https://app.thruuu.com/view/6b33ff5dd980f8456afc2d78",
+      "peopleAlsoAsk": [
+        "Is Victoria Falls in Zimbabwe or Zambia?",
+        "Is it safe to walk around Victoria Falls, Zimbabwe?",
+        "Is it worth going to the Zambia side of Victoria Falls?",
+        "What is so special about Victoria Falls?"
+      ]
+    },
+    {
+      "guide": "walking-safari",
+      "phrase": "walking safari zambia",
+      "searchesPerMonth": 140,
+      "report": "https://app.thruuu.com/view/6b33ff8016acaa7d6af2e492",
+      "peopleAlsoAsk": [
+        "How much does a safari in Zambia cost?",
+        "Is it safe for US citizens to travel to Zambia?",
+        "Is 70 too old to go on safari?",
+        "What is the safest African country for a safari?"
+      ]
+    },
+    {
+      "guide": "liuwa-plain",
+      "phrase": "liuwa plain national park",
+      "searchesPerMonth": 140,
+      "report": "https://app.thruuu.com/view/6b33ffa991e78865c65d7df9",
+      "peopleAlsoAsk": [
+        "How much does a safari to Zambia cost on average?",
+        "Is South Luangwa worth visiting?",
+        "What are the Big Five animals found in Zambia?",
+        "What is the best National Park in Botswana?"
+      ]
+    },
+    {
+      "guide": "kasanka-bats",
+      "phrase": "kasanka national park",
+      "searchesPerMonth": 110,
+      "report": "https://app.thruuu.com/view/6b34000b6c6c89b48abb97ec",
+      "peopleAlsoAsk": [
+        "Where is the bat migration in Zambia?",
+        "What are the Big Five animals found in Zambia?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit zambia",
+      "searchesPerMonth": 110,
+      "report": "https://app.thruuu.com/view/6b33ff5519e655cbde130551",
+      "peopleAlsoAsk": [
+        "Is Zambia cheap or expensive?",
+        "Is it safe to go to Zambia right now?",
+        "What is the best month to visit Zambia?",
+        "Which is better for safari, Zambia or Zimbabwe?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "zambia safari cost",
+      "searchesPerMonth": 30,
+      "report": "https://app.thruuu.com/view/6b33ff496c6c89b48abb97d6",
+      "peopleAlsoAsk": [
+        "Is Zambia expensive for safari?",
+        "Is it safe for US citizens to travel to Zambia?",
+        "How much does a 7 day African safari cost?",
+        "Which African country is the cheapest to visit for a safari?"
+      ]
+    },
+    {
+      "guide": "safari-itinerary",
+      "phrase": "zambia safari itinerary",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b3400833c938d7043fa7cbc",
+      "peopleAlsoAsk": [
+        "Is it safe for Americans to travel to Zambia right now?",
+        "Is Zambia expensive for safari?",
+        "How do you go to the bathroom on a safari?",
+        "Which month is the best for a safari in Zambia?"
+      ]
+    }
+  ]
+}

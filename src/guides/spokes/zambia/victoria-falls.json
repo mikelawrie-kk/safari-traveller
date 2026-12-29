@@ -1,0 +1,250 @@
+{
+  "checked": "2026-12-29",
+  "order": 4,
+  "hero": "victoria-falls-zambia-side",
+  "keyword": "victoria falls zambia",
+  "title": "Victoria Falls from Zambia: when to go, fees, Devil's Pool",
+  "h1": "Victoria Falls from the Zambian side",
+  "description": "Victoria Falls from Zambia: when there is water on this side and when there is not, the entry fee, Devil's Pool prices and rules, and the visa for both sides.",
+  "card": "When this side has water, and when to cross the bridge.",
+  "answer": "The month decides this. From February to July the Zambian side is excellent and very wet. By October and November it can be bare rock, and you should cross to Zimbabwe for the view. The low water has a prize of its own: Devil's Pool, open from about late August to late December, and only from the Zambian side. Bring US$30 for the entry fee, and stay two nights in Livingstone.",
+  "answerCite": [
+    "zm-falls",
+    "zm-devil",
+    "zm-vffee"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "108 m",
+          "high"
+        ],
+        [
+          "1,708 m",
+          "wide"
+        ],
+        [
+          "April",
+          "the most water"
+        ],
+        [
+          "November",
+          "the least"
+        ]
+      ],
+      "cite": [
+        "zm-vfwiki"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Is there water?"
+    },
+    {
+      "type": "table",
+      "caption": "The falls through the year",
+      "head": [
+        "Months",
+        "The Zambian side",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "January and February",
+          "Rising, hot and wet",
+          "Go, and take a raincoat"
+        ],
+        [
+          "March to May",
+          "In flood. The spray can hide the view",
+          "Get soaked on the Knife-Edge Bridge. Look for a rainbow by moonlight"
+        ],
+        [
+          "June and July",
+          "Still a lot of water, and clear",
+          "The best months for photos"
+        ],
+        [
+          "August and September",
+          "Dropping",
+          "Devil's Pool opens about the end of August"
+        ],
+        [
+          "October and November",
+          "Thin, or dry rock",
+          "Swim in Devil's Pool, then see the falls from Zimbabwe"
+        ],
+        [
+          "December",
+          "Low, starting to rise",
+          "Devil's Pool is usually still open"
+        ]
+      ],
+      "cite": [
+        "zm-falls",
+        "zm-devil"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "devils-pool",
+      "caption": "Devil's Pool. The edge is where it looks like it is."
+    },
+    {
+      "type": "h2",
+      "text": "Devil's Pool"
+    },
+    {
+      "type": "p",
+      "text": "It is a pool in the rock, right on the lip. You go by boat to Livingstone Island, and a guide takes you in. It looks like madness and it is run with strict rules. If the river is too strong, they say no and that is the end of it.",
+      "cite": [
+        "zm-devil",
+        "zm-falls"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Price.",
+          "d": "US$149 to US$159 for the short morning trip, US$189 to US$209 with high tea or lunch."
+        },
+        {
+          "t": "Age.",
+          "d": "From 8 for the island. From 12 to swim."
+        },
+        {
+          "t": "Swimming.",
+          "d": "Weak swimmers can be turned away."
+        },
+        {
+          "t": "The other pool.",
+          "d": "From January to late August they use Angel's Pool, if the river allows it."
+        },
+        {
+          "t": "Bilharzia.",
+          "d": "The German government advises against swimming in fresh water in Zambia. Ask a doctor."
+        }
+      ],
+      "cite": [
+        "zm-devil"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the falls cost to see"
+    },
+    {
+      "type": "table",
+      "caption": "Entry for an adult from abroad",
+      "head": [
+        "Side",
+        "Fee",
+        "Know this"
+      ],
+      "rows": [
+        [
+          "Zambia",
+          "US$20 or US$30",
+          "A rise to US$30 was agreed for January 2026. In December 2026 some still quoted US$20, so carry US$30"
+        ],
+        [
+          "Zimbabwe",
+          "US$58",
+          "Half for ages 6 to 12"
+        ]
+      ],
+      "cite": [
+        "zm-vffee"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Both sides open from six to six. One ticket is one entry: if you go out for lunch, you pay again. The game park upstream is separate, at US$10 a day.",
+      "cite": [
+        "zm-vffee"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Seeing both sides"
+    },
+    {
+      "type": "p",
+      "text": "Do it if you can. They are two different views, and a bridge joins them. Bring your passport. The KAZA visa costs US$50, lasts 30 days, and covers Zambia, Zimbabwe and day trips to Botswana. If you hold a British passport you need no visa for Zambia, but you do for Zimbabwe.",
+      "cite": [
+        "zm-entry",
+        "zm-stoked"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Chobe is a day trip from here too. Read [Victoria Falls and Botswana](/countries/botswana/victoria-falls-and-botswana/)."
+    },
+    {
+      "type": "h2",
+      "text": "Livingstone"
+    },
+    {
+      "type": "p",
+      "text": "The town has its own airport and rooms at every price, from backpackers to lodges on the river. It is also a good place to rest at the end of a safari."
+    },
+    {
+      "type": "p",
+      "text": "[See the places to stay in Livingstone](/search/?country=Zambia&q=Livingstone) on Safari Traveller."
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the whole of Zambia at high risk of malaria and recommends tablets. The American advice says the same, even for a short stay. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria",
+        "zm-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Most people end their trip here. See [the routes](/countries/zambia/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Victoria Falls in Zimbabwe or Zambia?",
+      "a": "Both. The Zambezi is the border and the falls lie across it. The Zambian town is Livingstone.",
+      "cite": [
+        "zm-vfwiki",
+        "zm-vffee"
+      ]
+    },
+    {
+      "q": "Is it worth going to the Zambian side of Victoria Falls?",
+      "a": "From February to July, yes. From late August to December, yes for Devil's Pool. For the view alone in October and November, no. Go to Zimbabwe.",
+      "cite": [
+        "zm-falls",
+        "zm-devil"
+      ]
+    },
+    {
+      "q": "What is so special about Victoria Falls?",
+      "a": "The whole Zambezi goes over an edge 1.7 km wide. The local name says it better: Mosi-oa-Tunya, the smoke that thunders.",
+      "cite": [
+        "zm-vfwiki"
+      ]
+    },
+    {
+      "q": "How long do you need at Victoria Falls?",
+      "a": "Two nights. One day for the falls, on both sides if you like, and one for the river.",
+      "cite": [
+        "zm-ten"
+      ]
+    },
+    {
+      "q": "Is Devil's Pool safe?",
+      "a": "It is only open to guided trips, and it closes when the river is too high. It is still a pool at the edge of a very big drop. If you are not sure, have the tea and watch.",
+      "cite": [
+        "zm-devil"
+      ]
+    }
+  ]
+}

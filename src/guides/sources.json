@@ -1166,5 +1166,169 @@
   "na-bots2": {
     "name": "Private Tours Cape Town: Namibia or Botswana",
     "url": "https://www.privatetourscapetown.com/es/blog/namibia-vs-botswana-safari"
+  },
+  "zm-entry": {
+    "name": "UK Government travel advice: Zambia entry requirements",
+    "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements"
+  },
+  "zm-uk": {
+    "name": "UK Government travel advice: Zambia, safety and driving",
+    "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+  },
+  "zm-us": {
+    "name": "US State Department: Zambia travel advisory and guidance (3 September 2026)",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/zambia.html"
+  },
+  "zm-sbtime": {
+    "name": "SafariBookings: best time to visit Zambia",
+    "url": "https://www.safaribookings.com/zambia/best-time"
+  },
+  "zm-sbtours": {
+    "name": "SafariBookings: Zambia safari tours and prices (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/zambia"
+  },
+  "zm-sbcost": {
+    "name": "SafariBookings: what a Zambia safari costs",
+    "url": "https://www.safaribookings.com/zambia-safari-costs"
+  },
+  "zm-cost": {
+    "name": "Experience Safari: Zambia safari cost, camps and flights (October 2026)",
+    "url": "https://experience-safari.com/zambia/safari-cost/"
+  },
+  "zm-fees": {
+    "name": "I Love Africa: Zambia park fees and visas (December 2026)",
+    "url": "https://www.iloveafrica.travel/guide/zambia-park-fees"
+  },
+  "zm-vffee": {
+    "name": "The Victoria Falls Planner: park fees and hours on both sides (December 2026)",
+    "url": "https://thevictoriafallsplanner.com/guides/park-fees-and-hours/"
+  },
+  "zm-sl": {
+    "name": "Safari Hub: South Luangwa guide (December 2026)",
+    "url": "https://safarihub.com/zambia/south-luangwa/"
+  },
+  "zm-slroute": {
+    "name": "South Luangwa Park: itineraries, transfers and costs (December 2026)",
+    "url": "https://southluangwapark.com/itinerary/"
+  },
+  "zm-fly": {
+    "name": "South Luangwa Park: flights and fares (December 2026)",
+    "url": "https://southluangwapark.com/flights/"
+  },
+  "zm-slwiki": {
+    "name": "Wikipedia: South Luangwa National Park",
+    "url": "https://en.wikipedia.org/wiki/South_Luangwa_National_Park"
+  },
+  "zm-rain": {
+    "name": "Weather2Travel: Mfuwe weather by month",
+    "url": "https://www.weather2travel.com/zambia/mfuwe/climate/"
+  },
+  "zm-lz": {
+    "name": "Visit Lower Zambezi: park facts, roads and camps",
+    "url": "https://visitlowerzambezi.com/"
+  },
+  "zm-lztime": {
+    "name": "Visit Lower Zambezi: best time to visit, month by month",
+    "url": "https://visitlowerzambezi.com/best-time-to-visit/"
+  },
+  "zm-lzexp": {
+    "name": "Expert Africa: Lower Zambezi National Park",
+    "url": "https://expertafrica.com/zambia/lower-zambezi-national-park"
+  },
+  "zm-canoe": {
+    "name": "Wild Chapter: Lower Zambezi canoe safaris",
+    "url": "https://wildchapter.com/lower-zambezi-canoe-safari/"
+  },
+  "zm-kaf": {
+    "name": "25South: Kafue National Park, roads, camping and fees (December 2026)",
+    "url": "https://25-south.com/destinations/zambia/kafue/"
+  },
+  "zm-kaftime": {
+    "name": "Visit Kafue: best time to visit, month by month",
+    "url": "https://visitkafue.com/best-time-to-visit/"
+  },
+  "zm-kafap": {
+    "name": "African Parks: Kafue",
+    "url": "https://www.africanparks.org/the-parks/kafue"
+  },
+  "zm-falls": {
+    "name": "Planet Safaris: Victoria Falls water levels by month (December 2026)",
+    "url": "https://www.planetsafaris.com/best-time-to-visit-victoria-falls/"
+  },
+  "zm-devil": {
+    "name": "Visit Victoria Falls: Devil's Pool season, prices and rules (November 2026)",
+    "url": "https://visit-victoriafalls.com/devils-pool/"
+  },
+  "zm-vfwiki": {
+    "name": "Wikipedia: Victoria Falls",
+    "url": "https://en.wikipedia.org/wiki/Victoria_Falls"
+  },
+  "zm-stoked": {
+    "name": "Stoked to Travel: Victoria Falls from Zambia and Zimbabwe (2026)",
+    "url": "https://www.stokedtotravel.com/victoria-falls-guide-visiting-from-zambia-zimbabwe/"
+  },
+  "zm-walk": {
+    "name": "African Safari Mag: walking safaris, where to go and who they suit (December 2026)",
+    "url": "https://www.africansafarimag.com/walking-safari"
+  },
+  "zm-walk2": {
+    "name": "Walking Safaris: the guide to walking safaris in Africa (run by a group that owns camps)",
+    "url": "https://walkingsafaris.com/"
+  },
+  "zm-walk3": {
+    "name": "Stanley Safaris: the guide to safaris in Zambia",
+    "url": "https://stanley-safaris.com/blog/the-ultimate-guide-to-safaris-in-zambia/"
+  },
+  "zm-walk4": {
+    "name": "Jacada Travel: walking safaris in Zambia",
+    "url": "https://www.jacadatravel.com/africa/zambia/travel-guides/guide-to-zambia-walking-safaris/"
+  },
+  "zm-mobile": {
+    "name": "Robin Pope Safaris: mobile walking safaris, dates and rates",
+    "url": "https://www.robinpopesafaris.net/safaris/the-mobile-walking-safaris/"
+  },
+  "zm-liuwa": {
+    "name": "Visit Liuwa: the park's own site",
+    "url": "https://visitliuwa.org/"
+  },
+  "zm-liuwa2": {
+    "name": "Expert Africa: Liuwa Plain month by month",
+    "url": "https://www.expertafrica.com/zambia/liuwa-plain-national-park"
+  },
+  "zm-liuwa3": {
+    "name": "See Africa: Liuwa Plain guide (August 2026)",
+    "url": "https://see.africa/liuwa-plain-national-park-guide/"
+  },
+  "zm-liuwaap": {
+    "name": "African Parks: Liuwa Plain",
+    "url": "https://www.africanparks.org/the-parks/liuwa-plain"
+  },
+  "zm-liuwawiki": {
+    "name": "Wikipedia: Liuwa Plain National Park",
+    "url": "https://en.wikipedia.org/wiki/Liuwa_Plain_National_Park"
+  },
+  "zm-bats": {
+    "name": "Lessexplore: the Kasanka bat migration (November 2026)",
+    "url": "https://lessexplore.com/kasanka-bat-migration-zambia-guide/"
+  },
+  "zm-bats2": {
+    "name": "Zambia Tourism: Everwild camp confirmed for the 2026 bat season",
+    "url": "https://www.zambiatourism.com/everwild-confirms-operations-for-2026-kasanka-bat-migration-season/"
+  },
+  "zm-tips": {
+    "name": "African Signature: tipping in Zambia",
+    "url": "https://africansignature.com/safari-tipping-in-zambia-complete-guide/"
+  },
+  "zm-bots": {
+    "name": "SafariFind: Zambia or Botswana (July 2026)",
+    "url": "https://safarifind.com/blog/zambia-safari-vs-botswana-wildlife-cost-best-parks-2026"
+  },
+  "zm-zim": {
+    "name": "Private Tours Cape Town: Zambia or Zimbabwe (2026)",
+    "url": "https://www.privatetourscapetown.com/blog/zambia-vs-zimbabwe-safari"
+  },
+  "zm-ten": {
+    "name": "The Wanderlust Effect: five safari countries compared (2026)",
+    "url": "https://www.thewanderlusteffect.com/comparing-five-countries-safari-southern-africa/"
   }
 }

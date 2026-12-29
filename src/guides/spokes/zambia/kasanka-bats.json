@@ -1,0 +1,195 @@
+{
+  "checked": "2026-12-29",
+  "order": 7,
+  "hero": "kasanka-bats",
+  "keyword": "kasanka national park",
+  "title": "Kasanka bat migration: dates, where to stay and how to visit",
+  "h1": "The bats of Kasanka National Park",
+  "description": "The Kasanka bat migration in Zambia: when the fruit bats come and go, how many there really are, the hides, where you can stay, the road from Lusaka and what it costs.",
+  "card": "A sky full of fruit bats, for a few weeks in November.",
+  "answer": "Go in the middle of November. Every year fruit bats gather in one small patch of swamp forest in Kasanka, and at dusk they all leave at once. They start arriving in late October and are gone by about the middle of December. Stay two nights, so that you get two evenings and a morning in the hide.",
+  "answerCite": [
+    "zm-bats"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "Mid-November",
+          "the safest dates"
+        ],
+        [
+          "2 evenings",
+          "at the least"
+        ],
+        [
+          "7 hours",
+          "by tar from Lusaka"
+        ],
+        [
+          "US$10",
+          "park fee, a day"
+        ]
+      ],
+      "cite": [
+        "zm-bats",
+        "zm-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How many bats?"
+    },
+    {
+      "type": "p",
+      "text": "The number you will read is ten million. That is the estimate of the Kasanka Trust. In 2019 researchers counted them with cameras over five evenings in November and got about 857,000. So nobody really knows. Standing under them, you will not care.",
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kasanka-puku",
+      "caption": "A puku ram at Kasanka."
+    },
+    {
+      "type": "h2",
+      "text": "How to see them"
+    },
+    {
+      "type": "steps",
+      "title": "An evening and a morning",
+      "items": [
+        {
+          "t": "Late afternoon",
+          "d": "Climb the Fibwe hide, about 18 metres up a mahogany tree, by ladder. Look for sitatunga in the swamp below while you wait."
+        },
+        {
+          "t": "Dusk",
+          "d": "They go. The sky fills with them."
+        },
+        {
+          "t": "Before five the next morning",
+          "d": "Back to the hide in the dark, to see them come home."
+        },
+        {
+          "t": "Then",
+          "d": "Breakfast. You have earned it."
+        }
+      ],
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you do not like heights or ladders, say so when you book. There are other platforms.",
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where to stay"
+    },
+    {
+      "type": "p",
+      "text": "This changes from year to year, so check before you pay. In 2026 Wasa Lodge, the old base in the park, was closed. Everwild ran a camp of six tents from 25 October to 1 December. The Kasanka Trust has campsites, a simple tented camp and a few rooms. No dates for 2027 had been published on the pages we read.",
+      "cite": [
+        "zm-bats",
+        "zm-bats2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "table",
+      "caption": "Three ways",
+      "head": [
+        "How",
+        "Time",
+        "Know this"
+      ],
+      "rows": [
+        [
+          "Drive from Lusaka",
+          "About 7 hours",
+          "Tar to the gate. Fill up at Serenje"
+        ],
+        [
+          "Road transfer",
+          "About 7 hours",
+          "US$750 a vehicle with the 2026 camp"
+        ],
+        [
+          "Charter flight",
+          "90 minutes from Lusaka, about an hour from Mfuwe",
+          "It joins up well with South Luangwa"
+        ]
+      ],
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What else is there"
+    },
+    {
+      "type": "p",
+      "text": "Kasanka is small, 390 km², and quiet. There are puku, hippo, crocodile, sitatunga and very good birds. It is not a park for big game.",
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Take cash, a torch and everything else you need. There is little or no phone signal.",
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the whole of Zambia at high risk of malaria and recommends tablets. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Put it together with [South Luangwa](/countries/zambia/south-luangwa/) or [Liuwa Plain](/countries/zambia/liuwa-plain/) on [a November trip](/countries/zambia/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is the bat migration in Zambia?",
+      "a": "In Kasanka National Park, near Serenje in the Central Province. The bats all use one small piece of swamp forest.",
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "q": "When is the Kasanka bat migration?",
+      "a": "From late October to about the middle of December, with the most bats in November. It depends on the rain and the fruit.",
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "q": "Can you see the bats for yourself, without a tour?",
+      "a": "Yes. The road is tar to the gate, and the Kasanka Trust has campsites. Book first.",
+      "cite": [
+        "zm-bats"
+      ]
+    },
+    {
+      "q": "Is it dangerous to be near the bats?",
+      "a": "You watch from a hide and nobody touches them. Do not handle a bat, alive or dead, and do not go into the roost.",
+      "cite": []
+    }
+  ]
+}

@@ -1385,5 +1385,293 @@
   "caption": "Moonrise at Desert Camp. This part is free.",
   "by": "Christoph Strässler",
   "focus": 50
+ },
+ {
+  "slug": "luangwa-leopard",
+  "file": "Leopard (South Luangwa National Park).jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "South Luangwa National Park, Zambia",
+  "area": true,
+  "alt": "Face of a leopard looking straight at the camera at night in South Luangwa National Park",
+  "caption": "A leopard on a night drive in South Luangwa.",
+  "by": "I've Got It On Film!",
+  "focus": 40
+ },
+ {
+  "slug": "luangwa-elephant-calf",
+  "file": "Female Calf Bush Elephant Walking Luangwa Jul23 A7C 05735.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "South Luangwa National Park, Zambia",
+  "area": true,
+  "alt": "Elephant cow and her calf walking past in South Luangwa National Park",
+  "caption": "A cow and her calf in South Luangwa.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 55
+ },
+ {
+  "slug": "luangwa-elephant-herd",
+  "file": "Herd Bush Elephants Lupande Zambia Jul23 A7C 06143.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Upper Lupande, South Luangwa, Zambia",
+  "area": false,
+  "alt": "Elephant family crossing an opening of yellow grass in front of big green trees next to South Luangwa",
+  "caption": "Elephants crossing an opening at Upper Lupande, next to the park.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 70
+ },
+ {
+  "slug": "buffalo-skull",
+  "file": "Weathered Buffalo Skull Lupande Zambia Jul23 A7C 06119.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Upper Lupande, South Luangwa, Zambia",
+  "area": false,
+  "alt": "Weathered buffalo skull lying on the ground at Upper Lupande in Zambia",
+  "caption": "An old buffalo skull at Upper Lupande. On foot, you stop for this.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 50
+ },
+ {
+  "slug": "luangwa-wild-dog",
+  "file": "African Wild Dog Standing Lupande Jul23 A7C 06146.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Upper Lupande, South Luangwa, Zambia",
+  "area": true,
+  "alt": "African wild dog standing side-on in short grass next to South Luangwa",
+  "caption": "A wild dog at Upper Lupande, next to South Luangwa.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 45
+ },
+ {
+  "slug": "luangwa-hippo-herd",
+  "file": "Herd Hippo Stream Lupande Zambia Jul23 A7C 06221.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Upper Lupande, South Luangwa, Zambia",
+  "area": false,
+  "alt": "Herd of hippos walking off a sandy bank into the water at Upper Lupande in Zambia",
+  "caption": "A herd of hippo getting up and going back to the water.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 65
+ },
+ {
+  "slug": "kafue-elephant",
+  "file": "Male Bush Elephant Crossing Road Kafue Jul23 A7R 05179.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Kafue National Park, Zambia",
+  "area": true,
+  "alt": "Young elephant bull crossing a gravel road in Kafue National Park with its trunk held out",
+  "caption": "A young bull crossing the road in Kafue, smelling the vehicle.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 50
+ },
+ {
+  "slug": "kafue-river",
+  "file": "Kafue River Hook Downstream Zambia Jul23 A7C 05328.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Kafue River, Zambia",
+  "area": false,
+  "alt": "Wide blue Kafue River with green trees along the bank",
+  "caption": "The Kafue River, from the Mumbwa side.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 55
+ },
+ {
+  "slug": "kafue-puku",
+  "file": "Puku Fawn Suckling Kafue Jul23 A7R 05264.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Kafue National Park, Zambia",
+  "area": true,
+  "alt": "Puku feeding her fawn in early light in Kafue National Park",
+  "caption": "A puku and her fawn, early morning in Kafue.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 50
+ },
+ {
+  "slug": "kafue-river-lodge",
+  "file": "Pippon Cottage Kafue River Zambia Jul23 A7C 05640.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Kafue River, Mumbwa, Zambia",
+  "area": false,
+  "alt": "Thatched lodge cottage between trees on the bank of the Kafue River",
+  "caption": "A cottage on the Kafue River.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 50
+ },
+ {
+  "slug": "mfuwe-aircraft",
+  "file": "Proflight JetStream41 9J-PCX Mfuwe Zambia Jul23 R16 07452.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Mfuwe Airport, Zambia",
+  "area": false,
+  "alt": "Proflight Zambia propeller aircraft with its door open on the tarmac at Mfuwe Airport",
+  "caption": "The plane from Lusaka, at Mfuwe.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 60
+ },
+ {
+  "slug": "lower-zambezi-river",
+  "file": "Island in the Zambezi River at Mana Pools National Park-1.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Zambezi River, facing the Lower Zambezi, Zambia",
+  "area": false,
+  "alt": "Trees on an island in the Zambezi with the blue wall of the Zambian escarpment behind",
+  "caption": "The Zambezi and the hills of the Lower Zambezi, seen from the Mana Pools side.",
+  "by": "Babakathy",
+  "focus": 60
+ },
+ {
+  "slug": "african-skimmer",
+  "file": "Rynchops flavirostris.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Chiawa, Lower Zambezi National Park, Zambia",
+  "area": true,
+  "alt": "African skimmer with a long red and yellow bill standing on wet sand in the Lower Zambezi",
+  "caption": "An African skimmer on the sand at Chiawa.",
+  "by": "Robert Muckley",
+  "focus": 55
+ },
+ {
+  "slug": "victoria-falls-zambia-side",
+  "file": "Mosi-oa-Tunya, Livingstone (20260519-P1075665).jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Victoria Falls, Livingstone, Zambia",
+  "area": true,
+  "only": true,
+  "alt": "White water pouring over Victoria Falls between green trees, seen from the Zambian side",
+  "caption": "The falls from the Zambian side in May.",
+  "by": "Matti Blume",
+  "focus": 50
+ },
+ {
+  "slug": "devils-pool",
+  "file": "Tourists swimming at Victoria Falls.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Devil's Pool, Victoria Falls, Livingstone, Zambia",
+  "area": false,
+  "alt": "Two people swimming in a rock pool at the very edge of Victoria Falls",
+  "caption": "Devil's Pool. The edge is where it looks like it is.",
+  "by": "Ian Restall",
+  "focus": 55
+ },
+ {
+  "slug": "zambezi-cruise",
+  "file": "Zambezi Speedboat Tour, Livingstone (20260521-P1086675).jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Zambezi River, Livingstone, Zambia",
+  "area": true,
+  "only": true,
+  "alt": "Double-decker tour boat with thatched roofs on the Zambezi River above Victoria Falls",
+  "caption": "A cruise boat on the Zambezi above the falls.",
+  "by": "Matti Blume",
+  "focus": 60
+ },
+ {
+  "slug": "zambezi-islands",
+  "file": "Río Zambeze, Zambia-Zimbabue, 2018-07-27, DD 26.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Zambezi River, Zambia and Zimbabwe",
+  "area": false,
+  "alt": "The Zambezi River and its islands from the air with the spray of Victoria Falls on the horizon",
+  "caption": "The Zambezi from the air. The white on the horizon is the falls.",
+  "by": "Diego Delso",
+  "focus": 45
+ },
+ {
+  "slug": "liuwa-wildebeest",
+  "file": "Gnus in Liuwa Plain National Park 04.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Liuwa Plain National Park, Zambia",
+  "area": true,
+  "alt": "Blue wildebeest grazing alone on the open plain at Liuwa in Zambia",
+  "caption": "One of about 47,000. Liuwa Plain.",
+  "by": "S1m0nB3rry",
+  "focus": 55
+ },
+ {
+  "slug": "liuwa-lioness",
+  "file": "Lions in Liuwa Plain National Park 01.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Liuwa Plain National Park, Zambia",
+  "area": true,
+  "alt": "Lioness lying in the shade of a tree at Liuwa Plain in Zambia",
+  "caption": "A lioness in the shade at Liuwa Plain.",
+  "by": "S1m0nB3rry",
+  "focus": 60
+ },
+ {
+  "slug": "liuwa-storm",
+  "file": "Liuwa Plain National Park 04.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Liuwa Plain National Park, Zambia",
+  "area": false,
+  "alt": "Rain falling from a dark cloud at sunset over the flat plain at Liuwa in Zambia",
+  "caption": "Rain on its way across Liuwa Plain.",
+  "by": "S1m0nB3rry",
+  "focus": 60
+ },
+ {
+  "slug": "kasanka-bats",
+  "file": "Kasanka National Park Bat feast-2.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Kasanka National Park, Zambia",
+  "area": true,
+  "alt": "Thousands of fruit bats in a dark blue evening sky over Kasanka with a man looking up at them",
+  "caption": "Bats leaving the roost at Kasanka.",
+  "by": "Sybryn",
+  "focus": 60
+ },
+ {
+  "slug": "kasanka-puku",
+  "file": "Kobus vardonii b.jpg",
+  "countries": [
+   "zambia"
+  ],
+  "place": "Kasanka National Park, Zambia",
+  "area": false,
+  "alt": "Puku ram standing in short green grass in Kasanka National Park",
+  "caption": "A puku ram at Kasanka.",
+  "by": "Ryanvanhuyssteen",
+  "focus": 45
  }
 ]

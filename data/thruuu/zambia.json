@@ -1,0 +1,162 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "zambia safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b33ff649b67bb4c229d45b4",
+  "searchVolume": 720,
+  "cpcUsd": 10.47,
+  "competition": "MEDIUM (38/100)",
+  "topPages": [
+    "safaribookings.com",
+    "andbeyond.com",
+    "go2africa.com",
+    "wildplanetadventures.com",
+    "pollygoes.com",
+    "trailfinders.com",
+    "yellowzebrasafaris.com",
+    "audleytravel.com",
+    "responsibletravel.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Guided walking",
+        "pattern": "walking safari"
+      },
+      {
+        "item": "River and canoe",
+        "pattern": "canoe"
+      },
+      {
+        "item": "Quiet parks",
+        "pattern": "quiet"
+      },
+      {
+        "item": "Budget range",
+        "pattern": "us\\$\\s?\\d"
+      },
+      {
+        "item": "Night drives",
+        "pattern": "night drive"
+      },
+      {
+        "item": "Dry season",
+        "pattern": "dry season"
+      },
+      {
+        "item": "Green or emerald season",
+        "pattern": "green season|emerald"
+      },
+      {
+        "item": "Bush flights",
+        "pattern": "small plane|small aircraft"
+      },
+      {
+        "item": "Soft bag limit",
+        "pattern": "soft bag"
+      },
+      {
+        "item": "US dollar notes",
+        "pattern": "dollar notes"
+      },
+      {
+        "item": "US advisory",
+        "pattern": "state department|united states"
+      },
+      {
+        "item": "Tigerfishing",
+        "pattern": "tigerfish"
+      },
+      {
+        "item": "Cheetah brought back to Luangwa",
+        "pattern": "cheetah"
+      },
+      {
+        "item": "Bush camps",
+        "pattern": "bush camp"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "Does Zambia have good safaris?",
+        "pattern": "does zambia have good safaris"
+      },
+      {
+        "item": "How much does a safari cost?",
+        "pattern": "how much does a safari cost in zambia"
+      },
+      {
+        "item": "Safe for US citizens?",
+        "pattern": "safe for us citizens"
+      },
+      {
+        "item": "Safest African country",
+        "pattern": "safest african country"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "How to go",
+        "pattern": "getting around"
+      },
+      {
+        "item": "Where to stay",
+        "pattern": "places to stay"
+      },
+      {
+        "item": "Why go",
+        "pattern": "reason to choose"
+      },
+      {
+        "item": "When to visit",
+        "pattern": "when to go"
+      },
+      {
+        "item": "What can you see",
+        "pattern": "big five"
+      }
+    ],
+    "Places named": [
+      {
+        "item": "South Luangwa",
+        "pattern": "south luangwa"
+      },
+      {
+        "item": "Lower Zambezi",
+        "pattern": "lower zambezi"
+      },
+      {
+        "item": "Kafue",
+        "pattern": "kafue"
+      },
+      {
+        "item": "Busanga Plains",
+        "pattern": "busanga"
+      },
+      {
+        "item": "Victoria Falls",
+        "pattern": "victoria falls"
+      },
+      {
+        "item": "Livingstone",
+        "pattern": "livingstone"
+      },
+      {
+        "item": "Lusaka",
+        "pattern": "lusaka"
+      },
+      {
+        "item": "Liuwa Plain",
+        "pattern": "liuwa"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      }
+    ]
+  }
+}

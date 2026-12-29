@@ -16,6 +16,13 @@
    "evidence": "checked by hand",
    "source": "https://www.safari.com/sabi-sabi (describes Sabi Sabi as a property within the Sabi Sand); the listing's own Google address also reads 'Sabi Sabi Private Game Reserve, Sabie Game Reserve'. Was tagged Kruger National Park."
   },
+  "1694": {
+   "name": "Mfuwe Lodge, The Bushcamp Company",
+   "reserve": "South Luangwa National Park",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "https://en.wikipedia.org/wiki/Tourism_in_Zambia lists Mfuwe Lodge as a safari lodge overlooking Mfuwe Lagoon in South Luangwa National Park."
+  },
   "2190": {
    "name": "Somalisa Camp",
    "reserve": "Hwange National Park",
@@ -250,6 +257,13 @@
    "was": null,
    "evidence": "checked by hand",
    "source": "Its own website lodge23.co.za describes it as \"on the banks of the Sabie River in the Kruger National Park\"."
+  },
+  "7613": {
+   "name": "Time + Tide Luwi Camp",
+   "reserve": "South Luangwa National Park",
+   "was": null,
+   "evidence": "checked by hand",
+   "source": "https://www.zambiawalkingsafaris.com/NormanCarrWalkingSafaris.php places Luwi camp on the Luwi river inside South Luangwa National Park; https://experience-safari.com/zambia/safari-cost/ lists it with the South Luangwa camps."
   },
   "7835": {
    "name": "Mara Olapa Camp",

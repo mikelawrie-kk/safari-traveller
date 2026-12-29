@@ -1,0 +1,243 @@
+{
+  "checked": "2026-12-29",
+  "order": 9,
+  "hero": "kafue-river-lodge",
+  "keyword": "zambia safari cost",
+  "title": "Zambia safari cost: real prices, camps, flights and fees",
+  "h1": "What a Zambia safari costs",
+  "description": "What a Zambia safari costs: prices a day by style, real trips and what they were listed at, camp rates, internal flights, park fees, levies, the visa and tips.",
+  "card": "Prices a day, camp by camp, and what gets added.",
+  "answer": "Reckon on US$234 to US$331 a person a day for a group camping trip, US$397 to US$751 a night for a lodge near Mfuwe, and US$731 to US$1,200 a night for a bush camp. The best-known camps go above US$1,800. Then add the internal flights, at about US$370 to US$480 return each. The park fees are only US$20 to US$25 a day, but the levies on top are not small.",
+  "answerCite": [
+    "zm-cost"
+  ],
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Lowest published price of each style, a person (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "Group camping, a day",
+          234
+        ],
+        [
+          "Lodge near Mfuwe, a night",
+          397
+        ],
+        [
+          "Bush camp, a night",
+          731
+        ],
+        [
+          "Fly-in trip, a day",
+          772
+        ],
+        [
+          "Top camp, a night",
+          1330
+        ]
+      ],
+      "note": "For two people sharing, without international flights. Prices published for 2026.",
+      "cite": [
+        "zm-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Real trips and what they were listed at"
+    },
+    {
+      "type": "table",
+      "caption": "Listed on SafariBookings on 29 December 2026, a person",
+      "head": [
+        "Trip",
+        "Type",
+        "Price"
+      ],
+      "rows": [
+        [
+          "4 days, South Luangwa",
+          "Private, mid-range",
+          "US$774"
+        ],
+        [
+          "3 days, Lower Zambezi",
+          "Shared, budget",
+          "US$957"
+        ],
+        [
+          "6 days, camping in Kafue",
+          "Shared, budget",
+          "US$1,265"
+        ],
+        [
+          "7 days, South Luangwa and Kafue",
+          "Private, mid-range",
+          "US$3,924 to US$4,144"
+        ],
+        [
+          "10 days, South Luangwa and Livingstone",
+          "Private, luxury",
+          "US$6,368 to US$7,704"
+        ],
+        [
+          "9 days, the main parks",
+          "Private, luxury",
+          "US$6,343 to US$9,200"
+        ]
+      ],
+      "cite": [
+        "zm-sbtours"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "mfuwe-aircraft",
+      "caption": "The plane from Lusaka, at Mfuwe."
+    },
+    {
+      "type": "h2",
+      "text": "Why it adds up"
+    },
+    {
+      "type": "p",
+      "text": "Three things. Many camps open for only half the year. The parks are far apart, so you fly. And the levies: a camp may charge US$90 to US$110 a night for \"park fees and conservation\", when the gate fee is US$25. Ask what is in the rate before you compare two camps.",
+      "cite": [
+        "zm-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What gets added"
+    },
+    {
+      "type": "table",
+      "caption": "Extras to budget for",
+      "head": [
+        "What",
+        "About how much"
+      ],
+      "rows": [
+        [
+          "Lusaka to Mfuwe and back",
+          "From US$373"
+        ],
+        [
+          "Lusaka to the Lower Zambezi and back",
+          "From US$483"
+        ],
+        [
+          "Lusaka to Livingstone and back",
+          "From US$426"
+        ],
+        [
+          "Park fee",
+          "US$25 a day in South Luangwa and the Lower Zambezi, US$20 in Kafue"
+        ],
+        [
+          "Visa, if you need one",
+          "US$50. British and American visitors do not"
+        ],
+        [
+          "Victoria Falls, Zambian side",
+          "Carry US$30"
+        ],
+        [
+          "Guide",
+          "US$10 to US$20 a guest a day"
+        ],
+        [
+          "Scout on a walk",
+          "US$5 to US$10 a guest"
+        ],
+        [
+          "Camp staff",
+          "US$10 to US$20 a guest a day, in the box"
+        ]
+      ],
+      "cite": [
+        "zm-cost",
+        "zm-fees",
+        "zm-tips",
+        "zm-vffee",
+        "zm-us",
+        "zm-entry"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A child of 5 to 13 pays half at the park gates and under 5 is free. The camps have their own rules for children, so ask.",
+      "cite": [
+        "zm-fees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Go in June.",
+          "d": "One group of bush camps charges US$809 a night in June and US$951 from July."
+        },
+        {
+          "t": "Stay longer in fewer places.",
+          "d": "Some camps let you stay six nights and pay for five, and every place you drop is a flight you do not buy."
+        },
+        {
+          "t": "Mix them.",
+          "d": "Three nights in a lodge near the gate, then two in a bush camp."
+        },
+        {
+          "t": "Go by road.",
+          "d": "Camping with a group is the cheapest real safari here."
+        },
+        {
+          "t": "Do one park properly.",
+          "d": "Five nights in South Luangwa costs less than two parks and a flight between them."
+        }
+      ],
+      "cite": [
+        "zm-cost",
+        "zm-slroute"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare it with [what a Botswana safari costs](/countries/botswana/safari-cost/), or go to [the routes](/countries/zambia/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Zambia expensive for a safari?",
+      "a": "The good camps are, because they are remote and open for half the year. It is still cheaper than Botswana for a similar trip: one comparison says by 40 to 50%.",
+      "cite": [
+        "zm-cost",
+        "zm-bots"
+      ]
+    },
+    {
+      "q": "How much does a 7-day safari in Zambia cost?",
+      "a": "About US$1,925 to US$2,145 camping with a group in South Luangwa. About US$6,281 to US$7,140 for seven nights at bush camps there, with the flight from Lusaka. US$9,220 and up if you fly to two parks.",
+      "cite": [
+        "zm-cost"
+      ]
+    },
+    {
+      "q": "Which African country is the cheapest for a safari?",
+      "a": "For most people it is South Africa, driving yourself in the Kruger. See [how to do it on a budget](/countries/south-africa/budget-safari/).",
+      "cite": []
+    },
+    {
+      "q": "How much should you tip on safari in Zambia?",
+      "a": "About US$10 to US$20 a guest a day for the guide and the same for the camp staff together. For the scout on a walk, US$5 to US$10. Bring small dollar notes.",
+      "cite": [
+        "zm-tips",
+        "zm-sbcost"
+      ]
+    }
+  ]
+}

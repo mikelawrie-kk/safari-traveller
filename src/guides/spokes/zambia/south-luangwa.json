@@ -1,0 +1,227 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "luangwa-leopard",
+  "keyword": "south luangwa national park",
+  "title": "South Luangwa National Park: when to go, camps and costs",
+  "h1": "South Luangwa National Park",
+  "description": "South Luangwa National Park in Zambia: the best months, gate camps or bush camps, night drives and leopards, flights to Mfuwe, park fees and what a stay costs.",
+  "card": "Leopards, night drives and where to sleep.",
+  "answer": "If you do one park in Zambia, make it this one. Come between June and October, stay four or five nights, and do three things: a night drive for leopard, a morning on foot, and an afternoon at the river. You fly from Lusaka to Mfuwe in just over an hour. An adult from abroad pays US$25 a day, and most lodges put that in the bill.",
+  "answerCite": [
+    "zm-sl",
+    "zm-slroute",
+    "zm-fly"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "9,050 km²",
+          "size of the park"
+        ],
+        [
+          "US$25",
+          "adult from abroad, each day"
+        ],
+        [
+          "1 h 10",
+          "flight from Lusaka to Mfuwe"
+        ],
+        [
+          "4 to 5 nights",
+          "a good first stay"
+        ]
+      ],
+      "cite": [
+        "zm-sl",
+        "zm-slroute",
+        "zm-fly"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why people come"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Leopard.",
+          "d": "It is called the valley of the leopard. Your best chance is after dark, and Zambia allows night drives inside the park."
+        },
+        {
+          "t": "Walking.",
+          "d": "This is where the walking safari started, in the 1950s."
+        },
+        {
+          "t": "The river.",
+          "d": "In the dry months the animals have to come to the Luangwa. Big herds of elephant and buffalo, and hippo and crocodile all year."
+        },
+        {
+          "t": "Animals of its own.",
+          "d": "Thornicroft's giraffe lives in this valley and nowhere else."
+        }
+      ],
+      "cite": [
+        "zm-sl"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "luangwa-elephant-calf",
+      "caption": "A cow and her calf in South Luangwa."
+    },
+    {
+      "type": "h2",
+      "text": "Near the gate, or out in the bush?"
+    },
+    {
+      "type": "table",
+      "caption": "Two kinds of camp",
+      "head": [
+        "",
+        "Near the Mfuwe gate",
+        "A bush camp"
+      ],
+      "rows": [
+        [
+          "From the airport",
+          "35 to 45 minutes",
+          "1.5 to 4 hours"
+        ],
+        [
+          "Open",
+          "Many all year",
+          "Most close from mid-November to late May"
+        ],
+        [
+          "Price a night",
+          "US$397 to US$751 with meals and activities",
+          "US$731 to US$1,200"
+        ],
+        [
+          "Good for",
+          "Drives, families, a smaller budget",
+          "Walking, quiet, nobody else around"
+        ]
+      ],
+      "cite": [
+        "zm-slroute",
+        "zm-cost"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The best first visit is some of each. Do two or three nights near the gate for the drives and the night drives, then go out to a bush camp and walk.",
+      "cite": [
+        "zm-slroute"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "p",
+      "text": "Fly. Proflight goes from Lusaka to Mfuwe all year, sixteen times a week from June to August and five times in January and February. Return fares were listed from US$373 in November 2026. The road from Lusaka is about 700 km and takes 9 to 10 hours. From Lilongwe in Malawi it is 5 to 6 hours on tar.",
+      "cite": [
+        "zm-fly"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "South Luangwa through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "South Luangwa",
+          "111122333221"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "zm-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "October is the hot one, 36°C on an average afternoon. The animals are packed along the river by then. From November it rains, the bush goes green, many camps close and the ones that stay open charge less.",
+      "cite": [
+        "zm-rain",
+        "zm-sl"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the whole of Zambia at high risk of malaria and recommends tablets. The American advice says the same, even for a short stay. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria",
+        "zm-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [how a walking safari works](/countries/zambia/walking-safari/), or [South Luangwa with the Lower Zambezi](/countries/zambia/safari-itinerary/)."
+    },
+    {
+      "type": "lodges",
+      "title": "South Luangwa places to stay on Safari Traveller",
+      "reserves": [
+        "South Luangwa National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Zambia&q=South%20Luangwa",
+        "text": "See every South Luangwa listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is South Luangwa worth visiting?",
+      "a": "Yes, above all if you want leopard or want to walk. If your heart is set on rhino, this is the wrong park: they were wiped out here by 1987.",
+      "cite": [
+        "zm-sl",
+        "zm-slwiki"
+      ]
+    },
+    {
+      "q": "When should you go to South Luangwa?",
+      "a": "July to September is the best of it. June is cooler and quieter. October is very hot and very good.",
+      "cite": [
+        "zm-sbtime",
+        "zm-sl"
+      ]
+    },
+    {
+      "q": "How many days do you need in South Luangwa?",
+      "a": "Three nights is the least if you fly in. Four or five gives you time for a gate camp and a bush camp. Take seven if you came to walk.",
+      "cite": [
+        "zm-slroute"
+      ]
+    },
+    {
+      "q": "What does a stay in South Luangwa cost?",
+      "a": "Three nights near the gate runs at about US$1,270 to US$2,835 a person, without flights. Five nights split between a gate camp and a bush camp is about US$3,320 to US$4,670.",
+      "cite": [
+        "zm-slroute"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in South Luangwa?",
+      "a": "Four of them: lion, leopard, elephant and buffalo. There are no rhino in the park.",
+      "cite": [
+        "zm-sl"
+      ]
+    }
+  ]
+}

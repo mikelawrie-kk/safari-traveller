@@ -1,0 +1,311 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "liuwa-storm",
+  "keyword": "best time to visit zambia",
+  "title": "Best time to visit Zambia: every month, park by park",
+  "h1": "The best time to visit Zambia",
+  "description": "The best time to visit Zambia: every month rated for South Luangwa, the Lower Zambezi and Kafue, with rain, heat, when the camps close and when the falls have water.",
+  "card": "Every month rated, and when the camps close.",
+  "answer": "July to September. It is dry, the nights are cool, the camps are open and the animals are at the rivers. June is nearly as good and quieter. October is the best month of all for animals and also the hottest. From mid-November to April most bush camps are shut. The falls run the other way round: they are at their fullest in April and their thinnest in November.",
+  "answerCite": [
+    "zm-sbtime",
+    "zm-cost",
+    "zm-vfwiki"
+  ],
+  "blocks": [
+    {
+      "type": "months",
+      "title": "Zambia month by month",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Zambia overall",
+          "111122333221"
+        ],
+        [
+          "South Luangwa",
+          "111122333221"
+        ],
+        [
+          "Lower Zambezi",
+          "111122333321"
+        ],
+        [
+          "Kafue",
+          "111122333321"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "zm-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One warning about November. It is rated \"good\", but most bush camps and the flights to the Lower Zambezi stop in the middle of the month. Go in the first two weeks, or go for the bats.",
+      "cite": [
+        "zm-sbtime",
+        "zm-cost",
+        "zm-lztime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which month for which trip"
+    },
+    {
+      "type": "table",
+      "caption": "Pick your reason, then your month",
+      "head": [
+        "You want",
+        "Go in",
+        "Why"
+      ],
+      "rows": [
+        [
+          "The most animals",
+          "September and October",
+          "The rivers are the only water left"
+        ],
+        [
+          "Walking",
+          "June to September",
+          "Dry, short grass and cool mornings"
+        ],
+        [
+          "Canoeing",
+          "June to September",
+          "The river drops to its lowest in September"
+        ],
+        [
+          "The Busanga Plains",
+          "August and September",
+          "Dry enough to drive, and lion on most outings in August"
+        ],
+        [
+          "Victoria Falls in full flow",
+          "March to May",
+          "The flood peaks in April"
+        ],
+        [
+          "Devil's Pool",
+          "September to November",
+          "Low water, the surest months"
+        ],
+        [
+          "Wildebeest at Liuwa",
+          "Early November",
+          "The herds are together"
+        ],
+        [
+          "The bats at Kasanka",
+          "Mid-November",
+          "The most bats"
+        ],
+        [
+          "Lower prices",
+          "April to June, and November",
+          "Before and after the rush"
+        ]
+      ],
+      "cite": [
+        "zm-sbtime",
+        "zm-lztime",
+        "zm-kaftime",
+        "zm-falls",
+        "zm-liuwa2",
+        "zm-bats",
+        "zm-cost"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "luangwa-hippo-herd",
+      "caption": "A herd of hippo getting up and going back to the water."
+    },
+    {
+      "type": "h2",
+      "text": "Rain"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain at Mfuwe, South Luangwa (millimetres)",
+      "unit": "mm",
+      "items": [
+        [
+          "January",
+          217
+        ],
+        [
+          "February",
+          183
+        ],
+        [
+          "March",
+          127
+        ],
+        [
+          "April",
+          46
+        ],
+        [
+          "May",
+          4
+        ],
+        [
+          "June",
+          0
+        ],
+        [
+          "July",
+          0
+        ],
+        [
+          "August",
+          0
+        ],
+        [
+          "September",
+          0
+        ],
+        [
+          "October",
+          14
+        ],
+        [
+          "November",
+          81
+        ],
+        [
+          "December",
+          172
+        ]
+      ],
+      "note": "Five months with next to nothing, and then all of it at once.",
+      "cite": [
+        "zm-rain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Heat"
+    },
+    {
+      "type": "table",
+      "caption": "Average day and night at Mfuwe",
+      "head": [
+        "Month",
+        "Day",
+        "Night"
+      ],
+      "rows": [
+        [
+          "June and July",
+          "29°C",
+          "11°C"
+        ],
+        [
+          "August",
+          "31°C",
+          "13°C"
+        ],
+        [
+          "September",
+          "34°C",
+          "16°C"
+        ],
+        [
+          "October",
+          "36°C",
+          "20°C"
+        ],
+        [
+          "January",
+          "31°C",
+          "20°C"
+        ]
+      ],
+      "cite": [
+        "zm-rain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Eleven degrees is cold in an open vehicle at six in the morning. Bring a proper jacket for June and July. You will be in a T-shirt by ten.",
+      "cite": [
+        "zm-rain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Is the green season worth it?"
+    },
+    {
+      "type": "p",
+      "text": "For some people. The bush is green, the birds are at their best, and the lodges that stay open near Mfuwe cost less: one drops from US$751 a night to US$565. The grass is high and there are fewer roads. Do not make it your first safari.",
+      "cite": [
+        "zm-cost",
+        "zm-sl"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the whole of Zambia at high risk of malaria and recommends tablets. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the routes](/countries/zambia/safari-itinerary/) or [what it costs](/countries/zambia/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best month to visit Zambia?",
+      "a": "September, if you can take some heat. July or August if you would rather be cool.",
+      "cite": [
+        "zm-sbtime",
+        "zm-lztime",
+        "zm-rain"
+      ]
+    },
+    {
+      "q": "Is Zambia cheap or expensive?",
+      "a": "The parks are cheap and the camps are not. Most people pay more than US$200 a day, and the bush camps in the high season start at about US$731 a night.",
+      "cite": [
+        "zm-sbtours",
+        "zm-cost"
+      ]
+    },
+    {
+      "q": "Is it safe to go to Zambia right now?",
+      "a": "The United States gives it level 1 of 4, the lowest there is. Take the usual care in towns and do not drive at night.",
+      "cite": [
+        "zm-us",
+        "zm-uk"
+      ]
+    },
+    {
+      "q": "Which is better for safari, Zambia or Zimbabwe?",
+      "a": "Zambia for walking, night drives and leopard. Zimbabwe for elephant and for price. They share the falls, so many people do some of each.",
+      "cite": [
+        "zm-zim"
+      ]
+    },
+    {
+      "q": "Can you visit Zambia in December or January?",
+      "a": "Yes, but keep it to the lodges near Mfuwe and to Livingstone. The Lower Zambezi and the Busanga Plains are closed or under water.",
+      "cite": [
+        "zm-lztime",
+        "zm-kaftime",
+        "zm-sl"
+      ]
+    }
+  ]
+}

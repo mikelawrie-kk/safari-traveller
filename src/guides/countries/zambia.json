@@ -1,0 +1,581 @@
+{
+  "_note": "Country guide for the Zambia page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. The falls entry fee, park fees, visa, flight timetable and US advisory level change often: re-check those first. Outline from the thruuu analysis of 'zambia safari' (US, google.com, 720 searches a month), 29 Dec 2026.",
+  "checked": "2026-12-29",
+  "keyword": "zambia safari",
+  "title": "Zambia safari guide: where to go, cost, safety, best time",
+  "description": "A plain guide to a Zambia safari: South Luangwa, the Lower Zambezi, Kafue and Victoria Falls compared, walking safaris, what it costs, flights, the visa, malaria and the best months.",
+  "h1": "Zambia safari guide",
+  "answer": "Zambia is where you go to walk. South Luangwa for leopard and walking, the Lower Zambezi for canoes, Kafue for space, and Victoria Falls at the end. Go between June and October, take ten days if you can, and fly between the parks. Lodges near South Luangwa cost about US$400 to US$750 a person a night and bush camps US$730 to US$1,200. Safari Traveller lists {lodgeCount} places to stay in Zambia.",
+  "answerCite": [
+    "zm-sl",
+    "zm-canoe",
+    "zm-sbtime",
+    "zm-cost"
+  ],
+  "facts": [
+    {
+      "label": "Best months",
+      "value": "June to October, with July to September the best of it",
+      "cite": "zm-sbtime"
+    },
+    {
+      "label": "How long",
+      "value": "7 days for two parks, 10 with Victoria Falls",
+      "cite": [
+        "zm-ten",
+        "zm-cost"
+      ]
+    },
+    {
+      "label": "What it costs",
+      "value": "From about US$234 a person a day camping in a group, US$400 to US$1,200 a night in lodges and bush camps",
+      "cite": "zm-cost"
+    },
+    {
+      "label": "Park fee, adult from abroad",
+      "value": "US$25 a day in South Luangwa and the Lower Zambezi, US$20 in Kafue",
+      "cite": "zm-fees"
+    },
+    {
+      "label": "To get in",
+      "value": "No visa for British and American tourists, up to 90 days. US$50 for those who need one",
+      "cite": [
+        "zm-entry",
+        "zm-us",
+        "zm-fees"
+      ]
+    },
+    {
+      "label": "Passport",
+      "value": "Six months left on it and 3 blank pages",
+      "cite": "zm-us"
+    },
+    {
+      "label": "Malaria",
+      "value": "High risk, everywhere, all year",
+      "cite": "ke-ukmalaria"
+    },
+    {
+      "label": "Getting around",
+      "value": "By small aircraft from Lusaka. Soft bags of 15 to 20 kg",
+      "cite": [
+        "zm-fly",
+        "zm-slroute"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where to go on safari in Zambia",
+      "body": [
+        {
+          "text": "Zambia is one of the unsung heroes of African safari. The parks are quiet, the guiding is excellent, and you can get out of the vehicle. Choose it if you have been on safari before, or if this is your first and you would rather do it properly than tick a list.",
+          "cite": [
+            "zm-sbtours",
+            "zm-walk"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "The main places in Zambia",
+        "head": [
+          "Area",
+          "Best for",
+          "Best months",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "South Luangwa",
+            "Leopard, walking, night drives",
+            "June to October",
+            "The one to do first"
+          ],
+          [
+            "Lower Zambezi",
+            "Canoes, boats, elephant",
+            "June to October",
+            "Flights stop on 15 November"
+          ],
+          [
+            "Kafue",
+            "Space, lion on the Busanga Plains",
+            "July to October",
+            "You can drive there from Lusaka"
+          ],
+          [
+            "Victoria Falls and Livingstone",
+            "The falls, and a rest at the end",
+            "February to July for water",
+            "Devil's Pool opens around the end of August"
+          ],
+          [
+            "Liuwa Plain",
+            "Wildebeest, hyena, nobody else",
+            "Early November",
+            "Deep sand or a small plane"
+          ],
+          [
+            "Kasanka",
+            "Fruit bats filling the sky at dusk",
+            "Mid-November",
+            "A few weeks a year"
+          ]
+        ],
+        "cite": [
+          "zm-sbtime",
+          "zm-sl",
+          "zm-lztime",
+          "zm-kaftime",
+          "zm-kaf",
+          "zm-falls",
+          "zm-devil",
+          "zm-liuwa2",
+          "zm-bats"
+        ]
+      },
+      "more": [
+        "south-luangwa",
+        "lower-zambezi",
+        "kafue-national-park",
+        "victoria-falls",
+        "liuwa-plain",
+        "kasanka-bats"
+      ],
+      "image": "luangwa-wild-dog"
+    },
+    {
+      "h2": "Walking: the reason to choose Zambia",
+      "body": [
+        {
+          "text": "The walking safari began here, in the Luangwa Valley in 1950, with a man called Norman Carr. You go out in a small group with a guide and an armed scout and cover 3 to 5 km before lunch. You must be 12 or older.",
+          "cite": [
+            "zm-walk3",
+            "zm-walk2",
+            "zm-walk"
+          ]
+        },
+        {
+          "text": "If you never want to leave the vehicle, that is fine too. Everything can be done from a seat or a boat."
+        }
+      ],
+      "more": [
+        "walking-safari"
+      ]
+    },
+    {
+      "h2": "Is it safe to travel to Zambia?",
+      "body": [
+        {
+          "text": "The United States gives Zambia level 1 of 4, its lowest rating. The British advice is that travel in the cities and the big parks is generally safe by day. Do not walk around town at night, keep the car doors locked, and use a driver your lodge or operator sends.",
+          "cite": [
+            "zm-us",
+            "zm-uk"
+          ]
+        },
+        {
+          "text": "The roads are a bigger worry than crime. Many are full of holes, floods can take pieces away from November to April, and you should not drive outside the towns after dark.",
+          "cite": [
+            "zm-uk"
+          ]
+        },
+        {
+          "text": "Same-sex relationships are against the law in Zambia. Couples should know that before they book.",
+          "cite": [
+            "zm-uk"
+          ]
+        },
+        {
+          "text": "A serious emergency usually means a flight to South Africa. Buy insurance that pays for it, and check that it covers walking and the river.",
+          "cite": [
+            "zm-us",
+            "zm-walk"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Places to stay on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "It rains from November to April and hardly at all from May to October. As the bush dries, the animals move to the rivers and stay there. The later you come, the more you see and the hotter you get.",
+          "cite": [
+            "zm-sbtime",
+            "zm-rain",
+            "zm-sl"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "May and June",
+            "Early dry season",
+            "Green, cool and quiet. Camps opening"
+          ],
+          [
+            "July to September",
+            "Dry season",
+            "The best all round, and the busiest"
+          ],
+          [
+            "October",
+            "Hot and dry",
+            "The most animals at the river, and 36°C or more"
+          ],
+          [
+            "November",
+            "First storms",
+            "Bats and wildebeest. Most bush camps close mid-month"
+          ],
+          [
+            "December to April",
+            "Green season",
+            "Birds, lower prices, few camps open. The falls fill up"
+          ]
+        ],
+        "cite": [
+          "zm-sbtime",
+          "zm-rain",
+          "zm-cost",
+          "zm-bats",
+          "zm-liuwa2",
+          "zm-falls"
+        ]
+      },
+      "more": [
+        "best-time-to-visit"
+      ]
+    },
+    {
+      "h2": "Getting there and getting around",
+      "body": [
+        {
+          "text": "You land in Lusaka, or in Livingstone if you start with the falls. From Lusaka a small plane takes just over an hour to Mfuwe for South Luangwa and about 35 minutes to the Lower Zambezi. Kafue is 3 to 4 hours by road.",
+          "cite": [
+            "zm-fly",
+            "zm-lz",
+            "zm-kaf"
+          ]
+        },
+        {
+          "text": "From June to October there is a direct flight every day from South Luangwa to the Lower Zambezi. That one flight makes the classic trip work.",
+          "cite": [
+            "zm-slroute"
+          ]
+        },
+        {
+          "text": "You can drive yourself, with a 4x4 and time. The Americans say you need an international driving permit. A British photocard licence is good for 90 days.",
+          "cite": [
+            "zm-us",
+            "zm-uk"
+          ]
+        }
+      ],
+      "more": [
+        "safari-itinerary"
+      ]
+    },
+    {
+      "h2": "What a Zambia safari costs",
+      "body": [
+        {
+          "text": "On 29 December 2026 a private four-day trip to South Luangwa was listed at US$774 a person and a nine-day luxury trip through the main parks at US$6,343 to US$9,200. International flights are extra.",
+          "cite": [
+            "zm-sbtours"
+          ]
+        },
+        {
+          "text": "The gates are cheap. What you pay for is a small camp a long way from anywhere, and the plane that gets you there. Camps often add US$90 to US$110 a night in park fees and levies, so ask what is in the price.",
+          "cite": [
+            "zm-cost"
+          ]
+        },
+        {
+          "text": "Bring clean US dollar notes in small amounts for tips, and some kwacha.",
+          "cite": [
+            "zm-sbcost"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ],
+      "image": "kafue-puku"
+    },
+    {
+      "h2": "Papers: visa, passport and yellow fever",
+      "body": [
+        {
+          "text": "British and American tourists do not need a visa. You may stay 90 days, counted over a year. If your country is not on the free list, a single entry is US$50. Crossing to Zimbabwe as well? The KAZA visa is US$50, lasts 30 days and covers both.",
+          "cite": [
+            "zm-entry",
+            "zm-us",
+            "zm-fees"
+          ]
+        },
+        {
+          "text": "Your passport needs six months on it. The British say two blank pages and the Americans say three, so have three. If you change planes in South Africa, South Africa wants two of them next to each other.",
+          "cite": [
+            "zm-entry",
+            "zm-us"
+          ]
+        },
+        {
+          "text": "You need a yellow fever certificate if you arrive from a country where it is a risk.",
+          "cite": [
+            "zm-entry"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Malaria",
+      "body": [
+        {
+          "text": "Take it seriously. Official UK advice gives one line for the whole country: high risk. The American advice is tablets for everybody, even for a short stay, and a net and repellent as well.",
+          "cite": [
+            "ke-ukmalaria",
+            "zm-us"
+          ]
+        },
+        {
+          "text": "If you are travelling with small children, talk to a doctor first, and look at the malaria-free reserves in [South Africa](/countries/south-africa/). This page is not medical advice."
+        }
+      ]
+    },
+    {
+      "h2": "What to pack",
+      "body": [
+        {
+          "text": "One soft bag. The small planes allow 15 to 20 kg. In it: neutral clothes, closed shoes you have already walked in, a hat, a torch, and a warm jacket for June to August. It drops to about 11°C at night in South Luangwa.",
+          "cite": [
+            "zm-fly",
+            "zm-slroute",
+            "zm-walk4",
+            "zm-rain"
+          ]
+        },
+        {
+          "text": "Binoculars. One pair each, not one between two. That is how marriages get into trouble."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Zambia have good safaris?",
+      "a": "Yes, some of the best on foot and on the water. It is a good second safari, and a good first one for anybody who would rather walk than chase the Big Five.",
+      "cite": [
+        "zm-walk",
+        "zm-canoe"
+      ]
+    },
+    {
+      "q": "How much does a safari cost in Zambia?",
+      "a": "From about US$234 a person a day camping in a group. A lodge near South Luangwa is US$397 to US$751 a night, a bush camp US$731 to US$1,200. International flights are extra.",
+      "cite": [
+        "zm-cost"
+      ]
+    },
+    {
+      "q": "Is it safe for US citizens to travel to Zambia?",
+      "a": "The State Department rates it level 1 of 4, \"exercise normal precautions\". Do not drive at night, and take malaria tablets.",
+      "cite": [
+        "zm-us"
+      ]
+    },
+    {
+      "q": "What is the safest African country for a safari?",
+      "a": "There is no official list. Of the countries we cover, Zambia had the lowest American warning level, level 1, when we read it on 29 December 2026. Read the current advice for your own passport before you book.",
+      "cite": [
+        "zm-us"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Zambia?",
+      "a": "Lion, leopard, elephant and buffalo, yes, in South Luangwa, Kafue and the Lower Zambezi. There are no rhino in those three. Rhino do live in Zambia, and we do not publish where they are kept.",
+      "cite": [
+        "zm-sl",
+        "zm-lzexp",
+        "zm-kaf"
+      ]
+    },
+    {
+      "q": "How many days do you need in Zambia?",
+      "a": "Seven for two parks, ten with the falls, fourteen if you add Kafue.",
+      "cite": [
+        "zm-ten",
+        "zm-cost",
+        "zm-kaf"
+      ]
+    },
+    {
+      "q": "Which is better, Zambia or Botswana?",
+      "a": "Zambia for walking and for price. Botswana for the Okavango Delta and for luxury. One comparison puts Zambia 40 to 50% below Botswana for a similar trip. Read [our Botswana guide](/countries/botswana/).",
+      "cite": [
+        "zm-bots"
+      ]
+    },
+    {
+      "q": "Is Zambia or Zimbabwe better for a safari?",
+      "a": "Zambia for walking, night drives and leopard. Zimbabwe for elephant and for value. They share Victoria Falls.",
+      "cite": [
+        "zm-zim"
+      ]
+    },
+    {
+      "q": "Is Zambia good for children?",
+      "a": "From 12, very good, because that is when they may walk. With younger ones, stay near the gate in South Luangwa and ask each camp about its age limit. The malaria risk is high all year, so see a doctor first.",
+      "cite": [
+        "zm-walk",
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "q": "Do I need a visa for Zambia?",
+      "a": "Not with a British or American passport, for up to 90 days. If you do need one, a single entry is US$50.",
+      "cite": [
+        "zm-entry",
+        "zm-us",
+        "zm-fees"
+      ]
+    }
+  ],
+  "sources": {
+    "zm-sl": {
+      "name": "Safari Hub: South Luangwa guide (December 2026)",
+      "url": "https://safarihub.com/zambia/south-luangwa/"
+    },
+    "zm-canoe": {
+      "name": "Wild Chapter: Lower Zambezi canoe safaris",
+      "url": "https://wildchapter.com/lower-zambezi-canoe-safari/"
+    },
+    "zm-sbtime": {
+      "name": "SafariBookings: best time to visit Zambia",
+      "url": "https://www.safaribookings.com/zambia/best-time"
+    },
+    "zm-cost": {
+      "name": "Experience Safari: Zambia safari cost, camps and flights (October 2026)",
+      "url": "https://experience-safari.com/zambia/safari-cost/"
+    },
+    "zm-ten": {
+      "name": "The Wanderlust Effect: five safari countries compared (2026)",
+      "url": "https://www.thewanderlusteffect.com/comparing-five-countries-safari-southern-africa/"
+    },
+    "zm-fees": {
+      "name": "I Love Africa: Zambia park fees and visas (December 2026)",
+      "url": "https://www.iloveafrica.travel/guide/zambia-park-fees"
+    },
+    "zm-entry": {
+      "name": "UK Government travel advice: Zambia entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements"
+    },
+    "zm-us": {
+      "name": "US State Department: Zambia travel advisory and guidance (3 September 2026)",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/zambia.html"
+    },
+    "ke-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "zm-fly": {
+      "name": "South Luangwa Park: flights and fares (December 2026)",
+      "url": "https://southluangwapark.com/flights/"
+    },
+    "zm-slroute": {
+      "name": "South Luangwa Park: itineraries, transfers and costs (December 2026)",
+      "url": "https://southluangwapark.com/itinerary/"
+    },
+    "zm-sbtours": {
+      "name": "SafariBookings: Zambia safari tours and prices (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/zambia"
+    },
+    "zm-walk": {
+      "name": "African Safari Mag: walking safaris, where to go and who they suit (December 2026)",
+      "url": "https://www.africansafarimag.com/walking-safari"
+    },
+    "zm-lztime": {
+      "name": "Visit Lower Zambezi: best time to visit, month by month",
+      "url": "https://visitlowerzambezi.com/best-time-to-visit/"
+    },
+    "zm-kaftime": {
+      "name": "Visit Kafue: best time to visit, month by month",
+      "url": "https://visitkafue.com/best-time-to-visit/"
+    },
+    "zm-kaf": {
+      "name": "25South: Kafue National Park, roads, camping and fees (December 2026)",
+      "url": "https://25-south.com/destinations/zambia/kafue/"
+    },
+    "zm-falls": {
+      "name": "Planet Safaris: Victoria Falls water levels by month (December 2026)",
+      "url": "https://www.planetsafaris.com/best-time-to-visit-victoria-falls/"
+    },
+    "zm-devil": {
+      "name": "Visit Victoria Falls: Devil's Pool season, prices and rules (November 2026)",
+      "url": "https://visit-victoriafalls.com/devils-pool/"
+    },
+    "zm-liuwa2": {
+      "name": "Expert Africa: Liuwa Plain month by month",
+      "url": "https://www.expertafrica.com/zambia/liuwa-plain-national-park"
+    },
+    "zm-bats": {
+      "name": "Lessexplore: the Kasanka bat migration (November 2026)",
+      "url": "https://lessexplore.com/kasanka-bat-migration-zambia-guide/"
+    },
+    "zm-walk3": {
+      "name": "Stanley Safaris: the guide to safaris in Zambia",
+      "url": "https://stanley-safaris.com/blog/the-ultimate-guide-to-safaris-in-zambia/"
+    },
+    "zm-walk2": {
+      "name": "Walking Safaris: the guide to walking safaris in Africa (run by a group that owns camps)",
+      "url": "https://walkingsafaris.com/"
+    },
+    "zm-uk": {
+      "name": "UK Government travel advice: Zambia, safety and driving",
+      "url": "https://www.gov.uk/foreign-travel-advice/zambia/safety-and-security"
+    },
+    "zm-rain": {
+      "name": "Weather2Travel: Mfuwe weather by month",
+      "url": "https://www.weather2travel.com/zambia/mfuwe/climate/"
+    },
+    "zm-lz": {
+      "name": "Visit Lower Zambezi: park facts, roads and camps",
+      "url": "https://visitlowerzambezi.com/"
+    },
+    "zm-sbcost": {
+      "name": "SafariBookings: what a Zambia safari costs",
+      "url": "https://www.safaribookings.com/zambia-safari-costs"
+    },
+    "zm-walk4": {
+      "name": "Jacada Travel: walking safaris in Zambia",
+      "url": "https://www.jacadatravel.com/africa/zambia/travel-guides/guide-to-zambia-walking-safaris/"
+    },
+    "zm-lzexp": {
+      "name": "Expert Africa: Lower Zambezi National Park",
+      "url": "https://expertafrica.com/zambia/lower-zambezi-national-park"
+    },
+    "zm-bots": {
+      "name": "SafariFind: Zambia or Botswana (July 2026)",
+      "url": "https://safarifind.com/blog/zambia-safari-vs-botswana-wildlife-cost-best-parks-2026"
+    },
+    "zm-zim": {
+      "name": "Private Tours Cape Town: Zambia or Zimbabwe (2026)",
+      "url": "https://www.privatetourscapetown.com/blog/zambia-vs-zimbabwe-safari"
+    }
+  }
+}

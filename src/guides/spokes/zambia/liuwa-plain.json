@@ -1,0 +1,242 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "liuwa-wildebeest",
+  "keyword": "liuwa plain national park",
+  "title": "Liuwa Plain National Park: the other wildebeest migration",
+  "h1": "Liuwa Plain National Park",
+  "description": "Liuwa Plain in western Zambia: when to see the second-biggest wildebeest migration in Africa, how to get there by air or 4x4, where to stay, and who should not go.",
+  "card": "Africa's second wildebeest migration, with nobody watching.",
+  "answer": "Liuwa has the second-biggest wildebeest migration in Africa, about 47,000 animals on an open plain, and hardly anybody has heard of it. Go in the first half of November, or in August to October if you want dry roads more than big herds. You either fly in or bring a proper 4x4 for deep sand. Stay three or four nights. It is no place for a first safari.",
+  "answerCite": [
+    "zm-liuwaap",
+    "zm-liuwa2",
+    "zm-liuwa3"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "47,000",
+          "wildebeest, more or less"
+        ],
+        [
+          "3,660 km²",
+          "of open plain"
+        ],
+        [
+          "10 hours",
+          "by road from Lusaka"
+        ],
+        [
+          "3 or 4 nights",
+          "a good stay"
+        ]
+      ],
+      "cite": [
+        "zm-liuwaap",
+        "zm-liuwa",
+        "zm-liuwa3"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to be there"
+    },
+    {
+      "type": "p",
+      "text": "The herds gather in the north in September and drift south. They are at their thickest around early November, just as the rain comes. That is the gamble. Go too early and they are still spread out, too late and the plain is under water.",
+      "cite": [
+        "zm-liuwa2"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Liuwa month by month",
+      "head": [
+        "Months",
+        "What to expect"
+      ],
+      "rows": [
+        [
+          "January to March",
+          "Flooded. Do not go"
+        ],
+        [
+          "April and May",
+          "Drying out. Some of it can be reached"
+        ],
+        [
+          "June and July",
+          "Dry and cool, animals around the last water"
+        ],
+        [
+          "August and September",
+          "Easy roads, herds starting to gather in the north"
+        ],
+        [
+          "October",
+          "Often above 40°C, herds moving south"
+        ],
+        [
+          "Early November",
+          "The most wildebeest, and the first storms"
+        ],
+        [
+          "December",
+          "Wet. Ask before you book"
+        ]
+      ],
+      "cite": [
+        "zm-liuwa2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "liuwa-lioness",
+      "caption": "A lioness in the shade at Liuwa Plain."
+    },
+    {
+      "type": "h2",
+      "text": "Not only wildebeest"
+    },
+    {
+      "type": "p",
+      "text": "Watch the hyena. They are one of the main reasons to come. There are also cheetah, wild dog, zebra and more than 330 kinds of bird.",
+      "cite": [
+        "zm-liuwa3",
+        "zm-liuwa2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "And there is the story of Lady Liuwa. For years she was the only lion left on this plain. She died in 2017, of natural causes, and she did not die the last of them. Today there are about 20.",
+      "cite": [
+        "zm-liuwawiki",
+        "zm-liuwaap",
+        "zm-liuwa3"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to get there"
+    },
+    {
+      "type": "table",
+      "caption": "Fly or drive",
+      "head": [
+        "",
+        "Fly",
+        "Drive"
+      ],
+      "rows": [
+        [
+          "From",
+          "Livingstone on certain days, or a charter from Lusaka",
+          "Lusaka in about 10 hours, Livingstone in about 8"
+        ],
+        [
+          "Then",
+          "From the airstrip at Kalabo to the lodge",
+          "Over the river at Kalabo, then deep sand"
+        ],
+        [
+          "You need",
+          "A bigger budget",
+          "A high 4x4, recovery gear, spare fuel, water and maps that work offline"
+        ]
+      ],
+      "cite": [
+        "zm-liuwa2",
+        "zm-liuwa",
+        "zm-liuwa3"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Two cars are better than one. If you get stuck out here, you will have time to think about it."
+    },
+    {
+      "type": "h2",
+      "text": "Where to stay"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "King Lewanika Lodge.",
+          "d": "Six villas, the comfortable choice."
+        },
+        {
+          "t": "Liuwa Camp.",
+          "d": "18 beds under the trees."
+        },
+        {
+          "t": "Sishekanu House.",
+          "d": "A guesthouse with five rooms."
+        },
+        {
+          "t": "Campsites.",
+          "d": "Five of them, spread over the park."
+        }
+      ],
+      "cite": [
+        "zm-liuwa"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The park fee is about US$40 a day for an adult from abroad, more than the big parks, and US$15 for the car. African Parks runs the place together with the Lozi people's royal establishment and the government. People live, graze and fish here, as they always have, so greet them and drive slowly.",
+      "cite": [
+        "zm-fees",
+        "zm-cost",
+        "zm-liuwawiki",
+        "zm-liuwa2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the whole of Zambia at high risk of malaria and recommends tablets. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Coming in November anyway? [The bats at Kasanka](/countries/zambia/kasanka-bats/) are on at the same time. See [the November route](/countries/zambia/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Liuwa Plain worth visiting?",
+      "a": "If you have been on a few safaris and like empty places, yes. If it is your first, go to South Luangwa and keep this one for later.",
+      "cite": [
+        "zm-liuwa2",
+        "zm-liuwa3"
+      ]
+    },
+    {
+      "q": "When is the Liuwa wildebeest migration?",
+      "a": "The best weeks are in November. The herds build up from September in the north and are at their thickest in the south in early November. Some guides put it as late as early December. The rain decides.",
+      "cite": [
+        "zm-liuwa2",
+        "zm-liuwa3"
+      ]
+    },
+    {
+      "q": "Can you drive yourself to Liuwa Plain?",
+      "a": "Yes, with a high 4x4 and some experience in sand, from about May or June until the rains.",
+      "cite": [
+        "zm-liuwa3"
+      ]
+    },
+    {
+      "q": "Liuwa or the Serengeti?",
+      "a": "The Serengeti for size. Liuwa for having it to yourself. Read about [the Serengeti migration](/countries/tanzania/serengeti-migration/) before you choose.",
+      "cite": [
+        "zm-liuwa3"
+      ]
+    }
+  ]
+}

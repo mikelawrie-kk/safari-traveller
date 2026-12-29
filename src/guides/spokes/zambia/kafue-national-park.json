@@ -1,0 +1,278 @@
+{
+  "checked": "2026-12-29",
+  "order": 2,
+  "hero": "kafue-elephant",
+  "keyword": "kafue national park",
+  "title": "Kafue National Park: Busanga Plains, roads, fees and months",
+  "h1": "Kafue National Park",
+  "description": "Kafue National Park in Zambia: when the Busanga Plains open, whether you can drive yourself, park fees, fuel, camps, the best months and how many nights to stay.",
+  "card": "The big quiet one. When Busanga opens and how to drive it.",
+  "answer": "Kafue is bigger than the Kruger and gets a fraction of the people. It is really two parks: the Busanga Plains in the north, which open from early July to early November, and the river and woodland further south, which you can visit for most of the year. It is US$20 a day. Go from July to October, and stay four to six nights so that you see both.",
+  "answerCite": [
+    "zm-kaf",
+    "zm-kaftime"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "22,400 km²",
+          "the biggest park in Zambia"
+        ],
+        [
+          "US$20",
+          "adult from abroad, each day"
+        ],
+        [
+          "21",
+          "kinds of antelope"
+        ],
+        [
+          "July to October",
+          "the best months"
+        ]
+      ],
+      "cite": [
+        "zm-kafap",
+        "zm-kaf",
+        "zm-kaftime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Two parks in one"
+    },
+    {
+      "type": "table",
+      "caption": "The north and the rest",
+      "head": [
+        "",
+        "Busanga Plains",
+        "The river and the south"
+      ],
+      "rows": [
+        [
+          "What it is",
+          "Open grass that floods every year",
+          "Woodland, the Kafue River and a lake"
+        ],
+        [
+          "Open",
+          "Early July to early November",
+          "Most of the year, some camps close in the rains"
+        ],
+        [
+          "Go for",
+          "Lion, red lechwe, a balloon flight",
+          "Boats, elephant, puku, birds"
+        ],
+        [
+          "Getting there",
+          "By small aircraft for most people",
+          "By road, 3 to 4 hours from Lusaka to the park"
+        ],
+        [
+          "Camps",
+          "Six small ones",
+          "Lodges and campsites"
+        ]
+      ],
+      "cite": [
+        "zm-kaftime",
+        "zm-kaf"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kafue-river",
+      "caption": "The Kafue River, from the Mumbwa side."
+    },
+    {
+      "type": "p",
+      "text": "Kafue takes patience. The animals are there, but the park is enormous. Some drives will be quiet. Then you find lion on the plains and there is nobody else at the sighting.",
+      "cite": [
+        "zm-kaftime",
+        "zm-kaf"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Can you drive yourself?"
+    },
+    {
+      "type": "p",
+      "text": "Yes. The tar road from Lusaka to Mongu runs right through the middle, and a normal car can do that part. Everywhere else you want a 4x4.",
+      "cite": [
+        "zm-kaf"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Fuel.",
+          "d": "There is none in the park. Fill up at Mumbwa, Itezhi-Tezhi or Kalomo and carry spare."
+        },
+        {
+          "t": "Speed.",
+          "d": "The tracks are slow. Plan short days."
+        },
+        {
+          "t": "Rain.",
+          "d": "From December to April most of them cannot be driven at all."
+        },
+        {
+          "t": "Camping.",
+          "d": "About US$25 to US$45 a person a night, plus park fees."
+        }
+      ],
+      "cite": [
+        "zm-kaf",
+        "zm-kaftime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Kafue fees for visitors from abroad",
+      "head": [
+        "What",
+        "How much"
+      ],
+      "rows": [
+        [
+          "Adult, a day",
+          "US$20"
+        ],
+        [
+          "Child of 5 to 13",
+          "Half"
+        ],
+        [
+          "Child under 5",
+          "Free"
+        ],
+        [
+          "Foreign car under 3 tonnes, a day",
+          "US$15"
+        ],
+        [
+          "Bed levy, a night",
+          "About US$30"
+        ],
+        [
+          "Balloon over Busanga, late August to October",
+          "About US$500"
+        ]
+      ],
+      "cite": [
+        "zm-kaf",
+        "zm-kaftime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "No airline flies here on a timetable. A small charter plane goes to the airstrips at Busanga, Lufupa and Chunga, and that is what makes the northern camps dear.",
+      "cite": [
+        "zm-cost",
+        "zm-kaf"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "Kafue through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Kafue",
+          "111122333321"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "zm-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pack for both ends of the thermometer. A night on the plains in June can come close to freezing, and an October afternoon is about 35°C.",
+      "cite": [
+        "zm-kaftime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the whole of Zambia at high risk of malaria and recommends tablets. The American advice says the same, even for a short stay. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria",
+        "zm-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "See where it fits in [a two-week route](/countries/zambia/safari-itinerary/), or read about [Livingstone and the falls](/countries/zambia/victoria-falls/), which is the usual next stop to the south."
+    },
+    {
+      "type": "lodges",
+      "title": "Kafue places to stay on Safari Traveller",
+      "reserves": [
+        "Kafue National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Zambia&q=Kafue",
+        "text": "See every Kafue listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Kafue National Park worth visiting?",
+      "a": "Yes, for a second safari, or for anybody who hates a queue of vehicles at a lion. For a first and only week in Zambia, choose South Luangwa.",
+      "cite": [
+        "zm-kaf",
+        "zm-sbtime"
+      ]
+    },
+    {
+      "q": "Can you self-drive in Kafue National Park?",
+      "a": "Yes. The main tar road suits any car. You need a 4x4 for the rest, and your own fuel.",
+      "cite": [
+        "zm-kaf"
+      ]
+    },
+    {
+      "q": "How much is the entry fee at Kafue National Park?",
+      "a": "US$20 a day for an adult from abroad and half for a child of 5 to 13. Lodges add a bed levy of about US$30 a night.",
+      "cite": [
+        "zm-kaf"
+      ]
+    },
+    {
+      "q": "What is Kafue National Park known for?",
+      "a": "Size, quiet, and more kinds of antelope than any other park in Africa: 21 of them. It is also known for lion on the Busanga Plains and for wild dog.",
+      "cite": [
+        "zm-kafap",
+        "zm-kaftime"
+      ]
+    },
+    {
+      "q": "When are the Busanga Plains open?",
+      "a": "From about early July until early November, depending on the water. One of the main camps opens on 15 July.",
+      "cite": [
+        "zm-kaftime"
+      ]
+    }
+  ]
+}

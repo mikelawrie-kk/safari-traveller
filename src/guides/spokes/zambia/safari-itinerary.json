@@ -1,0 +1,224 @@
+{
+  "checked": "2026-12-29",
+  "order": 10,
+  "hero": "zambezi-islands",
+  "keyword": "zambia safari itinerary",
+  "title": "Zambia safari itinerary: 7, 10 and 14 days that work",
+  "h1": "Zambia safari itineraries that work",
+  "description": "Zambia safari itineraries for 7, 10 and 14 days: South Luangwa, the Lower Zambezi, Kafue and Victoria Falls, with the real flights between them and what to leave out.",
+  "card": "Three routes, and the flights that make them possible.",
+  "answer": "With ten nights, do four in South Luangwa, three in the Lower Zambezi and two in Livingstone, with a night in Lusaka at the start. With seven, leave out Livingstone. With fourteen, add Kafue. Travel between June and October, because that is when the direct flight from South Luangwa to the Lower Zambezi runs.",
+  "answerCite": [
+    "zm-ten",
+    "zm-slroute",
+    "zm-kaf"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Ten nights: the one to start from"
+    },
+    {
+      "type": "table",
+      "caption": "Bush first, falls last",
+      "head": [
+        "Nights",
+        "Where",
+        "What you do",
+        "How you get to the next one"
+      ],
+      "rows": [
+        [
+          "1",
+          "Lusaka",
+          "Sleep. You have flown a long way",
+          "Fly to Mfuwe, 1 hour 10"
+        ],
+        [
+          "2, 3, 4 and 5",
+          "South Luangwa",
+          "Night drives, a walk, the river",
+          "Fly to the Lower Zambezi, 10:45 to 12:15"
+        ],
+        [
+          "6, 7 and 8",
+          "Lower Zambezi",
+          "Canoe, boat, drives",
+          "Fly to Lusaka and on to Livingstone"
+        ],
+        [
+          "9 and 10",
+          "Livingstone",
+          "The falls, a boat at sunset, do nothing",
+          "Fly home from Livingstone"
+        ]
+      ],
+      "cite": [
+        "zm-ten",
+        "zm-slroute",
+        "zm-fly"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Why the falls last? Because after a week of early mornings you will want to sleep late. And if a small plane is late, you have two easy days to lose."
+    },
+    {
+      "type": "image",
+      "media": "zambezi-cruise",
+      "caption": "A cruise boat on the Zambezi above the falls."
+    },
+    {
+      "type": "h2",
+      "text": "Seven nights"
+    },
+    {
+      "type": "p",
+      "text": "Four nights in South Luangwa and three in the Lower Zambezi. Trips like this were listed at US$9,220 to US$11,540 a person with the flights. To pay less, stay in South Luangwa for the whole week and split it between a lodge near the gate and a bush camp.",
+      "cite": [
+        "zm-cost",
+        "zm-slroute"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fourteen nights: add Kafue"
+    },
+    {
+      "type": "p",
+      "text": "Fit four nights in Kafue between the Lower Zambezi and Livingstone. By road it is 3 to 4 hours from Lusaka to the park. Between July and October take the Busanga Plains for part of it, and then you need a charter flight.",
+      "cite": [
+        "zm-kaf",
+        "zm-kaftime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The odd one: November"
+    },
+    {
+      "type": "p",
+      "text": "For people who have done the usual. Start in Kasanka for the bats, two nights in the middle of the month. It is about an hour by charter to Mfuwe, for a few nights in a lodge that is still open. Or go in the first week and make it Liuwa for the wildebeest. Expect rain and bring patience.",
+      "cite": [
+        "zm-bats",
+        "zm-liuwa2",
+        "zm-sl"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The flights decide"
+    },
+    {
+      "type": "table",
+      "caption": "What runs, and when",
+      "head": [
+        "From and to",
+        "Time",
+        "Runs"
+      ],
+      "rows": [
+        [
+          "Lusaka to Mfuwe",
+          "1 hour 10",
+          "All year, most often from June to August"
+        ],
+        [
+          "Mfuwe to the Lower Zambezi",
+          "1 hour 30, direct",
+          "Every day from 1 June to 31 October"
+        ],
+        [
+          "Lusaka to the Lower Zambezi",
+          "About 35 minutes",
+          "1 May to 15 November"
+        ],
+        [
+          "Mfuwe to Livingstone",
+          "3 to 5.5 hours, change in Lusaka",
+          "About US$494 one way at full fare"
+        ],
+        [
+          "Anywhere to Kafue",
+          "By road or charter",
+          "No timetable"
+        ]
+      ],
+      "cite": [
+        "zm-slroute",
+        "zm-fly",
+        "zm-lz",
+        "zm-lztime",
+        "zm-cost"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On the small planes you may bring 15 to 20 kg, in a soft bag. Leave the hard suitcase at home.",
+      "cite": [
+        "zm-fly",
+        "zm-slroute"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to leave out"
+    },
+    {
+      "type": "p",
+      "text": "Do not try to see four parks in ten days. Every move costs you a morning and a fare. And do not drive from Lusaka to South Luangwa to save time. It is 9 to 10 hours, and you should not be on that road after dark.",
+      "cite": [
+        "zm-fly",
+        "zm-uk"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read about each stop: [South Luangwa](/countries/zambia/south-luangwa/), [the Lower Zambezi](/countries/zambia/lower-zambezi/), [Kafue](/countries/zambia/kafue-national-park/) and [the falls](/countries/zambia/victoria-falls/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days do you need in Zambia?",
+      "a": "Seven for two parks, ten if you want the falls as well.",
+      "cite": [
+        "zm-ten",
+        "zm-cost"
+      ]
+    },
+    {
+      "q": "Can you combine Zambia with Botswana or Zimbabwe?",
+      "a": "Yes, from Livingstone. Zimbabwe is over the bridge and Chobe is a day trip. The KAZA visa, US$50, covers Zambia, Zimbabwe and day trips to Botswana.",
+      "cite": [
+        "zm-entry",
+        "zm-fees"
+      ]
+    },
+    {
+      "q": "Should you go to South Luangwa or the Lower Zambezi first?",
+      "a": "South Luangwa first. The morning flight goes from there to the river, and the canoe is a good way to slow down.",
+      "cite": [
+        "zm-slroute"
+      ]
+    },
+    {
+      "q": "Can you drive yourself around Zambia?",
+      "a": "Yes, with a 4x4, time and patience. The roads can be badly potholed and floods can wash parts away from November to April. For a first trip, fly.",
+      "cite": [
+        "zm-uk"
+      ]
+    },
+    {
+      "q": "How do you go to the bathroom on a safari?",
+      "a": "In camp, in a normal bathroom. On a drive or a walk, tell the guide. He finds a good bush, checks that nobody is living behind it, and everybody looks the other way. Bring tissues and take them back with you.",
+      "cite": []
+    },
+    {
+      "q": "Do you need a night in Lusaka?",
+      "a": "Often, yes. It depends on when your flight lands. The last plane to Mfuwe leaves at 16:35.",
+      "cite": [
+        "zm-fly"
+      ]
+    }
+  ]
+}

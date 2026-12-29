@@ -1,0 +1,254 @@
+{
+  "checked": "2026-12-29",
+  "order": 3,
+  "hero": "lower-zambezi-river",
+  "keyword": "lower zambezi national park",
+  "title": "Lower Zambezi National Park: canoes, camps, fees and months",
+  "h1": "Lower Zambezi National Park",
+  "description": "Lower Zambezi National Park in Zambia: canoeing past elephants, when the camps open and close, flights and roads from Lusaka, fees, prices and the best month to go.",
+  "card": "Canoes, elephants and the best month for both.",
+  "answer": "Come here for the river. You can do game drives anywhere, but this is where you sit in a canoe while an elephant drinks on the bank. September is the best month: the water is low, the animals are at it and the worst heat has not come yet. Most camps are open from April to mid-November only. Stay three to five nights, and put it after South Luangwa.",
+  "answerCite": [
+    "zm-lztime",
+    "zm-canoe",
+    "zm-lz"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "4,092 km²",
+          "size of the park"
+        ],
+        [
+          "120 km",
+          "of river"
+        ],
+        [
+          "35 minutes",
+          "by small aircraft from Lusaka"
+        ],
+        [
+          "US$25",
+          "adult from abroad, each day"
+        ]
+      ],
+      "cite": [
+        "zm-lz"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The canoe"
+    },
+    {
+      "type": "p",
+      "text": "You sit low and drift down a side channel. No engine. You need no experience, but you must be able to do what the guide says, at once. He keeps to the shallow water near the bank and goes around the hippo. Do not dangle a hand in the river. The crocodiles are real.",
+      "cite": [
+        "zm-canoe"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Once is enough for some people. For others there are trails of two to four nights, camping on the way. Ask your camp about its age limit if you are bringing children.",
+      "cite": [
+        "zm-canoe"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "african-skimmer",
+      "caption": "An African skimmer on the sand at Chiawa."
+    },
+    {
+      "type": "h2",
+      "text": "What you will see, and what you will not"
+    },
+    {
+      "type": "p",
+      "text": "Elephant on nearly every trip, and hippo and crocodile all day long. Lion, leopard and buffalo are here too, and wild dog now and then. There are no giraffe, no cheetah and no rhino.",
+      "cite": [
+        "zm-lz",
+        "zm-lzexp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "table",
+      "caption": "From Lusaka",
+      "head": [
+        "",
+        "Fly",
+        "Drive"
+      ],
+      "rows": [
+        [
+          "Time",
+          "About 35 minutes to Jeki",
+          "At least 5 hours to Chongwe gate"
+        ],
+        [
+          "Runs",
+          "On a timetable from 1 May to 15 November",
+          "Dry season, with a 4x4"
+        ],
+        [
+          "Know this",
+          "Return fares from about US$483",
+          "Last fuel at Chirundu, and no phone signal after it"
+        ]
+      ],
+      "cite": [
+        "zm-lz",
+        "zm-lztime",
+        "zm-cost",
+        "zm-canoe"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "From 1 June to 31 October there is also a direct flight every day from Mfuwe. You have breakfast in South Luangwa and lunch on the Zambezi.",
+      "cite": [
+        "zm-slroute"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Month by month"
+    },
+    {
+      "type": "table",
+      "caption": "What changes on the river",
+      "head": [
+        "Months",
+        "What it is like"
+      ],
+      "rows": [
+        [
+          "January to March",
+          "Heavy rain, high water, camps closed"
+        ],
+        [
+          "April and May",
+          "Camps open again, lower prices, canoes start"
+        ],
+        [
+          "June to August",
+          "Dry and cool, about 25 to 27°C by day"
+        ],
+        [
+          "September",
+          "The best all round, and the lowest water for canoes"
+        ],
+        [
+          "October",
+          "The best for animals, and it passes 40°C"
+        ],
+        [
+          "November and December",
+          "Storms. The last flight is on 15 November"
+        ]
+      ],
+      "cite": [
+        "zm-lztime"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "Lower Zambezi through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Lower Zambezi",
+          "111122333321"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "zm-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "p",
+      "text": "The US$25 fee is the small part. Camps inside the park add US$85 to US$120 a night in fees and levies. One of the well-known ones starts at US$1,510 a person a night. Outside the gate it is a different price: a lodge from US$465, a campsite from about 700 kwacha for two.",
+      "cite": [
+        "zm-lz"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the whole of Zambia at high risk of malaria and recommends tablets. The American advice says the same, even for a short stay. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria",
+        "zm-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the full route](/countries/zambia/safari-itinerary/), or [what a Zambia safari costs](/countries/zambia/safari-cost/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Lower Zambezi places to stay on Safari Traveller",
+      "reserves": [
+        "Lower Zambezi National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Zambia&q=Lower%20Zambezi",
+        "text": "See every Lower Zambezi listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is the Lower Zambezi National Park?",
+      "a": "On the Zambian bank of the Zambezi, south-east of Lusaka. Mana Pools in Zimbabwe is across the water.",
+      "cite": [
+        "zm-canoe",
+        "zm-lz"
+      ]
+    },
+    {
+      "q": "What is there to do in the Lower Zambezi?",
+      "a": "Canoe, go out on a boat, walk with a guide and an armed ranger, drive by day and by night, and fish for tigerfish. The fish go back in the water.",
+      "cite": [
+        "zm-lzexp"
+      ]
+    },
+    {
+      "q": "Where should you stay in the Lower Zambezi?",
+      "a": "Inside the park if you can afford it, because you wake up among the animals. In the area outside the gate if you want to pay less or are driving yourself.",
+      "cite": [
+        "zm-lz"
+      ]
+    },
+    {
+      "q": "What is the entrance fee for Lower Zambezi National Park?",
+      "a": "US$25 a day for an adult from abroad, US$30 if you drive yourself. A child of 5 to 13 pays half and under 5 is free.",
+      "cite": [
+        "zm-fees"
+      ]
+    },
+    {
+      "q": "Lower Zambezi or South Luangwa?",
+      "a": "South Luangwa for leopard and walking, the Lower Zambezi for the river. With a week, do both.",
+      "cite": [
+        "zm-sl",
+        "zm-canoe",
+        "zm-slroute"
+      ]
+    }
+  ]
+}

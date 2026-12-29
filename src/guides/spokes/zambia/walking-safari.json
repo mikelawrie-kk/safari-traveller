@@ -1,0 +1,221 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "luangwa-elephant-herd",
+  "keyword": "walking safari zambia",
+  "title": "Walking safari in Zambia: how it works, age limit and price",
+  "h1": "Walking safaris in Zambia",
+  "description": "How a walking safari in Zambia works: the guide and the armed scout, how far you walk, the age limit, whether 70 is too old, what to wear, the best months and prices.",
+  "card": "How far, how safe, how old, and what it costs.",
+  "answer": "You walk 3 to 5 km in a morning, in single file, behind a guide and a scout with a rifle. It is slow, and that is the idea. You see less and notice much more. South Luangwa is the place to do it, from June to October. The youngest you can be is 12. If you can walk for three hours with a break for tea, you are fit enough.",
+  "answerCite": [
+    "zm-walk2",
+    "zm-walk"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "3 to 5 km",
+          "a normal morning"
+        ],
+        [
+          "12",
+          "the youngest age"
+        ],
+        [
+          "2 to 8",
+          "people in a group"
+        ],
+        [
+          "1950",
+          "when it began"
+        ]
+      ],
+      "cite": [
+        "zm-walk2",
+        "zm-walk",
+        "zm-walk3"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What happens on a walk"
+    },
+    {
+      "type": "steps",
+      "title": "A morning on foot",
+      "items": [
+        {
+          "t": "Before you go",
+          "d": "The guide tells you the rules. Single file, stay behind him, keep quiet, and never run."
+        },
+        {
+          "t": "Early",
+          "d": "You leave while it is cool. The scout from the wildlife department carries the rifle. It is the last resort, not the plan."
+        },
+        {
+          "t": "On the way",
+          "d": "Tracks, dung, a skull, a bird, a tree you would have driven past. And sometimes elephant."
+        },
+        {
+          "t": "Halfway",
+          "d": "Tea."
+        },
+        {
+          "t": "By lunch",
+          "d": "You are back in camp."
+        }
+      ],
+      "cite": [
+        "zm-walk",
+        "zm-walk2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "buffalo-skull",
+      "caption": "An old buffalo skull at Upper Lupande. On foot, you stop for this."
+    },
+    {
+      "type": "h2",
+      "text": "Three ways to do it"
+    },
+    {
+      "type": "table",
+      "caption": "From a taste to a week",
+      "head": [
+        "",
+        "A morning walk",
+        "Camp to camp",
+        "A mobile camp"
+      ],
+      "rows": [
+        [
+          "What it is",
+          "A walk from your lodge",
+          "You walk from one bush camp to the next",
+          "A camp that moves along the river with you"
+        ],
+        [
+          "How far",
+          "3 to 5 km",
+          "Depends on the camps",
+          "About 10 km a day for five days"
+        ],
+        [
+          "Price",
+          "Usually in the lodge rate",
+          "About US$5,230 to US$7,460 for seven nights",
+          "From US$6,587 for seven nights"
+        ],
+        [
+          "For whom",
+          "Everybody from 12 up",
+          "People who came to walk",
+          "People who are moderately fit"
+        ]
+      ],
+      "cite": [
+        "zm-walk",
+        "zm-walk2",
+        "zm-slroute",
+        "zm-mobile"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Not sure? Take the first one. If you come back talking about dung beetles, you will know for next time."
+    },
+    {
+      "type": "h2",
+      "text": "Is it safe?"
+    },
+    {
+      "type": "p",
+      "text": "Nobody honest will tell you there is no risk. These are wild animals and you are on foot. What makes it work is a licensed guide who knows when to stop, a scout, a small group, and guests who listen. Get travel insurance that covers guided walks and flying you out.",
+      "cite": [
+        "zm-walk"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to wear"
+    },
+    {
+      "type": "p",
+      "text": "Closed shoes you have already worn in. Neutral colours, a hat, sun cream and water. Leave the new boots at home, or start wearing them now.",
+      "cite": [
+        "zm-walk4",
+        "zm-walk"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When and where"
+    },
+    {
+      "type": "p",
+      "text": "June to October. Walking stops in the rains, when the grass is high and most bush camps are closed. June and July are cool. October is good for animals and very hot for legs.",
+      "cite": [
+        "zm-walk2",
+        "zm-cost",
+        "zm-rain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "South Luangwa has 23 walking camps, more than any other park. You can also walk in Kafue and in the Lower Zambezi.",
+      "cite": [
+        "zm-walk2",
+        "zm-bots"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Start with [South Luangwa](/countries/zambia/south-luangwa/), and then look at [the routes](/countries/zambia/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a walking safari in Zambia cost?",
+      "a": "A walk is normally part of the lodge price. The walking camps start at about US$1,130 a person a night from July to October, with meals, activities and park fees.",
+      "cite": [
+        "zm-walk"
+      ]
+    },
+    {
+      "q": "Is 70 too old to go on safari?",
+      "a": "No. A normal walk is 3 to 5 km at your own pace, and you can stay in the vehicle on any day you like. Tell the camp about your knees before you book.",
+      "cite": [
+        "zm-walk",
+        "zm-walk2"
+      ]
+    },
+    {
+      "q": "Can children go on a walking safari?",
+      "a": "From 12. That is the park rule in South Luangwa, and the guide can still say no on the day.",
+      "cite": [
+        "zm-walk",
+        "zm-walk3"
+      ]
+    },
+    {
+      "q": "Who invented the walking safari?",
+      "a": "Norman Carr, in the Luangwa Valley in 1950. He believed wildlife would only survive if the people living next to it had a reason to look after it.",
+      "cite": [
+        "zm-walk3",
+        "zm-walk2"
+      ]
+    },
+    {
+      "q": "Which is better for walking, Zambia or Zimbabwe?",
+      "a": "Zambia has more camps made for it. In Zimbabwe the place is Mana Pools, and it is excellent.",
+      "cite": [
+        "zm-walk2",
+        "zm-zim"
+      ]
+    }
+  ]
+}
