@@ -1,0 +1,129 @@
+{
+  "country": "botswana",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all.",
+  "guides": [
+    {
+      "guide": "okavango-delta-safari",
+      "phrase": "okavango delta safari",
+      "searchesPerMonth": 2400,
+      "report": "https://app.thruuu.com/view/6b33ad23ed13f3edb7b1b4ef",
+      "peopleAlsoAsk": [
+        "How much does an Okavango Delta safari cost?",
+        "Which Okavango Delta safari is the best?",
+        "What is the best time of year to go to the Okavango Delta?",
+        "Why is Okavango Delta so expensive?"
+      ]
+    },
+    {
+      "guide": "moremi-game-reserve",
+      "phrase": "moremi game reserve",
+      "searchesPerMonth": 880,
+      "report": "https://app.thruuu.com/view/6b33ae39b68d878be6024a9e",
+      "peopleAlsoAsk": [
+        "Is Moremi Game Reserve worth visiting?",
+        "Is Moremi Game Reserve still closed?",
+        "Is it safe to visit Botswana right now?",
+        "What is the best game park in Botswana?"
+      ]
+    },
+    {
+      "guide": "makgadikgadi-pans",
+      "phrase": "makgadikgadi pans",
+      "searchesPerMonth": 720,
+      "report": "https://app.thruuu.com/view/6b33ad22486367591188dd4e",
+      "peopleAlsoAsk": [
+        "Are there lions in Makgadikgadi Pans?",
+        "How do you pronounce Makgadikgadi Pans?",
+        "Where is Makgadikgadi Pans in Botswana?",
+        "What is the entrance fee for Makgadikgadi Pans National Park?"
+      ]
+    },
+    {
+      "guide": "chobe-national-park-safari",
+      "phrase": "chobe national park safari",
+      "searchesPerMonth": 390,
+      "report": "https://app.thruuu.com/view/6b33ae1e486367591188dd66",
+      "peopleAlsoAsk": [
+        "Which is better, Kruger or Chobe?",
+        "How much is a night at Chobe Safari Lodge?",
+        "Can you see the Big 5 in Chobe?",
+        "Can you wear blue in Botswana?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit botswana",
+      "searchesPerMonth": 390,
+      "report": "https://app.thruuu.com/view/6b33ace2bc1bfda38431bf26",
+      "peopleAlsoAsk": [
+        "Is Botswana cheap or expensive?",
+        "Do I need malaria pills for Botswana?",
+        "Can you wear blue in Botswana?",
+        "Which is better to visit, Namibia or Botswana?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "botswana safari cost",
+      "searchesPerMonth": 110,
+      "report": "https://app.thruuu.com/view/6b33ae056c6c89b48abb9750",
+      "peopleAlsoAsk": [
+        "Is a Botswana safari worth it?",
+        "Which country is better for a safari, Namibia or Botswana?",
+        "Is it safe to visit Botswana right now?",
+        "How much is a 7 day African safari?"
+      ]
+    },
+    {
+      "guide": "mobile-safari",
+      "phrase": "botswana mobile safari",
+      "searchesPerMonth": 40,
+      "report": "https://app.thruuu.com/view/6b33acf46f3994a748649752",
+      "peopleAlsoAsk": [
+        "How much does a Botswana safari cost?",
+        "Can you wear blue in Botswana?",
+        "What is the best month to go on safari in Botswana?",
+        "Which country is better for a safari, Namibia or Botswana?"
+      ]
+    },
+    {
+      "guide": "self-drive-safari",
+      "phrase": "botswana self drive safari",
+      "searchesPerMonth": 30,
+      "report": "https://app.thruuu.com/view/6b33ad0c35676d6ae81909d0",
+      "peopleAlsoAsk": [
+        "How much does a Botswana safari cost on average?",
+        "How do you go to the bathroom on a safari?",
+        "Can you wear blue in Botswana?",
+        "Which country is better for a safari, Namibia or Botswana?"
+      ]
+    },
+    {
+      "guide": "botswana-south-africa-or-namibia",
+      "phrase": "botswana vs south africa safari",
+      "searchesPerMonth": 20,
+      "report": "https://app.thruuu.com/view/6b33acf2adc758ee1608af25",
+      "peopleAlsoAsk": [
+        "Which African country has the best safaris?",
+        "Can you wear blue in Botswana?",
+        "Is Botswana or South Africa better?",
+        "Is it safe to visit Botswana right now?"
+      ]
+    },
+    {
+      "guide": "victoria-falls-and-botswana",
+      "phrase": "victoria falls and botswana safari",
+      "searchesPerMonth": 20,
+      "report": "https://app.thruuu.com/view/6b33ade3ed13f3edb7b1b503",
+      "peopleAlsoAsk": [
+        "How close is Botswana to Victoria Falls?",
+        "Is it safe to visit Botswana right now?",
+        "Can you wear blue in Botswana?",
+        "What is the best month to go on safari in Botswana?"
+      ]
+    }
+  ]
+}

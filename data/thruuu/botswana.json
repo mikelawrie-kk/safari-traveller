@@ -1,0 +1,164 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "botswana safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b33ac18ed13f3edb7b1b4da",
+  "searchVolume": 2900,
+  "cpcUsd": 15.36,
+  "competition": "MEDIUM (38/100)",
+  "topPages": [
+    "safaribookings.com",
+    "nationalgeographic.com",
+    "youtube.com",
+    "go2africa.com",
+    "discoverafrica.com",
+    "andbeyond.com",
+    "ellamckendrick.com",
+    "nathab.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Low-volume wildlife viewing",
+        "pattern": "few other people|small camps"
+      },
+      {
+        "item": "Fly-in lodges",
+        "pattern": "fly-in"
+      },
+      {
+        "item": "Mobile tented safaris",
+        "pattern": "mobile safari"
+      },
+      {
+        "item": "Self-drive 4x4",
+        "pattern": "drive yourself|driving yourself"
+      },
+      {
+        "item": "Dry season against wet season",
+        "pattern": "dry season[\\s\\S]*green season"
+      },
+      {
+        "item": "Park fees and levies",
+        "pattern": "tourism levy"
+      },
+      {
+        "item": "Cash",
+        "pattern": "carry some cash|pula"
+      },
+      {
+        "item": "Visa",
+        "pattern": "visa"
+      },
+      {
+        "item": "Malaria",
+        "pattern": "malaria"
+      },
+      {
+        "item": "Evacuation cover",
+        "pattern": "evacuation"
+      },
+      {
+        "item": "Tours and prices compared",
+        "pattern": "us\\$\\s?\\d"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "How much does a Botswana safari cost?",
+        "pattern": "how much does a botswana safari cost"
+      },
+      {
+        "item": "Is Kenya or Botswana better?",
+        "pattern": "kenya"
+      },
+      {
+        "item": "Namibia or Botswana?",
+        "pattern": "namibia or botswana"
+      },
+      {
+        "item": "Is it safe right now?",
+        "pattern": "safe to visit botswana"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "Currency",
+        "pattern": "what currency"
+      },
+      {
+        "item": "Plugs",
+        "pattern": "plug types"
+      },
+      {
+        "item": "Best time",
+        "pattern": "best time to visit"
+      },
+      {
+        "item": "Can you self-drive?",
+        "pattern": "can you drive yourself"
+      },
+      {
+        "item": "Luggage on light aircraft",
+        "pattern": "20 kg"
+      },
+      {
+        "item": "How long to stay",
+        "pattern": "how long should i stay"
+      },
+      {
+        "item": "Washing clothes on safari",
+        "pattern": "wash(ing)? (your )?clothes|laundry"
+      },
+      {
+        "item": "Balloon safaris",
+        "pattern": "balloon"
+      }
+    ],
+    "Places ChatGPT names": [
+      {
+        "item": "Okavango Delta",
+        "pattern": "okavango delta"
+      },
+      {
+        "item": "Chobe",
+        "pattern": "chobe"
+      },
+      {
+        "item": "Moremi",
+        "pattern": "moremi"
+      },
+      {
+        "item": "Savuti",
+        "pattern": "savuti"
+      },
+      {
+        "item": "Central Kalahari",
+        "pattern": "central kalahari"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Botswana Tourism",
+        "pattern": "botswanatourism\\.co\\.bw",
+        "in": "sources"
+      },
+      {
+        "item": "UNESCO",
+        "pattern": "unesco\\.org",
+        "in": "sources"
+      },
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      },
+      {
+        "item": "CDC",
+        "pattern": "cdc\\.gov",
+        "in": "sources"
+      }
+    ]
+  }
+}

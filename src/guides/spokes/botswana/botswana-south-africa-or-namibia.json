@@ -1,0 +1,166 @@
+{
+  "checked": "2026-12-29",
+  "order": 9,
+  "hero": "cheetah-lookout",
+  "keyword": "botswana vs south africa safari",
+  "title": "Botswana vs South Africa or Namibia: which safari suits you?",
+  "h1": "Botswana, South Africa or Namibia?",
+  "description": "Botswana, South Africa and Namibia compared for a safari: cost, wildlife, driving yourself, malaria, families and first-timers, in one table.",
+  "card": "Cost, wildlife and driving yourself, side by side.",
+  "answer": "Choose South Africa for a first safari, for children, or for the Big Five on a budget. Choose Botswana for water, elephants and few other people, if you can pay for it. Choose Namibia for desert, long views and driving yourself, and accept that the animals are more spread out.",
+  "answerCite": [
+    "sb-tours",
+    "lp",
+    "bw-g2a",
+    "bw-g2a-namibia",
+    "bw-asm-namibia"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Three safari countries side by side",
+      "head": [
+        "",
+        "Botswana",
+        "South Africa",
+        "Namibia"
+      ],
+      "rows": [
+        [
+          "Known for",
+          "Okavango Delta, elephants, small remote camps",
+          "Kruger, private reserves, the Big Five",
+          "Desert, dunes, Etosha"
+        ],
+        [
+          "Starting price",
+          "About US$200 a person a day",
+          "Under US$100 a day for two, camping in Kruger",
+          "About US$100 to US$200 a person a night"
+        ],
+        [
+          "Driving yourself",
+          "Hard: sand, a 4x4, no fuel in the parks",
+          "Easy: good roads and park camps",
+          "The normal way to do it, on gravel"
+        ],
+        [
+          "Best months",
+          "May to September",
+          "May to September",
+          "May to October"
+        ]
+      ],
+      "cite": [
+        "bw-sbtours",
+        "bw-g2a",
+        "bw-asm-namibia",
+        "bw-dispatch",
+        "bw-sbtime",
+        "sb-tours",
+        "lp",
+        "sb-besttime",
+        "bw-nw-namibia"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Botswana or South Africa"
+    },
+    {
+      "type": "p",
+      "text": "The biggest difference is money and how many people share the bush with you. Botswana keeps its camps small, and you often fly to them. South Africa lets anyone pay at the Kruger gate and drive in, and its private reserves cover the top end.",
+      "cite": [
+        "bw-g2a",
+        "lp"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Rhino are hard to find in Botswana, so if the full Big Five matters to you, South Africa is the better bet.",
+      "cite": [
+        "bw-g2a",
+        "lp"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "With young children, South Africa is simpler. It has malaria-free reserves with the Big Five. The safari areas in northern Botswana are high-risk for malaria from October to May, and some camps set minimum ages.",
+      "cite": [
+        "lp",
+        "bw-g2a",
+        "bw-teens",
+        "bw-ukmalaria"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "cheetah-lookout",
+      "caption": "A cheetah on a lookout. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "Botswana or Namibia"
+    },
+    {
+      "type": "p",
+      "text": "Wildlife first, choose Botswana. Budget, scenery and the freedom of your own car, choose Namibia.",
+      "cite": [
+        "bw-g2a-namibia",
+        "bw-asm-namibia"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "You do not have to choose"
+    },
+    {
+      "type": "p",
+      "text": "Airlink flies direct from Johannesburg to Maun and Kasane, and from Cape Town to Maun in about two and a half hours. A few nights in the Greater Kruger and a few in the Delta fit in one trip.",
+      "cite": [
+        "bw-airlink",
+        "bw-kayak"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "More on each: [the Botswana safari guide](/countries/botswana/), [the South Africa safari guide](/countries/south-africa/), [what Botswana costs](/countries/botswana/safari-cost/) and [what South Africa costs](/countries/south-africa/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Botswana or South Africa better for a safari?",
+      "a": "South Africa for a first safari, a tighter budget or children. Botswana for space, water and elephants. Neither is better at everything.",
+      "cite": [
+        "sb-tours",
+        "lp",
+        "bw-g2a"
+      ]
+    },
+    {
+      "q": "Which country is better for a safari, Namibia or Botswana?",
+      "a": "Botswana for the amount of wildlife. Namibia for cost, landscape and driving yourself.",
+      "cite": [
+        "bw-g2a-namibia",
+        "bw-asm-namibia"
+      ]
+    },
+    {
+      "q": "Which is better for families?",
+      "a": "South Africa, because it has malaria-free Big Five reserves. Botswana works well once children are about 12, the age at which many camps let them join the mokoro trips and walks.",
+      "cite": [
+        "lp",
+        "bw-abs",
+        "bw-machaba"
+      ]
+    },
+    {
+      "q": "Can you combine Botswana and South Africa in one trip?",
+      "a": "Yes. There are direct flights between Johannesburg and both Maun and Kasane, and between Cape Town and Maun.",
+      "cite": [
+        "bw-airlink",
+        "bw-kayak"
+      ]
+    }
+  ]
+}

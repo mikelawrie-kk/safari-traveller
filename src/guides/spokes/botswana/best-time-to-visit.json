@@ -1,0 +1,255 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "dam-at-dusk",
+  "keyword": "best time to visit botswana",
+  "title": "Best time to visit Botswana, month by month and by area",
+  "h1": "The best time to visit Botswana",
+  "description": "The best time to visit Botswana by month and by area: Delta, Chobe, the pans and the Kalahari, with Maun rainfall and temperatures and when prices drop.",
+  "card": "Every month rated for the Delta, Chobe, the pans and the Kalahari.",
+  "answer": "May to September is the best time for Botswana as a whole: dry, cooler and good game viewing. For the Okavango Delta aim for July to October, when the water is highest. If you can only travel from December to March, go to the Kalahari instead. That is when it is at its best.",
+  "answerCite": [
+    "bw-sbtime",
+    "bw-sbtours"
+  ],
+  "blocks": [
+    {
+      "type": "months",
+      "title": "Botswana month by month, by area",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Botswana overall",
+          "111233333222"
+        ],
+        [
+          "Okavango and Moremi",
+          "111222333322"
+        ],
+        [
+          "Chobe",
+          "222233333222"
+        ],
+        [
+          "Central Kalahari",
+          "333332222223"
+        ],
+        [
+          "Makgadikgadi Pans",
+          "222222222222"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "bw-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read down the table and the trick is plain: the Delta and the Kalahari take turns. Match the place to your month and there is no bad time to go.",
+      "cite": [
+        "bw-sbtime",
+        "bw-sbtours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Rain and temperature in Maun"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain in Maun, by month (millimetres)",
+      "unit": "mm",
+      "items": [
+        [
+          "January",
+          113
+        ],
+        [
+          "February",
+          104
+        ],
+        [
+          "March",
+          62
+        ],
+        [
+          "April",
+          26
+        ],
+        [
+          "May",
+          4
+        ],
+        [
+          "June",
+          1
+        ],
+        [
+          "July",
+          0
+        ],
+        [
+          "August",
+          0
+        ],
+        [
+          "September",
+          4
+        ],
+        [
+          "October",
+          17
+        ],
+        [
+          "November",
+          49
+        ],
+        [
+          "December",
+          86
+        ]
+      ],
+      "cite": [
+        "bw-rain"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Average temperatures in Maun, the gateway to the Delta",
+      "head": [
+        "Month",
+        "Day high",
+        "Night low"
+      ],
+      "rows": [
+        [
+          "July, the coldest",
+          "26°C (78°F)",
+          "9°C (49°F)"
+        ],
+        [
+          "October, the hottest",
+          "34°C (94°F)",
+          "21°C (69°F)"
+        ]
+      ],
+      "cite": [
+        "bw-temp"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pack for the cold if you come in the dry season. Early morning and evening drives are cold from June to August. Bring gloves and a beanie.",
+      "cite": [
+        "bw-sbtime",
+        "bw-g2a"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "dam-at-dusk",
+      "caption": "Water at dusk. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "What each season is like"
+    },
+    {
+      "type": "table",
+      "caption": "Botswana season by season",
+      "head": [
+        "Months",
+        "What you get",
+        "The other side of it"
+      ],
+      "rows": [
+        [
+          "May and June",
+          "Dry and cooler. One expert calls it the best balance of conditions and price",
+          "Cold mornings by June"
+        ],
+        [
+          "July to October",
+          "High water in the Delta",
+          "High-season prices, and October is very hot"
+        ],
+        [
+          "November and December",
+          "First rain, newborn animals, birds arriving",
+          "November is very hot"
+        ],
+        [
+          "January to March",
+          "Green Kalahari, zebra on the pans, lower prices",
+          "Heavy rain, poor roads, some camps closed"
+        ]
+      ],
+      "cite": [
+        "bw-sbtime",
+        "bw-sbtours",
+        "bw-pans"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Malaria by season"
+    },
+    {
+      "type": "p",
+      "text": "The high-risk time in the northern half of the country, the Delta included, is October to May. A second official source says there is some risk all year. Ask a doctor or travel clinic about your own dates.",
+      "cite": [
+        "bw-ukmalaria",
+        "bw-fitfortravel"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the Okavango Delta](/countries/botswana/okavango-delta-safari/), [Chobe](/countries/botswana/chobe-national-park-safari/) and [the Makgadikgadi Pans](/countries/botswana/makgadikgadi-pans/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best month to go on safari in Botswana?",
+      "a": "August or September if you want high water and dry bush. June if you want a lower price and do not mind the cold. All three are rated excellent for the country as a whole.",
+      "cite": [
+        "bw-sbtime",
+        "bw-sbtours"
+      ]
+    },
+    {
+      "q": "When is the rainy season in Botswana?",
+      "a": "November to March. January is the wettest month in Maun with about 113 mm. June to August are almost completely dry.",
+      "cite": [
+        "bw-safety",
+        "bw-rain"
+      ]
+    },
+    {
+      "q": "Do I need malaria pills for Botswana?",
+      "a": "Official UK advice recommends tablets for the northern half of Botswana, the Okavango included, from October to May. We are not doctors. Get your own advice for your dates.",
+      "cite": [
+        "bw-ukmalaria"
+      ]
+    },
+    {
+      "q": "Is Botswana good in December or January?",
+      "a": "For the Central Kalahari and the zebra on the pans, yes. For the Delta it is a weaker time from January, with rain and some camps closed.",
+      "cite": [
+        "bw-sbtime",
+        "bw-ag-pans"
+      ]
+    },
+    {
+      "q": "When is Botswana cheapest?",
+      "a": "In the green season, about November to April, leaving out Christmas and New Year.",
+      "cite": [
+        "bw-g2a"
+      ]
+    }
+  ]
+}

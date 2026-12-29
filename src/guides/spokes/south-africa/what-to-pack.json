@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "order": 9,
   "hero": "sundowner-game-drive",
   "keyword": "what to pack for safari south africa",
@@ -139,6 +139,23 @@
         "sanparks-regs",
         "sanparks-code",
         "sanparks-warn"
+      ]
+    },
+    {
+      "q": "Do I need cash on a South Africa safari?",
+      "a": "A little, in rand. Cards work at most lodges and hotels, but some smaller lodges, country fuel stations and car guards take only cash, and tips are easiest in cash. Draw it in a city or larger town. There are no cash machines in the safari areas.",
+      "cite": [
+        "za-cash",
+        "za-atm"
+      ]
+    },
+    {
+      "q": "How do you go to the bathroom on a game drive?",
+      "a": "Tell your guide. He finds a safe spot and checks it, and you go behind the vehicle or a bush. Never walk off alone. If you are driving yourself in Kruger, wait for a camp, a gate or a picnic site.",
+      "cite": [
+        "bush-toilet",
+        "bush-toilet2",
+        "sanparks-code"
       ]
     }
   ]

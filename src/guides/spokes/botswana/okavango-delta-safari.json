@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "hippo-yawn",
+  "keyword": "okavango delta safari",
+  "title": "Okavango Delta safari: when to go, cost and how it works",
+  "h1": "How an Okavango Delta safari works",
+  "description": "How an Okavango Delta safari works: when the flood arrives, what camps cost a night, how you get in from Maun, the 20 kg bag rule and age limits for children.",
+  "card": "When the flood comes, what camps cost and how you get in.",
+  "answer": "Go between July and October. The flood reaches the Okavango Delta in the dry season, so that is when the water is high enough for a mokoro (a dugout canoe) and the bush is dry. Most camps are reached by light aircraft from Maun, with one soft bag of 20 kg. Expect roughly US$650 to US$3,000 a person a night at the lodges, or far less on a camping trip.",
+  "answerCite": [
+    "bw-sbtime",
+    "bw-unesco",
+    "bw-luggage",
+    "bw-g2a"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "2014",
+          "made a World Heritage Site"
+        ],
+        [
+          "June and July",
+          "when the flood peaks"
+        ],
+        [
+          "20 kg",
+          "luggage on the light aircraft, soft bag"
+        ],
+        [
+          "12",
+          "common minimum age for a mokoro"
+        ]
+      ],
+      "cite": [
+        "bw-unesco",
+        "bw-luggage",
+        "bw-machaba",
+        "bw-abs"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why the water comes in the dry season"
+    },
+    {
+      "type": "p",
+      "text": "It looks back to front. The river carries summer rain down from Angola, and it takes months to arrive. The flood peaks in June and July, when Botswana itself is dry. Permanent swamp covers about 600,000 hectares, and up to 1.2 million hectares more is grassland that goes under water for part of the year.",
+      "cite": [
+        "bw-unesco",
+        "bw-g2a"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "The Okavango Delta and Moremi, month by month",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Okavango and Moremi",
+          "111222333322"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "bw-sbtime"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "hippo-yawn",
+      "caption": "A hippo. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "Three ways to do it"
+    },
+    {
+      "type": "table",
+      "caption": "Ways to see the Okavango Delta, with prices listed in December 2026 (per person, no international flights)",
+      "head": [
+        "Way",
+        "What it is",
+        "Listed price"
+      ],
+      "rows": [
+        [
+          "Fly-in camp",
+          "A light aircraft from Maun to a small camp",
+          "4-day Delta stay: US$2,555 to US$2,825"
+        ],
+        [
+          "Mokoro camping",
+          "Poled into the Delta by canoe, sleeping out there",
+          "3 days: US$608 to US$664"
+        ],
+        [
+          "Day trip from Maun",
+          "A mokoro outing for the day",
+          "US$150 to US$260"
+        ]
+      ],
+      "cite": [
+        "bw-sbtours",
+        "bw-g2a",
+        "bw-daytrips"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why it costs so much"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "The camps are small.",
+          "d": "Some have only four suites, so eight guests carry the cost of the whole camp."
+        },
+        {
+          "t": "Nothing is permanent.",
+          "d": "Delta lodges are built from timber and thatch. Brick, concrete and mortar are not allowed."
+        },
+        {
+          "t": "You fly in.",
+          "d": "The light aircraft is an extra cost on many trips."
+        },
+        {
+          "t": "There may be a levy.",
+          "d": "Many private concession camps add a conservation levy of US$50 to US$100 a person a night. Ask before you compare prices."
+        }
+      ],
+      "cite": [
+        "bw-g2a",
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Before you book"
+    },
+    {
+      "type": "steps",
+      "title": "Four things to sort out first",
+      "items": [
+        {
+          "t": "Your bag",
+          "d": "Soft, no wheels or frame, 20 kg including your camera and hand luggage."
+        },
+        {
+          "t": "Your children",
+          "d": "Camps set their own ages. Some take children only from six. Under 12 is usually too young for a mokoro or a walk."
+        },
+        {
+          "t": "Water or land",
+          "d": "Water trips depend on the flood. Ask what the camp offers in your month."
+        },
+        {
+          "t": "Malaria",
+          "d": "The Delta is in the high-risk area from October to May. See a doctor or travel clinic."
+        }
+      ],
+      "cite": [
+        "bw-luggage",
+        "bw-machaba",
+        "bw-abs",
+        "bw-teens",
+        "bw-g2a",
+        "bw-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Moremi is the part of the Delta you can drive to: read [Moremi Game Reserve](/countries/botswana/moremi-game-reserve/). To camp with a guide instead of flying in, read [how a mobile safari works](/countries/botswana/mobile-safari/). For full prices see [what a Botswana safari costs](/countries/botswana/safari-cost/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Okavango Delta camps on Safari Traveller",
+      "reserves": [
+        "Okavango Delta"
+      ],
+      "more": {
+        "href": "/search/?country=Botswana&q=Okavango%20Delta",
+        "text": "See every Okavango Delta listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does an Okavango Delta safari cost?",
+      "a": "Lodges run from about US$650 to US$3,000 a person a night, depending on the grade and the season. A 4-day Delta lodge trip was listed at US$2,555 to US$2,825 a person on 29 December 2026, and a 3-day mokoro camping trip at US$608 to US$664.",
+      "cite": [
+        "bw-g2a",
+        "bw-sbtours"
+      ]
+    },
+    {
+      "q": "What is the best time of year to go to the Okavango Delta?",
+      "a": "July to October. The water is at its highest and the bush is dry. April to June is good too. January to March is the weakest time, and some camps close.",
+      "cite": [
+        "bw-sbtime"
+      ]
+    },
+    {
+      "q": "Why is the Okavango Delta so expensive?",
+      "a": "Small camps, no permanent building, and a light aircraft to get there. Many camps also add a conservation levy of US$50 to US$100 a person a night.",
+      "cite": [
+        "bw-g2a",
+        "bw-awaits"
+      ]
+    },
+    {
+      "q": "Which Okavango Delta safari is the best?",
+      "a": "It depends on what you want to do. For water, go between July and October and choose a camp with boats and mokoros. For the lowest price, take a mokoro camping trip from Maun. If you want to drive yourself, that is Moremi.",
+      "cite": [
+        "bw-sbtime",
+        "bw-sbtours",
+        "bw-bto-moremi"
+      ]
+    },
+    {
+      "q": "Can children go to the Okavango Delta?",
+      "a": "Yes, but check each camp. Some take any age if you book a private vehicle for children under six, others start at six. Twelve is a common minimum for a mokoro or a walk.",
+      "cite": [
+        "bw-machaba",
+        "bw-teens",
+        "bw-abs"
+      ]
+    },
+    {
+      "q": "How do you get to the Okavango Delta?",
+      "a": "Fly to Maun, then take a light aircraft to the camp. Airlink flies direct to Maun from Johannesburg and Cape Town. By road you can reach Moremi in a 4x4.",
+      "cite": [
+        "bw-airlink",
+        "bw-luggage",
+        "bw-safariguy"
+      ]
+    }
+  ]
+}

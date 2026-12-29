@@ -1,0 +1,186 @@
+{
+  "checked": "2026-12-29",
+  "order": 7,
+  "hero": "boma-fire",
+  "keyword": "botswana mobile safari",
+  "title": "Botswana mobile safari: what it is, comfort levels and cost",
+  "h1": "How a mobile safari in Botswana works",
+  "description": "What a Botswana mobile safari is, the difference between participation and full service, what each costs, who it suits and when to go.",
+  "card": "The camp moves with you. What you do, what you pay.",
+  "answer": "A mobile safari is a camp that moves with you. A guide and crew take you from one wild campsite to the next, usually two to four nights in each, so you see several areas without flying between lodges. Trips where you help in camp work out at about US$260 a night (our arithmetic). When the crew does the work, expect roughly US$350 to US$750.",
+  "answerCite": [
+    "bw-mobile",
+    "bw-gbp",
+    "bw-group",
+    "bw-mobilecost"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Three levels, and what you do in each"
+    },
+    {
+      "type": "table",
+      "caption": "Botswana mobile safaris compared (per person)",
+      "head": [
+        "Level",
+        "What you do",
+        "Published price"
+      ],
+      "rows": [
+        [
+          "Participation or semi-participation",
+          "Put up your own tent, carry your bag, help a little with food",
+          "US$1,800 to US$2,000 for 7 nights"
+        ],
+        [
+          "Full service",
+          "Nothing. The camp is up when you arrive",
+          "From about US$350 a night"
+        ],
+        [
+          "Private luxury",
+          "Nothing, and the guide, vehicle and camp are yours alone",
+          "About US$650 to US$750 a night"
+        ]
+      ],
+      "cite": [
+        "bw-group",
+        "bw-mobilecost",
+        "bw-gbp"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Do not go by the word on the brochure. Ask who puts up the tent, who cooks, and whether the toilet and shower are shared.",
+      "cite": [
+        "bw-group",
+        "bw-mobile"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "boma-fire",
+      "caption": "A fire in camp at night. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "What the days are like"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "You stay a few nights, then move.",
+          "d": "Two to four nights in one site, then the camp moves on."
+        },
+        {
+          "t": "Groups are small.",
+          "d": "Shared departures usually take 8 to 12 people. Most last 6 to 10 nights."
+        },
+        {
+          "t": "The sites are not public.",
+          "d": "Licensed operators have campsites set aside for them, away from the public ones."
+        },
+        {
+          "t": "Camps are not fenced.",
+          "d": "Animals can walk through. Do what your guide says about moving around after dark."
+        }
+      ],
+      "cite": [
+        "bw-gbp",
+        "bw-group",
+        "bw-g2a",
+        "bw-sbtours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Who it suits, and who it does not"
+    },
+    {
+      "type": "table",
+      "caption": "Is a mobile safari for you?",
+      "head": [
+        "Good fit",
+        "Think twice"
+      ],
+      "rows": [
+        [
+          "You want several areas in one trip",
+          "You want a solid room and a door that locks"
+        ],
+        [
+          "You want the bush without lodge prices",
+          "You do not like cold: June to August mornings and evenings are cold"
+        ],
+        [
+          "You have children and want your own routine on a private trip",
+          "You are travelling from January to March, in the heavy rain"
+        ]
+      ],
+      "cite": [
+        "bw-mobile",
+        "bw-mobilecost",
+        "bw-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "p",
+      "text": "Most departures run from May to September, the dry months. The usual country is Moremi, Khwai, Savuti and the Chobe River.",
+      "cite": [
+        "bw-group",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare it with [what a Botswana safari costs](/countries/botswana/safari-cost/) at the lodges, or with [driving yourself](/countries/botswana/self-drive-safari/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a mobile safari?",
+      "a": "A guided camping safari where the camp moves with you every few days. It is the original kind of safari.",
+      "cite": [
+        "bw-mobile"
+      ]
+    },
+    {
+      "q": "How much does a mobile safari in Botswana cost?",
+      "a": "About US$1,800 to US$2,000 a person for seven nights if you help in camp. Full service is roughly US$350 to US$750 a person a night.",
+      "cite": [
+        "bw-group",
+        "bw-mobilecost"
+      ]
+    },
+    {
+      "q": "What does semi-participation mean?",
+      "a": "You put up your own tent, carry your bags to the vehicle and help with small jobs such as cutting vegetables. The guide and crew do the rest.",
+      "cite": [
+        "bw-group"
+      ]
+    },
+    {
+      "q": "How do you go to the bathroom on a safari?",
+      "a": "In camp there is a toilet, shared on the cheaper trips and your own on the better ones. On a drive you tell the guide. He finds a safe place and checks it, and you go behind the vehicle or a bush. Never walk off on your own.",
+      "cite": [
+        "bw-mobile",
+        "bw-mobilecost",
+        "bush-toilet",
+        "bush-toilet2"
+      ]
+    },
+    {
+      "q": "Is a mobile safari good for families?",
+      "a": "A private one is. You set your own times, and you are not held to a lodge’s age limits. Tell the operator your children’s ages before you book.",
+      "cite": [
+        "bw-mobile"
+      ]
+    }
+  ]
+}

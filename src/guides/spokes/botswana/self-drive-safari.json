@@ -1,0 +1,227 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "giraffe-road",
+  "keyword": "botswana self drive safari",
+  "title": "Botswana self-drive safari: route, campsites and what you need",
+  "h1": "Driving yourself in Botswana",
+  "description": "A Botswana self-drive safari from Maun to Kasane: the route, how long to allow, booking campsites, fuel, meat rules at the vet fences, and who should not try it.",
+  "card": "Maun to Kasane by 4x4: route, campsites, fuel and rules.",
+  "answer": "You can drive yourself in Botswana, but this is not Kruger. You need a fully equipped 4x4, you must know how to drive in deep sand, and dry-season campsites fill six to twelve months ahead. The classic trip runs from Maun through Moremi, Khwai and Savuti to Kasane. Allow a week to ten days. If this is your first safari, take a guide or start in South Africa.",
+  "answerCite": [
+    "bw-dispatch",
+    "bw-safariguy",
+    "bw-budget"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "350 km",
+          "Maun to Kasane direct; you will drive far more"
+        ],
+        [
+          "7 to 10 days",
+          "to do it properly"
+        ],
+        [
+          "0",
+          "fuel stops between the two"
+        ],
+        [
+          "6 to 12 months",
+          "how far ahead dry-season camps fill"
+        ]
+      ],
+      "cite": [
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The route, leg by leg"
+    },
+    {
+      "type": "steps",
+      "title": "Maun to Kasane through the parks",
+      "items": [
+        {
+          "t": "Maun to South Gate, Moremi",
+          "d": "Fill up with fuel, food and water in Maun. South Gate is about 100 km out."
+        },
+        {
+          "t": "South Gate to Xakanaxa",
+          "d": "Ask about Third Bridge before you plan around it: it was closed after the 2026 floods."
+        },
+        {
+          "t": "Xakanaxa to Khwai",
+          "d": "Out through North Gate."
+        },
+        {
+          "t": "Khwai to Savuti",
+          "d": "Into Chobe National Park."
+        },
+        {
+          "t": "Savuti to the Chobe River and Kasane",
+          "d": "Elephants, a river, and fuel again."
+        }
+      ],
+      "cite": [
+        "bw-dispatch",
+        "bw-safariguy"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "giraffe-road",
+      "caption": "A giraffe on a bush road. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "Book the campsites before the flights"
+    },
+    {
+      "type": "p",
+      "text": "The campsites are run by different private operators and you book with each one. They want payment up front and can take about two weeks to go back and forth. Get the campsites confirmed, then buy your ticket.",
+      "cite": [
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Published campsite prices per person per night",
+      "head": [
+        "Campsite",
+        "Operator",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Third Bridge, Moremi",
+          "Xomae",
+          "P561 in 2026, P600 in 2027"
+        ],
+        [
+          "South Gate and Xakanaxa, Moremi",
+          "Kwalate",
+          "On request"
+        ],
+        [
+          "Khwai and Savuti",
+          "SKL",
+          "US$50"
+        ]
+      ],
+      "cite": [
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Park fees are on top: P270 a person a day in Chobe and Moremi, and about P115 a day for a foreign vehicle in Chobe. Carry pula in cash and print every booking.",
+      "cite": [
+        "bw-awaits",
+        "bw-chobefees",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The rules that catch people out"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Meat.",
+          "d": "Raw meat may not go through the veterinary fences from north to south or from west to east. The rules were tighter still in 2026 because of foot-and-mouth disease. Buy it in the town where you will cook it."
+        },
+        {
+          "t": "Fuel.",
+          "d": "Sand can double or triple what you use. Keep a third in reserve."
+        },
+        {
+          "t": "Night driving.",
+          "d": "Do not. Livestock and wild animals are on the road."
+        },
+        {
+          "t": "Plastic bags.",
+          "d": "They are banned. Pack in something else."
+        },
+        {
+          "t": "Water.",
+          "d": "Carry several litres a person a day. Do not count on the camp tap."
+        }
+      ],
+      "cite": [
+        "bw-meat",
+        "bw-t4a",
+        "bw-dispatch",
+        "bw-safety",
+        "bw-g2a",
+        "bw-plugs"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Who should not do this"
+    },
+    {
+      "type": "p",
+      "text": "One vehicle, no sand experience and no way to call for help is a bad combination here. A published guide to this route calls it two-vehicle country and treats a satellite communicator as standard kit. Much of Botswana is remote, and help may not reach you.",
+      "cite": [
+        "bw-dispatch",
+        "bw-usstate"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Prefer to be driven? Read [how a mobile safari works](/countries/botswana/mobile-safari/). Want an easier first self-drive? Read [how to plan a Kruger self-drive](/countries/south-africa/kruger-self-drive-safari/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you self-drive in Botswana?",
+      "a": "Yes. British visitors, for example, can use a photocard licence for up to 90 days. In the parks you need a high-clearance 4x4 with camping gear.",
+      "cite": [
+        "bw-safety",
+        "bw-safariguy"
+      ]
+    },
+    {
+      "q": "What does a self-drive safari in Botswana cost?",
+      "a": "Count the 4x4 hire, fuel, campsites from about US$40 to US$50 a person a night, and park fees of P270 a person a day. It is not a cheap trip by African standards.",
+      "cite": [
+        "bw-dispatch",
+        "bw-awaits",
+        "bw-sbtours"
+      ]
+    },
+    {
+      "q": "Is it safe to self-drive in Botswana?",
+      "a": "The main roads are mostly good tar and quiet. The dangers are animals on the road at night, deep sand and being far from help. Do not drive after dark.",
+      "cite": [
+        "bw-safety",
+        "bw-sbtours",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "q": "When should you not self-drive in Botswana?",
+      "a": "In the heavy rain, about January to March. In March 2026 floods closed Moremi completely.",
+      "cite": [
+        "bw-sbtime",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "q": "Do I need cash in Botswana?",
+      "a": "Yes. Visa and Mastercard are widely accepted, but carry pula for park gates and fuel.",
+      "cite": [
+        "bw-cash",
+        "bw-dispatch"
+      ]
+    }
+  ]
+}

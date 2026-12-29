@@ -1,0 +1,295 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "lion-male",
+  "keyword": "botswana safari cost",
+  "title": "Botswana safari cost: real prices, park fees and levies",
+  "h1": "What a Botswana safari costs",
+  "description": "What a Botswana safari costs: listed prices by type of trip, nightly lodge rates by season, park fees in pula, and the truth about the US$30 tourism levy.",
+  "card": "Listed prices, nightly rates, park fees and the US$30 levy question.",
+  "answer": "Budget about US$200 a person a day at the bottom, and US$650 to US$3,000 a person a night at the lodges. Listed trips on 29 December 2026 ran from US$573 a person for three days camping in Chobe to US$8,873 for five days between the Delta and Chobe. International flights are extra.",
+  "answerCite": [
+    "bw-sbtours",
+    "bw-g2a"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Prices by type of trip"
+    },
+    {
+      "type": "table",
+      "caption": "Listed prices per person, 29 December 2026, without international flights",
+      "head": [
+        "Level",
+        "Trip",
+        "Listed price per person"
+      ],
+      "rows": [
+        [
+          "Budget",
+          "3-day mobile camping in Chobe",
+          "US$573 to US$626"
+        ],
+        [
+          "Budget",
+          "3-day mokoro camping in the Delta",
+          "US$608 to US$619"
+        ],
+        [
+          "Budget",
+          "7-day mobile safari, shared",
+          "US$3,240 to US$3,713"
+        ],
+        [
+          "Mid-range",
+          "5-day Victoria Falls and Chobe",
+          "US$1,463"
+        ],
+        [
+          "Mid-range",
+          "7-day Okavango fly-in",
+          "US$2,800 to US$3,866"
+        ],
+        [
+          "Luxury",
+          "4-day Delta camp",
+          "US$2,555 to US$2,825"
+        ],
+        [
+          "Luxury",
+          "7-day Delta, Chobe and Victoria Falls",
+          "US$4,044 to US$6,395"
+        ],
+        [
+          "Highest on this list",
+          "5-day Okavango and Chobe, private",
+          "US$7,716 to US$8,873"
+        ]
+      ],
+      "cite": [
+        "bw-sbtours"
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "What that works out to per person per day (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "3-day Chobe mobile camping",
+          191
+        ],
+        [
+          "3-day mokoro camping",
+          203
+        ],
+        [
+          "5-day Victoria Falls and Chobe",
+          293
+        ],
+        [
+          "7-day Okavango fly-in",
+          400
+        ],
+        [
+          "7-day shared mobile safari",
+          463
+        ],
+        [
+          "7-day luxury Delta and Chobe",
+          578
+        ],
+        [
+          "4-day luxury Delta camp",
+          639
+        ],
+        [
+          "5-day private Okavango and Chobe",
+          1543
+        ]
+      ],
+      "note": "Our arithmetic: the lowest listed price divided by the number of days.",
+      "cite": [
+        "bw-sbtours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Lodge rates by the night"
+    },
+    {
+      "type": "table",
+      "caption": "Guide prices per person per night",
+      "head": [
+        "Grade",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Four-star, comfortable",
+          "US$650 to US$900"
+        ],
+        [
+          "Four-star, luxury",
+          "US$900 to US$1,500"
+        ],
+        [
+          "Five-star",
+          "US$1,600 to US$3,000"
+        ]
+      ],
+      "cite": [
+        "bw-g2a"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Season moves these a lot. In 2026 a classic Delta fly-in camp started at US$658 a night from January to March and went up to US$1,148 from June to October. A single room often adds about half again.",
+      "cite": [
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Park fees"
+    },
+    {
+      "type": "table",
+      "caption": "Botswana park fees for non-residents, a person a day",
+      "head": [
+        "Park",
+        "Driving yourself",
+        "With a licensed operator"
+      ],
+      "rows": [
+        [
+          "Chobe and Moremi",
+          "P270 (about US$19)",
+          "P190 (about US$14)"
+        ],
+        [
+          "Other parks and reserves",
+          "P190 (about US$14)",
+          "P135 (about US$10)"
+        ]
+      ],
+      "cite": [
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Sources do not fully agree. These figures come from published copies of the 2022 tariff. In February 2026 the state news service quoted a minister giving P380 for non-residents. A rise to P500, planned for 1 April 2026, was not brought in. Confirm with the wildlife department before you travel.",
+      "cite": [
+        "bw-fees",
+        "bw-nofee"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The US$30 tourism levy"
+    },
+    {
+      "type": "p",
+      "text": "Many websites, and some AI answers, still tell you to pay US$30 on arrival. That levy was announced for June 2017 and cancelled in December of the same year. A check on 10 December 2026 found no official page showing it in force. Ask your airline or operator before you fly.",
+      "cite": [
+        "bw-levy",
+        "bw-fees",
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The levy you may well pay is a different one: many Delta camps charge US$50 to US$100 a person a night for conservation, on top of the rate.",
+      "cite": [
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Camp with a guide.",
+          "d": "A mobile safari costs less than the lodges and sees the same animals."
+        },
+        {
+          "t": "Start in Kasane.",
+          "d": "Chobe needs no charter flight."
+        },
+        {
+          "t": "Go in the green season.",
+          "d": "Rates are lower from about November to April, outside Christmas and New Year."
+        },
+        {
+          "t": "Stay put.",
+          "d": "Every move by light aircraft can add to the bill."
+        }
+      ],
+      "cite": [
+        "bw-budget",
+        "bw-g2a",
+        "bw-sbtours",
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read next: [how a mobile safari works](/countries/botswana/mobile-safari/) and [Botswana, South Africa or Namibia](/countries/botswana/botswana-south-africa-or-namibia/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a Botswana safari cost?",
+      "a": "From about US$200 a person a day for camping, to US$650 to US$3,000 a person a night at lodges. International flights are not included.",
+      "cite": [
+        "bw-sbtours",
+        "bw-g2a"
+      ]
+    },
+    {
+      "q": "How much is a 7-day safari in Botswana?",
+      "a": "Seven-day trips listed on 29 December 2026 ran from US$2,800 to US$6,395 a person. The lower end was a mid-range fly-in special, the upper end a private luxury trip that includes Victoria Falls.",
+      "cite": [
+        "bw-sbtours"
+      ]
+    },
+    {
+      "q": "Is a Botswana safari worth it?",
+      "a": "If you want small camps, water and few other vehicles, that is what the extra money buys. If you want the Big Five for the lowest price, South Africa does it for less.",
+      "cite": [
+        "bw-g2a",
+        "bw-sbtime",
+        "sb-tours"
+      ]
+    },
+    {
+      "q": "Is Botswana cheap or expensive?",
+      "a": "Expensive by African standards, even if you drive yourself, once you have added the 4x4, the park fees and the fuel.",
+      "cite": [
+        "bw-sbtours"
+      ]
+    },
+    {
+      "q": "Do you have to pay a US$30 levy to enter Botswana?",
+      "a": "We found nothing official that says so. The levy was cancelled in December 2017, though many websites still list it.",
+      "cite": [
+        "bw-levy",
+        "bw-fees"
+      ]
+    },
+    {
+      "q": "How much do you tip on safari in Botswana?",
+      "a": "It is up to you. Guidelines run from about US$10 to US$20 a person a day for the guide, US$5 to US$15 for a tracker, US$5 to US$10 for a mokoro poler and US$5 to US$20 for the general staff.",
+      "cite": [
+        "bw-tips",
+        "bw-tips2",
+        "bw-tips3"
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "order": 7,
   "hero": "leopard-dusk",
   "keyword": "kruger national park vs private game reserve",
@@ -108,6 +108,41 @@
       ],
       "cite": [
         "lp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to split your nights"
+    },
+    {
+      "type": "table",
+      "caption": "Two published ways to do both",
+      "head": [
+        "Total",
+        "Private reserve",
+        "Inside the park"
+      ],
+      "rows": [
+        [
+          "5 nights",
+          "3 nights",
+          "2 nights"
+        ],
+        [
+          "7 nights",
+          "4 nights",
+          "3 nights"
+        ]
+      ],
+      "cite": [
+        "gk-firsttrip"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The guide these come from puts the park nights at a private lodge inside Kruger. You can do the same with a rest camp and your own car, and pay a lot less for that half. With only three nights, choose one and stay put.",
+      "cite": [
+        "gk-firsttrip"
       ]
     },
     {

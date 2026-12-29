@@ -1,0 +1,195 @@
+{
+  "checked": "2026-12-29",
+  "order": 4,
+  "hero": "elephant-bull",
+  "keyword": "chobe national park safari",
+  "title": "Chobe National Park safari: elephants, boats, fees and when",
+  "h1": "How to plan a Chobe National Park safari",
+  "description": "A Chobe National Park safari: the best months for elephants, boat or game drive, park fees, getting there from Victoria Falls, and how Chobe compares with Kruger.",
+  "card": "Elephants by boat and by road, an hour or two from Victoria Falls.",
+  "answer": "Go to Chobe in the dry months, May to September, stay in Kasane and do both a boat trip and a game drive. The elephants come down to the Chobe River to drink, and you may see hundreds at once. It is an easy park to reach: there are direct flights to Kasane from Johannesburg, and Victoria Falls is about 80 km away.",
+  "answerCite": [
+    "bw-sbtime",
+    "bw-bto-chobe",
+    "bw-airlink",
+    "bw-vicfalls"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "11,700 km²",
+          "size of the park"
+        ],
+        [
+          "131,909",
+          "elephants estimated in Botswana in 2022"
+        ],
+        [
+          "460+",
+          "bird species"
+        ],
+        [
+          "80 km",
+          "Kasane to Victoria Falls"
+        ]
+      ],
+      "cite": [
+        "bw-bto-chobe",
+        "bw-elephants",
+        "bw-vicfalls"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "Chobe month by month",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Chobe",
+          "222233333222"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "bw-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Boat or game drive?"
+    },
+    {
+      "type": "p",
+      "text": "Do both if you have the time. If you have to choose, take the boat in the dry season. From the water you get a view of hippo, crocodile and water birds that is hard to get from land. The drive gives you a chance of lion and leopard, plus giraffe and many antelope, among them the puku, which lives only in this area.",
+      "cite": [
+        "bw-bto-chobe"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "elephant-bull",
+      "caption": "An elephant bull. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "The four parts of the park"
+    },
+    {
+      "type": "table",
+      "caption": "Chobe is not one place",
+      "head": [
+        "Area",
+        "Go there for"
+      ],
+      "rows": [
+        [
+          "Chobe Riverfront",
+          "Elephant and buffalo at the water, boat trips, the easiest access"
+        ],
+        [
+          "Savuti",
+          "Lion, and a place well away from the river crowds"
+        ],
+        [
+          "Linyanti",
+          "Water and swamp, with private camps nearby"
+        ],
+        [
+          "Ngwezumba pans",
+          "Pans in the woodland, away from the river"
+        ]
+      ],
+      "cite": [
+        "bw-bto-chobe",
+        "bw-savuti",
+        "bw-g2a",
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The riverfront is where Botswana gets busy, and Chobe has the biggest hotels in the safari areas. The benefit is price and access. If other vehicles bother you, give the riverfront two nights and move on to Savuti or the Delta.",
+      "cite": [
+        "bw-g2a",
+        "bw-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Park fees"
+    },
+    {
+      "type": "p",
+      "text": "A non-resident pays P270 a day (about US$19), or P190 with a licensed Botswana operator. A foreign car is about P115 a day. The day you leave counts. If you book a boat trip or drive in Kasane, ask if the park fee is in the price.",
+      "cite": [
+        "bw-awaits",
+        "bw-chobefees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Coming from the Falls? Read [Victoria Falls and a Botswana safari](/countries/botswana/victoria-falls-and-botswana/). Driving through to Maun? Read [driving yourself in Botswana](/countries/botswana/self-drive-safari/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Chobe lodges on Safari Traveller",
+      "reserves": [
+        "Chobe National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Botswana&q=Chobe",
+        "text": "See every Chobe listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which is better, Kruger or Chobe?",
+      "a": "For driving yourself and for the full Big Five, Kruger. For elephants at the water and game viewing by boat, Chobe. Kruger is also bigger, at nearly 20,000 square kilometres against 11,700. Chobe pairs with Victoria Falls.",
+      "cite": [
+        "businesstech",
+        "bw-bto-chobe",
+        "bw-vicfalls",
+        "lp"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Chobe?",
+      "a": "Four of the five: elephant, buffalo, lion and leopard. Rhino are the one you should not expect here.",
+      "cite": [
+        "bw-big5",
+        "bw-bto-chobe"
+      ]
+    },
+    {
+      "q": "How many elephants are there in Chobe?",
+      "a": "We found no reliable count for the park alone. The 2022 survey put Botswana at 131,909 elephants, the most of the five countries it covered. In the dry winter you may see hundreds at once on the river.",
+      "cite": [
+        "bw-elephants",
+        "bw-bto-chobe"
+      ]
+    },
+    {
+      "q": "How much is a night in Chobe?",
+      "a": "It ranges widely, and Chobe is one of the cheaper places in Botswana because you do not need a charter flight. A 3-day mobile camping safari in the park was listed at US$573 to US$626 a person on 29 December 2026.",
+      "cite": [
+        "bw-sbtours",
+        "bw-budget"
+      ]
+    },
+    {
+      "q": "How many days do you need in Chobe?",
+      "a": "Two nights gives you a boat trip and a couple of drives on the river. Add more if you are going on to Savuti.",
+      "cite": [
+        "bw-livingstone",
+        "bw-bto-chobe"
+      ]
+    }
+  ]
+}

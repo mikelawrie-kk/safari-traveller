@@ -1,0 +1,602 @@
+{
+  "_note": "Country guide for the Botswana page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. Outline from the thruuu analysis of 'botswana safari' (US, google.com, 2,900 searches a month), 29 Dec 2026: Google's AI Overview, People Also Asked, ChatGPT's answer and the headings of the top pages.",
+  "checked": "2026-12-29",
+  "keyword": "botswana safari",
+  "title": "Botswana safari guide: where to go, cost, best time",
+  "description": "A plain guide to a Botswana safari: the Okavango Delta, Chobe, Moremi, the pans and the Kalahari compared, what it costs, the best months, malaria, papers and what to wear.",
+  "h1": "Botswana safari guide",
+  "answer": "A Botswana safari is about water, elephants and small camps with few other people. The Okavango Delta and Chobe are the two places to start. Go from May to September, or up to October for the Delta. It costs more than its neighbours: about US$200 a person a day for camping, and US$650 to US$3,000 a person a night at the lodges. Safari Traveller lists {lodgeCount} places to stay and {guideCount} guides in Botswana.",
+  "answerCite": [
+    "bw-g2a",
+    "bw-sbtime",
+    "bw-sbtours"
+  ],
+  "facts": [
+    {
+      "label": "Best months",
+      "value": "May to September; July to October for the Okavango Delta",
+      "cite": "bw-sbtime"
+    },
+    {
+      "label": "Main safari areas",
+      "value": "Okavango Delta and Moremi, Chobe, the Makgadikgadi Pans, the Central Kalahari",
+      "cite": "bw-g2a"
+    },
+    {
+      "label": "Ways in",
+      "value": "Maun for the Delta, Kasane for Chobe",
+      "cite": [
+        "bw-g2a",
+        "bw-airlink"
+      ]
+    },
+    {
+      "label": "What it costs",
+      "value": "About US$200 a person a day camping; US$650 to US$3,000 a person a night at lodges",
+      "cite": [
+        "bw-sbtours",
+        "bw-g2a"
+      ]
+    },
+    {
+      "label": "Park fee, non-resident",
+      "value": "P270 a day in Chobe and Moremi (about US$19), P190 in the other parks",
+      "cite": "bw-awaits"
+    },
+    {
+      "label": "Malaria",
+      "value": "High-risk in the northern half, October to May",
+      "cite": "bw-ukmalaria"
+    },
+    {
+      "label": "Passport",
+      "value": "Six months left on it and at least 3 blank pages",
+      "cite": [
+        "bw-entry",
+        "bw-usstate"
+      ]
+    },
+    {
+      "label": "Money and plugs",
+      "value": "Botswana pula. 230 volts, plug types D, G and M",
+      "cite": "bw-plugs"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where to go on safari in Botswana",
+      "body": [
+        {
+          "text": "Start with the season you can travel in, then choose the place. The Delta and Chobe are at their best in the dry months. The Kalahari and the pans come alive when it rains.",
+          "cite": [
+            "bw-sbtime",
+            "bw-ag-pans"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "The main safari areas in Botswana",
+        "head": [
+          "Area",
+          "Best for",
+          "Best months",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Okavango Delta",
+            "Mokoro and boat trips, small camps",
+            "July to October",
+            "Most camps are reached by light aircraft from Maun"
+          ],
+          [
+            "Moremi Game Reserve",
+            "Lion, leopard and wild dog; driving yourself",
+            "July to October",
+            "The part of the Delta you can reach by road"
+          ],
+          [
+            "Chobe National Park",
+            "Elephants, river boat trips",
+            "May to September",
+            "About 80 km from Victoria Falls"
+          ],
+          [
+            "Savuti and Linyanti",
+            "Lion and other predators",
+            "May to September",
+            "In and beside Chobe, between the river and the Delta"
+          ],
+          [
+            "Makgadikgadi and Nxai Pan",
+            "Zebra in the rains, salt and stars in the dry",
+            "December to March, or May to October",
+            "Two different trips, depending on the season"
+          ],
+          [
+            "Central Kalahari",
+            "Black-maned lion, big empty country",
+            "December to May",
+            "About 52,800 square kilometres and very remote"
+          ]
+        ],
+        "cite": [
+          "bw-sbtime",
+          "bw-g2a",
+          "bw-bto-chobe",
+          "bw-savuti",
+          "bw-vicfalls",
+          "bw-ag-pans",
+          "bw-pans",
+          "bw-ag-ckgr",
+          "bw-ckgr",
+          "bw-safariguy"
+        ]
+      },
+      "more": [
+        "okavango-delta-safari",
+        "moremi-game-reserve",
+        "chobe-national-park-safari",
+        "makgadikgadi-pans"
+      ]
+    },
+    {
+      "h2": "Lodges on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "Fly in, camp with a guide, or drive yourself",
+      "body": [
+        {
+          "text": "Fly-in lodges are quickest and cost the most. You take a light aircraft to a small camp, and your guides are waiting. On these flights your bag must be soft and weigh no more than 20 kg, hand luggage included.",
+          "cite": [
+            "bw-g2a",
+            "bw-luggage"
+          ]
+        },
+        {
+          "text": "A mobile safari is the middle way. A crew moves the camp and you go with a guide from one area to the next. It costs less than the lodges and goes to the same country.",
+          "cite": [
+            "bw-mobile",
+            "bw-budget"
+          ]
+        },
+        {
+          "text": "Driving yourself is for people who know sand and can look after themselves. There is no fuel between Maun and Kasane on the park route, and dry-season campsites fill six to twelve months ahead.",
+          "cite": [
+            "bw-dispatch",
+            "bw-budget"
+          ]
+        }
+      ],
+      "more": [
+        "mobile-safari",
+        "self-drive-safari"
+      ]
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "May to September is best for the country as a whole. The Okavango flood peaks in June and July, in the middle of the dry season, so the water is high when the bush is dry.",
+          "cite": [
+            "bw-sbtime",
+            "bw-unesco"
+          ]
+        },
+        {
+          "text": "October is very hot. The rain comes from November to March: lower prices, newborn animals and birds, but heavy going on the roads, and some camps close from January to March.",
+          "cite": [
+            "bw-sbtime",
+            "bw-safety",
+            "bw-sbtours"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "May to October",
+            "Dry season",
+            "Cool to begin with, very hot by October. High water in the Delta, elephants on the Chobe River, higher prices from July"
+          ],
+          [
+            "November to April",
+            "Wet or green season",
+            "Rain mostly to March. Zebra on the pans, the Kalahari at its best, lower prices"
+          ]
+        ],
+        "cite": [
+          "bw-sbtime",
+          "bw-safety",
+          "bw-ag-pans",
+          "bw-g2a",
+          "bw-bto-chobe"
+        ]
+      },
+      "more": [
+        "best-time-to-visit"
+      ]
+    },
+    {
+      "h2": "What a Botswana safari costs",
+      "body": [
+        {
+          "text": "Botswana is expensive for a reason. The camps are kept small, some with only four suites, and the lodges in the Delta may not use brick or concrete. Fewer people pay for each camp, and fewer people are out there with you.",
+          "cite": [
+            "bw-g2a"
+          ]
+        },
+        {
+          "text": "Trips listed on 29 December 2026 give a feel for it: three days of mobile camping in Chobe at US$573 to US$626 a person, seven days in the Delta by air at US$2,800 to US$3,866, both without international flights.",
+          "cite": [
+            "bw-sbtours"
+          ]
+        },
+        {
+          "text": "You will read that visitors pay a US$30 tourism levy on arrival. It was announced in 2017 and cancelled the same year, and we found nothing official that brings it back. Many Delta camps do charge their own conservation levy of US$50 to US$100 a person a night.",
+          "cite": [
+            "bw-levy",
+            "bw-fees",
+            "bw-awaits"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ]
+    },
+    {
+      "h2": "How to get there",
+      "body": [
+        {
+          "text": "Fly to Maun for the Delta, Moremi and the pans, or to Kasane for Chobe. Airlink flies direct to both from Johannesburg, and to Maun from Cape Town in about two and a half hours.",
+          "cite": [
+            "bw-airlink",
+            "bw-kayak",
+            "bw-g2a"
+          ]
+        },
+        {
+          "text": "Victoria Falls is about 80 km from Kasane by road, so many people do the two together.",
+          "cite": [
+            "bw-vicfalls",
+            "bw-g2a"
+          ]
+        },
+        {
+          "text": "A night in Maun or Kasane before or after the safari is common. Safari Traveller lists {stopoverCount} places to stay in the gateway towns, further down this page."
+        }
+      ],
+      "more": [
+        "victoria-falls-and-botswana"
+      ]
+    },
+    {
+      "h2": "Botswana or somewhere else?",
+      "body": [
+        {
+          "text": "South Africa is the easier first safari: cheaper, with malaria-free reserves and good roads. Namibia is the one for desert and driving yourself. Botswana is the one for wildlife on the water with few other people around, and you pay for that.",
+          "cite": [
+            "lp",
+            "sb-tours",
+            "bw-g2a",
+            "bw-g2a-namibia"
+          ]
+        }
+      ],
+      "more": [
+        "botswana-south-africa-or-namibia"
+      ]
+    },
+    {
+      "h2": "Malaria and health",
+      "body": [
+        {
+          "text": "The northern half of Botswana, the Okavango Delta included, is high-risk for malaria from October to May, and official UK advice is to take tablets. Another official source puts some risk in every month. Speak to a doctor or travel clinic before you go. This page is not medical advice.",
+          "cite": [
+            "bw-ukmalaria",
+            "bw-fitfortravel"
+          ]
+        },
+        {
+          "text": "Help can be a long way off. Take insurance that covers medical evacuation, and carry your own prescription medicine.",
+          "cite": [
+            "bw-usstate",
+            "bw-g2a"
+          ]
+        },
+        {
+          "text": "You need a yellow fever certificate only if you come from a country where it is a risk.",
+          "cite": [
+            "bw-entry"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Passports, visas and children",
+      "body": [
+        {
+          "text": "Your passport needs six months left on it and at least three blank pages. British and American visitors do not need a visa for a holiday of up to 90 days. For any other passport, check with a Botswana embassy.",
+          "cite": [
+            "bw-entry",
+            "bw-usstate"
+          ]
+        },
+        {
+          "text": "Travelling with anyone of 17 or under? Bring the original or a certified copy of the full birth certificate. If only one parent is travelling, bring the other parent’s written consent.",
+          "cite": [
+            "bw-entry",
+            "bw-usstate"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "What to wear and pack",
+      "body": [
+        {
+          "text": "Pack for cold mornings from June to August: warm jacket, beanie, gloves. In summer, light long sleeves and a hat. Neutral colours are the rule everywhere.",
+          "cite": [
+            "bw-sbtime",
+            "bw-g2a",
+            "bw-tsetse"
+          ]
+        },
+        {
+          "text": "Leave the hard suitcase and the plastic bags at home. The light aircraft takes soft bags only, and plastic bags are banned in Botswana.",
+          "cite": [
+            "bw-luggage",
+            "bw-g2a",
+            "bw-plugs"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a Botswana safari cost?",
+      "a": "From about US$200 a person a day for camping, to US$650 to US$3,000 a person a night at lodges. International flights are extra.",
+      "cite": [
+        "bw-sbtours",
+        "bw-g2a"
+      ]
+    },
+    {
+      "q": "Is it safe to visit Botswana right now?",
+      "a": "Yes, with ordinary care. The United States rates it level 2 of 4, \"exercise increased caution\", because of crime, dated 17 June 2026. British advice says attacks on tourists are rare. Crime is mostly a matter for the towns. On safari, the animals are the thing to respect: do what your guide says.",
+      "cite": [
+        "bw-usstate",
+        "bw-safety",
+        "bw-sbtours"
+      ]
+    },
+    {
+      "q": "Can you wear blue in Botswana?",
+      "a": "Yes, it is not against any rule we found. The reason people say no is the tsetse fly, which is drawn to dark blue and black. Its bite is sore. Khaki, tan and light colours are the safer choice in the bush.",
+      "cite": [
+        "bw-tsetse",
+        "bw-tsetse2"
+      ]
+    },
+    {
+      "q": "Which country is better for a safari, Namibia or Botswana?",
+      "a": "Botswana for the amount of wildlife. Namibia for cost, landscape and driving yourself.",
+      "cite": [
+        "bw-g2a-namibia",
+        "bw-asm-namibia"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Botswana?",
+      "a": "Lion, leopard, elephant and buffalo, yes. Rhino are there but few, and hard to find. If all five matter to you, South Africa gives you a better chance.",
+      "cite": [
+        "bw-big5",
+        "bw-g2a",
+        "lp"
+      ]
+    },
+    {
+      "q": "When is the best time to visit Botswana?",
+      "a": "May to September for the country as a whole. July to October for the Okavango Delta. December to May for the Central Kalahari.",
+      "cite": [
+        "bw-sbtime"
+      ]
+    },
+    {
+      "q": "How long should I stay in Botswana?",
+      "a": "A week is a good start: many trips on sale run for seven days and take in the Delta and Chobe. Give each place at least two or three nights so you are not always packing. The number of nights is our suggestion.",
+      "cite": [
+        "bw-sbtours"
+      ]
+    },
+    {
+      "q": "Can you drive yourself in Botswana?",
+      "a": "Yes, but only with an equipped 4x4, experience in sand and campsites booked well ahead.",
+      "cite": [
+        "bw-dispatch",
+        "bw-safariguy",
+        "bw-budget"
+      ]
+    },
+    {
+      "q": "What currency is used in Botswana?",
+      "a": "The pula. Cards are widely accepted, but carry some cash in pula for park gates, fuel and small things.",
+      "cite": [
+        "bw-cash",
+        "bw-plugs",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "q": "How much do you tip on safari in Botswana?",
+      "a": "Tipping is up to you. A usual guideline for the guide is about US$10 to US$20 a person a day. Our cost guide has the rest.",
+      "cite": [
+        "bw-tips3",
+        "bw-tips2"
+      ]
+    }
+  ],
+  "sources": {
+    "bw-g2a": {
+      "name": "Go2Africa: what you need to know about a Botswana safari",
+      "url": "https://www.go2africa.com/african-travel-blog/everything-you-need-to-know-about-a-botswana-safari"
+    },
+    "bw-sbtime": {
+      "name": "SafariBookings: best time to visit Botswana",
+      "url": "https://www.safaribookings.com/botswana/best-time"
+    },
+    "bw-sbtours": {
+      "name": "SafariBookings: Botswana safari tours, prices and questions (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/botswana"
+    },
+    "bw-airlink": {
+      "name": "Airlink: flights to Botswana",
+      "url": "https://www.flyairlink.com/en-za/flights-to-botswana"
+    },
+    "bw-awaits": {
+      "name": "Safari Awaits: Botswana safari cost per person, 2026 prices",
+      "url": "https://safariawaits.com/guides/botswana-safari-cost"
+    },
+    "bw-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations (updated 17 June 2026)",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "bw-entry": {
+      "name": "UK Government travel advice: Botswana entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
+    },
+    "bw-usstate": {
+      "name": "US State Department: Botswana travel advisory, 17 June 2026",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/botswana.html"
+    },
+    "bw-plugs": {
+      "name": "Safari Stays: Botswana travel guide 2026",
+      "url": "https://www.safaristays.com/guides/botswana"
+    },
+    "bw-ag-pans": {
+      "name": "Africa Geographic: Makgadikgadi salt pans",
+      "url": "https://travel.africageographic.com/destinations/botswana/makgadikgadi-pans"
+    },
+    "bw-bto-chobe": {
+      "name": "Botswana Tourism Organisation: Chobe National Park",
+      "url": "https://www.botswanatourism.co.bw/explore/chobe-national-park"
+    },
+    "bw-savuti": {
+      "name": "Fitzroy Travel: Chobe National Park safari guide",
+      "url": "https://fitzroy-travel.com/botswana/chobe/"
+    },
+    "bw-vicfalls": {
+      "name": "Max Adventure Trails: Victoria Falls to Kasane transfer guide",
+      "url": "https://maxadventuretrails.com/victoria-falls-to-kasane-transfer-route-guide/"
+    },
+    "bw-pans": {
+      "name": "African Safari Reserve: Makgadikgadi and Nxai Pan",
+      "url": "https://africansafarireserve.com/botswana-safaris/makgadikgadi-pans"
+    },
+    "bw-ag-ckgr": {
+      "name": "Africa Geographic: Central Kalahari Game Reserve",
+      "url": "https://travel.africageographic.com/destinations/botswana/central-kalahari-game-reserve"
+    },
+    "bw-ckgr": {
+      "name": "Travheir: Central Kalahari and Deception Valley",
+      "url": "https://travheir.com/central-kalahari-botswana/"
+    },
+    "bw-safariguy": {
+      "name": "The Safari Guy: Moremi self-drive guide",
+      "url": "https://thesafariguy.co.za/self-drive-moremi-guide/"
+    },
+    "bw-luggage": {
+      "name": "Divulge Adventures: planning an Okavango Delta safari",
+      "url": "https://divulgeadventures.com/okavango-delta-safari/"
+    },
+    "bw-mobile": {
+      "name": "Okavango Delta: what is a Botswana mobile safari?",
+      "url": "https://okavangodelta.com/what-is-a-botswana-mobile-safari/"
+    },
+    "bw-budget": {
+      "name": "Botswana Safaris: budget Botswana safaris",
+      "url": "https://www.botswanasafaris.travel/traveller-type-safaris/budget-botswana-safaris/"
+    },
+    "bw-dispatch": {
+      "name": "Safari Dispatch: Moremi and Savuti self-drive 2026 (December 2026)",
+      "url": "https://safaridispatch.com/moremi-savuti-self-drive/"
+    },
+    "bw-unesco": {
+      "name": "UNESCO World Heritage Centre: Okavango Delta",
+      "url": "https://whc.unesco.org/en/list/1432"
+    },
+    "bw-safety": {
+      "name": "UK Government travel advice: Botswana safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/botswana/safety-and-security"
+    },
+    "bw-levy": {
+      "name": "Tourism Update: Botswana cancels tourism development levy",
+      "url": "https://www.tourismupdate.com/article/botswana-cancels-tourism-development-levy"
+    },
+    "bw-fees": {
+      "name": "Safari Studio: Botswana park and permit fees for 2026 (checked December 2026)",
+      "url": "https://safari-studio.com/blog/botswana-park-fees-2026"
+    },
+    "bw-kayak": {
+      "name": "Kayak: Airlink routes and flight times",
+      "url": "https://kayak.co.uk/Airlink.4Z.airline.html"
+    },
+    "lp": {
+      "name": "Lonely Planet: Southern Africa safaris, the complete planning guide",
+      "url": "https://www.lonelyplanet.com/articles/guide-to-southern-africa-safari"
+    },
+    "sb-tours": {
+      "name": "SafariBookings: South Africa safari tours, prices and questions (read 27 December 2026)",
+      "url": "https://www.safaribookings.com/tours/south-africa"
+    },
+    "bw-g2a-namibia": {
+      "name": "Go2Africa: Namibia vs Botswana",
+      "url": "https://www.go2africa.com/african-travel-blog/namibia-vs-botswana-safari"
+    },
+    "bw-fitfortravel": {
+      "name": "NHS Fit for Travel: Botswana",
+      "url": "https://fitfortravel.nhs.uk/destinations/africa/botswana"
+    },
+    "bw-tsetse": {
+      "name": "andBeyond: colours to avoid where there are tsetse flies",
+      "url": "https://www.andbeyond.com/magazine/tsetse-flies-on-safari"
+    },
+    "bw-tsetse2": {
+      "name": "Asilia Africa: what not to wear on safari",
+      "url": "https://www.asiliaafrica.com/blog/what-not-to-wear-on-safari-and-why-your-outfit-matters-more-than-you-think/"
+    },
+    "bw-asm-namibia": {
+      "name": "African Safari Mag: is Namibia good for safari?",
+      "url": "https://www.africansafarimag.com/namibia-safari"
+    },
+    "bw-big5": {
+      "name": "Yellow Zebra Safaris: wildlife in Botswana",
+      "url": "https://yellowzebrasafaris.com/ca/?p=9999961855"
+    },
+    "bw-cash": {
+      "name": "Your Botswana Experience: self-drive travel tips",
+      "url": "https://yourbotswanaexperience.com/important-travel-tips/self-drive-travel-tips/"
+    },
+    "bw-tips3": {
+      "name": "Safari Find: Botswana safari tipping guide 2026",
+      "url": "https://safarifind.com/blog/botswana-safari-tipping-guide-2026-camp-and-guide-amounts"
+    },
+    "bw-tips2": {
+      "name": "Discover Africa: food and tipping in Botswana",
+      "url": "https://discoverafrica.com/safaris/botswana/food-and-tipping-practices-in-botswana"
+    }
+  }
+}

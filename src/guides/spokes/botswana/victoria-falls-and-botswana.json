@@ -1,0 +1,203 @@
+{
+  "checked": "2026-12-29",
+  "order": 10,
+  "hero": "elephant-close",
+  "keyword": "victoria falls and botswana safari",
+  "title": "Victoria Falls and Botswana safari: how to combine them",
+  "h1": "How to combine Victoria Falls with a Botswana safari",
+  "description": "How to combine Victoria Falls with a Botswana safari: distance and drive time to Kasane, day trip or overnight, which to do first, and what it costs.",
+  "card": "About 80 km apart. Which first, how long, and what it costs.",
+  "answer": "Victoria Falls and Chobe are neighbours. It is about 80 km by road from the Falls to Kasane, one to two hours with the border. Stay at least two nights in Kasane if you can. From there you can carry on to the Okavango Delta.",
+  "answerCite": [
+    "bw-vicfalls",
+    "bw-g2a",
+    "bw-livingstone",
+    "bw-sbtours"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "80 km",
+          "Victoria Falls to Kasane"
+        ],
+        [
+          "1 to 2 hours",
+          "by road, with the border"
+        ],
+        [
+          "70 to 75 km",
+          "Livingstone, Zambia, to Kasane"
+        ]
+      ],
+      "cite": [
+        "bw-vicfalls",
+        "bw-livingstone"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Day trip or overnight?"
+    },
+    {
+      "type": "table",
+      "caption": "Chobe from Victoria Falls",
+      "head": [
+        "",
+        "Day trip",
+        "Two nights"
+      ],
+      "rows": [
+        [
+          "What you do",
+          "A morning game drive, lunch in Kasane, an afternoon boat trip",
+          "The same without the rush, and more than one drive or boat"
+        ],
+        [
+          "Start",
+          "About 06:00 to 07:00 from the Falls",
+          "Whenever you like"
+        ],
+        [
+          "Border",
+          "Twice in one day",
+          "Once each way"
+        ],
+        [
+          "Choose it if",
+          "You have one spare day",
+          "Chobe is the reason you came"
+        ]
+      ],
+      "cite": [
+        "bw-daytrip",
+        "bw-livingstone"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Both work. A day trip is a long day, and the queue at the border decides how long.",
+      "cite": [
+        "bw-daytrip",
+        "bw-vicfalls"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "elephant-close",
+      "caption": "An elephant up close. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "The Falls first, or the safari first?"
+    },
+    {
+      "type": "p",
+      "text": "There is no rule. If you fly into Victoria Falls, see the Falls, cross to Chobe and finish in the Delta, flying home from Maun. If you land in Maun, do it the other way round. What matters is that you do not double back.",
+      "cite": [
+        "bw-g2a",
+        "bw-airlink"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A route that works"
+    },
+    {
+      "type": "steps",
+      "title": "Falls, river, Delta",
+      "items": [
+        {
+          "t": "Victoria Falls",
+          "d": "Two nights is enough for most people."
+        },
+        {
+          "t": "Kasane and Chobe",
+          "d": "Two or three nights for boats and drives."
+        },
+        {
+          "t": "The Okavango Delta or Moremi",
+          "d": "Three nights or more, by light aircraft or with a mobile safari."
+        },
+        {
+          "t": "Fly out of Maun",
+          "d": "Direct to Johannesburg or Cape Town."
+        }
+      ],
+      "cite": [
+        "bw-airlink",
+        "bw-livingstone",
+        "bw-g2a"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Nights given here are our suggestion, not a published rule."
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "p",
+      "text": "On 29 December 2026 a five-day Victoria Falls and Chobe trip was listed from US$1,463 a person at mid-range, and seven days with the Delta added at US$3,706 to US$6,395 for luxury. International flights are extra.",
+      "cite": [
+        "bw-sbtours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Border and papers"
+    },
+    {
+      "type": "p",
+      "text": "Your passport needs six months left on it and at least three blank pages for Botswana. You will need pages for Zimbabwe or Zambia as well. Children need an original or certified full birth certificate. Check the visa rules for your own passport for every country on the route.",
+      "cite": [
+        "bw-entry",
+        "bw-usstate"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Carry on with [how to plan a Chobe safari](/countries/botswana/chobe-national-park-safari/) and [how an Okavango safari works](/countries/botswana/okavango-delta-safari/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How close is Botswana to Victoria Falls?",
+      "a": "About 80 km from the town of Victoria Falls to Kasane. The drive is a little over an hour, plus the border.",
+      "cite": [
+        "bw-vicfalls"
+      ]
+    },
+    {
+      "q": "Can you see Victoria Falls from Botswana?",
+      "a": "No. The Falls are on the border of Zimbabwe and Zambia, about 80 km from Kasane. You have to cross.",
+      "cite": [
+        "bw-vicfalls",
+        "bw-livingstone"
+      ]
+    },
+    {
+      "q": "Can you combine Victoria Falls with the Okavango Delta?",
+      "a": "Yes. Go by road to Kasane and Chobe, then on to the Delta. Several seven-day trips are sold that do all three.",
+      "cite": [
+        "bw-sbtours",
+        "bw-g2a"
+      ]
+    },
+    {
+      "q": "How many nights should you spend at Victoria Falls?",
+      "a": "Two is enough for the Falls themselves for most people. That is our suggestion; add a night if you want the river activities.",
+      "cite": []
+    },
+    {
+      "q": "Can you do Chobe as a day trip from Victoria Falls?",
+      "a": "Yes. You leave at about 06:00 to 07:00, do a drive in the morning and a boat in the afternoon, and are back by early evening.",
+      "cite": [
+        "bw-daytrip"
+      ]
+    }
+  ]
+}

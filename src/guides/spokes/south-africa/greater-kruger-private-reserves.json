@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27",
+  "checked": "2026-12-29",
   "order": 8,
   "hero": "lionesses",
   "keyword": "greater kruger private reserves",
@@ -107,6 +107,60 @@
       "type": "image",
       "media": "lionesses",
       "caption": "Lionesses. Photo from the Safari Traveller library, taken in the Greater Kruger."
+    },
+    {
+      "type": "h2",
+      "text": "Which reserve suits you"
+    },
+    {
+      "type": "table",
+      "caption": "Greater Kruger reserves by type of traveller, as published guides see it",
+      "head": [
+        "You are",
+        "Look at",
+        "Why"
+      ],
+      "rows": [
+        [
+          "On your first safari",
+          "Sabi Sand or Thornybush",
+          "Regular Big Five sightings and strong lodges"
+        ],
+        [
+          "After leopard, or taking photographs",
+          "Sabi Sand",
+          "Rated the best of them for leopard"
+        ],
+        [
+          "A family, or short of time",
+          "Thornybush",
+          "Fits a short trip or one that includes Cape Town"
+        ],
+        [
+          "Watching the budget",
+          "Balule",
+          "Close to Hoedspruit and often the best value; sightings are less predictable"
+        ],
+        [
+          "Back for a second or third time",
+          "Klaserie",
+          "Quieter and wilder, with few lodges"
+        ]
+      ],
+      "cite": [
+        "gk-compare",
+        "gk-wildwings",
+        "gk-kurt"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The guides do not agree on everything, and no reserve can promise you a sighting. Choose the reserve first, then the lodge.",
+      "cite": [
+        "gk-compare",
+        "gk-wildwings",
+        "gk-kurt"
+      ]
     },
     {
       "type": "h2",

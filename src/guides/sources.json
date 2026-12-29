@@ -286,5 +286,277 @@
   "go2africa-parks": {
     "name": "Go2Africa: best national parks and reserves in South Africa",
     "url": "https://www.go2africa.com/african-travel-blog/best-national-parks-and-reserves-in-south-africa"
+  },
+  "bw-entry": {
+    "name": "UK Government travel advice: Botswana entry requirements",
+    "url": "https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements"
+  },
+  "bw-safety": {
+    "name": "UK Government travel advice: Botswana safety and security",
+    "url": "https://www.gov.uk/foreign-travel-advice/botswana/safety-and-security"
+  },
+  "bw-usstate": {
+    "name": "US State Department: Botswana travel advisory, 17 June 2026",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/botswana.html"
+  },
+  "bw-ukmalaria": {
+    "name": "UK malaria prevention guidelines 2026: country recommendations (updated 17 June 2026)",
+    "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+  },
+  "bw-fitfortravel": {
+    "name": "NHS Fit for Travel: Botswana",
+    "url": "https://fitfortravel.nhs.uk/destinations/africa/botswana"
+  },
+  "bw-sbtours": {
+    "name": "SafariBookings: Botswana safari tours, prices and questions (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/botswana"
+  },
+  "bw-sbtime": {
+    "name": "SafariBookings: best time to visit Botswana",
+    "url": "https://www.safaribookings.com/botswana/best-time"
+  },
+  "bw-g2a": {
+    "name": "Go2Africa: what you need to know about a Botswana safari",
+    "url": "https://www.go2africa.com/african-travel-blog/everything-you-need-to-know-about-a-botswana-safari"
+  },
+  "bw-g2a-namibia": {
+    "name": "Go2Africa: Namibia vs Botswana",
+    "url": "https://www.go2africa.com/african-travel-blog/namibia-vs-botswana-safari"
+  },
+  "bw-asm-namibia": {
+    "name": "African Safari Mag: is Namibia good for safari?",
+    "url": "https://www.africansafarimag.com/namibia-safari"
+  },
+  "bw-nw-namibia": {
+    "name": "Nature Wonder: Namibia vs Botswana",
+    "url": "https://naturewonder.net/compare/namibia-vs-botswana/"
+  },
+  "bw-unesco": {
+    "name": "UNESCO World Heritage Centre: Okavango Delta",
+    "url": "https://whc.unesco.org/en/list/1432"
+  },
+  "bw-bto-moremi": {
+    "name": "Botswana Tourism Organisation: Moremi Game Reserve",
+    "url": "https://www.botswanatourism.co.bw/explore/moremi-game-reserve"
+  },
+  "bw-bto-chobe": {
+    "name": "Botswana Tourism Organisation: Chobe National Park",
+    "url": "https://www.botswanatourism.co.bw/explore/chobe-national-park"
+  },
+  "bw-savuti": {
+    "name": "Fitzroy Travel: Chobe National Park safari guide",
+    "url": "https://fitzroy-travel.com/botswana/chobe/"
+  },
+  "bw-elephants": {
+    "name": "Africa Geographic: KAZA's elephant survey, the results",
+    "url": "https://africageographic.com/stories/kazas-elephant-survey-the-results-are-in/"
+  },
+  "bw-fees": {
+    "name": "Safari Studio: Botswana park and permit fees for 2026 (checked December 2026)",
+    "url": "https://safari-studio.com/blog/botswana-park-fees-2026"
+  },
+  "bw-awaits": {
+    "name": "Safari Awaits: Botswana safari cost per person, 2026 prices",
+    "url": "https://safariawaits.com/guides/botswana-safari-cost"
+  },
+  "bw-nofee": {
+    "name": "Botswana Daily News, April 2026: minister says tourism user fees not increased",
+    "url": "https://dailynews.gov.bw/news-detail/90939"
+  },
+  "bw-chobefees": {
+    "name": "Visit Chobe Park: entry fees 2026",
+    "url": "https://visitchobepark.com/entry-fees/"
+  },
+  "bw-moremifees": {
+    "name": "Moremi Park: entry fees 2026",
+    "url": "https://moremipark.com/entry-fees/"
+  },
+  "bw-levy": {
+    "name": "Tourism Update: Botswana cancels tourism development levy",
+    "url": "https://www.tourismupdate.com/article/botswana-cancels-tourism-development-levy"
+  },
+  "bw-flood": {
+    "name": "Getaway: Moremi reopens with limited access after flooding (April 2026)",
+    "url": "https://www.getaway.co.za/travel-news/moremi-game-reserve-reopens-limited-access/"
+  },
+  "bw-dispatch": {
+    "name": "Safari Dispatch: Moremi and Savuti self-drive 2026 (December 2026)",
+    "url": "https://safaridispatch.com/moremi-savuti-self-drive/"
+  },
+  "bw-safariguy": {
+    "name": "The Safari Guy: Moremi self-drive guide",
+    "url": "https://thesafariguy.co.za/self-drive-moremi-guide/"
+  },
+  "bw-budget": {
+    "name": "Botswana Safaris: budget Botswana safaris",
+    "url": "https://www.botswanasafaris.travel/traveller-type-safaris/budget-botswana-safaris/"
+  },
+  "bw-meat": {
+    "name": "Travel Africa Guide: Botswana entry requirements and veterinary fences",
+    "url": "https://travelafrica.guide/guides/botswana/entry-requirements/"
+  },
+  "bw-t4a": {
+    "name": "Tracks4Africa: Botswana",
+    "url": "https://tracks4africa.co.za/listings/item/w241753/botswana/"
+  },
+  "bw-plugs": {
+    "name": "Safari Stays: Botswana travel guide 2026",
+    "url": "https://www.safaristays.com/guides/botswana"
+  },
+  "bw-cash": {
+    "name": "Your Botswana Experience: self-drive travel tips",
+    "url": "https://yourbotswanaexperience.com/important-travel-tips/self-drive-travel-tips/"
+  },
+  "bw-luggage": {
+    "name": "Divulge Adventures: planning an Okavango Delta safari",
+    "url": "https://divulgeadventures.com/okavango-delta-safari/"
+  },
+  "bw-machaba": {
+    "name": "Outside Wild: Machaba Camp child and luggage rules",
+    "url": "https://outside-wild.com/package/machaba-camp-okavango-delta-bush-safaris/"
+  },
+  "bw-abs": {
+    "name": "African Budget Safaris: 6-day Okavango Delta fly-in",
+    "url": "https://www.africanbudgetsafaris.com/tours/6-day-okavango-delta-safari-lodge-fly-in-itinerary/"
+  },
+  "bw-teens": {
+    "name": "Haute Black: the Okavango Delta with teens",
+    "url": "https://www.hauteblack.com/guides/okavango-delta-with-teens"
+  },
+  "bw-daytrips": {
+    "name": "Okavango Delta Safari: tours and day trips from Maun",
+    "url": "https://okavangodeltasafari.org/tours/"
+  },
+  "bw-airlink": {
+    "name": "Airlink: flights to Botswana",
+    "url": "https://www.flyairlink.com/en-za/flights-to-botswana"
+  },
+  "bw-kayak": {
+    "name": "Kayak: Airlink routes and flight times",
+    "url": "https://kayak.co.uk/Airlink.4Z.airline.html"
+  },
+  "bw-vicfalls": {
+    "name": "Max Adventure Trails: Victoria Falls to Kasane transfer guide",
+    "url": "https://maxadventuretrails.com/victoria-falls-to-kasane-transfer-route-guide/"
+  },
+  "bw-livingstone": {
+    "name": "Marriott Safaris: 3-day Chobe safari from Victoria Falls",
+    "url": "https://www.marriottsafaris.com/3-day-chobe-safari-from-victoria-falls/"
+  },
+  "bw-daytrip": {
+    "name": "South Africa Spirit: Chobe and Kasane guide 2026",
+    "url": "https://www.southafrica-spirit.com/destinations/chobe-kasane/"
+  },
+  "bw-ag-pans": {
+    "name": "Africa Geographic: Makgadikgadi salt pans",
+    "url": "https://travel.africageographic.com/destinations/botswana/makgadikgadi-pans"
+  },
+  "bw-pans": {
+    "name": "African Safari Reserve: Makgadikgadi and Nxai Pan",
+    "url": "https://africansafarireserve.com/botswana-safaris/makgadikgadi-pans"
+  },
+  "bw-pansmonths": {
+    "name": "Magical Africa: Makgadikgadi Pans month by month",
+    "url": "https://magicalafrica.com/botswana-safaris/makgadikgadi-pans-national-park/"
+  },
+  "bw-meerkats": {
+    "name": "African DMC: Makgadikgadi Pans safari",
+    "url": "https://africandmc.com/destinations/botswana/makgadikgadi-pans"
+  },
+  "bw-panswiki": {
+    "name": "Wikipedia: Makgadikgadi Pan",
+    "url": "https://en.wikipedia.org/wiki/Makgadikgadi_Pan"
+  },
+  "bw-ag-ckgr": {
+    "name": "Africa Geographic: Central Kalahari Game Reserve",
+    "url": "https://travel.africageographic.com/destinations/botswana/central-kalahari-game-reserve"
+  },
+  "bw-ckgr": {
+    "name": "Travheir: Central Kalahari and Deception Valley",
+    "url": "https://travheir.com/central-kalahari-botswana/"
+  },
+  "bw-mobile": {
+    "name": "Okavango Delta: what is a Botswana mobile safari?",
+    "url": "https://okavangodelta.com/what-is-a-botswana-mobile-safari/"
+  },
+  "bw-group": {
+    "name": "Botswana Budget Safaris: joining a group safari",
+    "url": "https://www.botswanabudgetsafaris.com/can-i-join-a-group-safari-in-botswana"
+  },
+  "bw-mobilecost": {
+    "name": "Private Tours Cape Town: Botswana mobile safari 2026",
+    "url": "https://www.privatetourscapetown.com/blog/botswana-mobile-safari"
+  },
+  "bw-gbp": {
+    "name": "Go Backpacking: what it's like to mobile camp in Botswana",
+    "url": "https://gobackpacking.com/mobile-safari-botswana/"
+  },
+  "bw-rain": {
+    "name": "Weather2Travel: Maun rainfall by month",
+    "url": "https://www.weather2travel.com/climate-guides/botswana/maun.php"
+  },
+  "bw-temp": {
+    "name": "WeatherSpark: average weather in Maun",
+    "url": "https://weatherspark.com/y/89149/Average-Weather-in-Maun-Botswana-Year-Round"
+  },
+  "bw-big5": {
+    "name": "Yellow Zebra Safaris: wildlife in Botswana",
+    "url": "https://yellowzebrasafaris.com/ca/?p=9999961855"
+  },
+  "bw-tips": {
+    "name": "Expert Africa: tipping in Botswana",
+    "url": "https://expertafrica.com/botswana/info/tipping-in-botswana"
+  },
+  "bw-tips2": {
+    "name": "Discover Africa: food and tipping in Botswana",
+    "url": "https://discoverafrica.com/safaris/botswana/food-and-tipping-practices-in-botswana"
+  },
+  "bw-tips3": {
+    "name": "Safari Find: Botswana safari tipping guide 2026",
+    "url": "https://safarifind.com/blog/botswana-safari-tipping-guide-2026-camp-and-guide-amounts"
+  },
+  "bw-tsetse": {
+    "name": "andBeyond: colours to avoid where there are tsetse flies",
+    "url": "https://www.andbeyond.com/magazine/tsetse-flies-on-safari"
+  },
+  "bw-tsetse2": {
+    "name": "Asilia Africa: what not to wear on safari",
+    "url": "https://www.asiliaafrica.com/blog/what-not-to-wear-on-safari-and-why-your-outfit-matters-more-than-you-think/"
+  },
+  "bush-toilet": {
+    "name": "Your African Safari: bush bathrooms",
+    "url": "https://www.yourafricansafari.com/articles/bush-bathrooms"
+  },
+  "bush-toilet2": {
+    "name": "Citizen Daily Post: where you go to the bathroom on a safari (July 2026)",
+    "url": "https://www.citizendailypost.com/faq/where-do-you-go-to-the-bathroom-on-a-safari/"
+  },
+  "gk-compare": {
+    "name": "Africa Geographic: Greater Kruger reserve comparison",
+    "url": "https://travel.africageographic.com/destinations/south-africa/kruger/greater-kruger-reserve-comparison"
+  },
+  "gk-wildwings": {
+    "name": "Wild Wings Safaris: which Greater Kruger reserve is right for you?",
+    "url": "https://wild-wings-safaris.com/blog/which-greater-kruger-reserve-is-right-for-you"
+  },
+  "gk-kurt": {
+    "name": "Kurt Safari: Greater Kruger private reserves compared (November 2026)",
+    "url": "https://www.kurtsafari.com/uk/blog/2026/11/16/greater-kruger-private-reserves/"
+  },
+  "gk-firsttrip": {
+    "name": "Africa Geographic: planning your first Kruger safari",
+    "url": "https://travel.africageographic.com/destinations/south-africa/kruger/planning-your-first-kruger-safari"
+  },
+  "za-cash": {
+    "name": "Rhino Africa: tips for travelling to South Africa (July 2026)",
+    "url": "https://blog.rhinoafrica.com/2026/07/09/6-things-to-know-when-travelling-to-south-africa/"
+  },
+  "za-atm": {
+    "name": "Ker & Downey Africa: South Africa safari destination guide",
+    "url": "https://online.flippingbook.com/view/702242055/28-29"
+  },
+  "businesstech": {
+    "name": "BusinessTech: the biggest national parks in South Africa",
+    "url": "https://businesstech.co.za/news/lifestyle/883311/the-biggest-national-parks-in-south-africa-and-what-it-costs-to-visit-them/"
   }
 }

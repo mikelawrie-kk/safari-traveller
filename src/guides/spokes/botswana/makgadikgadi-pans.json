@@ -1,0 +1,183 @@
+{
+  "checked": "2026-12-29",
+  "order": 3,
+  "hero": "zebra-golden",
+  "keyword": "makgadikgadi pans",
+  "title": "Makgadikgadi Pans: when to go, what to see and fees",
+  "h1": "When to go to the Makgadikgadi Pans, and what to see",
+  "description": "The Makgadikgadi Pans in Botswana: where they are, the zebra months and the dry months, whether there are lions, and the park fee.",
+  "card": "Salt, zebra and meerkats: two seasons, two different trips.",
+  "answer": "Pick your season first, because the Makgadikgadi Pans are two different places. From December to March the rain turns the edges green and the zebra come. From about May to October they are hard white salt, and that is the time for quad bikes, sleeping out under the stars and game along the Boteti River.",
+  "answerCite": [
+    "bw-ag-pans",
+    "bw-pans",
+    "bw-pansmonths"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "16,000 km²",
+          "published size of the salt pans"
+        ],
+        [
+          "3,900 km²",
+          "the national park"
+        ],
+        [
+          "December to March",
+          "the zebra months"
+        ],
+        [
+          "3",
+          "main pans: Sua, Ntwetwe and Nxai"
+        ]
+      ],
+      "cite": [
+        "bw-ag-pans",
+        "bw-pans"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The two seasons side by side"
+    },
+    {
+      "type": "table",
+      "caption": "The Makgadikgadi Pans in the wet and the dry",
+      "head": [
+        "",
+        "December to March",
+        "May to October"
+      ],
+      "rows": [
+        [
+          "The pans",
+          "Green edges, water after good rain",
+          "Hard, white and dry"
+        ],
+        [
+          "Zebra and wildebeest",
+          "Out on the grass and into Nxai Pan",
+          "Along the Boteti River"
+        ],
+        [
+          "Quad bikes and sleeping out",
+          "No, the surface is wet",
+          "Yes"
+        ],
+        [
+          "Meerkats",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Watch for",
+          "Rain",
+          "Very cold nights in June and July"
+        ]
+      ],
+      "cite": [
+        "bw-ag-pans",
+        "bw-pans",
+        "bw-pansmonths",
+        "bw-meerkats"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Boteti River runs down the western side and is the only permanent water. That is why the herds come back to it when the pans dry out.",
+      "cite": [
+        "bw-ag-pans",
+        "bw-pansmonths"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "zebra-golden",
+      "caption": "Plains zebra in evening light. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "Where they are and how to fit them in"
+    },
+    {
+      "type": "p",
+      "text": "The pans lie south-east of the Okavango Delta with the Kalahari all round them, so the two pair well. Most people finish here after the Delta. Two or three nights on the pans is usual, with two more on the Boteti in the dry season.",
+      "cite": [
+        "bw-panswiki",
+        "bw-pansmonths"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Park fees"
+    },
+    {
+      "type": "p",
+      "text": "Makgadikgadi and Nxai Pan cost a non-resident P190 a day (about US$14), or P135 with a licensed operator. That is less than Chobe or Moremi. Camps on private land next to the park set their own prices.",
+      "cite": [
+        "bw-awaits"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "See [the best time to visit Botswana](/countries/botswana/best-time-to-visit/) to match the pans with the Delta."
+    },
+    {
+      "type": "lodges",
+      "title": "Places to stay at the pans on Safari Traveller",
+      "reserves": [
+        "Makgadikgadi Pans National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Botswana&q=Makgadikgadi",
+        "text": "See every Makgadikgadi listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are there lions in the Makgadikgadi Pans?",
+      "a": "Yes. Lion and cheetah follow the zebra onto the grass and into Nxai Pan in the wet months. In the dry, look along the Boteti River. The bare salt itself holds very little game.",
+      "cite": [
+        "bw-pans",
+        "bw-ag-pans",
+        "bw-panswiki"
+      ]
+    },
+    {
+      "q": "Where are the Makgadikgadi Pans in Botswana?",
+      "a": "In the north-east, south-east of the Okavango Delta and surrounded by the Kalahari. The Boteti River marks the western side.",
+      "cite": [
+        "bw-panswiki",
+        "bw-ag-pans"
+      ]
+    },
+    {
+      "q": "What is the entrance fee for Makgadikgadi Pans National Park?",
+      "a": "P190 a day for a non-resident who drives in, about US$14, or P135 with a licensed operator. The fees were still under review in 2026, so check before you go.",
+      "cite": [
+        "bw-awaits",
+        "bw-nofee"
+      ]
+    },
+    {
+      "q": "When is the zebra migration in Botswana?",
+      "a": "December to March on the Makgadikgadi and Nxai Pan grasslands. When the pans dry the zebra move west to the Boteti River.",
+      "cite": [
+        "bw-ag-pans",
+        "bw-pans"
+      ]
+    },
+    {
+      "q": "When can you ride quad bikes on the pans?",
+      "a": "In the dry months, about April or May to October, when the salt is hard enough to carry them.",
+      "cite": [
+        "bw-ag-pans",
+        "bw-pansmonths"
+      ]
+    }
+  ]
+}

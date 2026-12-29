@@ -1,0 +1,222 @@
+{
+  "checked": "2026-12-29",
+  "order": 2,
+  "hero": "leopard-portrait",
+  "keyword": "moremi game reserve",
+  "title": "Moremi Game Reserve: is it open, fees and how to visit",
+  "h1": "Visiting Moremi Game Reserve",
+  "description": "Moremi Game Reserve in Botswana: whether it is open after the 2026 floods, park fees, the two gates, where to camp and the best months to go.",
+  "card": "Open again after the 2026 floods. Fees, gates and camping.",
+  "answer": "Moremi Game Reserve is open. Floods closed it in March 2026 and it reopened on 13 April 2026, but the Third Bridge area stayed shut, and no notice of it reopening had been found by late December. Moremi is the part of the Okavango Delta you can drive to, about 100 km from Maun, in a high-clearance 4x4. The best months are July to October.",
+  "answerCite": [
+    "bw-flood",
+    "bw-dispatch",
+    "bw-safariguy",
+    "bw-sbtime"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "3,900 km²",
+          "size of the reserve"
+        ],
+        [
+          "1963",
+          "proclaimed by the Batawana people"
+        ],
+        [
+          "400+",
+          "bird species"
+        ],
+        [
+          "2",
+          "gates: South and North"
+        ]
+      ],
+      "cite": [
+        "bw-bto-moremi",
+        "bw-safariguy"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A reserve its own people made"
+    },
+    {
+      "type": "p",
+      "text": "The Batawana people of Ngamiland proclaimed Moremi in 1963. Mrs Moremi, wife of the late Chief Moremi III, led it. Botswana Tourism calls it the first reserve in Africa set up by the people who lived there.",
+      "cite": [
+        "bw-bto-moremi"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is open after the floods"
+    },
+    {
+      "type": "table",
+      "caption": "Moremi after the 2026 floods",
+      "head": [
+        "Part of the reserve",
+        "Last report we found"
+      ],
+      "rows": [
+        [
+          "South Gate to Xakanaxa",
+          "Open and passable"
+        ],
+        [
+          "Khwai (North Gate) to South Gate",
+          "Difficult when the reserve reopened in April"
+        ],
+        [
+          "Third Bridge",
+          "Closed. No reopening notice found on 24 December 2026"
+        ]
+      ],
+      "cite": [
+        "bw-safariguy",
+        "bw-dispatch",
+        "bw-flood"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Tracks here change with the water every year. Ask your campsite operator, or the wildlife department in Maun, just before you travel.",
+      "cite": [
+        "bw-safariguy",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "leopard-portrait",
+      "caption": "A leopard. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "What it costs to get in"
+    },
+    {
+      "type": "table",
+      "caption": "Moremi park fees, non-residents, a person a day",
+      "head": [
+        "Visitor",
+        "Fee"
+      ],
+      "rows": [
+        [
+          "Driving yourself",
+          "P270 (about US$19)"
+        ],
+        [
+          "With a licensed Botswana operator",
+          "P190 (about US$14)"
+        ],
+        [
+          "Child aged 8 to 17, driving yourself",
+          "Half price"
+        ],
+        [
+          "Child under 8",
+          "Free"
+        ]
+      ],
+      "cite": [
+        "bw-awaits",
+        "bw-fees",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The day you leave counts as a day. A vehicle is charged separately. A rise planned for 1 April 2026 was put off, so check the fee again before you go, and carry pula in cash for the gate.",
+      "cite": [
+        "bw-moremifees",
+        "bw-awaits",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where to stay"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Public campsites.",
+          "d": "South Gate, Xakanaxa, Third Bridge and Khwai. They are run by private operators and booked separately. Dry-season nights sell out six to twelve months ahead."
+        },
+        {
+          "t": "Lodges and tented camps.",
+          "d": "In and around the reserve. Some have only four suites."
+        },
+        {
+          "t": "A guided camping trip.",
+          "d": "The crew brings the camp and the guide does the driving."
+        }
+      ],
+      "cite": [
+        "bw-safariguy",
+        "bw-dispatch",
+        "bw-g2a",
+        "bw-mobile"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There is no fuel in the reserve. Fill up in Maun. The rest of the route is in [driving yourself in Botswana](/countries/botswana/self-drive-safari/), and guided camping is in [how a mobile safari works](/countries/botswana/mobile-safari/).",
+      "cite": [
+        "bw-safariguy",
+        "bw-dispatch"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Moremi Game Reserve still closed?",
+      "a": "No. It reopened on 13 April 2026 after the floods. The Third Bridge area is the exception: it stayed closed, and no notice of it reopening had been found by 24 December 2026.",
+      "cite": [
+        "bw-flood",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "q": "Is Moremi Game Reserve worth visiting?",
+      "a": "Yes, if you want the Okavango without flying in. It has lion, leopard, cheetah and wild dog, and more than 400 kinds of bird. You need a proper 4x4 and a booking made well ahead.",
+      "cite": [
+        "bw-g2a",
+        "bw-bto-moremi",
+        "bw-safariguy"
+      ]
+    },
+    {
+      "q": "How far is Moremi from Maun?",
+      "a": "South Gate is roughly 100 km from Maun. The roads inside are sand, so do not judge the day by the distance.",
+      "cite": [
+        "bw-safariguy",
+        "bw-dispatch"
+      ]
+    },
+    {
+      "q": "Moremi or the Okavango Delta: what is the difference?",
+      "a": "Moremi is a public reserve inside the Delta, and anyone can pay the fee and drive in. The private concessions around it belong to their camps, and night drives are allowed there.",
+      "cite": [
+        "bw-g2a",
+        "bw-bto-moremi",
+        "bw-awaits"
+      ]
+    },
+    {
+      "q": "Can you drive yourself in Moremi?",
+      "a": "Yes, in a high-clearance 4x4 with camping gear, food, water and fuel. One published guide advises going in two vehicles.",
+      "cite": [
+        "bw-safariguy",
+        "bw-dispatch"
+      ]
+    }
+  ]
+}
