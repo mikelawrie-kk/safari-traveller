@@ -1490,5 +1490,137 @@
   "zw-bots": {
     "name": "SafariFind: Zimbabwe or Botswana (July 2026)",
     "url": "https://www.safarifind.com/blog/zimbabwe-safari-vs-botswana-2026-wildlife-cost-which-wins"
+  },
+  "ug-us": {
+    "name": "US State Department: Uganda travel advisory, level 4",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/uganda.html"
+  },
+  "ug-cdc": {
+    "name": "US CDC: entering the United States after Uganda",
+    "url": "https://www.cdc.gov/ebola/situation-summary/returning-travelers.html"
+  },
+  "ug-cdc2": {
+    "name": "Africa Evac: US entry order renewed to 9 January 2027 (December 2026)",
+    "url": "https://www.africaevac.com/news/us-ebola-travel-restrictions-medical-evacuation-africa/"
+  },
+  "ug-ukhealth": {
+    "name": "UK Government travel advice: Uganda, health and Ebola",
+    "url": "https://www.gov.uk/foreign-travel-advice/uganda/health"
+  },
+  "ug-uk": {
+    "name": "UK Government travel advice: Uganda, safety and security",
+    "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+  },
+  "ug-entry": {
+    "name": "UK Government travel advice: Uganda entry requirements",
+    "url": "https://www.gov.uk/foreign-travel-advice/uganda/entry-requirements"
+  },
+  "ug-ecdc": {
+    "name": "European CDC: the 2026 Ebola outbreak, 23 December 2026",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
+  },
+  "ug-alice": {
+    "name": "Follow Alice: is Uganda safe to visit (23 December 2026)",
+    "url": "https://followalice.com/knowledge/is-uganda-safe-to-visit-right-now-your-2027-travel-questions-answered-by-our-local-leader"
+  },
+  "ug-uklift": {
+    "name": "ATTA: UK lifts its warning for Queen Elizabeth National Park, December 2025",
+    "url": "https://atta.travel/resource/uk-lifts-travel-warning-for-uganda-parks.html"
+  },
+  "ug-yellow": {
+    "name": "VisasNews: yellow fever certificate no longer needed to enter Uganda, and the visa fee (2026)",
+    "url": "https://visasnews.com/en/uganda-yellow-fever-vaccination-certificate-no-longer-required-for-entry/"
+  },
+  "ug-sbtime": {
+    "name": "SafariBookings: best time to visit Uganda",
+    "url": "https://www.safaribookings.com/uganda/best-time"
+  },
+  "ug-sbtours": {
+    "name": "SafariBookings: Uganda safari tours and prices (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/uganda"
+  },
+  "ug-sbcost": {
+    "name": "SafariBookings: what a Uganda safari costs",
+    "url": "https://www.safaribookings.com/uganda-safari-costs"
+  },
+  "ug-fees": {
+    "name": "Wild Safaris Uganda: park and activity fees, 2026 to 2028",
+    "url": "https://wildsafarisuganda.com/blog/uganda-park-fees-and-activity-costs"
+  },
+  "ug-drive": {
+    "name": "Wild Safaris Uganda: drive times between the parks",
+    "url": "https://wildsafarisuganda.com/blog/uganda-drive-times-between-parks"
+  },
+  "ug-trek": {
+    "name": "Bwindi National Park guide: how a gorilla trek works, rules and refund",
+    "url": "https://bwindi-impenetrable-national-park.org/gorilla-trekking/"
+  },
+  "ug-sector": {
+    "name": "Find a Travel Agent: which Bwindi sector to book (27 December 2026)",
+    "url": "https://www.findatravelagent.co.uk/blog/choose-your-bwindi-sector-before-you-book-a-uganda-gorilla-trek"
+  },
+  "ug-sector2": {
+    "name": "Dusk2Dawn Explorers: the Bwindi sectors compared (December 2026)",
+    "url": "https://www.dusk2dawnexplorers.com/bwindis-four-gorilla-sectors-compared/"
+  },
+  "ug-census": {
+    "name": "UC Davis: 459 mountain gorillas counted at Bwindi, 1,063 in the world",
+    "url": "https://www.ucdavis.edu/news/mountain-gorilla-numbers-rise"
+  },
+  "ug-rw": {
+    "name": "Get Safari Tours: Uganda or Rwanda for gorillas, costs compared (2026/2027)",
+    "url": "https://www.getsafaritours.com/uganda/guides/rwanda-vs-uganda-gorilla-trekking"
+  },
+  "ug-qe": {
+    "name": "Dusk2Dawn Explorers: Queen Elizabeth National Park, facts and prices",
+    "url": "https://www.dusk2dawnexplorers.com/destination/uganda/queen-elizabeth-national-park/"
+  },
+  "ug-ishasha": {
+    "name": "Mongabay: fewer than five lions left in Ishasha (October 2026)",
+    "url": "https://news.mongabay.com/short-article/2026/10/uganda-and-ngo-to-co-manage-sector-of-national-park-home-to-tree-climbing-lions/"
+  },
+  "ug-lions": {
+    "name": "Mongabay: how many lions Uganda has, park by park",
+    "url": "https://news.mongabay.com/2025/01/ugandas-tree-climbing-lions-grow-scarce-amid-nationwide-decline-of-the-big-cat/"
+  },
+  "ug-ishtime": {
+    "name": "Bwindi Forest National Park guide: when and where to look for the tree-climbing lions",
+    "url": "https://www.bwindiforestnationalpark.com/tree-climbing-lions-in-uganda.html"
+  },
+  "ug-mur": {
+    "name": "Visit Murchison Falls: fees, boats and numbers (2026)",
+    "url": "https://visitmurchisonfalls.com/"
+  },
+  "ug-mur2": {
+    "name": "Paramount Gorilla: Murchison Falls, with the oil project (November 2026)",
+    "url": "https://www.paramountgorilla.com/journal/murchison-falls-national-park-guide"
+  },
+  "ug-chimp": {
+    "name": "Kibale National Park guide: chimpanzee trekking, times, ages and rules (October 2026)",
+    "url": "https://kibale-national-park.org/chimpanzee-trekking/"
+  },
+  "ug-kid": {
+    "name": "Paramount Gorilla: Kidepo Valley, wildlife, roads and seasons (November 2026)",
+    "url": "https://www.paramountgorilla.com/journal/kidepo-valley-national-park-guide"
+  },
+  "ug-fly": {
+    "name": "Uganda Guide: domestic flights in 2026, routes, months and bags",
+    "url": "https://ugandaguide.app/uganda-domestic-flights-guide"
+  },
+  "ug-fly2": {
+    "name": "Uganda Gorilla Trekking: flights from Entebbe to Kihihi and Kisoro, prices",
+    "url": "https://www.ugandagorillatrekking.org/flight-transport-guides-en/domestic-flights-in-uganda-entebbe-to-kihihi-and-kisoro-explained/"
+  },
+  "ug-rain": {
+    "name": "Climates to Travel: Uganda, weather by month",
+    "url": "https://climatestotravel.com/climate/uganda"
+  },
+  "ug-lodge": {
+    "name": "Private Tours Cape Town: Bwindi lodge and trip prices 2026/2027",
+    "url": "https://www.privatetourscapetown.com/blog/bwindi-safari-packages"
+  },
+  "ug-dress": {
+    "name": "Travel Butlers: Uganda, facts for visitors",
+    "url": "https://www.travelbutlers.com/uganda/facts-for-visitors/"
   }
 }

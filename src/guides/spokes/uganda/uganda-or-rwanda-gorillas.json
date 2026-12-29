@@ -1,0 +1,234 @@
+{
+  "checked": "2026-12-29",
+  "order": 3,
+  "hero": "bwindi-gorilla",
+  "keyword": "gorilla trekking uganda or rwanda",
+  "title": "Gorilla trekking: Uganda or Rwanda? Price, walk and time",
+  "h1": "Gorillas: Uganda or Rwanda?",
+  "description": "Uganda or Rwanda for gorilla trekking: the permit at US$800 or US$1,500, drive times, how hard the walk is, the whole trip compared, and who should choose which.",
+  "card": "Half the price, or half the drive.",
+  "answer": "Uganda if money matters or you want a longer trip with chimpanzees and big game. Rwanda if time matters. The permit is US$800 in Uganda and US$1,500 in Rwanda. The park in Rwanda is two and a half hours from the airport, and Bwindi is 8 to 10 hours from Entebbe. The hour with the gorillas is the same hour.",
+  "answerCite": [
+    "ug-rw"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. For Rwanda it said \"reconsider travel\" in October.",
+      "cite": [
+        "ug-us",
+        "ug-rw"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Side by side",
+      "head": [
+        "",
+        "Uganda",
+        "Rwanda"
+      ],
+      "rows": [
+        [
+          "Permit",
+          "US$800",
+          "US$1,500"
+        ],
+        [
+          "Cheaper permit",
+          "US$600 in April, May and November",
+          "US$1,050 from November to May, if you also stay in another park"
+        ],
+        [
+          "From the airport",
+          "8 to 10 hours by road, or an hour by plane",
+          "2 hours 30 by road"
+        ],
+        [
+          "The walk",
+          "2 to 7 hours in all. Steeper",
+          "30 minutes to over 4 hours. Often shorter"
+        ],
+        [
+          "How close you may be",
+          "10 metres",
+          "7 metres"
+        ],
+        [
+          "Four-hour visit",
+          "Yes, US$1,800 from January 2027",
+          "No"
+        ],
+        [
+          "Youngest",
+          "15",
+          "15"
+        ],
+        [
+          "A room for two nearby, middle price",
+          "About US$80",
+          "About US$169"
+        ]
+      ],
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "The permit, a person (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "Uganda, April, May and November",
+          600
+        ],
+        [
+          "Uganda, the rest of the year",
+          800
+        ],
+        [
+          "Rwanda, with two nights in another park",
+          1050
+        ],
+        [
+          "Rwanda",
+          1500
+        ]
+      ],
+      "note": "For visitors from abroad.",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The trick: fly to Kigali and trek in Uganda"
+    },
+    {
+      "type": "p",
+      "text": "The south of Bwindi is closer to the capital of Rwanda than to the capital of Uganda: 4 to 5 hours. One comparison puts two nights and a trek there at about US$1,580 a person from Kigali. A day trip to the gorillas in Rwanda came to about US$1,700. You need the US$100 East Africa visa, and patience at the border.",
+      "cite": [
+        "ug-rw",
+        "ug-entry"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In December 2026 check the border first. With Ebola in the region, the rules can change in a day, and some countries look twice at travellers who come from Uganda.",
+      "cite": [
+        "ug-entry",
+        "ug-ukhealth"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "bwindi-dancers",
+      "caption": "Women dancing at Bwindi."
+    },
+    {
+      "type": "h2",
+      "text": "Choose Uganda if"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "You have a week or more.",
+          "d": "Chimpanzees, a boat on the Nile and big game are all on the way."
+        },
+        {
+          "t": "You want to pay less.",
+          "d": "With two of you, the permits alone save US$1,400."
+        },
+        {
+          "t": "You want four hours.",
+          "d": "Only Uganda has it."
+        },
+        {
+          "t": "You like the walk as much as the gorillas.",
+          "d": "You will get your money's worth."
+        }
+      ],
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Choose Rwanda if"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "You have three days.",
+          "d": "Land, sleep, trek, go home."
+        },
+        {
+          "t": "Your knees have opinions.",
+          "d": "The walks are shorter as a rule. Nobody can promise it."
+        },
+        {
+          "t": "You are not American and you go on to the United States.",
+          "d": "Until at least 9 January 2027 the Americans do not let you in if you were in Uganda in the last 21 days."
+        }
+      ],
+      "cite": [
+        "ug-rw",
+        "ug-cdc",
+        "ug-cdc2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Our [Rwanda page](/countries/rwanda/) has the lodges there. For the day itself read [gorilla trekking in Uganda](/countries/uganda/gorilla-trekking/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it better to see gorillas in Uganda or Rwanda?",
+      "a": "The gorillas are as good in both. Uganda is cheaper and wilder, Rwanda is quicker and more comfortable.",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "Which is safer, Rwanda or Uganda?",
+      "a": "The Americans rated Rwanda level 3, reconsider travel, in October 2026, and Uganda level 4, do not travel. Both border the Congo. Look at the current pages for both.",
+      "cite": [
+        "ug-rw",
+        "ug-us"
+      ]
+    },
+    {
+      "q": "Is gorilla trekking in Rwanda worth it?",
+      "a": "If you have three or four days and the money, yes. If you have two weeks, Uganda gives you a lot more for it.",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "Why is Rwanda more expensive?",
+      "a": "The government sets the price, at US$1,500 against US$800 in Uganda. You get the same hour.",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "How many mountain gorillas are there?",
+      "a": "At least 1,063 at the last full count: 459 around Bwindi and 604 in the volcanoes that Uganda, Rwanda and the Congo share.",
+      "cite": [
+        "ug-census"
+      ]
+    },
+    {
+      "q": "Can you do both countries in one trip?",
+      "a": "Yes. It is 4 to 5 hours between Kigali and the south of Bwindi, and one visa for US$100 covers both.",
+      "cite": [
+        "ug-drive",
+        "ug-entry"
+      ]
+    }
+  ]
+}

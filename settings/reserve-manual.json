@@ -9,10 +9,35 @@
   "reserve": "South Luangwa National Park",
   "source": "https://en.wikipedia.org/wiki/Tourism_in_Zambia lists Mfuwe Lodge as a safari lodge overlooking Mfuwe Lagoon in South Luangwa National Park."
  },
+ "3483": {
+  "name": "Paraa Safari Lodge",
+  "reserve": "Murchison Falls National Park",
+  "source": "Its own address is Paraa, which https://visitmurchisonfalls.com/ gives as the jetty and crossing inside Murchison Falls National Park."
+ },
  "3487": {
   "name": "Mweya Safari Lodge",
   "reserve": "Queen Elizabeth National Park",
   "source": "https://www.go2africa.com/accommodation/mweya-safari-lodge places it in Queen Elizabeth National Park."
+ },
+ "3544": {
+  "name": "Apoka Safari Lodge",
+  "reserve": "Kidepo Valley National Park",
+  "source": "https://www.paramountgorilla.com/journal/kidepo-valley-national-park-guide lists it as a lodge in Kidepo Valley National Park."
+ },
+ "3576": {
+  "name": "Kyambura Gorge Lodge",
+  "reserve": "Queen Elizabeth National Park",
+  "source": "https://wetu.com/Itinerary/Accommodation/2c8f509c-8e46-4baf-a16c-1bc9ab33bdc8 places it on the edge of Queen Elizabeth National Park."
+ },
+ "4847": {
+  "name": "Zebra Safari Lodge-Kidepo, Uganda",
+  "reserve": "Kidepo Valley National Park",
+  "source": "Its own name and address in the listing say Kidepo."
+ },
+ "4880": {
+  "name": "Kaara Gorilla Mountain Lodge",
+  "reserve": "Bwindi Impenetrable National Park",
+  "source": "Its own address is the Rushaga sector, which is the southern gate of Bwindi."
  },
  "6015": {
   "name": "Tambuti Lodge",

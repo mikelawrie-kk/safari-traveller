@@ -1,0 +1,226 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "murchison-falls-boat",
+  "keyword": "murchison falls national park",
+  "title": "Murchison Falls National Park: boats, lions, fees and oil",
+  "h1": "Murchison Falls National Park",
+  "description": "Murchison Falls in Uganda: the Nile squeezed through a 7-metre gap, both boat trips, 240 lions, giraffe, 2026 fees, the drive from Kampala and the oil project.",
+  "card": "The Nile through a gap, and the best game in Uganda.",
+  "answer": "This is the best park in Uganda for big animals. The whole Nile goes through a gap about 7 metres wide and drops 43 metres. On the north bank there are giraffe, elephant, buffalo and most of the lions in the country. Give it two or three nights. It is 4 to 6 hours from Kampala and costs US$45 a day.",
+  "answerCite": [
+    "ug-mur",
+    "ug-mur2",
+    "ug-drive"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. The British government did not advise against it.",
+      "cite": [
+        "ug-us",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "3,840 km²",
+          "the biggest park in Uganda"
+        ],
+        [
+          "240",
+          "lions, counted in 2022"
+        ],
+        [
+          "2,250",
+          "giraffe, about"
+        ],
+        [
+          "US$45",
+          "adult from abroad, for 24 hours"
+        ]
+      ],
+      "cite": [
+        "ug-mur"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "See the falls twice"
+    },
+    {
+      "type": "p",
+      "text": "First from the water. The boat goes up from Paraa for about two and a half hours past hippo and crocodile and stops short of the falls. It costs US$30. Then go to the top, where you stand next to the gap and cannot hear each other. Keep back from the edge. The rock is wet and there is no second chance.",
+      "cite": [
+        "ug-mur"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "murchison-top",
+      "caption": "The top of Murchison Falls."
+    },
+    {
+      "type": "table",
+      "caption": "Two boats, two directions",
+      "head": [
+        "Boat",
+        "What for",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Up to the falls",
+          "Hippo, crocodile, elephant, the falls",
+          "US$30"
+        ],
+        [
+          "Down to the delta",
+          "Birds, and the best chance of a shoebill in the park",
+          "About US$40"
+        ]
+      ],
+      "cite": [
+        "ug-mur",
+        "ug-mur2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Driving on the north bank"
+    },
+    {
+      "type": "p",
+      "text": "Go early, on the tracks around Buligi. A guide costs US$25 for the car and finds more than you will.",
+      "cite": [
+        "ug-mur"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look for the giraffe. There are about 2,250, the biggest group of this kind in the world. In 2010 there were about 250. Somebody did something right.",
+      "cite": [
+        "ug-mur",
+        "ug-mur2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The oil"
+    },
+    {
+      "type": "p",
+      "text": "You should know this before you go. A French company has been drilling for oil inside the park since 2023, and a pipeline will take it to the coast. Most visitors see little of it, and some see a rig on the horizon. There are court cases against the project. We would rather you hear it from us than see it from the car.",
+      "cite": [
+        "ug-mur2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "Murchison Falls through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Murchison Falls",
+          "333223322223"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ug-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is the easy park for dates. No month is rated below good.",
+      "cite": [
+        "ug-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "p",
+      "text": "By road it is 305 km from Kampala, on tar, through Masindi. Since 2022 there is a bridge over the Nile at Paraa, so you no longer wait for the ferry. There are flights from Entebbe, but not in March, April, May or November.",
+      "cite": [
+        "ug-mur",
+        "ug-fly"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "It is 5 to 6 hours by road on to Kibale. That is a long day in a car.",
+      "cite": [
+        "ug-drive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Uganda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [chimpanzees in Kibale](/countries/uganda/chimpanzee-trekking/), or see [how it all fits together](/countries/uganda/safari-itinerary/)."
+    },
+    {
+      "type": "p",
+      "text": "[See the places to stay at Murchison Falls](/search/?country=Uganda&q=Murchison) on Safari Traveller."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is special about Murchison Falls?",
+      "a": "The Nile goes through a gap about 7 metres wide. And it has the most lions and giraffe in Uganda.",
+      "cite": [
+        "ug-mur2",
+        "ug-mur"
+      ]
+    },
+    {
+      "q": "How many days do you need in Murchison Falls?",
+      "a": "Two nights is enough for one boat, the top of the falls and one early drive. With three you can do the delta as well.",
+      "cite": [
+        "ug-mur"
+      ]
+    },
+    {
+      "q": "How many lions are in Murchison Falls?",
+      "a": "About 240, from a survey in 2022. That is roughly four out of every five lions in Uganda.",
+      "cite": [
+        "ug-mur",
+        "ug-lions"
+      ]
+    },
+    {
+      "q": "What animals is Uganda known for?",
+      "a": "Mountain gorillas and chimpanzees first. Then the shoebill, tree-climbing lions and the kob.",
+      "cite": [
+        "ug-trek",
+        "ug-qe",
+        "ug-mur"
+      ]
+    },
+    {
+      "q": "Can you do Murchison Falls in a day from Kampala?",
+      "a": "No. It is 4 to 6 hours each way.",
+      "cite": [
+        "ug-drive"
+      ]
+    }
+  ]
+}

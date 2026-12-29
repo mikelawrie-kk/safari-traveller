@@ -1,0 +1,129 @@
+{
+  "country": "uganda",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all.",
+  "guides": [
+    {
+      "guide": "gorilla-trekking",
+      "phrase": "gorilla trekking uganda",
+      "searchesPerMonth": 1900,
+      "report": "https://app.thruuu.com/view/6b340e25db0df80768acbed3",
+      "peopleAlsoAsk": [
+        "How much does it cost to trek with gorillas in Uganda?",
+        "Is it safe to go gorilla trekking in Uganda now?",
+        "How hard is the gorilla trek in Uganda?",
+        "Is it better to go to Rwanda or Uganda to see gorillas?"
+      ]
+    },
+    {
+      "guide": "bwindi-impenetrable-national-park",
+      "phrase": "bwindi impenetrable national park",
+      "searchesPerMonth": 2400,
+      "report": "https://app.thruuu.com/view/6b340d1fe0ac0a056b4cee4d",
+      "peopleAlsoAsk": [
+        "Is it safe to visit Bwindi Impenetrable National Park?",
+        "How hard is gorilla trekking in Bwindi?",
+        "How much does it cost to go to Bwindi Impenetrable National Park?",
+        "Are there snakes in Bwindi Impenetrable National Park?"
+      ]
+    },
+    {
+      "guide": "uganda-or-rwanda-gorillas",
+      "phrase": "gorilla trekking uganda or rwanda",
+      "searchesPerMonth": 20,
+      "report": "https://app.thruuu.com/view/6b340dfc4adae962bbfbe1c4",
+      "peopleAlsoAsk": [
+        "Is it cheaper to gorilla trek in Uganda or Rwanda?",
+        "Is gorilla trekking in Rwanda worth it?",
+        "Which month is best for gorilla trekking in Uganda?",
+        "Which is safer, Rwanda or Uganda?"
+      ]
+    },
+    {
+      "guide": "queen-elizabeth-national-park",
+      "phrase": "queen elizabeth national park uganda",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b340e180918585420b967bb",
+      "peopleAlsoAsk": [
+        "Is Queen Elizabeth National Park worth visiting?",
+        "What is Queen Elizabeth park famous for?",
+        "How much does it cost to enter Queen Elizabeth National Park?",
+        "What did Winston Churchill call Uganda?"
+      ]
+    },
+    {
+      "guide": "murchison-falls-national-park",
+      "phrase": "murchison falls national park",
+      "searchesPerMonth": 2400,
+      "report": "https://app.thruuu.com/view/6b340d06511214301b091d2a",
+      "peopleAlsoAsk": [
+        "What is special about Murchison Falls National Park?",
+        "How many days do you need in Murchison Falls?",
+        "What animals is Uganda known for?",
+        "How many lions are in Murchison Falls National Park?"
+      ]
+    },
+    {
+      "guide": "chimpanzee-trekking",
+      "phrase": "chimpanzee trekking uganda",
+      "searchesPerMonth": 40,
+      "report": "https://app.thruuu.com/view/6b340e37e0ac0a056b4cee63",
+      "peopleAlsoAsk": [
+        "Where is the best chimpanzee trekking in Uganda?",
+        "How much does it cost to trek with a gorilla in Uganda?",
+        "Is chimpanzee trekking worth it?",
+        "How hard is the gorilla trek in Uganda?"
+      ]
+    },
+    {
+      "guide": "kidepo-valley-national-park",
+      "phrase": "kidepo valley national park",
+      "searchesPerMonth": 390,
+      "report": "https://app.thruuu.com/view/6b340d4fda625291b881e2bd",
+      "peopleAlsoAsk": [
+        "What is Kidepo Valley National Park famous for?",
+        "How many lions are in Kidepo National Park?",
+        "How much does a safari cost in Uganda?",
+        "What is the best national park in Uganda?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit uganda",
+      "searchesPerMonth": 210,
+      "report": "https://app.thruuu.com/view/6b340d133c938d7043fa7ce6",
+      "peopleAlsoAsk": [
+        "Is it safe for Americans to go to Uganda right now?",
+        "Is it better to go to Rwanda or Uganda to see gorillas?",
+        "Is Uganda expensive to visit?",
+        "Can I wear blue in Uganda?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "uganda safari cost",
+      "searchesPerMonth": 20,
+      "report": "https://app.thruuu.com/view/6b340ce016acaa7d6af2e4c0",
+      "peopleAlsoAsk": [
+        "What is the typical cost of a safari in Uganda?",
+        "Can you wear blue in Uganda?",
+        "Is Uganda expensive to visit?",
+        "How much does a 7 day African safari cost?"
+      ]
+    },
+    {
+      "guide": "safari-itinerary",
+      "phrase": "uganda safari itinerary",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b340e15da625291b881e2d5",
+      "peopleAlsoAsk": [
+        "How much does it cost to go on a safari in Uganda?",
+        "Is it better to go to Rwanda or Uganda to see gorillas?",
+        "What is the best time of year to see gorillas in Uganda?",
+        "What is the best safari in Uganda?"
+      ]
+    }
+  ]
+}

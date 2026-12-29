@@ -1,0 +1,155 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "uganda safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b340d142b3e700aeb4b9d9f",
+  "searchVolume": 880,
+  "cpcUsd": 7.19,
+  "competition": "LOW (32/100)",
+  "topPages": [
+    "safaribookings.com",
+    "abercrombiekent.com",
+    "andbeyond.com",
+    "tripadvisor.com",
+    "go2africa.com",
+    "tourradar.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Gorilla trekking",
+        "pattern": "gorilla"
+      },
+      {
+        "item": "Chimpanzee trekking",
+        "pattern": "chimpanzee"
+      },
+      {
+        "item": "Game drives",
+        "pattern": "game parks|early drive|big game"
+      },
+      {
+        "item": "Boat on the Nile or Kazinga",
+        "pattern": "boat"
+      },
+      {
+        "item": "Tree-climbing lions",
+        "pattern": "tree-climbing lions"
+      },
+      {
+        "item": "Permit price",
+        "pattern": "us\\$800"
+      },
+      {
+        "item": "Rwanda price compared",
+        "pattern": "us\\$1,500"
+      },
+      {
+        "item": "Eight people, one hour",
+        "pattern": "one hour"
+      },
+      {
+        "item": "Dry months",
+        "pattern": "dry season"
+      },
+      {
+        "item": "Wet months",
+        "pattern": "rains"
+      },
+      {
+        "item": "Trip prices",
+        "pattern": "us\\$\\s?\\d"
+      },
+      {
+        "item": "Lake Mburo",
+        "pattern": "mburo"
+      },
+      {
+        "item": "Birds",
+        "pattern": "bird"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "Is Uganda good for safaris?",
+        "pattern": "is uganda good for safaris"
+      },
+      {
+        "item": "How much does it cost?",
+        "pattern": "how much does it cost to go on a safari in uganda"
+      },
+      {
+        "item": "Is Uganda safe right now?",
+        "pattern": "is uganda safe for tourists right now"
+      },
+      {
+        "item": "Safest country in Africa",
+        "pattern": "safest country in africa"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "How to go",
+        "pattern": "getting around"
+      },
+      {
+        "item": "Where to stay",
+        "pattern": "places to stay"
+      },
+      {
+        "item": "When to visit",
+        "pattern": "when to go"
+      },
+      {
+        "item": "What can you see",
+        "pattern": "what else you will see"
+      },
+      {
+        "item": "Visa",
+        "pattern": "visa"
+      },
+      {
+        "item": "Ebola",
+        "pattern": "ebola"
+      }
+    ],
+    "Places named": [
+      {
+        "item": "Bwindi",
+        "pattern": "bwindi"
+      },
+      {
+        "item": "Kibale",
+        "pattern": "kibale"
+      },
+      {
+        "item": "Queen Elizabeth",
+        "pattern": "queen elizabeth"
+      },
+      {
+        "item": "Murchison Falls",
+        "pattern": "murchison"
+      },
+      {
+        "item": "Kidepo",
+        "pattern": "kidepo"
+      },
+      {
+        "item": "Entebbe",
+        "pattern": "entebbe"
+      },
+      {
+        "item": "Kampala",
+        "pattern": "kampala"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      }
+    ]
+  }
+}

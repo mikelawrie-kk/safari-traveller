@@ -1,0 +1,249 @@
+{
+  "checked": "2026-12-29",
+  "order": 4,
+  "hero": "queen-elizabeth-waterbuck",
+  "keyword": "queen elizabeth national park uganda",
+  "title": "Queen Elizabeth National Park: boat, lions, fees, safety",
+  "h1": "Queen Elizabeth National Park",
+  "description": "Queen Elizabeth National Park in Uganda: the Kazinga Channel boat, the truth about the tree-climbing lions, chimps in Kyambura Gorge, fees, safety and drive times.",
+  "card": "The boat, and the truth about the lions.",
+  "answer": "Do the boat on the Kazinga Channel. For two hours you float past hippo, buffalo and elephant, and it costs US$30. Stay two nights, on the way between Kibale and Bwindi. Do not come only for the lions that climb trees: there are fewer than five left in Ishasha, the part of the park that made them famous.",
+  "answerCite": [
+    "ug-qe",
+    "ug-ishasha"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. The British government did not advise against it.",
+      "cite": [
+        "ug-us",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "1,978 km²",
+          "size of the park"
+        ],
+        [
+          "US$40",
+          "adult from abroad, a day"
+        ],
+        [
+          "US$30",
+          "the boat, two hours"
+        ],
+        [
+          "600 plus",
+          "kinds of bird"
+        ]
+      ],
+      "cite": [
+        "ug-qe"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The boat"
+    },
+    {
+      "type": "p",
+      "text": "It leaves from Mweya in the morning and the afternoon. Take the afternoon one. It is hot by then and everything with legs has come down to the water. Keep your arms in.",
+      "cite": [
+        "ug-qe"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "queen-elizabeth-kingfisher",
+      "caption": "A malachite kingfisher in Queen Elizabeth."
+    },
+    {
+      "type": "h2",
+      "text": "The lions in the trees"
+    },
+    {
+      "type": "p",
+      "text": "Every brochure has the photo. The facts are sad. In the late 1970s the park had about 400 lions, and in 2022 there were 39. In Ishasha there are now fewer than five. People have poisoned them and snared them. A conservation group has just signed up to help run that part of the park for ten years.",
+      "cite": [
+        "ug-ishasha",
+        "ug-ishtime",
+        "ug-lions"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you drive through Ishasha on the way to Bwindi, look in the big fig trees from the middle of the morning. If there is a lion up there, be quiet and grateful. For lion, your chances are better on the Kasenyi plains in the north.",
+      "cite": [
+        "ug-ishtime",
+        "ug-qe"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Chimpanzees in the gorge"
+    },
+    {
+      "type": "p",
+      "text": "Kyambura Gorge is a strip of forest 100 metres deep in the middle of the grass. A small group of chimpanzees lives in it. A walk takes 2 to 4 hours and costs US$200. If chimpanzees are the reason for your trip, go to Kibale.",
+      "cite": [
+        "ug-qe"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Is it safe?"
+    },
+    {
+      "type": "p",
+      "text": "In October 2023 rebels from across the Congo border killed two tourists and their guide here. The British government advised against the park for two years after that and lifted the warning on 2 December 2025. It still tells people to be careful along that border. Go with an operator who talks to the rangers every day, and stay off the road at night.",
+      "cite": [
+        "ug-uk",
+        "ug-uklift"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "Queen Elizabeth through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Queen Elizabeth",
+          "331112321111"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ug-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "January, February and July are the best months. In the rains the grass is high and the tracks in Ishasha turn to mud.",
+      "cite": [
+        "ug-sbtime",
+        "ug-qe"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "table",
+      "caption": "Driving to Queen Elizabeth",
+      "head": [
+        "From",
+        "Time"
+      ],
+      "rows": [
+        [
+          "Kampala",
+          "6 to 8 hours"
+        ],
+        [
+          "Kibale",
+          "3 to 4 hours"
+        ],
+        [
+          "Bwindi, to Ishasha",
+          "2 to 3 hours"
+        ],
+        [
+          "Bwindi, to Mweya",
+          "5 to 6 hours"
+        ]
+      ],
+      "cite": [
+        "ug-qe",
+        "ug-drive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Uganda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [chimpanzees in Kibale](/countries/uganda/chimpanzee-trekking/) or [gorillas in Bwindi](/countries/uganda/bwindi-impenetrable-national-park/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Queen Elizabeth places to stay on Safari Traveller",
+      "reserves": [
+        "Queen Elizabeth National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Uganda&q=Queen%20Elizabeth",
+        "text": "See every Queen Elizabeth listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Queen Elizabeth National Park worth visiting?",
+      "a": "Yes, for two nights on the way between the chimpanzees and the gorillas. For big animals alone, Murchison Falls is better.",
+      "cite": [
+        "ug-qe",
+        "ug-mur"
+      ]
+    },
+    {
+      "q": "How much does it cost to enter Queen Elizabeth National Park?",
+      "a": "US$40 a day for an adult from abroad. The boat is US$30 more.",
+      "cite": [
+        "ug-qe"
+      ]
+    },
+    {
+      "q": "What did Winston Churchill call Uganda?",
+      "a": "The Pearl of Africa. Every brochure has used it since.",
+      "cite": []
+    },
+    {
+      "q": "What is Queen Elizabeth National Park known for?",
+      "a": "For the boat on the Kazinga Channel, for its birds and for lions that climb trees. The boat is still as good as they say. The lions are nearly gone from Ishasha.",
+      "cite": [
+        "ug-qe",
+        "ug-ishasha"
+      ]
+    },
+    {
+      "q": "How many days do you need in Queen Elizabeth?",
+      "a": "Two nights: one afternoon for the boat and one early morning for the plains.",
+      "cite": [
+        "ug-qe"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Queen Elizabeth?",
+      "a": "Four of them: lion, leopard, elephant and buffalo.",
+      "cite": [
+        "ug-qe"
+      ]
+    },
+    {
+      "q": "Is Queen Elizabeth National Park safe?",
+      "a": "The British government no longer advises against it. The Americans say do not travel to Uganda. There was an attack on tourists here in October 2023.",
+      "cite": [
+        "ug-uklift",
+        "ug-us",
+        "ug-uk"
+      ]
+    }
+  ]
+}

@@ -1920,5 +1920,226 @@
   "caption": "A warthog in Zambezi National Park, next to Victoria Falls.",
   "by": "Diego Delso",
   "focus": 50
+ },
+ {
+  "slug": "bwindi-ranger-gorilla",
+  "file": "USAID Measuring Impact Conservation Enterprise Retrospective (Uganda; International Gorilla Conservation Program) (39582279724).jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Bwindi Impenetrable National Park, Uganda",
+  "area": false,
+  "alt": "Ranger in uniform watching a young gorilla walk up a leafy slope in Bwindi",
+  "caption": "A ranger and a gorilla in Bwindi.",
+  "by": "USAID Biodiversity & Forestry",
+  "focus": 45
+ },
+ {
+  "slug": "bwindi-hills",
+  "file": "Bwindi Impenetrable National Park desde el Broadbill Forest Camp 20190925 085152.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Bwindi Impenetrable National Park, Uganda",
+  "area": false,
+  "alt": "Steep hills covered in forest at Bwindi",
+  "caption": "This is what \"impenetrable\" looks like from a camp at Bwindi.",
+  "by": "Josefito123",
+  "focus": 50
+ },
+ {
+  "slug": "bwindi-dancers",
+  "file": "Tanzende Frauen Bwindi Uganda 20250812 1.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Bwindi Impenetrable National Park, Uganda",
+  "area": false,
+  "alt": "Women in orange skirts dancing at Bwindi in Uganda",
+  "caption": "Women dancing at Bwindi.",
+  "by": "Jasnaah",
+  "focus": 45
+ },
+ {
+  "slug": "bunyonyi-boat",
+  "file": "Calm Reflections.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Lake Bunyonyi, Uganda",
+  "area": false,
+  "alt": "Blue boat on the flat water of Lake Bunyonyi with trees and clouds reflected",
+  "caption": "A boat on Lake Bunyonyi, a good place for sore legs.",
+  "by": "ArmUp media",
+  "focus": 55
+ },
+ {
+  "slug": "bunyonyi-islands",
+  "file": "From above bunyonyi.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Lake Bunyonyi, Uganda",
+  "area": false,
+  "alt": "Green islands in Lake Bunyonyi seen from a hill",
+  "caption": "The islands of Lake Bunyonyi.",
+  "by": "Busfra",
+  "focus": 55
+ },
+ {
+  "slug": "queen-elizabeth-waterbuck",
+  "file": "069 Waterbuck at Queen Elizabeth National Park Photo by Giles Laurent.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Queen Elizabeth National Park, Uganda",
+  "area": true,
+  "alt": "Waterbuck bull looking at the camera in Queen Elizabeth National Park",
+  "caption": "A waterbuck in Queen Elizabeth.",
+  "by": "Giles Laurent",
+  "focus": 40
+ },
+ {
+  "slug": "queen-elizabeth-kingfisher",
+  "file": "Malachite kingfisher - Queen Elizabeth National Park, Uganda (2).jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Queen Elizabeth National Park, Uganda",
+  "area": true,
+  "alt": "Malachite kingfisher sitting on a bent reed in Queen Elizabeth National Park",
+  "caption": "A malachite kingfisher in Queen Elizabeth.",
+  "by": "Fanny Schertzer",
+  "focus": 50
+ },
+ {
+  "slug": "queen-elizabeth-sunrise",
+  "file": "045 Sunrise at Queen Elizabeth National Park Photo by Giles Laurent.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Queen Elizabeth National Park, Uganda",
+  "area": false,
+  "alt": "Orange sunrise behind low trees in Queen Elizabeth National Park",
+  "caption": "Sunrise in Queen Elizabeth.",
+  "by": "Giles Laurent",
+  "focus": 60
+ },
+ {
+  "slug": "murchison-falls-boat",
+  "file": "Murchison Falls view from Nile.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Murchison Falls National Park, Uganda",
+  "area": true,
+  "alt": "Tour boat on the Nile below Murchison Falls",
+  "caption": "The boat below Murchison Falls.",
+  "by": "Yakov Fedorov",
+  "focus": 65
+ },
+ {
+  "slug": "murchison-top",
+  "file": "Murchison Falls Image04.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Murchison Falls National Park, Uganda",
+  "area": false,
+  "alt": "The Nile going over the edge at the top of Murchison Falls",
+  "caption": "The top of Murchison Falls.",
+  "by": "Timothy Akolamazima",
+  "focus": 60
+ },
+ {
+  "slug": "murchison-gorge",
+  "file": "Murchison Falls, Nile, Uganda (17052663192).jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Murchison Falls National Park, Uganda",
+  "area": false,
+  "alt": "Murchison Falls coming through a gap between green cliffs",
+  "caption": "The whole Nile comes through that gap.",
+  "by": "Rod Waddington",
+  "focus": 55
+ },
+ {
+  "slug": "kibale-chimpanzee",
+  "file": "013 Alpha male chimpanzee at Kibale forest National Park Photo by Giles Laurent.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Kibale National Park, Uganda",
+  "area": true,
+  "alt": "Large male chimpanzee sitting on the forest floor in Kibale",
+  "caption": "The boss of a chimpanzee group in Kibale.",
+  "by": "Giles Laurent",
+  "focus": 35
+ },
+ {
+  "slug": "kibale-cuckoo",
+  "file": "024 Red-chested cuckoo at Kibale forest National Park Photo by Giles Laurent.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Kibale National Park, Uganda",
+  "area": false,
+  "alt": "Red-chested cuckoo with a caterpillar in its bill on a tree stump in Kibale",
+  "caption": "A red-chested cuckoo with breakfast, Kibale.",
+  "by": "Giles Laurent",
+  "focus": 50
+ },
+ {
+  "slug": "kibale-vehicle",
+  "file": "Journey to the primate capital of the world 01.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Kibale National Park, Uganda",
+  "area": false,
+  "alt": "Safari vehicle parked at the entrance to the forest at Kibale",
+  "caption": "Arriving at Kibale.",
+  "by": "Lakato Safaris",
+  "focus": 50
+ },
+ {
+  "slug": "kidepo-buffalo-tree",
+  "file": "Bufalos Under a Shade.png",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Kidepo Valley National Park, Uganda",
+  "area": true,
+  "alt": "Buffalo herd in the shade of one big tree on the plain at Kidepo",
+  "caption": "Buffalo in the shade, Kidepo.",
+  "by": "Chapelle Musa",
+  "focus": 60
+ },
+ {
+  "slug": "kidepo-elephants",
+  "file": "Graceful Giants of Kidepo Valley.png",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Kidepo Valley National Park, Uganda",
+  "area": true,
+  "alt": "Two elephants walking through long grass at Kidepo with hills behind",
+  "caption": "Two elephants in the grass at Kidepo.",
+  "by": "Chapelle Musa",
+  "focus": 65
+ },
+ {
+  "slug": "kidepo-road",
+  "file": "Kidepo Valley National Park.jpg",
+  "countries": [
+   "uganda"
+  ],
+  "place": "Kidepo Valley National Park, Uganda",
+  "area": false,
+  "alt": "Two-wheel track running over a grassy plain at Kidepo",
+  "caption": "The road ahead, Kidepo.",
+  "by": "Busfra",
+  "focus": 60
  }
 ]

@@ -1,0 +1,226 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "kibale-chimpanzee",
+  "keyword": "chimpanzee trekking uganda",
+  "title": "Chimpanzee trekking in Uganda: Kibale, price, age, rules",
+  "h1": "Chimpanzee trekking in Uganda",
+  "description": "Chimpanzee trekking in Kibale, Uganda: the permit price from January 2027, start times, the age limit, how likely you are to see them, and the other forests compared.",
+  "card": "Louder than gorillas, and much faster.",
+  "answer": "Go to Kibale. The park authority puts the chance of seeing chimpanzees there at over 90%. The permit costs US$300 from January 2027, or US$200 in April, May and November. You walk with a guide in a group of six at most, for 2 to 5 hours, and get up to an hour with them. It is easier walking than the gorillas and a lot more noise.",
+  "answerCite": [
+    "ug-chimp",
+    "ug-sbcost"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. The British government did not advise against it.",
+      "cite": [
+        "ug-us",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "90% plus",
+          "the chance of seeing them in Kibale"
+        ],
+        [
+          "US$300",
+          "the permit from January 2027"
+        ],
+        [
+          "6",
+          "people at most in a group"
+        ],
+        [
+          "8:00 or 14:00",
+          "the usual start times"
+        ]
+      ],
+      "cite": [
+        "ug-chimp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it is like"
+    },
+    {
+      "type": "p",
+      "text": "Gorillas sit and eat. Chimpanzees have places to be. First you hear them, and it sounds like a fight in a pub. Then they are above you, throwing down bits of fig, and then one comes down the trunk, walks past your boots and is gone. You half run after the guide. Your photos will be bad. You will not mind."
+    },
+    {
+      "type": "image",
+      "media": "kibale-cuckoo",
+      "caption": "A red-chested cuckoo with breakfast, Kibale."
+    },
+    {
+      "type": "h2",
+      "text": "Morning or afternoon?"
+    },
+    {
+      "type": "p",
+      "text": "Take the eight o'clock walk if you can get it. It is cooler, and if they are hard to find you have the day in hand. The two o'clock one works well when you drive in from Queen Elizabeth that morning. There is sometimes a walk at eleven as well.",
+      "cite": [
+        "ug-chimp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which forest?"
+    },
+    {
+      "type": "table",
+      "caption": "Four places to see chimpanzees",
+      "head": [
+        "Place",
+        "Price, 2027",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "Kibale",
+          "US$300",
+          "The best chance by far"
+        ],
+        [
+          "Kyambura Gorge",
+          "US$200",
+          "In Queen Elizabeth. A small group"
+        ],
+        [
+          "Budongo",
+          "US$130",
+          "Next to Murchison Falls"
+        ],
+        [
+          "Kalinzu",
+          "US$130",
+          "Between Queen Elizabeth and Bwindi"
+        ]
+      ],
+      "cite": [
+        "ug-sbcost",
+        "ug-chimp",
+        "ug-qe",
+        "ug-mur2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The rules"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Age.",
+          "d": "Usually 12. The park's own rules also say 16 in one place, so get the answer in writing before you pay for a child."
+        },
+        {
+          "t": "Distance.",
+          "d": "Stay 10 metres away. They may not."
+        },
+        {
+          "t": "If you are ill, stay in bed.",
+          "d": "They catch what you have."
+        },
+        {
+          "t": "No food, no flash, no shouting back.",
+          "d": "However tempting."
+        },
+        {
+          "t": "The cheap months.",
+          "d": "A US$200 permit cannot be moved to another day."
+        }
+      ],
+      "cite": [
+        "ug-chimp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A longer visit"
+    },
+    {
+      "type": "p",
+      "text": "You can also spend up to four hours with a group that is still getting used to people. It cost US$300 in 2026. Ask for the 2027 price, because it is going up.",
+      "cite": [
+        "ug-chimp",
+        "ug-fees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "p",
+      "text": "Kibale is 5 to 6 hours by road from Kampala, through Fort Portal, and 3 to 4 hours from Queen Elizabeth. The walks start at Kanyanchu. You can also fly to Kasese. Two nights is right.",
+      "cite": [
+        "ug-drive",
+        "ug-chimp",
+        "ug-fly"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "While you are there, walk the Bigodi swamp with a guide from the village. It is for birds and monkeys and costs UGX 50,000.",
+      "cite": [
+        "ug-chimp"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Uganda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Most people go on from here to [Queen Elizabeth](/countries/uganda/queen-elizabeth-national-park/) and then to [the gorillas](/countries/uganda/gorilla-trekking/)."
+    },
+    {
+      "type": "p",
+      "text": "[See the places to stay near Kibale](/search/?country=Uganda&q=Kibale) on Safari Traveller."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is the best chimpanzee trekking in Uganda?",
+      "a": "Kibale, with a chance of over 90%. The other forests are cheaper, and nobody publishes the odds there.",
+      "cite": [
+        "ug-chimp"
+      ]
+    },
+    {
+      "q": "Is chimpanzee trekking worth it?",
+      "a": "Yes, and best of all before the gorillas. Do it the other way round and the chimpanzees feel like a school trip that got out of hand.",
+      "cite": []
+    },
+    {
+      "q": "How hard is chimpanzee trekking?",
+      "a": "Easier than gorillas. But they move fast, and so must you. The whole outing is 2 to 5 hours.",
+      "cite": [
+        "ug-chimp"
+      ]
+    },
+    {
+      "q": "How old must you be to see chimpanzees in Uganda?",
+      "a": "Usually 12. One of the park rules says 16, so ask before you book for a teenager.",
+      "cite": [
+        "ug-chimp"
+      ]
+    },
+    {
+      "q": "Chimpanzees or gorillas?",
+      "a": "If you can pay for one, gorillas. If you can pay for both, both.",
+      "cite": []
+    }
+  ]
+}

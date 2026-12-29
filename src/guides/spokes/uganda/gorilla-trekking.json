@@ -1,0 +1,268 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "bwindi-gorilla-family",
+  "keyword": "gorilla trekking uganda",
+  "title": "Gorilla trekking in Uganda: permit, rules and what happens",
+  "h1": "Gorilla trekking in Uganda",
+  "description": "Gorilla trekking in Uganda: the US$800 permit, the US$600 months, age limit, how hard the walk is, the rules, porters, what to wear and what happens if you see nothing.",
+  "card": "The permit, the walk and the hour itself.",
+  "answer": "You walk into the forest with a guide until you find a family of gorillas, and then you have one hour with them. The permit is US$800, or US$600 in April, May and November. You must be 15. The walk takes anything from two to seven hours, there and back. Book months ahead, and hire a porter even if you think you do not need one.",
+  "answerCite": [
+    "ug-fees",
+    "ug-trek"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. The British government did not advise against it.",
+      "cite": [
+        "ug-us",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "US$800",
+          "the permit, park entry and guide included"
+        ],
+        [
+          "US$600",
+          "in April, May and November"
+        ],
+        [
+          "8",
+          "people at most with one family"
+        ],
+        [
+          "15",
+          "the youngest you may be"
+        ]
+      ],
+      "cite": [
+        "ug-fees",
+        "ug-trek"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the day looks like"
+    },
+    {
+      "type": "steps",
+      "title": "From breakfast to boots off",
+      "items": [
+        {
+          "t": "Be there before eight",
+          "d": "You get a talk about the rules and they put you in a group. Tell them honestly how fit you are."
+        },
+        {
+          "t": "Hire a porter",
+          "d": "About US$15 to US$25. He carries your bag and pulls you up the steep parts, and it is a day's work in a village that needs it."
+        },
+        {
+          "t": "Walk",
+          "d": "Trackers go out ahead of you. The whole outing takes 2 to 7 hours, and nobody can tell you in the morning which one it will be."
+        },
+        {
+          "t": "Leave everything",
+          "d": "Close to the family you put down your food and put on a mask."
+        },
+        {
+          "t": "One hour",
+          "d": "They eat, they sleep, the small ones fall out of things. Then the guide says it is time, and it is."
+        }
+      ],
+      "cite": [
+        "ug-trek",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "bwindi-ranger-gorilla",
+      "caption": "A ranger and a gorilla in Bwindi."
+    },
+    {
+      "type": "h2",
+      "text": "How hard is it?"
+    },
+    {
+      "type": "p",
+      "text": "You climb and slide through wet forest at up to 2,600 metres. There is mud. You do not need to be an athlete. You need to be able to walk uphill for a few hours without hating everybody. If you cannot, ask your operator about a sedan chair. Porters carry you in and out.",
+      "cite": [
+        "ug-rw",
+        "ug-lodge"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The rules"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Stay 10 metres away.",
+          "d": "They may not know that rule. If one walks up to you, stand still and do what the guide does."
+        },
+        {
+          "t": "No cold, no flu, no Covid.",
+          "d": "Gorillas catch what you have. If you are ill you do not go."
+        },
+        {
+          "t": "Wear the mask.",
+          "d": "For the same reason."
+        },
+        {
+          "t": "No flash.",
+          "d": "Check it before you leave the lodge."
+        },
+        {
+          "t": "No food near them.",
+          "d": "And do not smoke."
+        },
+        {
+          "t": "15 and over.",
+          "d": "There are no exceptions for tall 14-year-olds."
+        }
+      ],
+      "cite": [
+        "ug-trek",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs, all in"
+    },
+    {
+      "type": "table",
+      "caption": "Gorilla prices for a visitor from abroad",
+      "head": [
+        "What",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Permit",
+          "US$800"
+        ],
+        [
+          "Permit in April, May and November",
+          "US$600, and you may not move the date"
+        ],
+        [
+          "Four hours with a family that is still getting used to people",
+          "US$1,800 from January 2027"
+        ],
+        [
+          "Porter",
+          "About US$15 to US$25"
+        ],
+        [
+          "A three-day trip by road. Ask if the permit is in it",
+          "US$1,268 to US$2,081 a person"
+        ],
+        [
+          "A three-day trip from a comfortable lodge",
+          "From about US$2,800 a person"
+        ]
+      ],
+      "cite": [
+        "ug-fees",
+        "ug-sector",
+        "ug-sbtours",
+        "ug-lodge"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "You may read that the permit went up to US$1,000. That was proposed and dropped. The operator has to pay for the permit in full when he books it, so expect to pay him in full as well.",
+      "cite": [
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What if you see nothing?"
+    },
+    {
+      "type": "p",
+      "text": "After a full day of looking, they try to put you on another walk the next day. If that cannot be done you get 60% of the permit back.",
+      "cite": [
+        "ug-trek"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to wear"
+    },
+    {
+      "type": "p",
+      "text": "Boots that have been wet before. Long trousers with the socks pulled over them. A long-sleeved shirt, gardening gloves for the plants that sting, and a rain jacket, whatever the sky says. It is cool: about 10°C at night in the hills and 24°C by day.",
+      "cite": [
+        "ug-rain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next, [choose the part of Bwindi](/countries/uganda/bwindi-impenetrable-national-park/), because your permit is for one part only. Not sure about the country? Read [Uganda or Rwanda](/countries/uganda/uganda-or-rwanda-gorillas/).",
+      "cite": [
+        "ug-sector"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does gorilla trekking in Uganda cost?",
+      "a": "The permit is US$800, or US$600 in April, May and November. Three-day trips were listed from US$1,268 a person in December 2026. Ask whether the permit is in that price.",
+      "cite": [
+        "ug-fees",
+        "ug-sbtours"
+      ]
+    },
+    {
+      "q": "How hard is gorilla trekking in Uganda?",
+      "a": "Harder than a walk and easier than a mountain. You need to manage steep, muddy ground for 2 to 7 hours in all. A porter makes a big difference.",
+      "cite": [
+        "ug-trek"
+      ]
+    },
+    {
+      "q": "Is it safe to go gorilla trekking in Uganda now?",
+      "a": "The treks are running. In December 2026 the American government says do not travel to Uganda, and the British asks for care near the Congo border, where the gorillas live. Read both, and ask your insurer, before you decide.",
+      "cite": [
+        "ug-us",
+        "ug-sector",
+        "ug-alice"
+      ]
+    },
+    {
+      "q": "Can children go gorilla trekking?",
+      "a": "Not under 15. For chimpanzees in Kibale the age is usually given as 12, but ask before you pay.",
+      "cite": [
+        "ug-trek",
+        "ug-chimp"
+      ]
+    },
+    {
+      "q": "When should you book?",
+      "a": "As soon as you know your dates, above all for June to August and for December to February. Only eight people a day may visit each family.",
+      "cite": [
+        "ug-sbtime",
+        "ug-trek"
+      ]
+    },
+    {
+      "q": "Is gorilla trekking good for the gorillas?",
+      "a": "The numbers say yes. Bwindi had 400 in 2011 and 459 at the last count, in 2018. Part of the permit goes to the communities next to the park.",
+      "cite": [
+        "ug-census",
+        "ug-fees"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "queen-elizabeth-sunrise",
+  "keyword": "best time to visit uganda",
+  "title": "Best time to visit Uganda for gorillas and safari, by month",
+  "h1": "Best time to visit Uganda",
+  "description": "The best time to visit Uganda: month-by-month ratings for Bwindi, Kibale, Queen Elizabeth and Murchison Falls, rain, temperatures and the cheap gorilla months.",
+  "card": "Every month rated, park by park.",
+  "answer": "Go in January, February, June or July. Those are the driest months in the gorilla forest and the best rated in almost every park. If the price matters more than dry socks, go in May or November, when the gorilla permit costs US$600 and not US$800. April is the wettest month.",
+  "answerCite": [
+    "ug-sbtime",
+    "ug-rain",
+    "ug-fees"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. The British government did not advise against it.",
+      "cite": [
+        "ug-us",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "Uganda month by month",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Uganda overall",
+          "331113322212"
+        ],
+        [
+          "Bwindi, gorillas",
+          "331113321112"
+        ],
+        [
+          "Kibale, chimpanzees",
+          "331123321112"
+        ],
+        [
+          "Queen Elizabeth",
+          "331112321111"
+        ],
+        [
+          "Murchison Falls",
+          "333223322223"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ug-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There are two dry times and two wet times, because the equator runs through the country. Kidepo, in the far north, has one long dry season and is best from December to February.",
+      "cite": [
+        "ug-sbtime",
+        "ug-kid"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "bunyonyi-islands",
+      "caption": "The islands of Lake Bunyonyi."
+    },
+    {
+      "type": "h2",
+      "text": "Rain at the gorillas"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain in Kabale, near Bwindi, in millimetres",
+      "unit": " mm",
+      "items": [
+        [
+          "January",
+          65
+        ],
+        [
+          "February",
+          80
+        ],
+        [
+          "March",
+          115
+        ],
+        [
+          "April",
+          140
+        ],
+        [
+          "May",
+          100
+        ],
+        [
+          "June",
+          30
+        ],
+        [
+          "July",
+          20
+        ],
+        [
+          "August",
+          55
+        ],
+        [
+          "September",
+          100
+        ],
+        [
+          "October",
+          110
+        ],
+        [
+          "November",
+          115
+        ],
+        [
+          "December",
+          90
+        ]
+      ],
+      "note": "It is a rainforest. Bring a rain jacket in July too.",
+      "cite": [
+        "ug-rain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How hot, how cold"
+    },
+    {
+      "type": "table",
+      "caption": "Average day and night",
+      "head": [
+        "Place",
+        "Day",
+        "Night"
+      ],
+      "rows": [
+        [
+          "Kabale, near the gorillas",
+          "24°C",
+          "9 to 12°C"
+        ],
+        [
+          "Entebbe, on the lake",
+          "26 to 27°C",
+          "18 to 20°C"
+        ],
+        [
+          "Gulu, in the north",
+          "27 to 32°C",
+          "16 to 18°C"
+        ]
+      ],
+      "cite": [
+        "ug-rain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What you get each season"
+    },
+    {
+      "type": "table",
+      "caption": "The year in one table",
+      "head": [
+        "Months",
+        "What it is like",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "January and February",
+          "Dry, clear",
+          "Book the permit early"
+        ],
+        [
+          "March to May",
+          "The long rains. April is the worst",
+          "Gorilla permits US$600 in April and May"
+        ],
+        [
+          "June to August",
+          "Dry, and the busiest",
+          "The most visitors. Book first"
+        ],
+        [
+          "September to November",
+          "The second rains",
+          "Permits US$600 in November"
+        ],
+        [
+          "December",
+          "Drying out",
+          "Good for Murchison Falls"
+        ]
+      ],
+      "cite": [
+        "ug-sbtime",
+        "ug-fees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Should you go for the cheap permit?"
+    },
+    {
+      "type": "p",
+      "text": "The gorillas do not go anywhere in the rain. You do. The paths are steeper when they are wet, and the car may get stuck. You save US$200, and there are fewer people. You may not move a cheap permit to another date. For somebody with good boots and a sense of humour, November is fine.",
+      "cite": [
+        "ug-fees",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There are fewer small planes in March, April, May and November. The seven o'clock to the gorillas still flies, but there is none at all to Murchison Falls.",
+      "cite": [
+        "ug-fly"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Uganda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the routes](/countries/uganda/safari-itinerary/) or [what it costs](/countries/uganda/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which month is best for gorilla trekking in Uganda?",
+      "a": "July is the driest. January, February and June are nearly as good.",
+      "cite": [
+        "ug-rain",
+        "ug-sbtime"
+      ]
+    },
+    {
+      "q": "Is it safe for Americans to go to Uganda right now?",
+      "a": "Their government says no: level 4, do not travel, for crime, health, terrorism and unrest. Americans who go anyway have to fly home through one of three airports for a health check.",
+      "cite": [
+        "ug-us",
+        "ug-cdc"
+      ]
+    },
+    {
+      "q": "Is it better to go to Rwanda or Uganda to see gorillas?",
+      "a": "Uganda is cheaper and Rwanda is quicker. We put them [side by side](/countries/uganda/uganda-or-rwanda-gorillas/).",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "Can you wear blue in Uganda?",
+      "a": "You can, but tsetse flies like dark blue and black, and they bite. Wear green, brown or khaki. Do not wear camouflage: it is against the law.",
+      "cite": [
+        "ug-dress"
+      ]
+    },
+    {
+      "q": "What is the hottest month in Uganda?",
+      "a": "It hardly changes. In the north February is the hottest, at about 32°C by day. At the gorillas it is about 24°C all year.",
+      "cite": [
+        "ug-rain"
+      ]
+    }
+  ]
+}

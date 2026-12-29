@@ -1,0 +1,245 @@
+{
+  "checked": "2026-12-29",
+  "order": 10,
+  "hero": "kidepo-road",
+  "keyword": "uganda safari itinerary",
+  "title": "Uganda safari itinerary: 4, 9 and 14 days that work",
+  "h1": "Uganda safari itineraries that work",
+  "description": "Uganda safari itineraries for 4, 9 and 14 days: gorillas only, the western loop with chimpanzees and Queen Elizabeth, and the long one, with honest drive times.",
+  "card": "Three routes, with honest hours in the car.",
+  "answer": "With four days, fly to Bwindi, see the gorillas and fly back. With nine nights, drive the western loop: Murchison Falls, Kibale for chimpanzees, Queen Elizabeth and then Bwindi. With two weeks, add Kidepo or slow down. The roads take longer than the map says, so count hours and not kilometres.",
+  "answerCite": [
+    "ug-drive",
+    "ug-fly2"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. The British government did not advise against it.",
+      "cite": [
+        "ug-us",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Four days: only the gorillas"
+    },
+    {
+      "type": "table",
+      "caption": "In by air, out by air",
+      "head": [
+        "Day",
+        "What you do",
+        "Travel"
+      ],
+      "rows": [
+        [
+          "1",
+          "Land at Entebbe. Sleep",
+          "None"
+        ],
+        [
+          "2",
+          "Fly to Kihihi or Kisoro",
+          "The plane leaves at about 7:00. An hour by road after"
+        ],
+        [
+          "3",
+          "The gorillas",
+          "2 to 7 hours on foot"
+        ],
+        [
+          "4",
+          "Fly back to Entebbe",
+          "Later in the morning"
+        ]
+      ],
+      "cite": [
+        "ug-fly2",
+        "ug-fly",
+        "ug-trek",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Do not fly home on the night of day four if you can help it. Mist does not read timetables."
+    },
+    {
+      "type": "image",
+      "media": "kibale-vehicle",
+      "caption": "Arriving at Kibale."
+    },
+    {
+      "type": "h2",
+      "text": "Nine nights: the western loop"
+    },
+    {
+      "type": "table",
+      "caption": "Animals first, gorillas last",
+      "head": [
+        "Nights",
+        "Where",
+        "What you do",
+        "To the next one"
+      ],
+      "rows": [
+        [
+          "1",
+          "Entebbe",
+          "Sleep",
+          "4 to 6 hours"
+        ],
+        [
+          "2 and 3",
+          "Murchison Falls",
+          "The boat, the top, one early drive",
+          "5 to 6 hours"
+        ],
+        [
+          "4 and 5",
+          "Kibale",
+          "Chimpanzees at eight, the swamp after lunch",
+          "3 to 4 hours"
+        ],
+        [
+          "6 and 7",
+          "Queen Elizabeth",
+          "The boat, the plains",
+          "5 to 6 hours, through Ishasha"
+        ],
+        [
+          "8 and 9",
+          "Bwindi",
+          "Gorillas",
+          "Fly to Entebbe, or 8 to 10 hours by road"
+        ]
+      ],
+      "cite": [
+        "ug-drive",
+        "ug-mur",
+        "ug-chimp",
+        "ug-qe"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Fly out of Bwindi at the end if the budget allows. It is the best money you will spend. After the gorillas nobody wants to sit in a car for ten hours.",
+      "cite": [
+        "ug-drive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fourteen nights"
+    },
+    {
+      "type": "p",
+      "text": "Either add Kidepo at the start, three nights, by charter or with a stop on the way. Or do the same nine-night loop with an extra night in each place and two nights at Lake Bunyonyi at the end. We would do the second one.",
+      "cite": [
+        "ug-kid",
+        "ug-drive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The drives, honestly"
+    },
+    {
+      "type": "table",
+      "caption": "Hours in the car",
+      "head": [
+        "From and to",
+        "Time"
+      ],
+      "rows": [
+        [
+          "Entebbe to Bwindi",
+          "8 to 10 hours"
+        ],
+        [
+          "Kampala to Murchison Falls",
+          "4 to 6 hours"
+        ],
+        [
+          "Murchison Falls to Kibale",
+          "5 to 6 hours"
+        ],
+        [
+          "Kibale to Queen Elizabeth",
+          "3 to 4 hours"
+        ],
+        [
+          "Queen Elizabeth to Bwindi",
+          "5 to 6 hours"
+        ],
+        [
+          "Kigali to Bwindi",
+          "4 to 5 hours, plus the border"
+        ],
+        [
+          "Kampala to Kidepo",
+          "10 to 12 hours"
+        ]
+      ],
+      "cite": [
+        "ug-drive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Should you drive yourself?"
+    },
+    {
+      "type": "p",
+      "text": "You can, and we would not on a first trip. The driving is bad, animals and cars without lights are on the road at night, and a local driver costs from US$130 a day with the car.",
+      "cite": [
+        "ug-uk",
+        "ug-sbcost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to leave out"
+    },
+    {
+      "type": "p",
+      "text": "Do not try to see gorillas twice, every park and Kidepo in ten days. You will remember the back of a seat."
+    },
+    {
+      "type": "p",
+      "text": "Read about each stop: [Murchison Falls](/countries/uganda/murchison-falls-national-park/), [Kibale](/countries/uganda/chimpanzee-trekking/), [Queen Elizabeth](/countries/uganda/queen-elizabeth-national-park/), [Bwindi](/countries/uganda/bwindi-impenetrable-national-park/) and [Kidepo](/countries/uganda/kidepo-valley-national-park/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days do you need in Uganda?",
+      "a": "Four if you fly to the gorillas and back. Nine or ten for gorillas, chimpanzees and two parks.",
+      "cite": [
+        "ug-drive",
+        "ug-fly2"
+      ]
+    },
+    {
+      "q": "What is the best safari in Uganda?",
+      "a": "The western loop: Murchison Falls, Kibale, Queen Elizabeth and Bwindi, in that order.",
+      "cite": [
+        "ug-drive"
+      ]
+    },
+    {
+      "q": "Should you see the gorillas first or last?",
+      "a": "Last. Your legs have had a week of practice by then, and everything after them feels small.",
+      "cite": []
+    },
+    {
+      "q": "Can you add Rwanda?",
+      "a": "Yes. It is 4 to 5 hours from the south of Bwindi to Kigali, and you can fly home from there. The US$100 visa covers both.",
+      "cite": [
+        "ug-drive",
+        "ug-entry"
+      ]
+    }
+  ]
+}

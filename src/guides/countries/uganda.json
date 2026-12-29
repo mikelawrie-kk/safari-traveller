@@ -1,0 +1,625 @@
+{
+  "_note": "Country guide for the Uganda page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. THE GOVERNMENT WARNINGS AND THE EBOLA PART MUST BE RE-READ BEFORE EVERY PUBLISH: US level 4 since May 2026, US entry order to 9 January 2027. Then permit prices. Never say where rhino are. Outline from the thruuu analysis of 'uganda safari' (US, google.com, 880 searches a month), 29 Dec 2026.",
+  "checked": "2026-12-29",
+  "keyword": "uganda safari",
+  "title": "Uganda safari guide: gorillas, cost, safety and best time",
+  "description": "A plain guide to a Uganda safari: the government warnings and Ebola first, then gorillas, chimpanzees and the parks compared, permits, what it costs, the visa and best months.",
+  "h1": "Uganda safari guide",
+  "answer": "Uganda is where you go for mountain gorillas and chimpanzees, with good game parks on the way between them. Read the warnings first: in December 2026 the United States says do not travel to Uganda, while the British government does not advise against it. The gorilla permit is US$800, half the price of Rwanda. Go in January, February, June or July. Safari Traveller lists {lodgeCount} places to stay in Uganda.",
+  "answerCite": [
+    "ug-us",
+    "ug-sector",
+    "ug-rw",
+    "ug-sbtime"
+  ],
+  "facts": [
+    {
+      "label": "American advice",
+      "value": "Level 4, do not travel, since May 2026",
+      "cite": "ug-us"
+    },
+    {
+      "label": "British advice",
+      "value": "No part of Uganda is ruled out. Take care near the Congo border",
+      "cite": [
+        "ug-sector",
+        "ug-uk"
+      ]
+    },
+    {
+      "label": "Ebola",
+      "value": "20 cases in Uganda in 2026, declared over in July. The outbreak in the Congo next door goes on",
+      "cite": [
+        "ug-ecdc",
+        "ug-alice",
+        "ug-ukhealth"
+      ]
+    },
+    {
+      "label": "Best months",
+      "value": "January, February, June and July",
+      "cite": "ug-sbtime"
+    },
+    {
+      "label": "How long",
+      "value": "4 days for the gorillas by air, 9 or 10 for the western loop",
+      "cite": [
+        "ug-fly2",
+        "ug-drive"
+      ]
+    },
+    {
+      "label": "Permits",
+      "value": "Gorillas US$800, or US$600 in April, May and November. Chimpanzees US$300 from January 2027",
+      "cite": [
+        "ug-fees",
+        "ug-chimp"
+      ]
+    },
+    {
+      "label": "What it costs",
+      "value": "From about US$300 a person a day in a group, US$475 for a comfortable private trip",
+      "cite": "ug-sbcost"
+    },
+    {
+      "label": "Visa",
+      "value": "Online before you travel, US$50. US$100 for Uganda, Rwanda and Kenya together",
+      "cite": [
+        "ug-yellow",
+        "ug-entry"
+      ]
+    },
+    {
+      "label": "Malaria",
+      "value": "High risk",
+      "cite": "ke-ukmalaria"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Read this first: Ebola and the travel warnings",
+      "body": [
+        {
+          "text": "We checked this on 29 December 2026. It changes, so read your own government's page again before you pay for anything."
+        },
+        {
+          "text": "The United States has Uganda at level 4, do not travel. The reasons it gives are crime, health, terrorism and unrest. It raised the level in May 2026 because of an Ebola outbreak across the border in the Congo.",
+          "cite": [
+            "ug-us"
+          ]
+        },
+        {
+          "text": "The British government sees it differently. It does not tell people to stay away from Uganda. It asks for care in the west, near the Congo border, and that includes the national parks there.",
+          "cite": [
+            "ug-uk",
+            "ug-sector"
+          ]
+        },
+        {
+          "text": "Uganda had 20 cases of Ebola in 2026, all in and around Kampala. The outbreak in Uganda was declared over at the end of July. In the Congo it was still growing in December, with more than 12,000 cases. Expect a health check when you land at Entebbe.",
+          "cite": [
+            "ug-ecdc",
+            "ug-alice",
+            "ug-ukhealth"
+          ]
+        },
+        {
+          "text": "If you live in the United States or want to go there afterwards, this matters. American citizens who were in Uganda in the last 21 days must fly in through Washington Dulles, Atlanta or New York JFK and be checked. Most other people, green card holders too, are not let in until 21 days have passed. That order runs to 9 January 2027 and has been renewed before.",
+          "cite": [
+            "ug-cdc",
+            "ug-cdc2"
+          ]
+        },
+        {
+          "text": "Ask your insurer one question in writing: will you still pay if my government says do not travel?"
+        }
+      ]
+    },
+    {
+      "h2": "Where to go on safari in Uganda",
+      "body": [
+        {
+          "text": "The south-west has the gorillas, the west has the chimpanzees and the lakes, and the north has the big animals. The roads between them are long, and green all the way."
+        }
+      ],
+      "table": {
+        "caption": "The main places in Uganda",
+        "head": [
+          "Area",
+          "Best for",
+          "Best months",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Bwindi",
+            "Mountain gorillas",
+            "January, February, June, July",
+            "Your permit is for one side of the forest"
+          ],
+          [
+            "Kibale",
+            "Chimpanzees",
+            "January, February, June, July",
+            "Over 90% chance of seeing them"
+          ],
+          [
+            "Queen Elizabeth",
+            "The boat, birds, elephant",
+            "January, February, July",
+            "Hardly any tree-climbing lions are left"
+          ],
+          [
+            "Murchison Falls",
+            "The Nile, lion, giraffe",
+            "All year",
+            "The most big animals"
+          ],
+          [
+            "Kidepo",
+            "Space and silence",
+            "December to February",
+            "10 to 12 hours from Kampala"
+          ]
+        ],
+        "cite": [
+          "ug-sbtime",
+          "ug-sector",
+          "ug-chimp",
+          "ug-ishasha",
+          "ug-mur",
+          "ug-kid",
+          "ug-drive"
+        ]
+      },
+      "more": [
+        "bwindi-impenetrable-national-park",
+        "chimpanzee-trekking",
+        "queen-elizabeth-national-park",
+        "murchison-falls-national-park",
+        "kidepo-valley-national-park"
+      ],
+      "image": "murchison-top"
+    },
+    {
+      "h2": "Gorillas: the reason most people come",
+      "body": [
+        {
+          "text": "You walk in, you find them, you get one hour. At most eight people visit each family in a day, and you must be 15 or older. The walk takes 2 to 7 hours and the permit costs US$800.",
+          "cite": [
+            "ug-trek",
+            "ug-fees"
+          ]
+        },
+        {
+          "text": "About 1,063 mountain gorillas are left in the world, and 459 of them were counted around Bwindi. Nobody forgets that hour.",
+          "cite": [
+            "ug-census"
+          ]
+        }
+      ],
+      "more": [
+        "gorilla-trekking",
+        "uganda-or-rwanda-gorillas"
+      ]
+    },
+    {
+      "h2": "What else you will see",
+      "body": [
+        {
+          "text": "Chimpanzees in the forest at Kibale. Hippo, buffalo and elephant from the boat in Queen Elizabeth. About 240 lions and 2,250 giraffe at Murchison Falls, and with luck a shoebill, which looks like a bird somebody drew from memory.",
+          "cite": [
+            "ug-chimp",
+            "ug-qe",
+            "ug-mur"
+          ]
+        },
+        {
+          "text": "Uganda is not the place for the Big Five in three days. If that is your list, look at [South Africa](/countries/south-africa/) or [Kenya](/countries/kenya/)."
+        }
+      ]
+    },
+    {
+      "h2": "Is Uganda safe for visitors?",
+      "body": [
+        {
+          "text": "Most trips go well, and there are real risks. In October 2023 rebels killed two tourists and their guide in Queen Elizabeth National Park. The British government lifted its warning for that park in December 2025. It still says more attacks are very likely in Uganda, and that parks can be a target.",
+          "cite": [
+            "ug-uk",
+            "ug-uklift"
+          ]
+        },
+        {
+          "text": "In towns, do not show money or walk about after dark, and leave the motorbike taxis alone. On the road, do not travel after dark outside the main towns, except between Kampala and the airport.",
+          "cite": [
+            "ug-uk"
+          ]
+        },
+        {
+          "text": "Same-sex relationships are a crime here, with very long prison sentences, and in some cases the death penalty. It applies to visitors too. Gay and lesbian travellers should know that before they book.",
+          "cite": [
+            "ug-us",
+            "ug-uk"
+          ]
+        },
+        {
+          "text": "Hospitals outside Kampala are few and basic. Take insurance that pays for a flight out.",
+          "cite": [
+            "ug-us",
+            "ug-ukhealth"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Places to stay on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "It is dry twice a year: from December to February and from June to August. That is when the paths are firm and the animals are easier to find. It never gets really hot or cold at the gorillas: about 24°C by day and 10°C at night, all year.",
+          "cite": [
+            "ug-sbtime",
+            "ug-rain"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "January and February",
+            "Dry",
+            "The best of it, with June and July"
+          ],
+          [
+            "March to May",
+            "The long rains",
+            "Mud. Cheaper gorilla permits in April and May"
+          ],
+          [
+            "June to August",
+            "Dry season",
+            "The most visitors. Book the permit first"
+          ],
+          [
+            "September to November",
+            "The second rains",
+            "Green and quiet. Cheaper permits in November"
+          ],
+          [
+            "December",
+            "Drying out",
+            "Good in the north"
+          ]
+        ],
+        "cite": [
+          "ug-sbtime",
+          "ug-fees"
+        ]
+      },
+      "more": [
+        "best-time-to-visit"
+      ]
+    },
+    {
+      "h2": "Getting there and getting around",
+      "body": [
+        {
+          "text": "You land at Entebbe, on the lake. From there it is 8 to 10 hours by road to the gorillas, or a small plane at seven in the morning. The plane allows 15 kg in a soft bag.",
+          "cite": [
+            "ug-drive",
+            "ug-fly",
+            "ug-fly2"
+          ]
+        },
+        {
+          "text": "Lake Mburo, a small park on that road, is 3 to 4 hours from Kampala. People stop there for a night to break the long drive.",
+          "cite": [
+            "ug-drive",
+            "ug-sbtours"
+          ]
+        },
+        {
+          "text": "If you only want gorillas, look at Kigali in Rwanda as well. It is 4 to 5 hours from there to the south of Bwindi.",
+          "cite": [
+            "ug-drive"
+          ]
+        },
+        {
+          "text": "Most people travel with a driver who is also the guide, in a 4x4 that costs from US$130 a day.",
+          "cite": [
+            "ug-sbcost"
+          ]
+        }
+      ],
+      "more": [
+        "safari-itinerary"
+      ],
+      "image": "kibale-vehicle"
+    },
+    {
+      "h2": "What a Uganda safari costs",
+      "body": [
+        {
+          "text": "On 29 December 2026 a private three-day gorilla trip was listed from US$1,268 a person, and a nine-day trip through four parks at US$5,063 to US$5,400. International flights are extra.",
+          "cite": [
+            "ug-sbtours"
+          ]
+        },
+        {
+          "text": "The permits are the big thing: US$800 for the gorillas and US$300 for the chimpanzees from January 2027. Park fees are US$40 to US$45 a day.",
+          "cite": [
+            "ug-fees",
+            "ug-chimp"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ]
+    },
+    {
+      "h2": "Papers: visa, passport and yellow fever",
+      "body": [
+        {
+          "text": "Apply online before you travel. A tourist visa costs US$50. If you will also go to Rwanda or Kenya, take the East Africa visa for US$100. It lasts 90 days. Your passport needs six months on it and an empty page.",
+          "cite": [
+            "ug-yellow",
+            "ug-entry",
+            "ug-us"
+          ]
+        },
+        {
+          "text": "Uganda said in 2026 that it no longer asks for a yellow fever certificate at the border. Take the vaccination advice anyway, and carry the certificate if you have it. The next country on your trip may want to see it.",
+          "cite": [
+            "ug-yellow",
+            "ug-ukhealth",
+            "ug-sector"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Malaria",
+      "body": [
+        {
+          "text": "Official UK advice is short: there is a high risk of malaria in Uganda. Take tablets, use repellent and sleep under the net. Ask a doctor which tablets.",
+          "cite": [
+            "ke-ukmalaria"
+          ]
+        },
+        {
+          "text": "If a fever starts while you are there or after you come home, phone a doctor that day and say where you were. This page is not medical advice."
+        }
+      ]
+    },
+    {
+      "h2": "What to pack",
+      "body": [
+        {
+          "text": "Boots, long trousers, gardening gloves and a rain jacket for the gorillas. A warm top, because the nights there drop to about 10°C. Green, brown and khaki for the parks: tsetse flies like dark blue and black. No camouflage, because it is against the law.",
+          "cite": [
+            "ug-rain",
+            "ug-dress"
+          ]
+        },
+        {
+          "text": "US dollar notes printed in 2009 or later, without tears.",
+          "cite": [
+            "ug-us"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Uganda good for safaris?",
+      "a": "For gorillas and chimpanzees there is nowhere better for the money. For big game it is good, not great. Come for the forests and take the rest as a gift.",
+      "cite": [
+        "ug-rw",
+        "ug-chimp"
+      ]
+    },
+    {
+      "q": "Is Uganda safe for tourists right now?",
+      "a": "It depends which government you ask. On 29 December 2026 the Americans said do not travel. The British did not advise against going, but warned of terrorism and asked for care near the Congo border.",
+      "cite": [
+        "ug-us",
+        "ug-uk",
+        "ug-sector"
+      ]
+    },
+    {
+      "q": "Is there Ebola in Uganda?",
+      "a": "There were 20 cases in 2026. The outbreak in Uganda was declared over in July. It goes on in the Congo next door, so it could come back.",
+      "cite": [
+        "ug-ecdc",
+        "ug-alice",
+        "ug-ukhealth"
+      ]
+    },
+    {
+      "q": "How much does it cost to go on a safari in Uganda?",
+      "a": "From about US$300 a person a day in a group and US$475 for a comfortable private trip. The gorilla permit is US$800 and may not be in that price.",
+      "cite": [
+        "ug-sbcost",
+        "ug-fees"
+      ]
+    },
+    {
+      "q": "What is the safest country in Africa to go on a safari?",
+      "a": "There is no official list. When we checked in December 2026 the Americans had [Zambia](/countries/zambia/) on their lowest level, 1 of 4. Uganda was on the highest.",
+      "cite": [
+        "ug-us",
+        "zm-us"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Uganda?",
+      "a": "Lion, leopard, elephant and buffalo, yes. We do not publish where rhino are kept, here or anywhere.",
+      "cite": [
+        "ug-kid",
+        "ug-qe"
+      ]
+    },
+    {
+      "q": "Is it better to see gorillas in Uganda or Rwanda?",
+      "a": "Uganda costs US$800 against US$1,500. Rwanda is two and a half hours from the airport and Bwindi is 8 to 10 from Entebbe.",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "How many days do you need in Uganda?",
+      "a": "Four for the gorillas by plane. Nine or ten for the gorillas, the chimpanzees and two parks.",
+      "cite": [
+        "ug-fly2",
+        "ug-drive"
+      ]
+    },
+    {
+      "q": "Is Uganda good for children?",
+      "a": "Not for small ones. You must be 15 for the gorillas and usually 12 for the chimpanzees, and the drives are long. The malaria risk is high.",
+      "cite": [
+        "ug-trek",
+        "ug-chimp",
+        "ke-ukmalaria"
+      ]
+    }
+  ],
+  "sources": {
+    "ug-us": {
+      "name": "US State Department: Uganda travel advisory, level 4",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/uganda.html"
+    },
+    "ug-sector": {
+      "name": "Find a Travel Agent: which Bwindi sector to book (27 December 2026)",
+      "url": "https://www.findatravelagent.co.uk/blog/choose-your-bwindi-sector-before-you-book-a-uganda-gorilla-trek"
+    },
+    "ug-rw": {
+      "name": "Get Safari Tours: Uganda or Rwanda for gorillas, costs compared (2026/2027)",
+      "url": "https://www.getsafaritours.com/uganda/guides/rwanda-vs-uganda-gorilla-trekking"
+    },
+    "ug-sbtime": {
+      "name": "SafariBookings: best time to visit Uganda",
+      "url": "https://www.safaribookings.com/uganda/best-time"
+    },
+    "ug-uk": {
+      "name": "UK Government travel advice: Uganda, safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/safety-and-security"
+    },
+    "ug-ecdc": {
+      "name": "European CDC: the 2026 Ebola outbreak, 23 December 2026",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-23"
+    },
+    "ug-alice": {
+      "name": "Follow Alice: is Uganda safe to visit (23 December 2026)",
+      "url": "https://followalice.com/knowledge/is-uganda-safe-to-visit-right-now-your-2027-travel-questions-answered-by-our-local-leader"
+    },
+    "ug-ukhealth": {
+      "name": "UK Government travel advice: Uganda, health and Ebola",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/health"
+    },
+    "ug-fly2": {
+      "name": "Uganda Gorilla Trekking: flights from Entebbe to Kihihi and Kisoro, prices",
+      "url": "https://www.ugandagorillatrekking.org/flight-transport-guides-en/domestic-flights-in-uganda-entebbe-to-kihihi-and-kisoro-explained/"
+    },
+    "ug-drive": {
+      "name": "Wild Safaris Uganda: drive times between the parks",
+      "url": "https://wildsafarisuganda.com/blog/uganda-drive-times-between-parks"
+    },
+    "ug-fees": {
+      "name": "Wild Safaris Uganda: park and activity fees, 2026 to 2028",
+      "url": "https://wildsafarisuganda.com/blog/uganda-park-fees-and-activity-costs"
+    },
+    "ug-chimp": {
+      "name": "Kibale National Park guide: chimpanzee trekking, times, ages and rules (October 2026)",
+      "url": "https://kibale-national-park.org/chimpanzee-trekking/"
+    },
+    "ug-sbcost": {
+      "name": "SafariBookings: what a Uganda safari costs",
+      "url": "https://www.safaribookings.com/uganda-safari-costs"
+    },
+    "ug-yellow": {
+      "name": "VisasNews: yellow fever certificate no longer needed to enter Uganda, and the visa fee (2026)",
+      "url": "https://visasnews.com/en/uganda-yellow-fever-vaccination-certificate-no-longer-required-for-entry/"
+    },
+    "ug-entry": {
+      "name": "UK Government travel advice: Uganda entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/uganda/entry-requirements"
+    },
+    "ke-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "ug-cdc": {
+      "name": "US CDC: entering the United States after Uganda",
+      "url": "https://www.cdc.gov/ebola/situation-summary/returning-travelers.html"
+    },
+    "ug-cdc2": {
+      "name": "Africa Evac: US entry order renewed to 9 January 2027 (December 2026)",
+      "url": "https://www.africaevac.com/news/us-ebola-travel-restrictions-medical-evacuation-africa/"
+    },
+    "ug-ishasha": {
+      "name": "Mongabay: fewer than five lions left in Ishasha (October 2026)",
+      "url": "https://news.mongabay.com/short-article/2026/10/uganda-and-ngo-to-co-manage-sector-of-national-park-home-to-tree-climbing-lions/"
+    },
+    "ug-mur": {
+      "name": "Visit Murchison Falls: fees, boats and numbers (2026)",
+      "url": "https://visitmurchisonfalls.com/"
+    },
+    "ug-kid": {
+      "name": "Paramount Gorilla: Kidepo Valley, wildlife, roads and seasons (November 2026)",
+      "url": "https://www.paramountgorilla.com/journal/kidepo-valley-national-park-guide"
+    },
+    "ug-trek": {
+      "name": "Bwindi National Park guide: how a gorilla trek works, rules and refund",
+      "url": "https://bwindi-impenetrable-national-park.org/gorilla-trekking/"
+    },
+    "ug-census": {
+      "name": "UC Davis: 459 mountain gorillas counted at Bwindi, 1,063 in the world",
+      "url": "https://www.ucdavis.edu/news/mountain-gorilla-numbers-rise"
+    },
+    "ug-qe": {
+      "name": "Dusk2Dawn Explorers: Queen Elizabeth National Park, facts and prices",
+      "url": "https://www.dusk2dawnexplorers.com/destination/uganda/queen-elizabeth-national-park/"
+    },
+    "ug-uklift": {
+      "name": "ATTA: UK lifts its warning for Queen Elizabeth National Park, December 2025",
+      "url": "https://atta.travel/resource/uk-lifts-travel-warning-for-uganda-parks.html"
+    },
+    "ug-rain": {
+      "name": "Climates to Travel: Uganda, weather by month",
+      "url": "https://climatestotravel.com/climate/uganda"
+    },
+    "ug-fly": {
+      "name": "Uganda Guide: domestic flights in 2026, routes, months and bags",
+      "url": "https://ugandaguide.app/uganda-domestic-flights-guide"
+    },
+    "ug-sbtours": {
+      "name": "SafariBookings: Uganda safari tours and prices (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/uganda"
+    },
+    "ug-dress": {
+      "name": "Travel Butlers: Uganda, facts for visitors",
+      "url": "https://www.travelbutlers.com/uganda/facts-for-visitors/"
+    },
+    "zm-us": {
+      "name": "US State Department: Zambia travel advisory and guidance (3 September 2026)",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/zambia.html"
+    }
+  }
+}

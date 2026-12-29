@@ -1,0 +1,288 @@
+{
+  "checked": "2026-12-29",
+  "order": 2,
+  "hero": "bwindi-forest",
+  "keyword": "bwindi impenetrable national park",
+  "title": "Bwindi Impenetrable National Park: which sector to book",
+  "h1": "Bwindi Impenetrable National Park",
+  "description": "Bwindi in Uganda: Buhoma, Ruhija, Rushaga and Nkuringo compared, how to get there by air or from Kigali, what lodges cost, safety and what else there is to do.",
+  "card": "Four sides of one forest, and which to choose.",
+  "answer": "Bwindi is one forest with separate gates, hours apart by road, and your gorilla permit is for one of them. Choose Buhoma for a first visit, Rushaga if the others are full or you come from Kigali, Ruhija for birds and Nkuringo if you like a steep walk. It is 8 to 10 hours by road from Entebbe, or a bit more than an hour by plane.",
+  "answerCite": [
+    "ug-sector",
+    "ug-sector2",
+    "ug-drive"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/uganda/) about Ebola and safety. In December 2026 the United States told its citizens not to travel to Uganda. The British government did not advise against it.",
+      "cite": [
+        "ug-us",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "321 km²",
+          "of forest"
+        ],
+        [
+          "459",
+          "mountain gorillas at the last count"
+        ],
+        [
+          "US$40",
+          "a day to enter, or free with a gorilla permit"
+        ],
+        [
+          "2,607 m",
+          "the highest point"
+        ]
+      ],
+      "cite": [
+        "ug-sector",
+        "ug-census",
+        "ug-fees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which side?"
+    },
+    {
+      "type": "table",
+      "caption": "The four main sectors",
+      "head": [
+        "Sector",
+        "Good for",
+        "The walk",
+        "Nearest airstrip"
+      ],
+      "rows": [
+        [
+          "Buhoma, north",
+          "A first visit. The most lodges",
+          "Easy to moderate, for Bwindi",
+          "Kihihi, about an hour"
+        ],
+        [
+          "Ruhija, east",
+          "Birds, about 350 kinds, and cool air",
+          "High, about 2,350 metres",
+          "Kihihi"
+        ],
+        [
+          "Rushaga, south",
+          "The most families and the most permits",
+          "Moderate to steep",
+          "Kisoro, about an hour"
+        ],
+        [
+          "Nkuringo, south",
+          "Views of the volcanoes",
+          "The hardest",
+          "Kisoro, about an hour"
+        ]
+      ],
+      "cite": [
+        "ug-sector",
+        "ug-sector2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A fifth gate, Nyabaremura, opened in the south in 2026. Book the lodge after you have the permit and not before. Otherwise you may wake up on the wrong side of the forest.",
+      "cite": [
+        "ug-sector2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "bwindi-hills",
+      "caption": "This is what \"impenetrable\" looks like from a camp at Bwindi."
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "table",
+      "caption": "Three ways to Bwindi",
+      "head": [
+        "From",
+        "How",
+        "Time"
+      ],
+      "rows": [
+        [
+          "Entebbe",
+          "Small plane to Kihihi or Kisoro",
+          "A bit more than an hour, then an hour by road"
+        ],
+        [
+          "Entebbe",
+          "By road",
+          "8 to 10 hours"
+        ],
+        [
+          "Kigali, in Rwanda",
+          "By road to the southern gates",
+          "4 to 5 hours, plus the border"
+        ]
+      ],
+      "cite": [
+        "ug-sector",
+        "ug-drive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The flight costs about US$300 to US$500 each way and you may bring 15 kg in a soft bag, camera and all. Make sure the airstrip matches your sector.",
+      "cite": [
+        "ug-fly2",
+        "ug-fly",
+        "ug-sector"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where to sleep and what it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Lodges around Bwindi, a person a night",
+      "head": [
+        "Style",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Comfortable",
+          "US$200 to US$400"
+        ],
+        [
+          "Luxury",
+          "US$400 to US$800"
+        ],
+        [
+          "The top",
+          "US$900 to US$2,000 or more"
+        ]
+      ],
+      "cite": [
+        "ug-lodge"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Is it safe?"
+    },
+    {
+      "type": "p",
+      "text": "The forest lies on the border with the Congo, where there are armed groups and, in 2026, Ebola. The British government asks people to take care near that border, and does not advise against Bwindi. Security staff walk with the gorilla groups. Never agree to cross the border to see gorillas on the other side.",
+      "cite": [
+        "ug-sector",
+        "ug-uk",
+        "ug-ukhealth"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Uganda had 20 cases of Ebola in 2026, none of them here: all were in and around Kampala. The outbreak in Uganda was declared over in July. The one in the Congo was not.",
+      "cite": [
+        "ug-alice",
+        "ug-ecdc"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What else is there"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Birds.",
+          "d": "Ruhija has 23 kinds that live only in these mountains."
+        },
+        {
+          "t": "The Batwa.",
+          "d": "They lived in this forest before it was a park, and they were moved out of it. Some of them now guide walks and tell you how it was. Go, and ask what share they get."
+        },
+        {
+          "t": "Lake Bunyonyi.",
+          "d": "One to two hours away, and a good place for sore legs."
+        }
+      ],
+      "cite": [
+        "ug-sector",
+        "ug-drive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Uganda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read [how the trek works](/countries/uganda/gorilla-trekking/), or go north to [Queen Elizabeth](/countries/uganda/queen-elizabeth-national-park/) through Ishasha."
+    },
+    {
+      "type": "lodges",
+      "title": "Bwindi places to stay on Safari Traveller",
+      "reserves": [
+        "Bwindi Impenetrable National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Uganda&q=Bwindi",
+        "text": "See every Bwindi listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it safe to visit Bwindi Impenetrable National Park?",
+      "a": "The British government does not advise against it, but asks for care near the Congo border. The American government says do not travel to Uganda at all. Read both before you decide, and check that your insurance still pays.",
+      "cite": [
+        "ug-sector",
+        "ug-us"
+      ]
+    },
+    {
+      "q": "How hard is gorilla trekking in Bwindi?",
+      "a": "Steep, wet and slippery in places, for 2 to 7 hours in all. Buhoma is the easiest side and Nkuringo the hardest.",
+      "cite": [
+        "ug-trek",
+        "ug-sector"
+      ]
+    },
+    {
+      "q": "How much does it cost to go to Bwindi?",
+      "a": "US$800 for the gorilla permit, which includes the park fee for that day. Lodges start at about US$200 a person a night, and the flight from Entebbe at about US$300 each way.",
+      "cite": [
+        "ug-fees",
+        "ug-lodge",
+        "ug-fly2"
+      ]
+    },
+    {
+      "q": "Are there snakes in Bwindi?",
+      "a": "Yes, it is a rainforest. You walk behind a guide with boots on and a group making noise, so they hear you first. Look before you put your hand on anything.",
+      "cite": []
+    },
+    {
+      "q": "Can you do Bwindi from Kigali?",
+      "a": "Yes, and it is the shorter drive: 4 to 5 hours to Rushaga or Nkuringo. The US$100 East Africa visa covers both countries.",
+      "cite": [
+        "ug-drive",
+        "ug-entry"
+      ]
+    }
+  ]
+}
