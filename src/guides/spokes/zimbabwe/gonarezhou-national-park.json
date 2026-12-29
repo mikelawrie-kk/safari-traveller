@@ -1,0 +1,207 @@
+{
+  "checked": "2026-12-29",
+  "order": 4,
+  "hero": "gonarezhou-pools",
+  "keyword": "gonarezhou national park",
+  "title": "Gonarezhou National Park: Chilojo Cliffs, fees and roads",
+  "h1": "Gonarezhou National Park",
+  "description": "Gonarezhou in the south-east of Zimbabwe: the Chilojo Cliffs, about 11,000 elephants, when it is closed, 4x4 roads, camps, fees and who should go.",
+  "card": "Red cliffs, wild elephants and hardly a soul.",
+  "answer": "Gonarezhou is for people with their own 4x4 and no need for company. It has red cliffs 180 metres high, three rivers and about 11,000 elephants. Go from May to October, camp, and stay four nights or more. It is closed from 10 January to 1 March. Bring every litre of fuel and water you will use.",
+  "answerCite": [
+    "zw-gona",
+    "zw-gona3",
+    "zw-gona2"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "5,053 km²",
+          "second in size to Hwange"
+        ],
+        [
+          "11,000",
+          "elephants, counted in 2022"
+        ],
+        [
+          "180 m",
+          "the height of the Chilojo Cliffs"
+        ],
+        [
+          "10 Jan to 1 Mar",
+          "closed"
+        ]
+      ],
+      "cite": [
+        "zw-vs",
+        "zw-gona",
+        "zw-gonawiki"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What you come for"
+    },
+    {
+      "type": "p",
+      "text": "The Chilojo Cliffs run for about 20 km along the Runde River. They are red sandstone, so save them for the late afternoon.",
+      "cite": [
+        "zw-gona",
+        "zw-gona2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The elephants here have a temper, and guides will tell you so. Give them a lot more room than you would in the Kruger. If one turns to face you, leave.",
+      "cite": [
+        "zw-gona2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "gonarezhou-nyala",
+      "caption": "A nyala in Gonarezhou."
+    },
+    {
+      "type": "p",
+      "text": "You will see buffalo, zebra, eland, hippo and nyala. Lion and wild dog are here, and you have to earn them: about one visitor in three saw lion, and one in five saw wild dog.",
+      "cite": [
+        "zw-gona2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Driving it"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "The car.",
+          "d": "High, and for most of the park a real 4x4. The Save River crossing is deep sand."
+        },
+        {
+          "t": "Fuel, food, water.",
+          "d": "None inside. Bring all of it from Chiredzi."
+        },
+        {
+          "t": "The gate.",
+          "d": "Chipinda Pools is about 55 km from Chiredzi, 1 to 1.5 hours."
+        },
+        {
+          "t": "Phone.",
+          "d": "Mostly no signal. Tell somebody when you will be out."
+        },
+        {
+          "t": "North to south.",
+          "d": "It is a long, slow day inside the park. Pick one end."
+        }
+      ],
+      "cite": [
+        "zw-gona",
+        "zw-gona3",
+        "zw-vs"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "p",
+      "text": "Two guides give two fees for the same 2026 tariff: US$25 a day or US$30 a day for a visitor from abroad, and US$15 or US$20 if you sleep inside. Bring the higher one in cash. A campsite costs US$100 to US$180 for the whole site.",
+      "cite": [
+        "zw-gona",
+        "zw-fees",
+        "zw-vs"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "table",
+      "caption": "The year in Gonarezhou",
+      "head": [
+        "Months",
+        "What it is like"
+      ],
+      "rows": [
+        [
+          "10 January to 1 March",
+          "Closed"
+        ],
+        [
+          "April to August",
+          "Cool and dry, the busiest time, which is not very busy"
+        ],
+        [
+          "September to November",
+          "The animals are at the rivers. Very hot"
+        ],
+        [
+          "Late November to March or April",
+          "The remote camps are closed"
+        ]
+      ],
+      "cite": [
+        "zw-gona"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts the low parts of Zimbabwe at high risk of malaria from November to June. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Gonarezhou joins up with [the Kruger](/countries/south-africa/kruger-self-drive-safari/) in one big park across three countries. In Zimbabwe, [Great Zimbabwe](/countries/zimbabwe/great-zimbabwe/) is the natural stop on the way.",
+      "cite": [
+        "zw-gonawiki"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Where is Gonarezhou National Park?",
+      "a": "In the far south-east of Zimbabwe, on the border with Mozambique. The nearest town is Chiredzi.",
+      "cite": [
+        "zw-gonawiki",
+        "zw-gona3"
+      ]
+    },
+    {
+      "q": "How far is Chiredzi from Gonarezhou?",
+      "a": "About 55 km to the gate at Chipinda Pools. Allow 1 to 1.5 hours.",
+      "cite": [
+        "zw-gona3"
+      ]
+    },
+    {
+      "q": "How much does it cost to stay in Gonarezhou?",
+      "a": "A park campsite is US$100 to US$180 for 3 to 6 people, plus the daily fee. A simple park lodge starts at US$120 a night.",
+      "cite": [
+        "zw-vs"
+      ]
+    },
+    {
+      "q": "What does Gonarezhou mean in English?",
+      "a": "It is usually translated as \"place of elephants\".",
+      "cite": [
+        "zw-gonawiki"
+      ]
+    },
+    {
+      "q": "Gonarezhou or Mana Pools?",
+      "a": "Mana Pools for walking, canoes and easy sightings. Gonarezhou for driving yourself and for being alone.",
+      "cite": [
+        "zw-vs"
+      ]
+    }
+  ]
+}

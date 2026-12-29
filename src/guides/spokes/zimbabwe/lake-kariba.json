@@ -1,0 +1,226 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "kariba-rangers",
+  "keyword": "lake kariba",
+  "title": "Lake Kariba: houseboats, Matusadona, prices and safety",
+  "h1": "Lake Kariba and Matusadona",
+  "description": "Lake Kariba in Zimbabwe: how a houseboat trip works and what it costs, Matusadona National Park, when to go, how to get there, and why you do not swim.",
+  "card": "A houseboat, elephants on the shore, and no swimming.",
+  "answer": "Lake Kariba is for a slow few days on the water. You rent a houseboat with a crew, share it with friends or family, and watch the animals of Matusadona National Park come down to drink. Take at least three nights, between June and October. A whole boat costs from about US$350 to US$2,800 a night, before food. Do not swim in the lake.",
+  "answerCite": [
+    "zw-kar",
+    "zw-boats"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "223 km",
+          "long, at least"
+        ],
+        [
+          "1958 to 1963",
+          "the years it took to fill"
+        ],
+        [
+          "3 nights",
+          "the usual minimum on a houseboat"
+        ],
+        [
+          "1,400 km²",
+          "Matusadona National Park, on the shore"
+        ]
+      ],
+      "cite": [
+        "zw-karwiki",
+        "zw-kar",
+        "zw-matus"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How a houseboat works"
+    },
+    {
+      "type": "steps",
+      "title": "From booking to the last night",
+      "items": [
+        {
+          "t": "Take the whole boat",
+          "d": "You rent all of it, so the price drops with every person you bring."
+        },
+        {
+          "t": "Decide about food",
+          "d": "You bring your own and the crew cooks, or you pay about US$35 to US$55 a person a day and they do everything."
+        },
+        {
+          "t": "Leave from Kariba town",
+          "d": "The boat crosses to the Matusadona shore and stops there for the night."
+        },
+        {
+          "t": "Go out in the small boat",
+          "d": "Early and late, for fishing, birds and elephants on the bank."
+        },
+        {
+          "t": "Stay on board",
+          "d": "Do not go ashore by yourselves. That is a national park, with lion in it."
+        }
+      ],
+      "cite": [
+        "zw-boats",
+        "zw-kar"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Prices on the lake",
+      "head": [
+        "What",
+        "Price"
+      ],
+      "rows": [
+        [
+          "A small houseboat, the whole boat",
+          "From about US$350 a night"
+        ],
+        [
+          "A big one",
+          "Up to about US$2,800 a night"
+        ],
+        [
+          "Meals",
+          "About US$35 to US$55 a person a day"
+        ],
+        [
+          "Matusadona National Park",
+          "US$24 a day for an adult from abroad"
+        ]
+      ],
+      "cite": [
+        "zw-boats",
+        "zw-fees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Fuel is often extra. Ask for the price with fuel, food, park fees and the small boat in it, and then compare.",
+      "cite": [
+        "zw-boats",
+        "zw-kar"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kariba-dam-wall",
+      "caption": "The Kariba Dam wall. The border runs across it."
+    },
+    {
+      "type": "h2",
+      "text": "Matusadona, the park on the shore"
+    },
+    {
+      "type": "p",
+      "text": "Elephant, buffalo, hippo and crocodile come to the edge of the lake as the grass inland dries out. June to October is the time. You get there by boat from Kariba, about an hour in a fast one, or by small plane. The road is long and rough.",
+      "cite": [
+        "zw-matus",
+        "zw-kar"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Swimming, crocodiles and bilharzia"
+    },
+    {
+      "type": "p",
+      "text": "Do not swim, not even where the locals do and not even off the back of the boat. There are crocodile and hippo, and the shallow water can give you bilharzia. Ask for a boat with a splash pool.",
+      "cite": [
+        "zw-kar"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The people who lived here"
+    },
+    {
+      "type": "p",
+      "text": "There was no lake here before 1958. The dam moved about 57,000 Tonga people off their land along the Zambezi. As the water came up, a team went out in boats to save the animals that were stuck on the islands. They called it Operation Noah, and they got about 6,000 large animals out.",
+      "cite": [
+        "zw-noah",
+        "zw-karwiki"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "p",
+      "text": "Kariba town is 365 km from Harare, 5 to 6 hours by road. There is a car ferry the length of the lake to Mlibizi, about 22 hours, which saves you the long way round to Hwange. Check that it is running before you build a trip on it.",
+      "cite": [
+        "zw-kar"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The lake goes up and down. In the dry years it has been very low, and that changes where the boats can go. Ask your operator what the level is now.",
+      "cite": [
+        "zw-kar"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts Zimbabwe below 1,200 metres at high risk of malaria from November to June, and the Zambezi valley at risk all year. That includes Victoria Falls, Kariba and Mana Pools. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Kariba fits between [Hwange](/countries/zimbabwe/hwange-national-park/) and [Mana Pools](/countries/zimbabwe/mana-pools/). See [the routes](/countries/zimbabwe/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Lake Kariba worth visiting?",
+      "a": "Yes, for a group that wants to slow down. If this is your first safari and you have one week, do Hwange and the falls first.",
+      "cite": [
+        "zw-kar"
+      ]
+    },
+    {
+      "q": "Is it safe to swim in Lake Kariba?",
+      "a": "No. There are crocodile and hippo, and bilharzia in the shallows.",
+      "cite": [
+        "zw-kar"
+      ]
+    },
+    {
+      "q": "How many crocodiles are in Lake Kariba?",
+      "a": "We could not find a count that we trust. There are plenty, so keep your hands in the boat.",
+      "cite": [
+        "zw-karwiki"
+      ]
+    },
+    {
+      "q": "How long did Lake Kariba take to fill?",
+      "a": "About five years, from 1958 to 1963.",
+      "cite": [
+        "zw-karwiki"
+      ]
+    },
+    {
+      "q": "Can you see Lake Kariba from Zambia?",
+      "a": "Yes. The lake is shared and the dam wall is the border. The houseboats for Matusadona leave from the Zimbabwean side.",
+      "cite": [
+        "zw-noah",
+        "zw-kar"
+      ]
+    }
+  ]
+}

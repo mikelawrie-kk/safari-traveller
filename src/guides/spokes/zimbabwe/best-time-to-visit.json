@@ -1,0 +1,303 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "zimbabwe-elephant-calf",
+  "keyword": "best time to visit zimbabwe",
+  "title": "Best time to visit Zimbabwe for a safari, month by month",
+  "h1": "Best time to visit Zimbabwe",
+  "description": "The best time to visit Zimbabwe: month-by-month ratings for Hwange and Mana Pools, when the falls are full, which camps close, heat, rain and malaria.",
+  "card": "Every month rated, park by park.",
+  "answer": "Go between June and October. August and September are the best months for animals in both Hwange and Mana Pools. If you want the falls full and clear as well, make it late June or July. October has the most animals and the most heat. From January to March it rains, Mana Pools is closed for most of it, and prices are at their lowest.",
+  "answerCite": [
+    "zw-sbtime",
+    "zw-falls",
+    "zw-vs",
+    "zw-cost"
+  ],
+  "blocks": [
+    {
+      "type": "months",
+      "title": "Zimbabwe safari months",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Zimbabwe overall",
+          "111223333321"
+        ],
+        [
+          "Hwange",
+          "111222333321"
+        ],
+        [
+          "Mana Pools",
+          "111123333321"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "zw-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The year in one table"
+    },
+    {
+      "type": "table",
+      "caption": "What each season gives you",
+      "head": [
+        "Months",
+        "Bush",
+        "Falls",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "January to March",
+          "Green, wet, animals spread out",
+          "Filling",
+          "Mana Pools is closed until about the end of February. Gonarezhou until 1 March"
+        ],
+        [
+          "April and May",
+          "Drying out",
+          "In flood, with a lot of spray",
+          "Good prices, camps opening"
+        ],
+        [
+          "June and July",
+          "Dry and cold at night",
+          "Full and clear",
+          "The best mix of bush and falls"
+        ],
+        [
+          "August and September",
+          "The best of it",
+          "Dropping, still good",
+          "The busiest months. Book early"
+        ],
+        [
+          "October",
+          "The most animals at the water",
+          "Low",
+          "Very hot"
+        ],
+        [
+          "November and December",
+          "First storms, new grass",
+          "Low",
+          "Remote camps close from mid-November"
+        ]
+      ],
+      "cite": [
+        "zw-sbtime",
+        "zw-falls",
+        "zw-vs",
+        "zw-gona",
+        "zw-cost"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "hwange-kudu",
+      "caption": "A kudu in Hwange."
+    },
+    {
+      "type": "h2",
+      "text": "Rain and heat"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain in Hwange, in millimetres",
+      "unit": " mm",
+      "items": [
+        [
+          "January",
+          150
+        ],
+        [
+          "February",
+          135
+        ],
+        [
+          "March",
+          70
+        ],
+        [
+          "April",
+          30
+        ],
+        [
+          "May to August, each",
+          4
+        ],
+        [
+          "September",
+          3
+        ],
+        [
+          "October",
+          25
+        ],
+        [
+          "November",
+          60
+        ],
+        [
+          "December",
+          145
+        ]
+      ],
+      "note": "May to August get 4 mm or less each.",
+      "cite": [
+        "zw-hwrain"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "Average day and night in Hwange",
+      "head": [
+        "Month",
+        "Day",
+        "Night"
+      ],
+      "rows": [
+        [
+          "June",
+          "25°C",
+          "6°C"
+        ],
+        [
+          "July",
+          "24°C",
+          "6°C"
+        ],
+        [
+          "September",
+          "32°C",
+          "13°C"
+        ],
+        [
+          "October",
+          "33°C",
+          "17°C"
+        ],
+        [
+          "January",
+          "29°C",
+          "19°C"
+        ]
+      ],
+      "cite": [
+        "zw-hwrain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "People pack for Africa and forget the night. Six degrees is cold in an open vehicle. Bring a hat and gloves for June and July, and leave them at home in October.",
+      "cite": [
+        "zw-hwrain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pick your month by what you want"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Elephants.",
+          "d": "August to October, in Hwange."
+        },
+        {
+          "t": "Walking and canoes.",
+          "d": "June to October, in Mana Pools."
+        },
+        {
+          "t": "Wild dog.",
+          "d": "June to August in Hwange, when they are at the den."
+        },
+        {
+          "t": "The falls.",
+          "d": "June and July for the view. March to May to get wet."
+        },
+        {
+          "t": "A lower price.",
+          "d": "January to March. One top camp in Hwange charges US$868 then and US$1,911 from June."
+        },
+        {
+          "t": "Birds.",
+          "d": "November to March, in the green season."
+        }
+      ],
+      "cite": [
+        "zw-sbtime",
+        "zw-hw",
+        "zw-falls",
+        "zw-cost",
+        "zw-manado"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Malaria"
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts Zimbabwe below 1,200 metres at high risk of malaria from November to June, and the Zambezi valley at risk all year. That includes Victoria Falls, Kariba and Mana Pools. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the routes](/countries/zimbabwe/safari-itinerary/) or [what it costs](/countries/zimbabwe/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best month to go to Zimbabwe?",
+      "a": "September for animals, July if you want the falls and the bush in one trip.",
+      "cite": [
+        "zw-sbtime",
+        "zw-falls"
+      ]
+    },
+    {
+      "q": "Is it safe to travel to Zimbabwe right now?",
+      "a": "Most trips go well. The United States rates it level 2 of 4, \"exercise increased caution\". Stay away from demonstrations and do not drive outside towns after dark.",
+      "cite": [
+        "zw-us",
+        "zw-uk"
+      ]
+    },
+    {
+      "q": "Is Zimbabwe cheap or expensive?",
+      "a": "Cheaper than Botswana, by 30 to 50% in one comparison. It is not cheap once you leave the road and fly to camps.",
+      "cite": [
+        "zw-bots",
+        "zw-cost"
+      ]
+    },
+    {
+      "q": "Is it better to visit Zambia or Zimbabwe?",
+      "a": "Zimbabwe for elephant, for the view of the falls and for value. [Zambia](/countries/zambia/) for guided walking and night drives. They share a river, so many people do both.",
+      "cite": [
+        "zm-zim"
+      ]
+    },
+    {
+      "q": "Can you visit Zimbabwe in December?",
+      "a": "Yes. The falls, Hwange and Matobo are open. It rains, and Mana Pools closes around the middle of the month.",
+      "cite": [
+        "zw-sbtime",
+        "zw-vs"
+      ]
+    }
+  ]
+}

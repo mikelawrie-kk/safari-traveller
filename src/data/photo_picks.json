@@ -1686,5 +1686,239 @@
   "caption": "A leopard in the spotlight, South Luangwa.",
   "by": "I've Got It On Film!",
   "focus": 45
+ },
+ {
+  "slug": "hwange-elephant-zebra",
+  "file": "Elephant and Zebra in Hwange.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Hwange National Park, Zimbabwe",
+  "area": true,
+  "alt": "Young elephant chasing a zebra across dusty ground in Hwange National Park",
+  "caption": "An elephant telling a zebra whose water it is, Hwange.",
+  "by": "Faypearse",
+  "focus": 60
+ },
+ {
+  "slug": "hwange-kudu",
+  "file": "Kudu, Hwange (49986678593).jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Hwange National Park, Zimbabwe",
+  "area": true,
+  "alt": "Kudu in the dry bush of Hwange National Park",
+  "caption": "A kudu in Hwange.",
+  "by": "Paul Balfe",
+  "focus": 45
+ },
+ {
+  "slug": "hwange-road-elephant",
+  "file": "Hwange National Park, Zimbabwe (48594784086).jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Hwange National Park, Zimbabwe",
+  "area": false,
+  "alt": "Elephant on a sandy road in Hwange National Park",
+  "caption": "In Hwange the elephant has right of way.",
+  "by": "Fabio Achilli",
+  "focus": 55
+ },
+ {
+  "slug": "mana-river",
+  "file": "Island in the Zambezi River at Mana Pools National Park.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Zambezi River, Mana Pools National Park, Zimbabwe",
+  "area": true,
+  "alt": "Trees on an island in the Zambezi River at Mana Pools with blue hills behind",
+  "caption": "The Zambezi at Mana Pools. The hills are in Zambia.",
+  "by": "Babakathy",
+  "focus": 55
+ },
+ {
+  "slug": "mana-in-the-rain",
+  "file": "Mana rain - panoramio.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Mana Pools National Park, Zimbabwe",
+  "area": false,
+  "alt": "Rain falling at Mana Pools",
+  "caption": "Rain at Mana Pools. After this the park closes.",
+  "by": "ccried",
+  "focus": 55
+ },
+ {
+  "slug": "chikwenya-aircraft",
+  "file": "Light aircraft at Chikwenya Camp near Mana Pools.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Chikwenya, near Mana Pools, Zimbabwe",
+  "area": false,
+  "alt": "Light aircraft parked on a bush airstrip at Chikwenya near Mana Pools",
+  "caption": "This is the plane. It is why you bring a soft bag. Chikwenya, near Mana Pools.",
+  "by": "Bradley Pohl",
+  "focus": 55
+ },
+ {
+  "slug": "falls-zimbabwe-side",
+  "file": "Victoria Falls, Zimbabwe 02.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Victoria Falls, Zimbabwe",
+  "area": true,
+  "alt": "White water dropping into the gorge at Victoria Falls, seen from the Zimbabwean side",
+  "caption": "The falls from the Zimbabwean side.",
+  "by": "Bernard Gagnon",
+  "focus": 50
+ },
+ {
+  "slug": "gonarezhou-pools",
+  "file": "Makokwani.JPG",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Gonarezhou National Park, Zimbabwe",
+  "area": true,
+  "alt": "Makokwani Pools in Gonarezhou National Park",
+  "caption": "Makokwani Pools, Gonarezhou.",
+  "by": "Babakathy",
+  "focus": 55
+ },
+ {
+  "slug": "gonarezhou-nyala",
+  "file": "Grz nyala.JPG",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Gonarezhou National Park, Zimbabwe",
+  "area": false,
+  "alt": "Nyala in the bush in Gonarezhou National Park",
+  "caption": "A nyala in Gonarezhou.",
+  "by": "Babakathy",
+  "focus": 50
+ },
+ {
+  "slug": "matobo-rocks",
+  "file": "ZW Matobo Stones.JPG",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Matobo National Park, Zimbabwe",
+  "area": true,
+  "alt": "Granite boulders balanced on each other in Matobo National Park",
+  "caption": "The balancing rocks of Matobo. Nobody put them there.",
+  "by": "Digr",
+  "focus": 50
+ },
+ {
+  "slug": "matobo-paintings",
+  "file": "Nswatugi Cave 01.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Nswatugi Cave, Matobo, Zimbabwe",
+  "area": false,
+  "alt": "Old San paintings of animals on the wall of Nswatugi Cave in Matobo",
+  "caption": "The paintings in Nswatugi Cave, Matobo.",
+  "by": "Kate",
+  "focus": 50
+ },
+ {
+  "slug": "kariba-rangers",
+  "file": "Bumi Hills Anti-Poaching Unit Protecting Elephants in Zimbabwe.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Bumi Hills, Lake Kariba, Zimbabwe",
+  "area": true,
+  "alt": "Rangers in green uniforms watching two elephants near Bumi Hills on Lake Kariba",
+  "caption": "Rangers at Bumi Hills on Lake Kariba, watching over elephants.",
+  "by": "Bumi Hills Foundation",
+  "focus": 50
+ },
+ {
+  "slug": "kariba-dam-wall",
+  "file": "The Kariba Dam wall from the middle.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Kariba Dam, Zimbabwe and Zambia",
+  "area": false,
+  "alt": "The curved concrete wall of the Kariba Dam seen from the middle",
+  "caption": "The Kariba Dam wall. The border runs across it.",
+  "by": "JonGT",
+  "focus": 50
+ },
+ {
+  "slug": "great-zimbabwe-entrance",
+  "file": "Western Entrance to the Great Enclosure - Great Zimbabwe II (46698655045).jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Great Zimbabwe, near Masvingo, Zimbabwe",
+  "area": true,
+  "alt": "Western entrance in the high stone wall of the Great Enclosure at Great Zimbabwe",
+  "caption": "The western entrance of the Great Enclosure.",
+  "by": "Andrew Moore",
+  "focus": 50
+ },
+ {
+  "slug": "great-zimbabwe-tower",
+  "file": "Conical Tower - Great Enclosure III (33736918448).jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Great Zimbabwe, near Masvingo, Zimbabwe",
+  "area": false,
+  "alt": "The conical stone tower inside the Great Enclosure at Great Zimbabwe",
+  "caption": "The conical tower, inside the Great Enclosure.",
+  "by": "Andrew Moore",
+  "focus": 45
+ },
+ {
+  "slug": "zimbabwe-elephant-calf",
+  "file": "African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Matetsi, Zimbabwe",
+  "area": false,
+  "alt": "Elephant cow and her six-week-old calf walking on a dirt road in green bush at Matetsi in Zimbabwe",
+  "caption": "A cow and her calf, six weeks old, at Matetsi.",
+  "by": "Charles J. Sharp",
+  "focus": 50
+ },
+ {
+  "slug": "zambezi-hippo",
+  "file": "Hippopotamus in the Zambezi.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Zambezi River, above Victoria Falls",
+  "area": false,
+  "alt": "Hippo in the Zambezi River with its mouth wide open",
+  "caption": "A hippo in the Zambezi. That is not a yawn.",
+  "by": "Bernard Gagnon",
+  "focus": 50
+ },
+ {
+  "slug": "zambezi-warthog",
+  "file": "Facocero común (Phacochoerus africanus), parque nacional de Zambeze, Zimbabue, 2018-07-28, DD 01.jpg",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Zambezi National Park, Zimbabwe",
+  "area": false,
+  "alt": "Warthog standing side-on in Zambezi National Park next to Victoria Falls",
+  "caption": "A warthog in Zambezi National Park, next to Victoria Falls.",
+  "by": "Diego Delso",
+  "focus": 50
  }
 ]

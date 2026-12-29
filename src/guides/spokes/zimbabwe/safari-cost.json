@@ -1,0 +1,293 @@
+{
+  "checked": "2026-12-29",
+  "order": 9,
+  "hero": "chikwenya-aircraft",
+  "keyword": "zimbabwe safari cost",
+  "title": "Zimbabwe safari cost: real trips, camps, fees and tips",
+  "h1": "What a Zimbabwe safari costs",
+  "description": "What a Zimbabwe safari costs: prices a day by style, real trips and what they were listed at, camp rates by season, flights, park fees, the visa and tips.",
+  "card": "Prices a day, camp by camp, and what gets added.",
+  "answer": "Reckon on about US$325 a person a day in a group, US$500 to US$550 for a comfortable private trip and US$700 or more for luxury. A three-day Hwange trip was listed at US$781 in December 2026. The best fly-in camps are US$1,500 to US$2,000 a night in the dry season, and about half that in the rains. Flights inside the country start at US$200 each.",
+  "answerCite": [
+    "zw-sbcost",
+    "zw-sbtours",
+    "zw-cost"
+  ],
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "What a day costs, a person (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "Group trip",
+          325
+        ],
+        [
+          "Private, comfortable",
+          500
+        ],
+        [
+          "Luxury",
+          700
+        ],
+        [
+          "Top fly-in camps",
+          1000
+        ]
+      ],
+      "note": "The lowest price of each style. International flights are not in it.",
+      "cite": [
+        "zw-sbcost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Real trips and what they were listed at"
+    },
+    {
+      "type": "table",
+      "caption": "Listed on SafariBookings on 29 December 2026, a person",
+      "head": [
+        "Trip",
+        "Type",
+        "Price"
+      ],
+      "rows": [
+        [
+          "3 days, Hwange",
+          "Shared, budget",
+          "US$781"
+        ],
+        [
+          "5 days, Victoria Falls and Hwange",
+          "Shared",
+          "US$1,360 to US$1,370"
+        ],
+        [
+          "5 days, Mana Pools",
+          "Shared",
+          "US$1,760 to US$2,090"
+        ],
+        [
+          "6 days, Victoria Falls and Hwange",
+          "Private",
+          "US$1,845 to US$2,816"
+        ],
+        [
+          "5 days, Hwange and Victoria Falls",
+          "Private, luxury",
+          "US$2,970 to US$4,635"
+        ],
+        [
+          "9 days, Hwange and Victoria Falls",
+          "Private",
+          "US$6,955 to US$8,185"
+        ]
+      ],
+      "cite": [
+        "zw-sbtours"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "zambezi-hippo",
+      "caption": "A hippo in the Zambezi. That is not a yawn."
+    },
+    {
+      "type": "h2",
+      "text": "What a camp costs a night"
+    },
+    {
+      "type": "table",
+      "caption": "A person a night, sharing, dry season 2027",
+      "head": [
+        "Camp",
+        "Where",
+        "Dry season",
+        "Cheaper months"
+      ],
+      "rows": [
+        [
+          "The Hide",
+          "Hwange",
+          "US$835 plus fees",
+          "US$467 plus fees"
+        ],
+        [
+          "Ruckomechi",
+          "Mana Pools",
+          "US$1,583",
+          "US$1,119 in April and May"
+        ],
+        [
+          "Linkwasha",
+          "Hwange",
+          "US$1,911",
+          "US$868 from January to March"
+        ],
+        [
+          "Matetsi",
+          "Near Victoria Falls",
+          "US$1,800 to US$2,000",
+          "Ask"
+        ]
+      ],
+      "cite": [
+        "zw-cost"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "These rates include your meals and drives. Check the park fees, because some camps add them and some do not.",
+      "cite": [
+        "zw-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What gets added"
+    },
+    {
+      "type": "table",
+      "caption": "Extras to budget for",
+      "head": [
+        "What",
+        "About how much"
+      ],
+      "rows": [
+        [
+          "Each small-plane flight",
+          "US$220 to US$500"
+        ],
+        [
+          "Visa, single entry, most countries",
+          "US$30"
+        ],
+        [
+          "Visa, single entry, British and Irish",
+          "US$55"
+        ],
+        [
+          "Visa, single entry, Canadian",
+          "US$75"
+        ],
+        [
+          "KAZA visa, with Zambia",
+          "US$50"
+        ],
+        [
+          "Hwange, day visit",
+          "US$24"
+        ],
+        [
+          "Mana Pools, a day",
+          "US$24"
+        ],
+        [
+          "Victoria Falls, each entry",
+          "US$58"
+        ],
+        [
+          "Guide, in a group",
+          "US$10 to US$20 a day"
+        ],
+        [
+          "Camp staff",
+          "US$10 to US$20 a guest a day"
+        ]
+      ],
+      "cite": [
+        "zw-cost",
+        "zw-visa",
+        "zw-entry",
+        "zw-fees",
+        "zw-falls",
+        "zw-tips"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cash"
+    },
+    {
+      "type": "p",
+      "text": "Zimbabwe runs on US dollars, and on small ones. Bring clean notes of US$1, US$5 and US$10. Torn notes get refused, few places take cards, and nobody has change. You may not leave with more than US$2,000 in cash.",
+      "cite": [
+        "zw-uk",
+        "zw-us",
+        "zw-entry"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Go in May or early June.",
+          "d": "The bush is dry enough and some camps still charge less."
+        },
+        {
+          "t": "Stay on the road.",
+          "d": "Victoria Falls and Hwange by road needs no flights."
+        },
+        {
+          "t": "Sleep in the park camps.",
+          "d": "A campsite in Hwange is US$23 a night for up to 3 people."
+        },
+        {
+          "t": "Share.",
+          "d": "A place in a group costs a lot less than a private guide."
+        }
+      ],
+      "cite": [
+        "zw-cost",
+        "zw-hw",
+        "zw-sbtours"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare it with [what a Zambia safari costs](/countries/zambia/safari-cost/), or go to [the routes](/countries/zimbabwe/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Zimbabwe expensive for a safari?",
+      "a": "In the middle. It is cheaper than Botswana by 30 to 50% in one comparison.",
+      "cite": [
+        "zw-bots"
+      ]
+    },
+    {
+      "q": "How much does a 7-day safari in Zimbabwe cost?",
+      "a": "About US$6,500 a person at good camps, or about US$12,500 at the top ones, for seven nights. By road with a group you can do five days for about US$1,360.",
+      "cite": [
+        "zw-cost",
+        "zw-sbtours"
+      ]
+    },
+    {
+      "q": "Which African country is the cheapest for a safari?",
+      "a": "For most people it is South Africa, driving yourself in the Kruger. See [how to do it on a budget](/countries/south-africa/budget-safari/).",
+      "cite": []
+    },
+    {
+      "q": "Which is better for safari, Zambia or Zimbabwe?",
+      "a": "Zimbabwe for value and elephant. Zambia for walking with a guide and for leopard at night.",
+      "cite": [
+        "zm-zim"
+      ]
+    },
+    {
+      "q": "How much should you tip on safari in Zimbabwe?",
+      "a": "US$10 to US$20 a day for a guide in a group, US$20 to US$40 for a private one, and US$10 to US$20 a guest a day for the camp staff.",
+      "cite": [
+        "zw-tips"
+      ]
+    }
+  ]
+}

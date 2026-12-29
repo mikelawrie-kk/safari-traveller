@@ -1,0 +1,305 @@
+{
+  "checked": "2026-12-29",
+  "order": 2,
+  "hero": "mana-pools",
+  "keyword": "mana pools national park",
+  "title": "Mana Pools National Park: walking, canoes, camps and fees",
+  "h1": "Mana Pools National Park",
+  "description": "Mana Pools in Zimbabwe: the rules for walking without a guide, canoe trips and ages, when the park is open, how to get there by road or air, fees and camp prices.",
+  "card": "On foot and by canoe, and the rules for both.",
+  "answer": "Mana Pools is the best park in Zimbabwe to see on foot. You walk among big trees on the bank of the Zambezi, with elephants that stand on their back legs to reach the pods. Come from June to October, for three to five nights. Hire a guide. The rules let you walk alone on the floodplain with a permit, but this is not the place to learn how.",
+  "answerCite": [
+    "zw-mana",
+    "zw-manado",
+    "zw-sbtime"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "2,196 km²",
+          "size of the park"
+        ],
+        [
+          "US$24",
+          "adult from abroad, each day"
+        ],
+        [
+          "16",
+          "the youngest you may walk"
+        ],
+        [
+          "384 km",
+          "from Harare"
+        ]
+      ],
+      "cite": [
+        "zw-mana",
+        "zw-fees",
+        "zw-manado",
+        "zw-vs"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Walking: what you may do"
+    },
+    {
+      "type": "p",
+      "text": "Very few parks in Africa let you get out and walk without a guide. This one does. It comes with rules.",
+      "cite": [
+        "zw-manado"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Permit.",
+          "d": "Buy one at the park office. Without it there is a fine."
+        },
+        {
+          "t": "Where.",
+          "d": "Only on the open floodplain. Not in thick bush or the forest on the river."
+        },
+        {
+          "t": "How close.",
+          "d": "Stay 30 metres from elephant, lion and wild dog. More is better."
+        },
+        {
+          "t": "Age.",
+          "d": "Nobody under 16."
+        },
+        {
+          "t": "With a ranger.",
+          "d": "US$12 a person an hour. Worth every cent."
+        }
+      ],
+      "cite": [
+        "zw-manado",
+        "zw-mana",
+        "zw-manacamp"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "mana-in-the-rain",
+      "caption": "Rain at Mana Pools. After this the park closes."
+    },
+    {
+      "type": "h2",
+      "text": "On the river"
+    },
+    {
+      "type": "p",
+      "text": "Canoes go out with a river guide, for half a day, a day, or several days with camps on the way. A supported five-day trip starts at US$2,000 a person, from age 14. There are a lot of hippo. The guide knows where they are, so do what he says and do it quickly.",
+      "cite": [
+        "zw-manado",
+        "zw-canoe",
+        "zw-mana"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What lives here"
+    },
+    {
+      "type": "p",
+      "text": "Elephant, buffalo, lion, wild dog, hippo and crocodile, and leopard if you are lucky. There are no rhino and no giraffe. The name means \"four\", after four big pools that the river left behind.",
+      "cite": [
+        "zw-mana",
+        "zw-vs"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "table",
+      "caption": "Two ways in",
+      "head": [
+        "",
+        "Fly",
+        "Drive"
+      ],
+      "rows": [
+        [
+          "From Harare",
+          "About an hour",
+          "6 to 7 hours, the last 74 km on gravel"
+        ],
+        [
+          "Cost",
+          "About US$300 to US$550 a person each way",
+          "Fuel, and US$3 a day for the car inside"
+        ],
+        [
+          "You need",
+          "A soft bag",
+          "A high 4x4, all your fuel, food and water"
+        ],
+        [
+          "For whom",
+          "People staying in a private camp",
+          "People who camp"
+        ]
+      ],
+      "cite": [
+        "zw-manaprice",
+        "zw-vs",
+        "zw-mana",
+        "zw-manacamp"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you drive, stop at the Marongora office on the main road for your entry permit. You show it at two gates further on.",
+      "cite": [
+        "zw-mana"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where to sleep, and what it costs"
+    },
+    {
+      "type": "table",
+      "caption": "A night in Mana Pools",
+      "head": [
+        "Place",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Nyamepi campsite, up to 6 people",
+          "US$120, or US$155 on the river"
+        ],
+        [
+          "A private campsite, up to 6 people",
+          "US$235"
+        ],
+        [
+          "A simple mobile or canoe camp",
+          "US$400 to US$600 a person, all in"
+        ],
+        [
+          "A comfortable tented camp",
+          "US$700 to US$1,200 a person, all in"
+        ],
+        [
+          "The best on the river",
+          "US$1,300 to US$2,000 or more"
+        ]
+      ],
+      "cite": [
+        "zw-manacamp",
+        "zw-manaprice"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Be in camp by six in the evening. Driving at night is not allowed, and that includes \"just a quick look\".",
+      "cite": [
+        "zw-manacamp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When it is open"
+    },
+    {
+      "type": "months",
+      "title": "Mana Pools through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Mana Pools",
+          "111123333321"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "zw-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The camps run from about April to the middle of November. The park shuts in the rains, from around the middle of December to the end of February. October is the best month for animals and close to 37°C on an average day.",
+      "cite": [
+        "zw-vs",
+        "zw-mana",
+        "zw-manaprice"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts Zimbabwe below 1,200 metres at high risk of malaria from November to June, and the Zambezi valley at risk all year. That includes Victoria Falls, Kariba and Mana Pools. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "On the other bank is [the Lower Zambezi in Zambia](/countries/zambia/lower-zambezi/). In Zimbabwe, put Mana Pools together with [Hwange](/countries/zimbabwe/hwange-national-park/) or [Kariba](/countries/zimbabwe/lake-kariba/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Mana Pools places to stay on Safari Traveller",
+      "reserves": [
+        "Mana Pools National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Zimbabwe&q=Mana%20Pools",
+        "text": "See every Mana Pools listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Mana Pools worth visiting?",
+      "a": "Yes, if you want to walk or paddle. If you would rather stay in the vehicle, Hwange is easier to reach and cheaper.",
+      "cite": [
+        "zw-manado",
+        "zw-hw"
+      ]
+    },
+    {
+      "q": "What is special about Mana Pools?",
+      "a": "You can walk there, with a guide or on your own with a permit, and the elephants stand on their back legs to feed. It has been a World Heritage Site since 1984.",
+      "cite": [
+        "zw-mana",
+        "zw-manado"
+      ]
+    },
+    {
+      "q": "How do you get to Mana Pools?",
+      "a": "By small aircraft from Harare, Kariba or Victoria Falls, or by 4x4 from Harare in 6 to 7 hours.",
+      "cite": [
+        "zw-manaprice",
+        "zw-vs"
+      ]
+    },
+    {
+      "q": "Are there lions in Mana Pools?",
+      "a": "Yes, and wild dog. That is why you want a guide in front of you.",
+      "cite": [
+        "zw-mana",
+        "zw-manado"
+      ]
+    },
+    {
+      "q": "Can children go to Mana Pools?",
+      "a": "They may come, but they may not walk until they are 16, and many canoe trips start at 14. With younger ones, choose Hwange.",
+      "cite": [
+        "zw-manado",
+        "zw-canoe"
+      ]
+    }
+  ]
+}

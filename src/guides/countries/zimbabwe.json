@@ -1,0 +1,587 @@
+{
+  "_note": "Country guide for the Zimbabwe page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. The road to Hwange, park fees, visa, US advisory level and the falls entry fee change often: re-check those first. Never say where rhino are. Outline from the thruuu analysis of 'zimbabwe safari' (US, google.com, 720 searches a month), 29 Dec 2026.",
+  "checked": "2026-12-29",
+  "keyword": "zimbabwe safari",
+  "title": "Zimbabwe safari guide: where to go, cost, safety, best time",
+  "description": "A plain guide to a Zimbabwe safari: Hwange, Mana Pools, Victoria Falls, Matobo and Kariba compared, what it costs, the roads, the visa, safety, malaria and the best months.",
+  "h1": "Zimbabwe safari guide",
+  "answer": "Zimbabwe gives you elephants in Hwange, walking in Mana Pools and the best view of Victoria Falls, for less than Botswana next door. Go between June and October. Six nights covers Hwange and the falls by road; two weeks adds Mana Pools by small plane. A group trip costs from about US$325 a person a day, and good camps cost US$835 a night and up. Safari Traveller lists {lodgeCount} places to stay in Zimbabwe.",
+  "answerCite": [
+    "zw-hw",
+    "zw-manado",
+    "zw-falls",
+    "zw-bots",
+    "zw-sbtime",
+    "zw-sbcost",
+    "zw-cost"
+  ],
+  "facts": [
+    {
+      "label": "Best months",
+      "value": "June to October",
+      "cite": "zw-sbtime"
+    },
+    {
+      "label": "How long",
+      "value": "6 nights for Hwange and the falls, 14 to add Kariba and Mana Pools",
+      "cite": [
+        "zw-drive",
+        "zw-route"
+      ]
+    },
+    {
+      "label": "What it costs",
+      "value": "From about US$325 a person a day in a group. Fly-in camps US$835 to US$2,000 a night in the dry season",
+      "cite": [
+        "zw-sbcost",
+        "zw-cost"
+      ]
+    },
+    {
+      "label": "Park fee, adult from abroad",
+      "value": "US$24 a day in Hwange and Mana Pools, US$58 at Victoria Falls",
+      "cite": "zw-fees"
+    },
+    {
+      "label": "Visa",
+      "value": "On arrival, in US dollars. US$30 for most, US$55 for British and Irish. KAZA, with Zambia, US$50",
+      "cite": [
+        "zw-visa",
+        "zw-entry"
+      ]
+    },
+    {
+      "label": "Passport",
+      "value": "Six months left on it and 3 blank pages",
+      "cite": "zw-entry"
+    },
+    {
+      "label": "Malaria",
+      "value": "High risk below 1,200 metres from November to June. All year along the Zambezi",
+      "cite": "ke-ukmalaria"
+    },
+    {
+      "label": "Money",
+      "value": "US dollar cash, in clean, small notes",
+      "cite": [
+        "zw-uk",
+        "zw-us"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where to go on safari in Zimbabwe",
+      "body": [
+        {
+          "text": "Zimbabwe has two great parks and one great waterfall. Hwange is dry and big and full of elephant. Mana Pools is green, on the river, and best on foot. Do Hwange and the falls the first time, and come back for Mana Pools.",
+          "cite": [
+            "zw-hw",
+            "zw-mana",
+            "zw-manado"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "The main places in Zimbabwe",
+        "head": [
+          "Area",
+          "Best for",
+          "Best months",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Hwange",
+            "Elephant, lion, wild dog",
+            "July to October",
+            "About 3 hours from Victoria Falls"
+          ],
+          [
+            "Mana Pools",
+            "Walking and canoes",
+            "June to October",
+            "Closed from mid-December to the end of February"
+          ],
+          [
+            "Victoria Falls",
+            "The best view of the falls",
+            "June and July",
+            "Water here all year"
+          ],
+          [
+            "Lake Kariba",
+            "A houseboat",
+            "June to October",
+            "Three nights at least. No swimming"
+          ],
+          [
+            "Matobo",
+            "Rocks, rock art, eagles",
+            "May to August",
+            "Close to Bulawayo"
+          ],
+          [
+            "Gonarezhou",
+            "Red cliffs and no crowds",
+            "May to October",
+            "For your own 4x4"
+          ],
+          [
+            "Great Zimbabwe",
+            "The old stone city",
+            "May to October",
+            "Half a day"
+          ]
+        ],
+        "cite": [
+          "zw-sbtime",
+          "zw-hw",
+          "zw-vs",
+          "zw-falls",
+          "zw-kar",
+          "zw-mat",
+          "zw-gona",
+          "zw-gzvisit"
+        ]
+      },
+      "more": [
+        "hwange-national-park",
+        "mana-pools",
+        "victoria-falls",
+        "lake-kariba",
+        "matobo-national-park",
+        "gonarezhou-national-park",
+        "great-zimbabwe"
+      ],
+      "image": "hwange-elephant-zebra"
+    },
+    {
+      "h2": "What you will see",
+      "body": [
+        {
+          "text": "Elephant, more than you can count. Hwange has up to 50,000 in the dry season. Lion, leopard and buffalo live in Hwange and Mana Pools, and both have wild dog. Hippo and crocodile fill the Zambezi.",
+          "cite": [
+            "zw-hw",
+            "zw-mana"
+          ]
+        },
+        {
+          "text": "Mana Pools has no rhino and no giraffe. There are rhino in Zimbabwe. If you see one, enjoy it, and do not post where.",
+          "cite": [
+            "zw-mana"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Is it safe to travel to Zimbabwe?",
+      "body": [
+        {
+          "text": "For most visitors, yes, with some care. The United States rates it level 2 of 4 for crime, unrest, health and landmines. The British advice is to watch for theft in city centres, to stay away from demonstrations and to be careful in towns.",
+          "cite": [
+            "zw-us",
+            "zw-uk"
+          ]
+        },
+        {
+          "text": "Some laws can catch you out. It is illegal to insult the president. Do not wear camouflage, and do not photograph police or government buildings.",
+          "cite": [
+            "zw-uk"
+          ]
+        },
+        {
+          "text": "Sex between men is against the law, though people are rarely charged. Couples should know that before they book.",
+          "cite": [
+            "zw-uk"
+          ]
+        },
+        {
+          "text": "In the parks the danger has four legs. When the camp tells you to wait for a guide after dark, wait."
+        }
+      ]
+    },
+    {
+      "h2": "Places to stay on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "It rains from November to March and hardly at all from May to September. The bush dries, the water holes shrink, and the animals come to what is left. August and September are the best months for that. October is better still, if you can take the heat.",
+          "cite": [
+            "zw-hwrain",
+            "zw-sbtime"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "April and May",
+            "Early dry season",
+            "Green, quiet, camps opening. The falls in flood"
+          ],
+          [
+            "June and July",
+            "Cool and dry",
+            "Cold mornings, clear falls, good animals"
+          ],
+          [
+            "August to October",
+            "Dry season",
+            "The most animals, the highest prices, very hot at the end"
+          ],
+          [
+            "November and December",
+            "First rains",
+            "New grass and young antelope. Remote camps close"
+          ],
+          [
+            "January to March",
+            "Green season",
+            "Half price at some camps. Mana Pools closed until the end of February"
+          ]
+        ],
+        "cite": [
+          "zw-sbtime",
+          "zw-falls",
+          "zw-cost",
+          "zw-vs",
+          "zw-hwrain"
+        ]
+      },
+      "more": [
+        "best-time-to-visit"
+      ]
+    },
+    {
+      "h2": "Getting there and getting around",
+      "body": [
+        {
+          "text": "Fly to Victoria Falls if Hwange is your park, or to Harare for Mana Pools. From the falls it is about 195 km to Hwange. A small plane from the falls to Hwange takes 50 minutes.",
+          "cite": [
+            "zw-drive",
+            "zw-hwcamps",
+            "zw-route"
+          ]
+        },
+        {
+          "text": "Ask about the road first. In December 2026 a car hire company in Victoria Falls called the highway to Hwange \"in very bad condition\". It is being rebuilt, with September 2027 as the target.",
+          "cite": [
+            "zw-drive"
+          ]
+        },
+        {
+          "text": "You can drive yourself if you take your time. Expect police roadblocks, tolls and holes. Do not drive outside the towns at night, and carry extra fuel.",
+          "cite": [
+            "zw-uk",
+            "zw-drive2"
+          ]
+        }
+      ],
+      "more": [
+        "safari-itinerary"
+      ],
+      "image": "chikwenya-aircraft"
+    },
+    {
+      "h2": "What a Zimbabwe safari costs",
+      "body": [
+        {
+          "text": "On 29 December 2026 a three-day group trip to Hwange was listed at US$781 a person and a private luxury trip of five days to Hwange and the falls at US$2,970 to US$4,635. International flights are extra.",
+          "cite": [
+            "zw-sbtours"
+          ]
+        },
+        {
+          "text": "The road trips are good value. The money goes on small planes, at US$220 to US$500 a hop, and on camps that open for part of the year.",
+          "cite": [
+            "zw-cost"
+          ]
+        },
+        {
+          "text": "Camping is the cheap way. A campsite in Hwange is US$23 a night for up to 3 people, and from Victoria Falls you can do Chobe as a day trip for about US$195 with the fees.",
+          "cite": [
+            "zw-hw",
+            "zw-prices"
+          ]
+        },
+        {
+          "text": "Bring clean US dollars in small notes. Few places take cards.",
+          "cite": [
+            "zw-us",
+            "zw-uk"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ]
+    },
+    {
+      "h2": "Papers: visa, passport and yellow fever",
+      "body": [
+        {
+          "text": "You buy the visa when you arrive, in cash. A single entry is US$30 for most people, US$55 for British and Irish visitors and US$75 for Canadians. The KAZA visa costs US$50, lasts 30 days and covers Zambia too, so take that one if you will cross the bridge.",
+          "cite": [
+            "zw-visa",
+            "zw-entry"
+          ]
+        },
+        {
+          "text": "Your passport needs six months on it and three blank pages. If you change planes in South Africa the Americans advise six.",
+          "cite": [
+            "zw-entry",
+            "zw-us"
+          ]
+        },
+        {
+          "text": "You need a yellow fever certificate only if you come from a country where it is a risk. And do not leave with more than US$2,000 in cash.",
+          "cite": [
+            "zw-entry"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Malaria",
+      "body": [
+        {
+          "text": "The Zambezi valley has malaria all year, and that takes in Victoria Falls, Kariba and Mana Pools. The rest of the low country, Hwange with it, is high risk from November to June. In Harare and Bulawayo the risk is very low.",
+          "cite": [
+            "ke-ukmalaria",
+            "zw-hwrain"
+          ]
+        },
+        {
+          "text": "Talk to a doctor before you go, above all with small children. For a safari without malaria look at [South Africa](/countries/south-africa/). This page is not medical advice."
+        }
+      ]
+    },
+    {
+      "h2": "What to pack",
+      "body": [
+        {
+          "text": "A soft bag for the small planes, neutral clothes, closed shoes, a hat and a torch. A warm jacket and gloves for June to August, because the night goes down to about 6°C in Hwange. Leave anything camouflage at home. It is against the law here.",
+          "cite": [
+            "zw-hwrain",
+            "zw-uk"
+          ]
+        },
+        {
+          "text": "Binoculars, one pair each. If you share, somebody always has them when the wild dogs run past."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Zimbabwe have good safaris?",
+      "a": "Yes. Hwange is one of the best places in Africa for elephant and Mana Pools is one of the best for walking.",
+      "cite": [
+        "zw-hw",
+        "zw-manado"
+      ]
+    },
+    {
+      "q": "How much does an African safari cost in Zimbabwe?",
+      "a": "From about US$325 a person a day in a group, US$500 to US$550 for a comfortable private trip and US$700 or more for luxury. International flights are extra.",
+      "cite": [
+        "zw-sbcost"
+      ]
+    },
+    {
+      "q": "Is it safe to travel to Zimbabwe right now?",
+      "a": "The State Department rated it level 2 of 4 on 1 December 2026, \"exercise increased caution\". Stay out of demonstrations, do not drive at night and take care in towns.",
+      "cite": [
+        "zw-us",
+        "zw-uk"
+      ]
+    },
+    {
+      "q": "What is the best safari in Zimbabwe?",
+      "a": "For a first trip, three or four nights in Hwange and two at the falls. If you have been on safari before, Mana Pools.",
+      "cite": [
+        "zw-hw",
+        "zw-manado"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Zimbabwe?",
+      "a": "Yes, but do not plan your trip around it. Lion, leopard, elephant and buffalo are in Hwange and Mana Pools. Rhino live in protected places, and we do not publish where.",
+      "cite": [
+        "zw-hw",
+        "zw-mana"
+      ]
+    },
+    {
+      "q": "How many days do you need in Zimbabwe?",
+      "a": "Six nights for Hwange and the falls. Ten to fourteen if you want Mana Pools as well.",
+      "cite": [
+        "zw-drive",
+        "zw-route"
+      ]
+    },
+    {
+      "q": "Is Zimbabwe or Botswana better for a safari?",
+      "a": "Botswana for the Okavango Delta and for luxury. Zimbabwe for walking and for price: one comparison puts it 30 to 50% lower. Read [our Botswana guide](/countries/botswana/).",
+      "cite": [
+        "zw-bots"
+      ]
+    },
+    {
+      "q": "Is Zimbabwe or Zambia better for a safari?",
+      "a": "Zimbabwe for elephant, value and the view of the falls. Zambia for guided walking and night drives. Read [our Zambia guide](/countries/zambia/).",
+      "cite": [
+        "zm-zim"
+      ]
+    },
+    {
+      "q": "Can you drive yourself in Zimbabwe?",
+      "a": "Yes, by day and with a high car. Hwange and Matobo suit it. For Mana Pools and Gonarezhou you need a real 4x4 and all your own fuel.",
+      "cite": [
+        "zw-drive",
+        "zw-vs",
+        "zw-gona"
+      ]
+    },
+    {
+      "q": "Is Zimbabwe good for children?",
+      "a": "Hwange and the falls are. Mana Pools is for later: nobody under 16 may walk there. Malaria is the first thing to talk about, so see a doctor before you book.",
+      "cite": [
+        "zw-manado",
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "q": "Do I need a visa for Zimbabwe?",
+      "a": "Most visitors from Europe and North America do, and they buy it on arrival. It is US$30 for Americans, US$55 for the British and US$75 for Canadians, single entry.",
+      "cite": [
+        "zw-visa",
+        "zw-entry"
+      ]
+    }
+  ],
+  "sources": {
+    "zw-hw": {
+      "name": "Hwange National Park guide: size, elephants, roads and fees",
+      "url": "https://hwange-nationalpark.com/"
+    },
+    "zw-manado": {
+      "name": "Visit Mana Pools: what to do, and the park rules",
+      "url": "https://visitmanapools.com/things-to-do/"
+    },
+    "zw-falls": {
+      "name": "Zambezi Cruises: Victoria Falls, the Zimbabwean side (November 2026)",
+      "url": "https://zambezicruises.com/victoria-falls/"
+    },
+    "zw-bots": {
+      "name": "SafariFind: Zimbabwe or Botswana (July 2026)",
+      "url": "https://www.safarifind.com/blog/zimbabwe-safari-vs-botswana-2026-wildlife-cost-which-wins"
+    },
+    "zw-sbtime": {
+      "name": "SafariBookings: best time to visit Zimbabwe",
+      "url": "https://www.safaribookings.com/zimbabwe/best-time"
+    },
+    "zw-sbcost": {
+      "name": "SafariBookings: what a Zimbabwe safari costs",
+      "url": "https://www.safaribookings.com/zimbabwe-safari-costs"
+    },
+    "zw-cost": {
+      "name": "African Safari Mag: Zimbabwe camp rates and real trips (December 2026)",
+      "url": "https://www.africansafarimag.com/zimbabwe-safari-cost"
+    },
+    "zw-drive": {
+      "name": "Victoria Falls Car Rentals: self-drive routes and the state of the road (December 2026)",
+      "url": "https://victoriafallscarrentals.co.zw/guides/self-drive-itineraries-from-victoria-falls/"
+    },
+    "zw-route": {
+      "name": "Victoria Falls Guide: 14 nights through Zimbabwe by air, times and price (2026)",
+      "url": "https://www.victoriafalls-guide.net/zimbabwe-safari-ip14a.html"
+    },
+    "zw-fees": {
+      "name": "Travel Info Zimbabwe: national park fees 2026",
+      "url": "https://www.travel-info.co.zw/essentials/park-fees"
+    },
+    "zw-visa": {
+      "name": "Travel Africa Guide: Zimbabwe visas, fees and the border (October 2026)",
+      "url": "https://travelafrica.guide/guides/zimbabwe/entry-requirements/"
+    },
+    "zw-entry": {
+      "name": "UK Government travel advice: Zimbabwe entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements"
+    },
+    "ke-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "zw-uk": {
+      "name": "UK Government travel advice: Zimbabwe, safety, money and driving",
+      "url": "https://www.gov.uk/foreign-travel-advice/zimbabwe/safety-and-security"
+    },
+    "zw-us": {
+      "name": "US State Department: Zimbabwe travel advisory, 1 December 2026",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/zimbabwe.html"
+    },
+    "zw-mana": {
+      "name": "The Safari Guy: Mana Pools, areas, camps and walking (October 2026)",
+      "url": "https://thesafariguy.co.za/parks/mana-pools/"
+    },
+    "zw-vs": {
+      "name": "Visit Gonarezhou: Gonarezhou or Mana Pools, compared (November 2026)",
+      "url": "https://visitgonarezhou.com/gonarezhou-or-mana-pools/"
+    },
+    "zw-kar": {
+      "name": "Find a Travel Agent: Lake Kariba cruise guide (December 2026)",
+      "url": "https://www.findatravelagent.co.uk/blog/plan-a-lake-kariba-safari-cruise-around-matusadonas-dry-season"
+    },
+    "zw-mat": {
+      "name": "Visit Matobo: fees, caves and World's View (2026)",
+      "url": "https://visitmatobo.com/"
+    },
+    "zw-gona": {
+      "name": "Visit Gonarezhou: fees, closing dates and driving (2026)",
+      "url": "https://visitgonarezhou.com/faq/"
+    },
+    "zw-gzvisit": {
+      "name": "Travel Info Zimbabwe: Masvingo and Great Zimbabwe (December 2026)",
+      "url": "https://www.travel-info.co.zw/destinations/masvingo"
+    },
+    "zw-hwrain": {
+      "name": "Climates to Travel: Hwange weather by month",
+      "url": "https://climatestotravel.com/climate/zimbabwe/hwange-national-park"
+    },
+    "zw-hwcamps": {
+      "name": "Mukanya Car Rental: Hwange camps and self-drive (December 2026)",
+      "url": "https://mukanyacarrental.co.zw/hwange-national-park-camps-guide"
+    },
+    "zw-drive2": {
+      "name": "The Zimbabwe Guide: a self-drive loop, distances and roadblocks (November 2026)",
+      "url": "https://www.thezimbabweguide.com/itineraries/zimbabwe-self-drive-road-trip/"
+    },
+    "zw-sbtours": {
+      "name": "SafariBookings: Zimbabwe safari tours and prices (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/zimbabwe"
+    },
+    "zw-prices": {
+      "name": "Visit Victoria Falls: what everything costs, with the fees (December 2026)",
+      "url": "https://visit-victoriafalls.com/prices/"
+    },
+    "zm-zim": {
+      "name": "Private Tours Cape Town: Zambia or Zimbabwe (2026)",
+      "url": "https://www.privatetourscapetown.com/blog/zambia-vs-zimbabwe-safari"
+    }
+  }
+}

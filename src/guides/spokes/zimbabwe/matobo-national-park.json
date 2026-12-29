@@ -1,0 +1,183 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "matobo-rocks",
+  "keyword": "matobo national park",
+  "title": "Matobo National Park: rock art, World's View and fees",
+  "h1": "Matobo National Park",
+  "description": "Matobo near Bulawayo in Zimbabwe: the balancing rocks, painted caves, World's View and who is buried there, fees for 2026, how long to stay and the best months.",
+  "card": "Balancing rocks, old paintings and a disputed grave.",
+  "answer": "Matobo is 45 minutes south of Bulawayo, and you come for the rocks. Granite hills, boulders balanced on each other, and more than 3,000 places with old San paintings. Give it two nights and go between May and August. Entry is US$18 a day, or US$10 if you sleep inside, and World's View and the caves are another US$10.",
+  "answerCite": [
+    "zw-mat",
+    "zw-matwiki"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "424 km²",
+          "size of the park"
+        ],
+        [
+          "3,000 plus",
+          "rock art sites in the hills"
+        ],
+        [
+          "1926",
+          "the oldest national park in Zimbabwe"
+        ],
+        [
+          "US$18",
+          "a day visit"
+        ]
+      ],
+      "cite": [
+        "zw-mat",
+        "zw-matwiki"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to do"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "See the paintings.",
+          "d": "Nswatugi is the one to see first: giraffe, elephant and kudu on the rock. Pomongwe and Bambata are the other two."
+        },
+        {
+          "t": "Climb World's View.",
+          "d": "It is a bare hill of rock with a view all the way round. Go for the last hour of the day."
+        },
+        {
+          "t": "Look up.",
+          "d": "Matobo has more black eagles than anywhere else. They eat the dassies on the rocks."
+        },
+        {
+          "t": "Look for leopard, and expect none.",
+          "d": "There are said to be more here than almost anywhere, for the same reason as the eagles. They see you first."
+        }
+      ],
+      "cite": [
+        "zw-mat",
+        "zw-matwiki"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "matobo-paintings",
+      "caption": "The paintings in Nswatugi Cave, Matobo."
+    },
+    {
+      "type": "h2",
+      "text": "The graves on the hill"
+    },
+    {
+      "type": "p",
+      "text": "World's View has an older name, Malindidzimu, the hill of the spirits. It was sacred to the people here long before Cecil Rhodes asked to be buried on top of it. That is why the graves up here are still argued about. Mzilikazi, who led the Ndebele here, is buried in these hills too.",
+      "cite": [
+        "zw-matwiki"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there and what it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Matobo in numbers",
+      "head": [
+        "What",
+        "How much"
+      ],
+      "rows": [
+        [
+          "From Bulawayo",
+          "About 30 km to the edge of the park, on tar"
+        ],
+        [
+          "Adult from abroad, day visit",
+          "US$18"
+        ],
+        [
+          "Adult from abroad, sleeping inside",
+          "US$10 a day"
+        ],
+        [
+          "World's View and the painted caves",
+          "US$10 more, paid to the museums"
+        ],
+        [
+          "Foreign car",
+          "US$10 a day"
+        ],
+        [
+          "From Hwange Main Camp",
+          "5 to 6 hours"
+        ]
+      ],
+      "cite": [
+        "zw-mat",
+        "zw-fees",
+        "zw-drive2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "p",
+      "text": "May to August is dry and cool, and you will want to walk. October is the hottest month. From November to February there are storms, and the hills are green and slippery.",
+      "cite": [
+        "zw-mat"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Matobo is not the place for big herds. It is a rest between [Hwange](/countries/zimbabwe/hwange-national-park/) and [Great Zimbabwe](/countries/zimbabwe/great-zimbabwe/), and a very good one."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who was buried at Matobo Hills?",
+      "a": "Cecil Rhodes, Leander Starr Jameson and members of the Shangani Patrol, on Malindidzimu. Mzilikazi, the first Ndebele king, is buried in the hills as well.",
+      "cite": [
+        "zw-matwiki"
+      ]
+    },
+    {
+      "q": "What does the name Matobo mean?",
+      "a": "The story is that Mzilikazi joked that the round hills looked like bald heads, and the name stuck.",
+      "cite": [
+        "zw-matwiki"
+      ]
+    },
+    {
+      "q": "How much does it cost to enter Matobo National Park?",
+      "a": "US$18 a day for an adult from abroad, or US$10 if you sleep inside. World's View and the caves cost US$10 more.",
+      "cite": [
+        "zw-mat"
+      ]
+    },
+    {
+      "q": "What is there to do in Matobo National Park?",
+      "a": "Walk, see the paintings, climb World's View at the end of the day, and watch for eagles.",
+      "cite": [
+        "zw-mat",
+        "zw-matwiki"
+      ]
+    },
+    {
+      "q": "Do you see big animals in Matobo?",
+      "a": "Some, but come for the rocks. For elephant and lion go to Hwange.",
+      "cite": [
+        "zw-hw"
+      ]
+    }
+  ]
+}

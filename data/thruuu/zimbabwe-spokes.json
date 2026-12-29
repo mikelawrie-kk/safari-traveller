@@ -1,0 +1,129 @@
+{
+  "country": "zimbabwe",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all.",
+  "guides": [
+    {
+      "guide": "hwange-national-park",
+      "phrase": "hwange national park",
+      "searchesPerMonth": 1900,
+      "report": "https://app.thruuu.com/view/6b3405db6c6c89b48abb9804",
+      "peopleAlsoAsk": [
+        "What is special about Hwange National Park?",
+        "Is Hwange National Park worth visiting?",
+        "How much is it to enter Hwange National Park?",
+        "How many elephants are in Hwange?"
+      ]
+    },
+    {
+      "guide": "mana-pools",
+      "phrase": "mana pools national park",
+      "searchesPerMonth": null,
+      "report": "https://app.thruuu.com/view/6b3406022b3e700aeb4b9d71",
+      "peopleAlsoAsk": [
+        "Is Mana Pools worth visiting?",
+        "What is special about Mana Pools?",
+        "How do I get to Mana Pools?",
+        "Are there lions in Mana Pools?"
+      ]
+    },
+    {
+      "guide": "victoria-falls",
+      "phrase": "victoria falls zimbabwe",
+      "searchesPerMonth": 6600,
+      "report": "https://app.thruuu.com/view/6b34061cb68d878be6024b93",
+      "peopleAlsoAsk": [
+        "Is it safe for US citizens to travel to Zimbabwe?",
+        "Is Victoria Falls a 7 wonder of the world?",
+        "Is it safe to walk around Victoria Falls, Zimbabwe?",
+        "Is it better to visit Victoria Falls from Zambia or Zimbabwe?"
+      ]
+    },
+    {
+      "guide": "gonarezhou-national-park",
+      "phrase": "gonarezhou national park",
+      "searchesPerMonth": 320,
+      "report": "https://app.thruuu.com/view/6b340619511214301b091d12",
+      "peopleAlsoAsk": [
+        "Where is Gonarezhou National Park located in Zimbabwe?",
+        "How much does it cost to stay in Gonarezhou National Park?",
+        "How far is Chiredzi from Gonarezhou National Park?",
+        "What does Gonarezhou mean in English?"
+      ]
+    },
+    {
+      "guide": "matobo-national-park",
+      "phrase": "matobo national park",
+      "searchesPerMonth": 480,
+      "report": "https://app.thruuu.com/view/6b3405f691e78865c65d7e0f",
+      "peopleAlsoAsk": [
+        "Who was buried at Matobo Hills?",
+        "What does the name Matobo mean?",
+        "How much does it cost to enter Matobo National Park?",
+        "What is there to do in Matobo National Park?"
+      ]
+    },
+    {
+      "guide": "lake-kariba",
+      "phrase": "lake kariba",
+      "searchesPerMonth": 2400,
+      "report": "https://app.thruuu.com/view/6b3405e1da625291b881e2a5",
+      "peopleAlsoAsk": [
+        "How many crocodiles are in Lake Kariba?",
+        "Is it safe to swim in Lake Kariba?",
+        "How long did Lake Kariba take to fill?",
+        "Is Lake Kariba worth visiting?"
+      ]
+    },
+    {
+      "guide": "great-zimbabwe",
+      "phrase": "great zimbabwe",
+      "searchesPerMonth": 18100,
+      "report": "https://app.thruuu.com/view/6b3406248ae0c8065bf1bd5a",
+      "peopleAlsoAsk": [
+        "What was Great Zimbabwe famous for?",
+        "Is Great Zimbabwe worth visiting?",
+        "Why was Zimbabwe called the Great Zimbabwe?",
+        "How much is it to enter Great Zimbabwe?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit zimbabwe",
+      "searchesPerMonth": 140,
+      "report": "https://app.thruuu.com/view/6b3405a3e0ac0a056b4cee20",
+      "peopleAlsoAsk": [
+        "Is it safe to travel to Zimbabwe right now?",
+        "Is Zimbabwe cheap or expensive?",
+        "What is the best month to go to Zimbabwe?",
+        "Is it better to visit Zambia or Zimbabwe?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "zimbabwe safari cost",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b3405ac16acaa7d6af2e4a8",
+      "peopleAlsoAsk": [
+        "Which African country is the cheapest for a safari?",
+        "Is Zimbabwe expensive for safari?",
+        "Which is better for safari, Zambia or Zimbabwe?",
+        "How much does a 7 day African safari cost?"
+      ]
+    },
+    {
+      "guide": "safari-itinerary",
+      "phrase": "zimbabwe safari itinerary",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b3406932b3e700aeb4b9d89",
+      "peopleAlsoAsk": [
+        "How much does a safari cost in Zimbabwe?",
+        "Is it safe for Americans to travel to Zimbabwe right now?",
+        "How do you go to the bathroom on a safari?",
+        "Which is better for safari, Zambia or Zimbabwe?"
+      ]
+    }
+  ]
+}

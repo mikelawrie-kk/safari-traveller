@@ -9,6 +9,7 @@ const frec = read('data/featured-records.json').rows || [];
 const fimg = read('data/featured-images.json').rows || [];
 const fog = read('data/featured-og.json');
 const indexing = read('settings/indexing.json');
+const takenOff = read('settings/taken-off.json').ids; // listings Mike has taken off the site
 const corr = read('data/reserve-corrections.json'); // made by tools/reserve_match.mjs
 const hubs = read('settings/hubs.json'); // gateway towns where a night before or after a safari is conceivable
 const hubOf = (country, address) => { for (const [hub, words] of Object.entries(hubs[country] || {})) if (words.some((w) => new RegExp('(^|[^a-z])' + w + '([^a-z]|$)', 'i').test(address || ''))) return hub; return null; };
@@ -67,7 +68,7 @@ const norm = (r, extra = {}) => {
 const byId = new Map();
 for (const r of frec) byId.set(r.id, norm(r, { featured: true }));
 for (const r of db.published) if (!byId.has(r.id) && countryById[r.country_id]) byId.set(r.id, norm(r));
-const all = [...byId.values()].filter((p) => settings.countries.includes(p.country));
+const all = [...byId.values()].filter((p) => settings.countries.includes(p.country) && !takenOff[p.id]);
 
 const pick = (ids = []) => ids.map((id) => byId.get(id)).filter(Boolean);
 const countries = settings.countries.map((name) => {

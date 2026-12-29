@@ -1,0 +1,247 @@
+{
+  "checked": "2026-12-29",
+  "order": 10,
+  "hero": "hwange-road-elephant",
+  "keyword": "zimbabwe safari itinerary",
+  "title": "Zimbabwe safari itinerary: 6, 8 and 14 nights that work",
+  "h1": "Zimbabwe safari itineraries that work",
+  "description": "Zimbabwe safari itineraries: a short trip to the falls and Hwange, a self-drive loop with Matobo, and 14 nights by air with Mana Pools. Drive times, flights, fuel.",
+  "card": "Three routes, by road and by air.",
+  "answer": "With six nights, do three in Hwange and three at Victoria Falls. With eight and your own car, add Matobo. With fourteen, fly: the falls, Hwange, Kariba and Mana Pools, and home from Harare. The fourteen-night trip only works from April to November, because Mana Pools closes in the rains.",
+  "answerCite": [
+    "zw-drive",
+    "zw-route"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Six nights: Hwange and the falls"
+    },
+    {
+      "type": "table",
+      "caption": "One park and one waterfall",
+      "head": [
+        "Nights",
+        "Where",
+        "What you do",
+        "Getting to the next one"
+      ],
+      "rows": [
+        [
+          "1",
+          "Victoria Falls",
+          "Arrive, watch the sun go down over the river",
+          "By road, about 3 hours"
+        ],
+        [
+          "2, 3 and 4",
+          "Hwange",
+          "Sit at the pans, early and late",
+          "Back the same way"
+        ],
+        [
+          "5 and 6",
+          "Victoria Falls",
+          "The falls at six in the morning, then a day in Chobe or on the river",
+          "Fly home from Victoria Falls"
+        ]
+      ],
+      "cite": [
+        "zw-drive",
+        "zw-falls",
+        "zw-prices"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is the one for a first visit. It needs no small planes, and it fits onto the end of a trip to Cape Town or the Kruger."
+    },
+    {
+      "type": "image",
+      "media": "zambezi-warthog",
+      "caption": "A warthog in Zambezi National Park, next to Victoria Falls."
+    },
+    {
+      "type": "h2",
+      "text": "Eight nights: drive it yourself"
+    },
+    {
+      "type": "table",
+      "caption": "The loop, about 1,000 km",
+      "head": [
+        "Nights",
+        "Where",
+        "Drive to the next one"
+      ],
+      "rows": [
+        [
+          "1 and 2",
+          "Victoria Falls",
+          "195 km, about 3 hours"
+        ],
+        [
+          "3, 4 and 5",
+          "Hwange, Main Camp",
+          "350 km, 5 to 6 hours"
+        ],
+        [
+          "6 and 7",
+          "Matobo",
+          "440 km from Bulawayo, 6 to 7 hours"
+        ],
+        [
+          "8",
+          "Victoria Falls",
+          "Or drop the car in Bulawayo and fly"
+        ]
+      ],
+      "cite": [
+        "zw-drive",
+        "zw-drive2",
+        "zw-hwcamps"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What driving here is like"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "The road to Hwange.",
+          "d": "In December 2026 a hire company called it \"in very bad condition\" and advised a high 4x4. The rebuild should be done by September 2027. Ask before you book the car."
+        },
+        {
+          "t": "Roadblocks.",
+          "d": "Expect 15 to 30 on a full loop. Slow down, take off the sunglasses, say good morning. If you are fined, ask for a receipt."
+        },
+        {
+          "t": "Night.",
+          "d": "Do not drive outside town after dark. There are cattle, trucks without lights and holes."
+        },
+        {
+          "t": "Fuel.",
+          "d": "Fill up whenever you can, and carry extra."
+        },
+        {
+          "t": "Papers.",
+          "d": "Bring an international driving permit, the letter from the hire company, two triangles and a reflective vest."
+        },
+        {
+          "t": "Tolls.",
+          "d": "US$1 to US$5 each, in cash."
+        }
+      ],
+      "cite": [
+        "zw-drive",
+        "zw-drive2",
+        "zw-drive3",
+        "zw-uk",
+        "zw-us"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fourteen nights: by air"
+    },
+    {
+      "type": "table",
+      "caption": "The big one, April to November",
+      "head": [
+        "Nights",
+        "Where",
+        "Flight to the next one"
+      ],
+      "rows": [
+        [
+          "3",
+          "Victoria Falls",
+          "50 minutes"
+        ],
+        [
+          "3",
+          "Hwange",
+          "1 hour 20"
+        ],
+        [
+          "2",
+          "Lake Kariba",
+          "45 minutes"
+        ],
+        [
+          "6, in two camps",
+          "Mana Pools",
+          "1 hour 25 to Harare"
+        ]
+      ],
+      "cite": [
+        "zw-route"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One operator sells this route at US$14,151 a person in the low season of 2026 and US$19,568 in the high season. That is with flights, food and drives, but without the flight to Africa.",
+      "cite": [
+        "zw-route"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Go in this order. You start easy and end wild. And after six nights at Mana Pools you will not want to stand in a queue at the falls."
+    },
+    {
+      "type": "h2",
+      "text": "What to leave out"
+    },
+    {
+      "type": "p",
+      "text": "On a first trip leave out [Gonarezhou](/countries/zimbabwe/gonarezhou-national-park/) and [Great Zimbabwe](/countries/zimbabwe/great-zimbabwe/). They are both good and both a long way from the rest. Come back for them with a 4x4.",
+      "cite": [
+        "zw-drive2",
+        "zw-vs"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read about each stop: [Victoria Falls](/countries/zimbabwe/victoria-falls/), [Hwange](/countries/zimbabwe/hwange-national-park/), [Matobo](/countries/zimbabwe/matobo-national-park/), [Lake Kariba](/countries/zimbabwe/lake-kariba/) and [Mana Pools](/countries/zimbabwe/mana-pools/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days do you need in Zimbabwe?",
+      "a": "Six nights for Hwange and the falls. Ten or more if you want Mana Pools as well.",
+      "cite": [
+        "zw-drive",
+        "zw-route"
+      ]
+    },
+    {
+      "q": "Can you combine Zimbabwe with Botswana or Zambia?",
+      "a": "Yes, from Victoria Falls. Chobe is a day trip and Zambia is over the bridge. The KAZA visa, US$50 for 30 days, covers Zambia and Zimbabwe.",
+      "cite": [
+        "zw-prices",
+        "zw-entry"
+      ]
+    },
+    {
+      "q": "Is it safe for Americans to drive in Zimbabwe?",
+      "a": "Many people do it without trouble, by day. The State Department warns that fuel stations may be empty, so plan every tank.",
+      "cite": [
+        "zw-us"
+      ]
+    },
+    {
+      "q": "How do you go to the bathroom on a safari?",
+      "a": "In camp, in a normal bathroom. On a drive, tell the guide. He finds a good bush and checks it first.",
+      "cite": []
+    },
+    {
+      "q": "Should you do Victoria Falls first or last?",
+      "a": "Last, if Hwange is your only park. First, if you are flying on to Mana Pools and leaving from Harare.",
+      "cite": [
+        "zw-route"
+      ]
+    }
+  ]
+}

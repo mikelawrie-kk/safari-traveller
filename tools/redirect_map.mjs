@@ -22,6 +22,7 @@ const pathById = {};
     for (const k of Object.keys(v)) walk(v[k]);
   }
 })(JSON.parse(readFileSync('src/data/site.json', 'utf8')));
+const gone = Object.fromEntries(Object.values(JSON.parse(readFileSync('settings/taken-off.json', 'utf8')).ids).map((x) => [x.slug, x.goesTo]));
 const rows = []; const slugs = {}; const countries = {};
 for (const u of urls) {
   const { pathname, searchParams } = new URL(u);
@@ -30,7 +31,8 @@ for (const u of urls) {
   if (pathname === '/public/property.php') {
     const s = searchParams.get('slug') || '';
     const byId = pathById[idByOld[s]];
-    if (byId && has(byId)) { to = byId; why = 'same listing, new address'; }
+    if (gone[s]) { to = gone[s]; why = 'park, not a lodge: goes to its guide'; }
+    else if (byId && has(byId)) { to = byId; why = 'same listing, new address'; }
     else if (has(`/lodges/${s}/`)) { to = `/lodges/${s}/`; why = 'same place, new address'; }
     else if (has(`/guides/${s}/`)) { to = `/guides/${s}/`; why = 'same guide, new address'; }
     else { to = '/search/'; why = 'NO MATCH in the rebuild: goes to search'; }

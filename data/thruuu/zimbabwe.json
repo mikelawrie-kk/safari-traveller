@@ -1,0 +1,156 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "zimbabwe safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b3405e03c938d7043fa7cd0",
+  "searchVolume": 720,
+  "cpcUsd": 9.05,
+  "competition": "MEDIUM (37/100)",
+  "topPages": [
+    "wildernesstravel.com",
+    "go2africa.com",
+    "safaribookings.com",
+    "horizonguides.com",
+    "yellowzebrasafaris.com",
+    "tripadvisor.com",
+    "micato.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Dry season",
+        "pattern": "dry season"
+      },
+      {
+        "item": "Self-drive",
+        "pattern": "drive yourself|self-drive"
+      },
+      {
+        "item": "Camping",
+        "pattern": "camping|campsite"
+      },
+      {
+        "item": "Day trips",
+        "pattern": "day trip"
+      },
+      {
+        "item": "Combine with Botswana or Zambia",
+        "pattern": "botswana"
+      },
+      {
+        "item": "Walking",
+        "pattern": "walking"
+      },
+      {
+        "item": "Canoe",
+        "pattern": "canoe"
+      },
+      {
+        "item": "Budget range",
+        "pattern": "us\\$\\s?\\d"
+      },
+      {
+        "item": "Elephant herds",
+        "pattern": "elephant"
+      },
+      {
+        "item": "Wild dog",
+        "pattern": "wild dog"
+      },
+      {
+        "item": "US dollar notes",
+        "pattern": "us dollar"
+      },
+      {
+        "item": "US advisory",
+        "pattern": "state department|united states"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "Does Zimbabwe have good safaris?",
+        "pattern": "does zimbabwe have good safaris"
+      },
+      {
+        "item": "How much does an African safari cost in Zimbabwe?",
+        "pattern": "how much does an african safari cost in zimbabwe"
+      },
+      {
+        "item": "Is it safe right now?",
+        "pattern": "safe to travel to zimbabwe right now"
+      },
+      {
+        "item": "Best safari in Zimbabwe",
+        "pattern": "best safari in zimbabwe"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "How to go",
+        "pattern": "getting around"
+      },
+      {
+        "item": "Where to stay",
+        "pattern": "places to stay"
+      },
+      {
+        "item": "When to visit",
+        "pattern": "when to go"
+      },
+      {
+        "item": "What can you see",
+        "pattern": "big five"
+      },
+      {
+        "item": "Visa",
+        "pattern": "kaza"
+      }
+    ],
+    "Places named": [
+      {
+        "item": "Hwange",
+        "pattern": "hwange"
+      },
+      {
+        "item": "Mana Pools",
+        "pattern": "mana pools"
+      },
+      {
+        "item": "Victoria Falls",
+        "pattern": "victoria falls"
+      },
+      {
+        "item": "Matobo",
+        "pattern": "matobo"
+      },
+      {
+        "item": "Lake Kariba",
+        "pattern": "kariba"
+      },
+      {
+        "item": "Gonarezhou",
+        "pattern": "gonarezhou"
+      },
+      {
+        "item": "Great Zimbabwe",
+        "pattern": "great zimbabwe"
+      },
+      {
+        "item": "Harare",
+        "pattern": "harare"
+      },
+      {
+        "item": "Bulawayo",
+        "pattern": "bulawayo"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      }
+    ]
+  }
+}

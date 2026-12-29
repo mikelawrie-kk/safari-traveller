@@ -1,0 +1,50 @@
+{
+ "_note": "Listings taken off the site. Mike said yes on 29 December 2026 to these nine: each was filed as a lodge but is the park itself. They stay in the database export. To put one back, delete its line and rebuild. \"goesTo\" is where its old address on the live site will point after the move.",
+ "ids": {
+  "5297": {
+   "name": "Volcanoes National Park",
+   "slug": "volcanoes-national-park",
+   "goesTo": "/countries/rwanda/"
+  },
+  "5793": {
+   "name": "Timbavati Private Nature Reserve",
+   "slug": "timbavati-private-nature-reserve",
+   "goesTo": "/countries/south-africa/"
+  },
+  "5920": {
+   "name": "Sabi Sands Game Reserve",
+   "slug": "sabi-sands-game-reserve",
+   "goesTo": "/countries/south-africa/"
+  },
+  "6045": {
+   "name": "Madikwe Game Reserve",
+   "slug": "madikwe-game-reserve",
+   "goesTo": "/countries/south-africa/"
+  },
+  "6671": {
+   "name": "Welgevonden Game Reserve",
+   "slug": "welgevonden-game-reserve",
+   "goesTo": "/countries/south-africa/"
+  },
+  "7558": {
+   "name": "South Luangwa National Park",
+   "slug": "south-luangwa-national-park",
+   "goesTo": "/countries/zambia/south-luangwa/"
+  },
+  "7581": {
+   "name": "Lower Zambezi National Park",
+   "slug": "lower-zambezi-national-park",
+   "goesTo": "/countries/zambia/lower-zambezi/"
+  },
+  "7922": {
+   "name": "Samburu National Reserve",
+   "slug": "samburu-national-reserve",
+   "goesTo": "/countries/kenya/samburu-national-reserve/"
+  },
+  "8259": {
+   "name": "Serengeti National Park",
+   "slug": "serengeti-national-park",
+   "goesTo": "/countries/tanzania/serengeti-safari/"
+  }
+ }
+}

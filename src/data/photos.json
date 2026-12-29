@@ -2517,5 +2517,347 @@
   "taken": "2011-08-18 17:51:45",
   "w": 1920,
   "h": 1280
+ },
+ {
+  "slug": "hwange-elephant-zebra",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Hwange National Park, Zimbabwe",
+  "area": true,
+  "focus": 60,
+  "alt": "Young elephant chasing a zebra across dusty ground in Hwange National Park",
+  "caption": "An elephant telling a zebra whose water it is, Hwange.",
+  "file": "Elephant and Zebra in Hwange.jpg",
+  "by": "Faypearse",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Elephant_and_Zebra_in_Hwange.jpg",
+  "taken": "2015-08-24 16:52:25",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "hwange-kudu",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Hwange National Park, Zimbabwe",
+  "area": true,
+  "focus": 45,
+  "alt": "Kudu in the dry bush of Hwange National Park",
+  "caption": "A kudu in Hwange.",
+  "file": "Kudu, Hwange (49986678593).jpg",
+  "by": "Paul Balfe",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kudu,_Hwange_(49986678593).jpg",
+  "taken": "Taken on 7 June 2019, 07:57",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "hwange-road-elephant",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Hwange National Park, Zimbabwe",
+  "area": false,
+  "focus": 55,
+  "alt": "Elephant on a sandy road in Hwange National Park",
+  "caption": "In Hwange the elephant has right of way.",
+  "file": "Hwange National Park, Zimbabwe (48594784086).jpg",
+  "by": "Fabio Achilli",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hwange_National_Park,_Zimbabwe_(48594784086).jpg",
+  "taken": "Taken on 16 August 2019, 14:43",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "mana-river",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Zambezi River, Mana Pools National Park, Zimbabwe",
+  "area": true,
+  "focus": 55,
+  "alt": "Trees on an island in the Zambezi River at Mana Pools with blue hills behind",
+  "caption": "The Zambezi at Mana Pools. The hills are in Zambia.",
+  "file": "Island in the Zambezi River at Mana Pools National Park.jpg",
+  "by": "Babakathy",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Island_in_the_Zambezi_River_at_Mana_Pools_National_Park.jpg",
+  "taken": "2010-06-25",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "mana-in-the-rain",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Mana Pools National Park, Zimbabwe",
+  "area": false,
+  "focus": 55,
+  "alt": "Rain falling at Mana Pools",
+  "caption": "Rain at Mana Pools. After this the park closes.",
+  "file": "Mana rain - panoramio.jpg",
+  "by": "ccried",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mana_rain_-_panoramio.jpg",
+  "taken": "Taken on 8 December 2010",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "chikwenya-aircraft",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Chikwenya, near Mana Pools, Zimbabwe",
+  "area": false,
+  "focus": 55,
+  "alt": "Light aircraft parked on a bush airstrip at Chikwenya near Mana Pools",
+  "caption": "This is the plane. It is why you bring a soft bag. Chikwenya, near Mana Pools.",
+  "file": "Light aircraft at Chikwenya Camp near Mana Pools.jpg",
+  "by": "Bradley Pohl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Light_aircraft_at_Chikwenya_Camp_near_Mana_Pools.jpg",
+  "taken": "2019-09-03 08:28:49",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "falls-zimbabwe-side",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Victoria Falls, Zimbabwe",
+  "area": true,
+  "focus": 50,
+  "alt": "White water dropping into the gorge at Victoria Falls, seen from the Zimbabwean side",
+  "caption": "The falls from the Zimbabwean side.",
+  "file": "Victoria Falls, Zimbabwe 02.jpg",
+  "by": "Bernard Gagnon",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Victoria_Falls,_Zimbabwe_02.jpg",
+  "taken": "2017-11-20",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "gonarezhou-pools",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Gonarezhou National Park, Zimbabwe",
+  "area": true,
+  "focus": 55,
+  "alt": "Makokwani Pools in Gonarezhou National Park",
+  "caption": "Makokwani Pools, Gonarezhou.",
+  "file": "Makokwani.JPG",
+  "by": "Babakathy",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Makokwani.JPG",
+  "taken": "2011-10-22",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "gonarezhou-nyala",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Gonarezhou National Park, Zimbabwe",
+  "area": false,
+  "focus": 50,
+  "alt": "Nyala in the bush in Gonarezhou National Park",
+  "caption": "A nyala in Gonarezhou.",
+  "file": "Grz nyala.JPG",
+  "by": "Babakathy",
+  "licence": "CC0",
+  "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "page": "https://commons.wikimedia.org/wiki/File:Grz_nyala.JPG",
+  "taken": "2011-10-22",
+  "w": 1920,
+  "h": 1440
+ },
+ {
+  "slug": "matobo-rocks",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Matobo National Park, Zimbabwe",
+  "area": true,
+  "focus": 50,
+  "alt": "Granite boulders balanced on each other in Matobo National Park",
+  "caption": "The balancing rocks of Matobo. Nobody put them there.",
+  "file": "ZW Matobo Stones.JPG",
+  "by": "Digr",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ZW_Matobo_Stones.JPG",
+  "taken": "2010-12",
+  "w": 1920,
+  "h": 1415
+ },
+ {
+  "slug": "matobo-paintings",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Nswatugi Cave, Matobo, Zimbabwe",
+  "area": false,
+  "focus": 50,
+  "alt": "Old San paintings of animals on the wall of Nswatugi Cave in Matobo",
+  "caption": "The paintings in Nswatugi Cave, Matobo.",
+  "file": "Nswatugi Cave 01.jpg",
+  "by": "Kate",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nswatugi_Cave_01.jpg",
+  "taken": "2013-12-01 20:55:52",
+  "w": 1920,
+  "h": 1221
+ },
+ {
+  "slug": "kariba-rangers",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Bumi Hills, Lake Kariba, Zimbabwe",
+  "area": true,
+  "focus": 50,
+  "alt": "Rangers in green uniforms watching two elephants near Bumi Hills on Lake Kariba",
+  "caption": "Rangers at Bumi Hills on Lake Kariba, watching over elephants.",
+  "file": "Bumi Hills Anti-Poaching Unit Protecting Elephants in Zimbabwe.jpg",
+  "by": "Bumi Hills Foundation",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bumi_Hills_Anti-Poaching_Unit_Protecting_Elephants_in_Zimbabwe.jpg",
+  "taken": "2015-08-07",
+  "w": 1920,
+  "h": 1277
+ },
+ {
+  "slug": "kariba-dam-wall",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Kariba Dam, Zimbabwe and Zambia",
+  "area": false,
+  "focus": 50,
+  "alt": "The curved concrete wall of the Kariba Dam seen from the middle",
+  "caption": "The Kariba Dam wall. The border runs across it.",
+  "file": "The Kariba Dam wall from the middle.jpg",
+  "by": "JonGT",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Kariba_Dam_wall_from_the_middle.jpg",
+  "taken": "2020-01-02 12:12:57",
+  "w": 1920,
+  "h": 1269
+ },
+ {
+  "slug": "great-zimbabwe-entrance",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Great Zimbabwe, near Masvingo, Zimbabwe",
+  "area": true,
+  "focus": 50,
+  "alt": "Western entrance in the high stone wall of the Great Enclosure at Great Zimbabwe",
+  "caption": "The western entrance of the Great Enclosure.",
+  "file": "Western Entrance to the Great Enclosure - Great Zimbabwe II (46698655045).jpg",
+  "by": "Andrew Moore",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Western_Entrance_to_the_Great_Enclosure_-_Great_Zimbabwe_II_(46698655045).jpg",
+  "taken": "2019-03-26 17:04",
+  "w": 1920,
+  "h": 1206
+ },
+ {
+  "slug": "great-zimbabwe-tower",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Great Zimbabwe, near Masvingo, Zimbabwe",
+  "area": false,
+  "focus": 45,
+  "alt": "The conical stone tower inside the Great Enclosure at Great Zimbabwe",
+  "caption": "The conical tower, inside the Great Enclosure.",
+  "file": "Conical Tower - Great Enclosure III (33736918448).jpg",
+  "by": "Andrew Moore",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg",
+  "taken": "2019-03-26 17:08",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "zimbabwe-elephant-calf",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Matetsi, Zimbabwe",
+  "area": false,
+  "focus": 50,
+  "alt": "Elephant cow and her six-week-old calf walking on a dirt road in green bush at Matetsi in Zimbabwe",
+  "caption": "A cow and her calf, six weeks old, at Matetsi.",
+  "file": "African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+  "by": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:African_bush_elephants_(Loxodonta_africana)_female_with_six-week-old_baby.jpg",
+  "taken": "2018-03-14 17:36:52",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "zambezi-hippo",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Zambezi River, above Victoria Falls",
+  "area": false,
+  "focus": 50,
+  "alt": "Hippo in the Zambezi River with its mouth wide open",
+  "caption": "A hippo in the Zambezi. That is not a yawn.",
+  "file": "Hippopotamus in the Zambezi.jpg",
+  "by": "Bernard Gagnon",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hippopotamus_in_the_Zambezi.jpg",
+  "taken": "2017-11-19",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "zambezi-warthog",
+  "countries": [
+   "zimbabwe"
+  ],
+  "place": "Zambezi National Park, Zimbabwe",
+  "area": false,
+  "focus": 50,
+  "alt": "Warthog standing side-on in Zambezi National Park next to Victoria Falls",
+  "caption": "A warthog in Zambezi National Park, next to Victoria Falls.",
+  "file": "Facocero común (Phacochoerus africanus), parque nacional de Zambeze, Zimbabue, 2018-07-28, DD 01.jpg",
+  "by": "Diego Delso",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Facocero_com%C3%BAn_(Phacochoerus_africanus),_parque_nacional_de_Zambeze,_Zimbabue,_2018-07-28,_DD_01.jpg",
+  "taken": "2018-07-28 09:27:53",
+  "w": 1920,
+  "h": 1165
  }
 ]

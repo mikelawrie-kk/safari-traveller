@@ -1,0 +1,285 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "hwange",
+  "keyword": "hwange national park",
+  "title": "Hwange National Park: elephants, camps, fees and the road",
+  "h1": "Hwange National Park",
+  "description": "Hwange National Park in Zimbabwe: when the elephants come to the pans, which camp to use, 2026 fees, the state of the road from Victoria Falls, and what lodges cost.",
+  "card": "Elephants at the pans, which camp, and the road there.",
+  "answer": "Come to Hwange for elephants, between July and October, and give it three or four nights. The park has almost no water of its own in the dry season, so the animals gather at pans that are filled by pumps. You park next to one and wait. It is about three hours by road from Victoria Falls. An adult from abroad pays US$24 for a day visit, or US$12 a day if you sleep inside.",
+  "answerCite": [
+    "zw-hw",
+    "zw-sbtime",
+    "zw-fees"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "14,651 km²",
+          "the biggest park in Zimbabwe"
+        ],
+        [
+          "50,000",
+          "elephants, at most, in the dry season"
+        ],
+        [
+          "US$24",
+          "a day visit, or US$12 if you sleep inside"
+        ],
+        [
+          "3 hours",
+          "from Victoria Falls"
+        ]
+      ],
+      "cite": [
+        "zw-hw",
+        "zw-fees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sit at a pan"
+    },
+    {
+      "type": "p",
+      "text": "Do not race around. Find a pan with some shade, switch off and wait. By the middle of a hot day in September there can be hundreds of elephants at one waterhole. Nyamandhlovu Pan and Masuma Dam are the famous ones.",
+      "cite": [
+        "zw-hw"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "hwange-elephant-zebra",
+      "caption": "An elephant telling a zebra whose water it is, Hwange."
+    },
+    {
+      "type": "p",
+      "text": "There is more than elephant. Hwange has lion in big prides, leopard, buffalo and one of the largest groups of wild dog left in Africa. June to August is the best time to find the dogs, because they are at their dens and stay in one place.",
+      "cite": [
+        "zw-hw"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which side of the park?"
+    },
+    {
+      "type": "table",
+      "caption": "The three public camps",
+      "head": [
+        "Camp",
+        "From Victoria Falls",
+        "The road",
+        "Good for"
+      ],
+      "rows": [
+        [
+          "Main Camp",
+          "195 km, about 3 hours",
+          "Tar to the gate",
+          "A first visit, and the most waterholes"
+        ],
+        [
+          "Sinamatella",
+          "150 km, about 3 hours",
+          "Tar, then tar and gravel",
+          "The view, and fewer cars"
+        ],
+        [
+          "Robins",
+          "117 km, about 2 hours",
+          "Tar, then 60 km of gravel",
+          "The quiet west, nearest to the falls"
+        ]
+      ],
+      "cite": [
+        "zw-hwcamps"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Private lodges have their own land in or next to the park. They cost a lot more. For that you get a guide, meals and drives.",
+      "cite": [
+        "zw-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Driving yourself"
+    },
+    {
+      "type": "p",
+      "text": "You can, and people do. But ask about the road first. In December 2026 a car hire company in Victoria Falls called the highway to Hwange \"in very bad condition\" and advised a high 4x4. It is being rebuilt, and the government is aiming for September 2027.",
+      "cite": [
+        "zw-drive"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "In the park.",
+          "d": "Stay under 40 km/h, and be in camp before the gate closes at sunset."
+        },
+        {
+          "t": "Long drives inside.",
+          "d": "Leave Main Camp for Robins before 12:00, and for Sinamatella before 14:00. After that they do not let you start."
+        },
+        {
+          "t": "Fuel.",
+          "d": "Do not count on any inside. Fill up in Victoria Falls or Hwange town."
+        },
+        {
+          "t": "Rain.",
+          "d": "From November to April the tracks turn to mud."
+        }
+      ],
+      "cite": [
+        "zw-hw",
+        "zw-hwcamps",
+        "zw-drive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Hwange prices",
+      "head": [
+        "What",
+        "How much"
+      ],
+      "rows": [
+        [
+          "Adult from abroad, day visit",
+          "US$24"
+        ],
+        [
+          "Adult from abroad, sleeping inside",
+          "US$12 a day"
+        ],
+        [
+          "Foreign car",
+          "US$10 a day, or US$3 if you sleep inside"
+        ],
+        [
+          "Park campsite, up to 3 people",
+          "US$23 a night"
+        ],
+        [
+          "A small private camp, dry season 2027",
+          "From US$835 a person a night, plus fees"
+        ],
+        [
+          "The same camp in the rains",
+          "From US$467"
+        ],
+        [
+          "A top camp, June to October 2027",
+          "US$1,911 a person a night"
+        ]
+      ],
+      "cite": [
+        "zw-fees",
+        "zw-hw",
+        "zw-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "Hwange through the year",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Hwange",
+          "111222333321"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "zw-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Pack for both ends. A night in June or July drops to about 6°C, so bring gloves for the morning drive. In October it is 33°C by day.",
+      "cite": [
+        "zw-hwrain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts Zimbabwe below 1,200 metres at high risk of malaria from November to June, and Hwange lies below that. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria",
+        "zw-hwrain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the falls](/countries/zimbabwe/victoria-falls/), or [how Hwange fits a longer trip](/countries/zimbabwe/safari-itinerary/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Hwange places to stay on Safari Traveller",
+      "reserves": [
+        "Hwange National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Zimbabwe&q=Hwange",
+        "text": "See every Hwange listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Hwange National Park worth visiting?",
+      "a": "Yes. From July to October it is one of the best places in Africa to watch elephants. In the rains it is quiet and green, and you will work harder for everything.",
+      "cite": [
+        "zw-hw",
+        "zw-sbtime"
+      ]
+    },
+    {
+      "q": "What is special about Hwange National Park?",
+      "a": "The elephants at the pumped pans, up to 50,000 of them in the dry season, and its wild dogs.",
+      "cite": [
+        "zw-hw"
+      ]
+    },
+    {
+      "q": "How many elephants are in Hwange?",
+      "a": "Counts and guesses run from about 45,000 to 50,000 in the dry season. Nobody has an exact number.",
+      "cite": [
+        "zw-hw",
+        "zw-bots"
+      ]
+    },
+    {
+      "q": "How much is it to enter Hwange National Park?",
+      "a": "US$24 a day for an adult from abroad on a day visit, or US$12 a day if you sleep in the park. Pay in US dollars.",
+      "cite": [
+        "zw-fees",
+        "zw-hwcamps"
+      ]
+    },
+    {
+      "q": "Hwange or Chobe?",
+      "a": "Chobe for boats and for an easy day trip from the falls. Hwange for fewer people and a longer stay. Read about [Chobe](/countries/botswana/chobe-national-park-safari/) before you choose.",
+      "cite": []
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "checked": "2026-12-29",
+  "order": 7,
+  "hero": "great-zimbabwe-entrance",
+  "keyword": "great zimbabwe",
+  "title": "Great Zimbabwe: who built it, entry fee and how to visit",
+  "h1": "Great Zimbabwe",
+  "description": "Great Zimbabwe near Masvingo: who built the stone city and when, what to see, the entry fee, opening hours, how long you need and how to fit it into a safari.",
+  "card": "The stone city that gave the country its name.",
+  "answer": "Great Zimbabwe is a city of stone near Masvingo, built by the ancestors of the Shona from the 11th century on, over more than 300 years. The walls stand without any mortar, and the highest is 11 metres. Entry is US$15 for a visitor from abroad. Give it half a day with a guide, in the cool months from May, and sleep nearby.",
+  "answerCite": [
+    "zw-gz",
+    "zw-gzvisit"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "11 m",
+          "the highest wall"
+        ],
+        [
+          "250 m",
+          "the length of the wall round the Great Enclosure"
+        ],
+        [
+          "1986",
+          "a World Heritage Site since"
+        ],
+        [
+          "US$15",
+          "adult from abroad"
+        ]
+      ],
+      "cite": [
+        "zw-gz",
+        "zw-gzvisit"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Who built it"
+    },
+    {
+      "type": "p",
+      "text": "Africans did. People from here, the ancestors of the Shona. For many years the colonial government did not like that answer and pushed other stories. They were wrong, and the archaeology is clear.",
+      "cite": [
+        "zw-gz"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "It was a rich place. Gold and cattle paid for it, and traders carried goods from here to the coast. How many people lived here is an open question. Older books say 18,000 or more. A newer study says fewer than 10,000 at any one time.",
+      "cite": [
+        "zw-gz"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "great-zimbabwe-tower",
+      "caption": "The conical tower, inside the Great Enclosure."
+    },
+    {
+      "type": "h2",
+      "text": "What to see"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "The Hill Complex.",
+          "d": "The oldest part. It is a steep climb on stone steps, so do it first, while it is cool."
+        },
+        {
+          "t": "The Great Enclosure.",
+          "d": "The big round wall, a narrow passage inside it and the conical tower."
+        },
+        {
+          "t": "The Valley.",
+          "d": "Smaller walls where people lived."
+        },
+        {
+          "t": "The museum.",
+          "d": "The soapstone birds were found here, eight of them. You know the bird from the flag of Zimbabwe."
+        }
+      ],
+      "cite": [
+        "zw-gz",
+        "zw-gzvisit2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Before you go"
+    },
+    {
+      "type": "table",
+      "caption": "Visiting Great Zimbabwe",
+      "head": [
+        "What",
+        "What to know"
+      ],
+      "rows": [
+        [
+          "Entry",
+          "US$15 for an adult from abroad"
+        ],
+        [
+          "Hours",
+          "The museums service says 8:00 to 16:30. Others say 6:00 to 18:00. Arrive at 8:00 and be out by 16:30"
+        ],
+        [
+          "Time you need",
+          "Half a day"
+        ],
+        [
+          "From Masvingo",
+          "About 30 km"
+        ],
+        [
+          "From Harare or Bulawayo",
+          "About 4 hours each"
+        ],
+        [
+          "Best months",
+          "May to October"
+        ],
+        [
+          "Bring",
+          "Water, a hat, shoes with grip and cash in small notes"
+        ]
+      ],
+      "cite": [
+        "zw-gzvisit",
+        "zw-gzvisit2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Take a guide at the gate. Without one you will see a lot of very good walls. With one you will know who stood behind them.",
+      "cite": [
+        "zw-gzvisit2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Does it fit a safari?"
+    },
+    {
+      "type": "p",
+      "text": "Not if you are flying from camp to camp. If you are driving, yes: it lies between [Matobo](/countries/zimbabwe/matobo-national-park/) and [Gonarezhou](/countries/zimbabwe/gonarezhou-national-park/), and it breaks the road between Bulawayo and Harare. From Bulawayo allow 4 to 5 hours.",
+      "cite": [
+        "zw-drive2",
+        "zw-gzvisit"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "What was Great Zimbabwe famous for?",
+      "a": "For its stone walls, built without mortar, and for the gold trade.",
+      "cite": [
+        "zw-gz"
+      ]
+    },
+    {
+      "q": "Is Great Zimbabwe worth visiting?",
+      "a": "Yes, if you are driving through the south, or if you care about history. Do not cut a day out of Hwange for it.",
+      "cite": [
+        "zw-gzvisit"
+      ]
+    },
+    {
+      "q": "Why is it called Great Zimbabwe?",
+      "a": "The name comes from Shona words for houses of stone. There are many smaller zimbabwes in the region, so this one is the great one. The country took its name in 1980.",
+      "cite": [
+        "zw-gz"
+      ]
+    },
+    {
+      "q": "How much is it to enter Great Zimbabwe?",
+      "a": "US$15 for an adult from abroad. Ask at the gate what the guide costs.",
+      "cite": [
+        "zw-gzvisit"
+      ]
+    }
+  ]
+}
