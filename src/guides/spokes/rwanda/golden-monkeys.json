@@ -1,0 +1,222 @@
+{
+  "checked": "2026-12-29",
+  "order": 3,
+  "hero": "golden-monkey",
+  "keyword": "golden monkey trekking rwanda",
+  "title": "Golden monkey trekking in Rwanda: price, age and how it is",
+  "h1": "Golden monkeys in Rwanda",
+  "description": "Golden monkey trekking in Volcanoes National Park, Rwanda: the US$100 permit, age limit, what the walk is like, when to go, what to wear and how to photograph them.",
+  "card": "The other walk, at a fraction of the price.",
+  "answer": "Golden monkeys live in the bamboo at the foot of the volcanoes and almost nowhere else. A permit costs US$100, you must be 12, and you get up to an hour with them. The walk is usually shorter and easier than for the gorillas. Do it the day before or the day after, because both start at seven in the morning.",
+  "answerCite": [
+    "rw-acts",
+    "rw-gm"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "US$100",
+          "the permit"
+        ],
+        [
+          "12",
+          "the youngest you may be"
+        ],
+        [
+          "16",
+          "people at most in a group"
+        ],
+        [
+          "1 hour",
+          "with the monkeys"
+        ]
+      ],
+      "cite": [
+        "rw-acts",
+        "rw-gm"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it is like"
+    },
+    {
+      "type": "p",
+      "text": "A gorilla lets you look. A golden monkey has things to do. They sit still for as long as it takes to peel one bamboo shoot, and then the whole lot of them is off through the leaves and you go after them. They are bright orange on the back and round in the face, and they are not shy."
+    },
+    {
+      "type": "image",
+      "media": "volcanoes-bamboo",
+      "caption": "A ranger in the bamboo, Volcanoes National Park."
+    },
+    {
+      "type": "h2",
+      "text": "How the morning goes"
+    },
+    {
+      "type": "steps",
+      "title": "From seven",
+      "items": [
+        {
+          "t": "Be at Kinigi at seven",
+          "d": "The same office and the same time as for the gorillas."
+        },
+        {
+          "t": "Listen to the talk",
+          "d": "Then you drive to the edge of the park."
+        },
+        {
+          "t": "Walk to the bamboo",
+          "d": "It grows on the lower slopes, so there is less climbing."
+        },
+        {
+          "t": "One hour",
+          "d": "A troop can be up to about 60 monkeys. Keep looking up."
+        }
+      ],
+      "cite": [
+        "rw-acts",
+        "rw-gm"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Golden monkeys or gorillas?"
+    },
+    {
+      "type": "table",
+      "caption": "Side by side",
+      "head": [
+        "",
+        "Golden monkeys",
+        "Gorillas"
+      ],
+      "rows": [
+        [
+          "Permit",
+          "US$100",
+          "US$1,500"
+        ],
+        [
+          "Youngest",
+          "12",
+          "15"
+        ],
+        [
+          "Group",
+          "Up to 16",
+          "Up to 8"
+        ],
+        [
+          "Time with them",
+          "Up to one hour",
+          "Up to one hour"
+        ],
+        [
+          "The walk",
+          "Usually shorter and gentler",
+          "30 minutes to over 4 hours, one way"
+        ]
+      ],
+      "cite": [
+        "rw-acts",
+        "rw-trek",
+        "rw-gm"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "If you can afford both, do the monkeys first. If one of you is under 15, or does not want to spend US$1,500 on an hour, this is what that person does while the others go up the mountain.",
+      "cite": [
+        "rw-acts",
+        "rw-vol2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Photos"
+    },
+    {
+      "type": "p",
+      "text": "You will take two hundred and keep four. Set a fast shutter speed, leave the flash off and wait for one that is eating. Then put the camera down for ten minutes.",
+      "cite": [
+        "rw-gm"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go and what to wear"
+    },
+    {
+      "type": "p",
+      "text": "You can go all year. The paths are drier from June to September and from December to February. Wear walking shoes that can take mud, long sleeves and a rain jacket.",
+      "cite": [
+        "rw-gm"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "You can also see them in Uganda, at Mgahinga, where it costs US$60.",
+      "cite": [
+        "rw-gmug"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Rwanda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "More about [the park](/countries/rwanda/volcanoes-national-park/) and [the gorilla day](/countries/rwanda/gorilla-trekking/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is golden monkey trekking in Rwanda?",
+      "a": "US$100 a person for visitors from abroad. A car to Kinigi and on to the start of the walk is extra.",
+      "cite": [
+        "rw-acts"
+      ]
+    },
+    {
+      "q": "How much does it cost to trek with the golden monkeys in Mgahinga National Park?",
+      "a": "US$60 for the visit, on the Ugandan side of the same volcanoes.",
+      "cite": [
+        "rw-gmug"
+      ]
+    },
+    {
+      "q": "Can you do golden monkeys and gorillas on the same day?",
+      "a": "No. Both start at seven in the morning. Plan two mornings.",
+      "cite": [
+        "rw-acts",
+        "rw-trek"
+      ]
+    },
+    {
+      "q": "Can you wear white in Rwanda?",
+      "a": "Nobody will stop you, but it will not be white for long. There is no rule about colours for the walks. Green, brown and khaki hide the mud.",
+      "cite": [
+        "rw-dress"
+      ]
+    },
+    {
+      "q": "Is Rwanda gorilla trekking worth it?",
+      "a": "That is the bigger question, and the bigger bill. We answer it on the page about [gorilla trekking](/countries/rwanda/gorilla-trekking/).",
+      "cite": []
+    }
+  ]
+}

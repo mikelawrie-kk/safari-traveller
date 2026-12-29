@@ -1,0 +1,237 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "kigali-view",
+  "keyword": "things to do in kigali",
+  "title": "Things to do in Kigali before or after a safari",
+  "h1": "Things to do in Kigali",
+  "description": "What to do in Kigali with one day: the Genocide Memorial and its rules, Nyamirambo, the market, art and museums, opening hours, the monthly closed morning, safety.",
+  "card": "One day, done properly.",
+  "answer": "Go to the Kigali Genocide Memorial first, and give it at least an hour and a half. It is free and open from 9:00 to 17:00. Then walk through Nyamirambo with the women's centre, or see the market at Kimironko and the art at Inema. One full day is enough. Do not arrive on the last Saturday of the month expecting to do things in the morning.",
+  "answerCite": [
+    "rw-kig"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "1,500 m",
+          "above the sea, so the nights are cool"
+        ],
+        [
+          "11 km",
+          "from the airport to the centre"
+        ],
+        [
+          "Free",
+          "to enter the Genocide Memorial"
+        ],
+        [
+          "12",
+          "the youngest allowed in there"
+        ]
+      ],
+      "cite": [
+        "rw-rain",
+        "rw-kig"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Genocide Memorial"
+    },
+    {
+      "type": "p",
+      "text": "More than 250,000 people are buried here. They were killed in the genocide of 1994. The rooms tell you how it started, what happened and who they were, with their photographs. It is hard, and you should go. You will understand the country better for it, and the people you meet.",
+      "cite": [
+        "rw-kig2",
+        "rw-kig"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Hours.",
+          "d": "9:00 to 17:00, last entry at 16:00. On the last Saturday of the month it opens at 13:00. Closed on Christmas Day and New Year's Day."
+        },
+        {
+          "t": "Price.",
+          "d": "Free. The audio guide is US$20 or US$30, and it is worth it."
+        },
+        {
+          "t": "Behaviour.",
+          "d": "Do not walk on the graves. No photos inside. Dress as you would for a funeral."
+        },
+        {
+          "t": "Children.",
+          "d": "Not under 12."
+        },
+        {
+          "t": "After.",
+          "d": "Plan nothing loud for the hour that follows."
+        }
+      ],
+      "cite": [
+        "rw-kig"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kigali-memorial-view",
+      "caption": "Kigali seen from the gardens of the Genocide Memorial."
+    },
+    {
+      "type": "h2",
+      "text": "The rest of the day"
+    },
+    {
+      "type": "table",
+      "caption": "What else, and when it is open",
+      "head": [
+        "Place",
+        "What it is",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "Nyamirambo",
+          "An old, busy part of town. The women's centre walks you through it and gives you lunch",
+          "Book by phone or email"
+        ],
+        [
+          "Kimironko market",
+          "Fruit, cloth, crafts",
+          "Bring cash"
+        ],
+        [
+          "Inema Arts Center",
+          "Painters at work, and a café",
+          "Free. To 20:00 in the week, to 14:00 at the weekend"
+        ],
+        [
+          "Kandt House",
+          "A small museum about the time before and under the Germans",
+          "RWF 15,000, about US$10"
+        ],
+        [
+          "Rwanda Art Museum",
+          "Art in the old presidential palace, near the airport",
+          "RWF 15,000, about US$10"
+        ]
+      ],
+      "cite": [
+        "rw-kig"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "If you only have half a day"
+    },
+    {
+      "type": "p",
+      "text": "On the day you land, put your bag down, eat something and be at the memorial by half past two. Then go to Inema, and to bed. The gorillas start early. On the day you fly home, go to the memorial at nine and have lunch in Nyamirambo.",
+      "cite": [
+        "rw-kig"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The closed morning"
+    },
+    {
+      "type": "p",
+      "text": "On the last Saturday of every month the whole country cleans up together. It is called umuganda. Most things are shut from about 7:00 to 11:00 and cars are kept off the road until about midday. If you must drive to the gorillas that morning, ask your driver how he plans to do it.",
+      "cite": [
+        "rw-kig"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The week after 7 April is a week of mourning. The memorial is normally closed on the morning of the 7th. Keep your voice down and leave the party for another week.",
+      "cite": [
+        "rw-uksafe",
+        "rw-kig"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kigali-convention",
+      "caption": "Kigali from the air."
+    },
+    {
+      "type": "h2",
+      "text": "Is it safe?"
+    },
+    {
+      "type": "p",
+      "text": "The British government calls crime relatively low, but bags do get snatched, so do not walk about at night. Take a taxi you have booked. The motorbike taxis have accidents.",
+      "cite": [
+        "rw-uksafe"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Leave plastic bags at home.",
+          "d": "They are banned, and taken off you at the airport."
+        },
+        {
+          "t": "Leave the vape at home too.",
+          "d": "Vapes and e-cigarettes are banned, even for yourself."
+        },
+        {
+          "t": "Do not photograph government buildings, soldiers or the airport.",
+          "d": "It is against the law."
+        }
+      ],
+      "cite": [
+        "rw-uksafe",
+        "rw-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "From here it is 2 to 2.5 hours to [the gorillas](/countries/rwanda/gorilla-trekking/) and about 2.5 to [Akagera](/countries/rwanda/akagera-national-park/). [See the places to stay in Kigali](/search/?country=Rwanda&q=Kigali) on Safari Traveller.",
+      "cite": [
+        "rw-drive2"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Kigali worth visiting for tourists?",
+      "a": "For one day, yes, and mainly for the memorial. It is a clean, hilly, easy town. After that the forest is waiting.",
+      "cite": []
+    },
+    {
+      "q": "What do tourists do in Rwanda?",
+      "a": "Most come for the gorillas, two hours or so from here. Many add chimpanzees in Nyungwe, big game in Akagera or a night on Lake Kivu.",
+      "cite": [
+        "rw-drive2"
+      ]
+    },
+    {
+      "q": "Can I wear shorts in Kigali?",
+      "a": "In town, yes. Not at the memorial, where you should cover up a bit more.",
+      "cite": []
+    },
+    {
+      "q": "Is it safe for US citizens to travel to Rwanda?",
+      "a": "Their government says reconsider travel, level 3 of 4, for crime, unrest and health. It says do not go within 10 km of the Congo border.",
+      "cite": [
+        "rw-us"
+      ]
+    }
+  ]
+}

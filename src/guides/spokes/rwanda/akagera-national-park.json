@@ -1,0 +1,278 @@
+{
+  "checked": "2026-12-29",
+  "order": 4,
+  "hero": "akagera-impala",
+  "keyword": "akagera national park",
+  "title": "Akagera National Park, Rwanda: fees, animals, how to go",
+  "h1": "Akagera National Park",
+  "description": "Akagera in Rwanda: what it costs to enter, the drive from Kigali, lion, elephant and hippo, the boat on Lake Ihema, driving yourself, lodges and the best months.",
+  "card": "Lion and lakes, two and a half hours from Kigali.",
+  "answer": "Akagera is the only big game park in Rwanda: lakes, papyrus and grass hills along the border with Tanzania, 2.5 to 3 hours by road from Kigali. You can see lion, elephant, buffalo, giraffe and a lot of hippo. It costs US$100 for one night, US$150 for two and US$200 for three. Stay two nights and take the boat.",
+  "answerCite": [
+    "rw-ak",
+    "rw-akfee"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "1,122 km²",
+          "size of the park"
+        ],
+        [
+          "70",
+          "lions, about"
+        ],
+        [
+          "150",
+          "elephants, at least"
+        ],
+        [
+          "Nearly 500",
+          "kinds of bird"
+        ]
+      ],
+      "cite": [
+        "rw-ak"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The park that came back"
+    },
+    {
+      "type": "p",
+      "text": "There were no lions left here. Seven were brought in in 2015 and two more in 2017, and now there are about 70. The park also has about 60 leopards and 3,300 buffalo. It is not the Serengeti. You may drive for an hour and see nothing but impala.",
+      "cite": [
+        "rw-ak"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "akagera-lake",
+      "caption": "Grass, water and sky: Akagera."
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "For a visitor from abroad, 2026 and 2027",
+      "head": [
+        "What",
+        "Adult",
+        "Child of 6 to 12"
+      ],
+      "rows": [
+        [
+          "One day or one night",
+          "US$100",
+          "US$50"
+        ],
+        [
+          "Two nights",
+          "US$150",
+          "US$75"
+        ],
+        [
+          "Three nights",
+          "US$200",
+          "US$100"
+        ],
+        [
+          "Boat on Lake Ihema",
+          "US$35",
+          "US$20"
+        ],
+        [
+          "Boat at sunset",
+          "US$45",
+          "US$30"
+        ],
+        [
+          "Night drive",
+          "US$40",
+          "US$25"
+        ],
+        [
+          "Guide in your own car, half a day",
+          "US$25",
+          ""
+        ],
+        [
+          "Park car with driver and guide, half a day",
+          "US$200 for up to 7 people",
+          ""
+        ]
+      ],
+      "cite": [
+        "rw-akfee"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A second and a third night cost US$50 each, so staying longer is the bargain here. Two nights in Akagera also bring the gorilla permit down from US$1,500 to US$1,050 between November and May. That saves more than the park costs you.",
+      "cite": [
+        "rw-akfee",
+        "rw-permit"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The boat"
+    },
+    {
+      "type": "p",
+      "text": "The boat on Lake Ihema takes about an hour, past hippo and crocodile and more birds than you can write down. It leaves at 7:30, 9:00, 15:00 and 16:30. A shoebill has been seen here, but do not come for that.",
+      "cite": [
+        "rw-ak"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "akagera-fish-eagle",
+      "caption": "A fish eagle in the shallows, Akagera."
+    },
+    {
+      "type": "h2",
+      "text": "Driving yourself"
+    },
+    {
+      "type": "p",
+      "text": "You may, in your own or a hired 4x4. Take a park guide on the first day. A guide costs US$25 for half a day and finds the lions you would have driven past.",
+      "cite": [
+        "rw-ak",
+        "rw-akfee"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Do not wear dark blue or black. Tsetse flies love both.",
+      "cite": [
+        "rw-dress2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "North or south?"
+    },
+    {
+      "type": "p",
+      "text": "The south has the big lakes, the boat and most of the places to sleep. The north is open and quiet. If you have two nights, sleep in the south and give one whole day to the north.",
+      "cite": [
+        "rw-ak"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where to sleep"
+    },
+    {
+      "type": "table",
+      "caption": "What a night costs",
+      "head": [
+        "Place",
+        "Price",
+        "Where"
+      ],
+      "rows": [
+        [
+          "Park campsite",
+          "US$25 a person",
+          "In the park"
+        ],
+        [
+          "Ruzizi Tented Lodge or Karenge Bush Camp, all meals",
+          "US$227 to US$258 a person",
+          "Ruzizi on Lake Ihema, Karenge further north"
+        ],
+        [
+          "Magashi, everything in it",
+          "From about US$800 a person",
+          "In the north"
+        ]
+      ],
+      "cite": [
+        "rw-aklodge",
+        "rw-akfee",
+        "rw-ak"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "Akagera month by month",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Akagera",
+          "331123333222"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "rw-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Rwanda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Put it before [the gorillas](/countries/rwanda/gorilla-trekking/), so that your permit gets cheaper. [See the places to stay in Akagera](/search/?country=Rwanda&q=Akagera) on Safari Traveller."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much money to visit Akagera National Park?",
+      "a": "US$100 a person for one day or night, US$150 for two nights. Add US$35 for the boat. A private three-day trip was listed at US$770 a person in December 2026.",
+      "cite": [
+        "rw-akfee",
+        "rw-sbtours"
+      ]
+    },
+    {
+      "q": "Is Akagera National Park worth it?",
+      "a": "If you are in Rwanda for the gorillas, yes. It is close, it is quiet and it can take US$450 off your permit. If you only want big game, go to [Kenya](/countries/kenya/) or [Tanzania](/countries/tanzania/).",
+      "cite": [
+        "rw-permit",
+        "rw-ak"
+      ]
+    },
+    {
+      "q": "How far is it from Kigali to Akagera National Park?",
+      "a": "About 110 km, or 2.5 to 3 hours to the gate in the south. A day trip means five to six hours on the road.",
+      "cite": [
+        "rw-ak"
+      ]
+    },
+    {
+      "q": "What animals are in Akagera National Park?",
+      "a": "Lion, leopard, elephant, buffalo, giraffe, zebra, hippo and crocodile, and nearly 500 kinds of bird.",
+      "cite": [
+        "rw-ak"
+      ]
+    }
+  ]
+}

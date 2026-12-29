@@ -1,0 +1,232 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "nyungwe-forest",
+  "keyword": "nyungwe national park",
+  "title": "Nyungwe National Park: chimpanzees, canopy walk and fees",
+  "h1": "Nyungwe National Park",
+  "description": "Nyungwe in Rwanda: what chimpanzee trekking and the canopy walk cost, age limits, the long drive from Kigali, safety near the border, lodges and the best months.",
+  "card": "Chimpanzees, a bridge in the trees and a long drive.",
+  "answer": "Nyungwe is a big mountain rainforest in the south-west of Rwanda, 5 to 6 hours by road from Kigali. People come for the chimpanzees, for US$150, and for a 160-metre bridge above the trees, for US$40. The park fee is on top: US$100 for one night. Stay two nights. The chance of seeing chimpanzees is better at Kibale in Uganda, so come here for the forest.",
+  "answerCite": [
+    "rw-ny",
+    "rw-ny2",
+    "rw-chimp"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "1,019 km²",
+          "of rainforest"
+        ],
+        [
+          "13",
+          "kinds of monkey and ape"
+        ],
+        [
+          "US$150",
+          "to see chimpanzees"
+        ],
+        [
+          "5 to 6 hours",
+          "by road from Kigali"
+        ]
+      ],
+      "cite": [
+        "rw-ny",
+        "rw-chimp",
+        "rw-ny2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "For a visitor from abroad",
+      "head": [
+        "What",
+        "Price",
+        "Youngest"
+      ],
+      "rows": [
+        [
+          "Park entry, one night",
+          "US$100",
+          ""
+        ],
+        [
+          "Two nights",
+          "US$150",
+          ""
+        ],
+        [
+          "Three nights",
+          "US$200",
+          ""
+        ],
+        [
+          "Chimpanzees",
+          "US$150",
+          "15"
+        ],
+        [
+          "A whole day with chimpanzees that are still getting used to people",
+          "US$200",
+          "15"
+        ],
+        [
+          "The canopy walk",
+          "US$40",
+          "6"
+        ],
+        [
+          "Colobus monkeys",
+          "US$40",
+          "Ask"
+        ]
+      ],
+      "cite": [
+        "rw-chimp",
+        "rw-cost",
+        "rw-ny3"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "So one night with chimpanzees is US$250 a person before you have slept or eaten. The park does not take cash. Pay before you go.",
+      "cite": [
+        "rw-chimp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The chimpanzees"
+    },
+    {
+      "type": "p",
+      "text": "Eight people at most may visit each group in a day, and there are three groups. The start time depends on where they are, so ask the evening before. You may not see them. Nobody publishes the odds. One company says you must be 16, and the others say 15, so get it in writing for a teenager.",
+      "cite": [
+        "rw-chimp",
+        "rw-ny3"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "nyungwe-tea",
+      "caption": "Picking tea at the edge of the Nyungwe forest."
+    },
+    {
+      "type": "h2",
+      "text": "The bridge in the trees"
+    },
+    {
+      "type": "p",
+      "text": "The canopy walk is 160 metres long and hangs up to 70 metres above the ground. You walk to it from Uwinka with a guide, and the whole outing takes two to three hours. It moves. If you do not like heights, you will know that by the third step.",
+      "cite": [
+        "rw-ny",
+        "rw-ny3"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "p",
+      "text": "The road is tarred and winds through hills all the way. Do not drive it there and back in two days. On the way back, or on the way to the gorillas, sleep a night at Lake Kivu: Karongi is two to three hours from the forest.",
+      "cite": [
+        "rw-drive2",
+        "rw-kiv2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "nyungwe-road",
+      "caption": "The road through Nyungwe."
+    },
+    {
+      "type": "h2",
+      "text": "Is it safe?"
+    },
+    {
+      "type": "p",
+      "text": "Most visits are quiet. You should still know this. In June 2023 gunmen fired at a bus on the road through the forest, between Nyamagabe and Rusizi, and killed two people. The British government advises against all but essential travel to parts of Rusizi, the district west of the forest, within 10 km of the Congo. Kamembe Airport, the quick way in, is inside that area.",
+      "cite": [
+        "rw-ukregion",
+        "rw-uk"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Ask where your lodge is and where your walk starts, and how far that is from the border. Then ask your insurer if he pays there."
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "p",
+      "text": "June to September is the main dry season and December to February the short one. It is a rainforest, so it rains then too. The town of Cyangugu, west of the park, gets 10 mm in July and 170 mm in March.",
+      "cite": [
+        "rw-ny2",
+        "rw-rain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Rwanda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Want chimpanzees above everything? Read about [Kibale in Uganda](/countries/uganda/chimpanzee-trekking/). Going on to [Lake Kivu](/countries/rwanda/lake-kivu/)? It is on the way to [the gorillas](/countries/rwanda/gorilla-trekking/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does it cost to visit Nyungwe National Park?",
+      "a": "US$100 a person for one night, then US$150 for chimpanzees or US$40 for the canopy walk. Three-day private trips from Kigali were listed from US$567, and from US$1,320 with chimpanzees, in December 2026.",
+      "cite": [
+        "rw-chimp",
+        "rw-ny3",
+        "rw-sbtours"
+      ]
+    },
+    {
+      "q": "What is unique about Nyungwe National Park?",
+      "a": "It is one of the oldest mountain rainforests in Africa and has been a World Heritage Site since 2023. It has 13 kinds of monkey and ape and about 300 kinds of bird.",
+      "cite": [
+        "rw-ny"
+      ]
+    },
+    {
+      "q": "Can I go chimpanzee trekking in Nyungwe National Park?",
+      "a": "Yes, from the age of 15, for US$150 plus the park fee. Eight people a day may visit each group, so book early.",
+      "cite": [
+        "rw-chimp"
+      ]
+    },
+    {
+      "q": "How long is the Nyungwe canopy walk?",
+      "a": "The bridge is 160 metres long. With the walk to it and back you need two to three hours.",
+      "cite": [
+        "rw-ny",
+        "rw-ny3"
+      ]
+    }
+  ]
+}

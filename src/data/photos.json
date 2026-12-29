@@ -3182,5 +3182,347 @@
   "taken": "2020-03-28",
   "w": 1920,
   "h": 1281
+ },
+ {
+  "slug": "volcanoes-bamboo",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": false,
+  "focus": 45,
+  "alt": "Park ranger standing between tall bamboo stems in Volcanoes National Park",
+  "caption": "A ranger in the bamboo, Volcanoes National Park.",
+  "file": "A Park ranger with AK-47 Machine gun in a bamboo forest , Volcanoes National Park Rwanda. Emmanuel Kwizera.jpg",
+  "by": "Emmanuel Kwizera",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_Park_ranger_with_AK-47_Machine_gun_in_a_bamboo_forest_,_Volcanoes_National_Park_Rwanda._Emmanuel_Kwizera.jpg",
+  "taken": "2019-12-01 11:29:55",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "volcanoes-chameleon",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": false,
+  "focus": 45,
+  "alt": "Green and brown rough chameleon walking along a thin branch",
+  "caption": "A rough chameleon in Volcanoes National Park.",
+  "file": "Rough chameleon (Trioceros rudis).jpg",
+  "by": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rough_chameleon_(Trioceros_rudis).jpg",
+  "taken": "2016-10-27 10:57:08",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "volcanoes-gorilla-yawn",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": true,
+  "focus": 50,
+  "alt": "Female mountain gorilla lying on her back in the leaves with her mouth open",
+  "caption": "A gorilla having a good yawn, Volcanoes National Park.",
+  "file": "Mountain gorilla (Gorilla beringei beringei) female yawn.jpg",
+  "by": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_yawn.jpg",
+  "taken": "2016-10-26 10:14:53",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "volcanoes-gorilla-eyes",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": false,
+  "focus": 50,
+  "alt": "Close view of the brown eyes of a mountain gorilla",
+  "caption": "This is how they look back at you.",
+  "file": "Mountain gorilla (Gorilla beringei beringei) eyes.jpg",
+  "by": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_eyes.jpg",
+  "taken": "2016-10-26 11:08:38",
+  "w": 1920,
+  "h": 960
+ },
+ {
+  "slug": "kinigi-fields",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kinigi, Rwanda",
+  "area": false,
+  "focus": 60,
+  "alt": "Green fields at Kinigi under a blue sky with white clouds",
+  "caption": "The fields at Kinigi, where the gorilla walks start.",
+  "file": "Kinigi Landscape View.jpg",
+  "by": "Mrbobax",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kinigi_Landscape_View.jpg",
+  "taken": "2020-07-31 18:23:33",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "akagera-impala",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Akagera National Park, Rwanda",
+  "area": true,
+  "focus": 50,
+  "alt": "Impala and a zebra standing on short green grass at Akagera",
+  "caption": "Impala and a zebra in Akagera.",
+  "file": "ANTELLOPE4.jpg",
+  "by": "Wood Wildlife Photography",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ANTELLOPE4.jpg",
+  "taken": "2024-05-01 12:20:58",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "akagera-lake",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Akagera National Park, Rwanda",
+  "area": false,
+  "focus": 65,
+  "alt": "Yellow grass and blue water under small white clouds at Akagera",
+  "caption": "Grass, water and sky: Akagera.",
+  "file": "Akagera National Park Rwanda.jpg",
+  "by": "Emery045",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Akagera_National_Park_Rwanda.jpg",
+  "taken": "2020-07-23",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "akagera-fish-eagle",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Akagera National Park, Rwanda",
+  "area": false,
+  "focus": 55,
+  "alt": "African fish eagle standing in shallow water with its reflection",
+  "caption": "A fish eagle in the shallows, Akagera.",
+  "file": "African Fish Eagle, Akagera National Park, Rwanda 2.jpg",
+  "by": "KJ",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:African_Fish_Eagle,_Akagera_National_Park,_Rwanda_2.jpg",
+  "taken": "2021-05-01",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "nyungwe-forest",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Nyungwe National Park, Rwanda",
+  "area": true,
+  "focus": 55,
+  "alt": "Forested hills behind green tea fields at Cyamudongo in Nyungwe",
+  "caption": "Tea in front, forest behind: Cyamudongo, part of Nyungwe.",
+  "file": "Cyamudongo forest.jpg",
+  "by": "Wood Wildlife Photography",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyamudongo_forest.jpg",
+  "taken": "2023-03-04 14:56:25",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "nyungwe-tea",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Nyungwe National Park, Rwanda",
+  "area": false,
+  "focus": 65,
+  "alt": "Two tea pickers in bright headscarves in a tea field below the forest",
+  "caption": "Picking tea at the edge of the Nyungwe forest.",
+  "file": "Tea plantation ol.jpg",
+  "by": "Wood Wildlife Photography",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tea_plantation_ol.jpg",
+  "taken": "2023-03-04 15:24:27",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "nyungwe-road",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Nyungwe National Park, Rwanda",
+  "area": false,
+  "focus": 70,
+  "alt": "Tar road running into thick green forest",
+  "caption": "The road through Nyungwe.",
+  "file": "Nyungwe road.jpg",
+  "by": "Muhirehussein12",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nyungwe_road.jpg",
+  "taken": "2024-07-08 10:42:32",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "kivu-karongi",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Karongi, Lake Kivu, Rwanda",
+  "area": false,
+  "focus": 55,
+  "alt": "Green hills and still water of Lake Kivu seen from a hill at Karongi",
+  "caption": "Lake Kivu from a hotel on the hill at Karongi.",
+  "file": "View from St-Jean Hotel.jpg",
+  "by": "François Terrier",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:View_from_St-Jean_Hotel.jpg",
+  "taken": "2011-10-30 09:06:32",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "kivu-boat",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Lake Kivu, Rwanda",
+  "area": false,
+  "focus": 65,
+  "alt": "Small boat far out on Lake Kivu with mountains behind",
+  "caption": "A small boat on Lake Kivu, near Rubavu.",
+  "file": "Men ride a boat in Kivu Lake in Rubavu District, Rwanda. Emmanuel Kwizera.jpg",
+  "by": "Emmanuel Kwizera",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Men_ride_a_boat_in_Kivu_Lake_in_Rubavu_District,_Rwanda._Emmanuel_Kwizera.jpg",
+  "taken": "2018-11-06 15:11:28",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "kivu-trail",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Lake Kivu, Rwanda",
+  "area": false,
+  "focus": 60,
+  "alt": "Narrow stony track along a hillside between trees on the Congo Nile Trail",
+  "caption": "The Congo Nile Trail getting narrower.",
+  "file": "Congo-Nile trail getting narrower.jpg",
+  "by": "François Terrier",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Congo-Nile_trail_getting_narrower.jpg",
+  "taken": "2012-02-29 13:41:35",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "kigali-view",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kigali, Rwanda",
+  "area": true,
+  "focus": 55,
+  "alt": "The centre of Kigali on a hill seen from another hill",
+  "caption": "Kigali from one of its many hills.",
+  "file": "Kigali in the distance (32964431833).jpg",
+  "by": "Francisco Anzola",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kigali_in_the_distance_(32964431833).jpg",
+  "taken": "2017-04-01 10:00",
+  "w": 1920,
+  "h": 1277
+ },
+ {
+  "slug": "kigali-memorial-view",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kigali, Rwanda",
+  "area": false,
+  "focus": 55,
+  "alt": "Garden of the Kigali Genocide Memorial with the city on the hill behind",
+  "caption": "Kigali seen from the gardens of the Genocide Memorial.",
+  "file": "Kigali seen from the Genocide Memorial.jpg",
+  "by": "Jenny Paul",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Kigali_seen_from_the_Genocide_Memorial.jpg",
+  "taken": "2018-06-29 13:39:48",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "kigali-convention",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kigali, Rwanda",
+  "area": false,
+  "focus": 50,
+  "alt": "Kigali from the air with green roundabouts and the round convention centre",
+  "caption": "Kigali from the air.",
+  "file": "An aerial of Kigali Convention Center on June 19, 2019. Photo by Emmanuel Kwizera.jpg",
+  "by": "Emmanuel Kwizera",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:An_aerial_of_Kigali_Convention_Center_on_June_19,_2019._Photo_by_Emmanuel_Kwizera.jpg",
+  "taken": "2019-06-19 17:32:08",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "rwanda-road",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Rwanda",
+  "area": false,
+  "focus": 45,
+  "alt": "People walking on a dirt road between banana plants, one woman with bananas on her head",
+  "caption": "A road in Rwanda.",
+  "file": "HO2A0133.jpg",
+  "by": "Rogerirakoze",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:HO2A0133.jpg",
+  "taken": "2024-10-01 16:33:22",
+  "w": 1920,
+  "h": 1280
  }
 ]

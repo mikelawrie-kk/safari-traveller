@@ -1,0 +1,284 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "kinigi-fields",
+  "keyword": "best time to visit rwanda",
+  "title": "Best time to visit Rwanda for gorillas and safari, by month",
+  "h1": "Best time to visit Rwanda",
+  "description": "The best time to visit Rwanda: month-by-month ratings for the gorillas and Akagera, rain near the volcanoes, temperatures and the months when the permit is cheaper.",
+  "card": "Every month rated, and when it is cheaper.",
+  "answer": "June to September. Those are the dry months, and June, July and August are the best for the gorillas. January and February are good too, and from November to May the gorilla permit can cost US$1,050 and not US$1,500. That makes January and February the clever months. Stay away in April, when it rains most.",
+  "answerCite": [
+    "rw-sbtime",
+    "rw-permit",
+    "rw-rain"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "Rwanda month by month",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Rwanda overall",
+          "221113333212"
+        ],
+        [
+          "Volcanoes, gorillas",
+          "221113332112"
+        ],
+        [
+          "Akagera, big game",
+          "331123333222"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "rw-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There is no rating for Nyungwe. It is a rainforest, and it is driest from June to September.",
+      "cite": [
+        "rw-sbtime",
+        "rw-ny2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "volcanoes-gorilla-eyes",
+      "caption": "This is how they look back at you."
+    },
+    {
+      "type": "h2",
+      "text": "Rain near the gorillas"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain in Musanze, below the volcanoes, in millimetres",
+      "unit": " mm",
+      "items": [
+        [
+          "January",
+          70
+        ],
+        [
+          "February",
+          95
+        ],
+        [
+          "March",
+          140
+        ],
+        [
+          "April",
+          175
+        ],
+        [
+          "May",
+          150
+        ],
+        [
+          "June",
+          40
+        ],
+        [
+          "July",
+          15
+        ],
+        [
+          "August",
+          50
+        ],
+        [
+          "September",
+          125
+        ],
+        [
+          "October",
+          160
+        ],
+        [
+          "November",
+          145
+        ],
+        [
+          "December",
+          85
+        ]
+      ],
+      "note": "September is rated excellent for the country, but in the mountains the rain has already started.",
+      "cite": [
+        "rw-rain",
+        "rw-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How hot, how cold"
+    },
+    {
+      "type": "table",
+      "caption": "Average day and night",
+      "head": [
+        "Place",
+        "Day",
+        "Night"
+      ],
+      "rows": [
+        [
+          "Kigali",
+          "26 to 29°C",
+          "16 to 17°C"
+        ],
+        [
+          "Musanze, near the gorillas",
+          "23 to 25°C",
+          "11 to 13°C"
+        ],
+        [
+          "Cyangugu, near Nyungwe",
+          "25 to 27°C",
+          "14 to 16°C"
+        ]
+      ],
+      "cite": [
+        "rw-rain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "It hardly changes in the year. What changes is the mud.",
+      "cite": [
+        "rw-rain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The year in one table"
+    },
+    {
+      "type": "table",
+      "caption": "What you get, and what it does to the price",
+      "head": [
+        "Months",
+        "What it is like",
+        "The gorilla permit"
+      ],
+      "rows": [
+        [
+          "January and February",
+          "The short dry time",
+          "US$1,050 with two nights in another park"
+        ],
+        [
+          "March to May",
+          "The long rains, April the worst",
+          "US$1,050 with two nights in another park"
+        ],
+        [
+          "June to September",
+          "Dry, and the busiest",
+          "US$1,500. Book six to twelve months ahead"
+        ],
+        [
+          "October",
+          "Rain",
+          "US$1,500"
+        ],
+        [
+          "November and December",
+          "Rain, then drier",
+          "US$1,050 with two nights in another park"
+        ]
+      ],
+      "cite": [
+        "rw-sbtime",
+        "rw-permit",
+        "rw-rain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Our pick"
+    },
+    {
+      "type": "p",
+      "text": "January or February. Do Akagera first, when it is at its best, and then walk to the gorillas with US$450 still in your pocket. You may get wet. You may get wet in July as well.",
+      "cite": [
+        "rw-sbtime",
+        "rw-permit"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One date to know: 7 April is Genocide Memorial Day, and a week of national mourning follows. Come with respect, or come later in the month.",
+      "cite": [
+        "rw-uksafe"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Rwanda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the routes](/countries/rwanda/safari-itinerary/) or [what it costs](/countries/rwanda/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you wear blue in Rwanda?",
+      "a": "Yes. There is no rule about colours for the gorillas. In Akagera leave dark blue and black in the bag, because tsetse flies like them.",
+      "cite": [
+        "rw-dress",
+        "rw-dress2"
+      ]
+    },
+    {
+      "q": "How many days do you need in Rwanda?",
+      "a": "Three for the gorillas. Seven if you want Akagera, the lake or Nyungwe as well.",
+      "cite": [
+        "rw-drive"
+      ]
+    },
+    {
+      "q": "Is it safe for Americans to travel to Rwanda right now?",
+      "a": "On 29 December 2026 their government said reconsider travel, level 3 of 4. It has a do-not-travel zone of 10 km along the Congo border.",
+      "cite": [
+        "rw-us"
+      ]
+    },
+    {
+      "q": "Is it better to go to Rwanda or Uganda to see gorillas?",
+      "a": "Rwanda is quicker, Uganda is cheaper. We put them [side by side](/countries/uganda/uganda-or-rwanda-gorillas/).",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "What is the rainy season in Rwanda?",
+      "a": "There are two: March to May, and October to November. In the mountains it starts in September.",
+      "cite": [
+        "rw-sbtime",
+        "rw-rain"
+      ]
+    }
+  ]
+}

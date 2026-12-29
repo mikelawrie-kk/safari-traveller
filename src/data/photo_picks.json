@@ -2142,5 +2142,239 @@
   "caption": "The road ahead, Kidepo.",
   "by": "Busfra",
   "focus": 60
+ },
+ {
+  "slug": "volcanoes-bamboo",
+  "file": "A Park ranger with AK-47 Machine gun in a bamboo forest , Volcanoes National Park Rwanda. Emmanuel Kwizera.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": false,
+  "alt": "Park ranger standing between tall bamboo stems in Volcanoes National Park",
+  "caption": "A ranger in the bamboo, Volcanoes National Park.",
+  "by": "Emmanuel Kwizera",
+  "focus": 45
+ },
+ {
+  "slug": "volcanoes-chameleon",
+  "file": "Rough chameleon (Trioceros rudis).jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": false,
+  "alt": "Green and brown rough chameleon walking along a thin branch",
+  "caption": "A rough chameleon in Volcanoes National Park.",
+  "by": "Charles J. Sharp",
+  "focus": 45
+ },
+ {
+  "slug": "volcanoes-gorilla-yawn",
+  "file": "Mountain gorilla (Gorilla beringei beringei) female yawn.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": true,
+  "alt": "Female mountain gorilla lying on her back in the leaves with her mouth open",
+  "caption": "A gorilla having a good yawn, Volcanoes National Park.",
+  "by": "Charles J. Sharp",
+  "focus": 50
+ },
+ {
+  "slug": "volcanoes-gorilla-eyes",
+  "file": "Mountain gorilla (Gorilla beringei beringei) eyes.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Volcanoes National Park, Rwanda",
+  "area": false,
+  "alt": "Close view of the brown eyes of a mountain gorilla",
+  "caption": "This is how they look back at you.",
+  "by": "Charles J. Sharp",
+  "focus": 50
+ },
+ {
+  "slug": "kinigi-fields",
+  "file": "Kinigi Landscape View.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kinigi, Rwanda",
+  "area": false,
+  "alt": "Green fields at Kinigi under a blue sky with white clouds",
+  "caption": "The fields at Kinigi, where the gorilla walks start.",
+  "by": "Mrbobax",
+  "focus": 60
+ },
+ {
+  "slug": "akagera-impala",
+  "file": "ANTELLOPE4.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Akagera National Park, Rwanda",
+  "area": true,
+  "alt": "Impala and a zebra standing on short green grass at Akagera",
+  "caption": "Impala and a zebra in Akagera.",
+  "by": "Wood Wildlife Photography",
+  "focus": 50
+ },
+ {
+  "slug": "akagera-lake",
+  "file": "Akagera National Park Rwanda.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Akagera National Park, Rwanda",
+  "area": false,
+  "alt": "Yellow grass and blue water under small white clouds at Akagera",
+  "caption": "Grass, water and sky: Akagera.",
+  "by": "Emery045",
+  "focus": 65
+ },
+ {
+  "slug": "akagera-fish-eagle",
+  "file": "African Fish Eagle, Akagera National Park, Rwanda 2.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Akagera National Park, Rwanda",
+  "area": false,
+  "alt": "African fish eagle standing in shallow water with its reflection",
+  "caption": "A fish eagle in the shallows, Akagera.",
+  "by": "KJ",
+  "focus": 55
+ },
+ {
+  "slug": "nyungwe-forest",
+  "file": "Cyamudongo forest.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Nyungwe National Park, Rwanda",
+  "area": true,
+  "alt": "Forested hills behind green tea fields at Cyamudongo in Nyungwe",
+  "caption": "Tea in front, forest behind: Cyamudongo, part of Nyungwe.",
+  "by": "Wood Wildlife Photography",
+  "focus": 55
+ },
+ {
+  "slug": "nyungwe-tea",
+  "file": "Tea plantation ol.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Nyungwe National Park, Rwanda",
+  "area": false,
+  "alt": "Two tea pickers in bright headscarves in a tea field below the forest",
+  "caption": "Picking tea at the edge of the Nyungwe forest.",
+  "by": "Wood Wildlife Photography",
+  "focus": 65
+ },
+ {
+  "slug": "nyungwe-road",
+  "file": "Nyungwe road.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Nyungwe National Park, Rwanda",
+  "area": false,
+  "alt": "Tar road running into thick green forest",
+  "caption": "The road through Nyungwe.",
+  "by": "Muhirehussein12",
+  "focus": 70
+ },
+ {
+  "slug": "kivu-karongi",
+  "file": "View from St-Jean Hotel.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Karongi, Lake Kivu, Rwanda",
+  "area": false,
+  "alt": "Green hills and still water of Lake Kivu seen from a hill at Karongi",
+  "caption": "Lake Kivu from a hotel on the hill at Karongi.",
+  "by": "François Terrier",
+  "focus": 55
+ },
+ {
+  "slug": "kivu-boat",
+  "file": "Men ride a boat in Kivu Lake in Rubavu District, Rwanda. Emmanuel Kwizera.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Lake Kivu, Rwanda",
+  "area": false,
+  "alt": "Small boat far out on Lake Kivu with mountains behind",
+  "caption": "A small boat on Lake Kivu, near Rubavu.",
+  "by": "Emmanuel Kwizera",
+  "focus": 65
+ },
+ {
+  "slug": "kivu-trail",
+  "file": "Congo-Nile trail getting narrower.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Lake Kivu, Rwanda",
+  "area": false,
+  "alt": "Narrow stony track along a hillside between trees on the Congo Nile Trail",
+  "caption": "The Congo Nile Trail getting narrower.",
+  "by": "François Terrier",
+  "focus": 60
+ },
+ {
+  "slug": "kigali-view",
+  "file": "Kigali in the distance (32964431833).jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kigali, Rwanda",
+  "area": true,
+  "alt": "The centre of Kigali on a hill seen from another hill",
+  "caption": "Kigali from one of its many hills.",
+  "by": "Francisco Anzola",
+  "focus": 55
+ },
+ {
+  "slug": "kigali-memorial-view",
+  "file": "Kigali seen from the Genocide Memorial.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kigali, Rwanda",
+  "area": false,
+  "alt": "Garden of the Kigali Genocide Memorial with the city on the hill behind",
+  "caption": "Kigali seen from the gardens of the Genocide Memorial.",
+  "by": "Jenny Paul",
+  "focus": 55
+ },
+ {
+  "slug": "kigali-convention",
+  "file": "An aerial of Kigali Convention Center on June 19, 2019. Photo by Emmanuel Kwizera.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Kigali, Rwanda",
+  "area": false,
+  "alt": "Kigali from the air with green roundabouts and the round convention centre",
+  "caption": "Kigali from the air.",
+  "by": "Emmanuel Kwizera",
+  "focus": 50
+ },
+ {
+  "slug": "rwanda-road",
+  "file": "HO2A0133.jpg",
+  "countries": [
+   "rwanda"
+  ],
+  "place": "Rwanda",
+  "area": false,
+  "alt": "People walking on a dirt road between banana plants, one woman with bananas on her head",
+  "caption": "A road in Rwanda.",
+  "by": "Rogerirakoze",
+  "focus": 45
  }
 ]

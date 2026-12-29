@@ -1,0 +1,155 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "rwanda safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b34151fdb0df80768acbf02",
+  "searchVolume": 590,
+  "cpcUsd": 7.22,
+  "competition": "MEDIUM (39/100)",
+  "topPages": [
+    "rwandasafaris.com",
+    "go2africa.com",
+    "abercrombiekent.com",
+    "tourradar.com",
+    "visitrwanda.com",
+    "tripadvisor.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Gorilla trekking",
+        "pattern": "gorilla"
+      },
+      {
+        "item": "Golden monkeys",
+        "pattern": "golden monkey"
+      },
+      {
+        "item": "Big game in Akagera",
+        "pattern": "lion"
+      },
+      {
+        "item": "Boat on the lake in Akagera",
+        "pattern": "the boat"
+      },
+      {
+        "item": "Chimpanzees",
+        "pattern": "chimpanzee"
+      },
+      {
+        "item": "Canopy walk",
+        "pattern": "bridge in the trees|canopy"
+      },
+      {
+        "item": "Permit price",
+        "pattern": "us\\$1,500"
+      },
+      {
+        "item": "Low-season permit",
+        "pattern": "us\\$1,050"
+      },
+      {
+        "item": "Trip prices",
+        "pattern": "us\\$2,100"
+      },
+      {
+        "item": "Dry months",
+        "pattern": "june to september"
+      },
+      {
+        "item": "US visa",
+        "pattern": "us\\$50"
+      },
+      {
+        "item": "Border and advisories",
+        "pattern": "congo border"
+      },
+      {
+        "item": "Combine with Uganda",
+        "pattern": "bwindi"
+      },
+      {
+        "item": "Coffee and rest",
+        "pattern": "coffee"
+      },
+      {
+        "item": "Memorial",
+        "pattern": "memorial"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "Is Rwanda good for safari?",
+        "pattern": "is rwanda good for safari"
+      },
+      {
+        "item": "Typical cost",
+        "pattern": "typical cost of a safari in rwanda"
+      },
+      {
+        "item": "Is it safe right now?",
+        "pattern": "is it safe to visit rwanda right now"
+      },
+      {
+        "item": "Can you wear white?",
+        "pattern": "can you wear white in rwanda"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "What can I expect to see",
+        "pattern": "what else you will see"
+      },
+      {
+        "item": "Best time",
+        "pattern": "when to go"
+      },
+      {
+        "item": "Gorilla cost",
+        "pattern": "what you get for us"
+      },
+      {
+        "item": "Rwanda or Uganda",
+        "pattern": "rwanda or uganda"
+      },
+      {
+        "item": "How long",
+        "pattern": "how long do you need"
+      },
+      {
+        "item": "Ebola",
+        "pattern": "ebola"
+      }
+    ],
+    "Places named": [
+      {
+        "item": "Volcanoes",
+        "pattern": "volcanoes"
+      },
+      {
+        "item": "Akagera",
+        "pattern": "akagera"
+      },
+      {
+        "item": "Nyungwe",
+        "pattern": "nyungwe"
+      },
+      {
+        "item": "Lake Kivu",
+        "pattern": "lake kivu"
+      },
+      {
+        "item": "Kigali",
+        "pattern": "kigali"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      }
+    ]
+  }
+}

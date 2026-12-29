@@ -1622,5 +1622,169 @@
   "ug-dress": {
     "name": "Travel Butlers: Uganda, facts for visitors",
     "url": "https://www.travelbutlers.com/uganda/facts-for-visitors/"
+  },
+  "rw-us": {
+    "name": "US State Department: Rwanda travel advisory, level 3",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html"
+  },
+  "rw-uk": {
+    "name": "UK Government travel advice: Rwanda, where not to go",
+    "url": "https://www.gov.uk/foreign-travel-advice/rwanda"
+  },
+  "rw-uksafe": {
+    "name": "UK Government travel advice: Rwanda, safety and security",
+    "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+  },
+  "rw-ukregion": {
+    "name": "UK Government travel advice: Rwanda, regional risks",
+    "url": "https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks"
+  },
+  "rw-entry": {
+    "name": "UK Government travel advice: Rwanda entry requirements",
+    "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements"
+  },
+  "rw-au": {
+    "name": "Australian Government travel advice: Rwanda",
+    "url": "https://www.smartraveller.gov.au/destinations/africa/rwanda"
+  },
+  "rw-ebola": {
+    "name": "Telcomia: what four governments say about Rwanda (20 December 2026)",
+    "url": "https://www.telcomia.com/en/travel-safety/rwanda"
+  },
+  "rw-ebola2": {
+    "name": "Kuku Safaris: is Rwanda safe to visit in 2027, with the Ebola entry rule",
+    "url": "https://kukusafaris.com/is-rwanda-safe-to-visit-2027/"
+  },
+  "rw-open": {
+    "name": "Five Volcanoes: is Rwanda open, reviewed 30 November 2026",
+    "url": "https://fivevolcanoesrwanda.com/is-rwanda-safe-to-visit"
+  },
+  "rw-visa": {
+    "name": "Visit Rwanda: immigration and visas",
+    "url": "https://visitrwanda.com/facts/immigration-visas/"
+  },
+  "rw-sbtime": {
+    "name": "SafariBookings: best time to visit Rwanda",
+    "url": "https://www.safaribookings.com/rwanda/best-time"
+  },
+  "rw-sbtours": {
+    "name": "SafariBookings: Rwanda safari tours and prices (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/rwanda"
+  },
+  "rw-trek": {
+    "name": "Visite Rwanda: gorilla trekking, permits and rules (2026)",
+    "url": "https://visiterwanda.org/en/gorilla-trekking/"
+  },
+  "rw-day": {
+    "name": "Dusk2Dawn Explorers: the gorilla day in Volcanoes National Park",
+    "url": "https://www.dusk2dawnexplorers.com/inspiration/gorilla-trekking-in-volcanoes-national-park/"
+  },
+  "rw-permit": {
+    "name": "Rwanda gorilla permits: refunds, date changes and the low-season price",
+    "url": "https://www.bwindiforestnationalpark.com/rwanda-gorilla-permits.html"
+  },
+  "rw-cost": {
+    "name": "Rwanda safari cost: fees, cars, lodges and tips",
+    "url": "https://www.bwindiforestnationalpark.com/rwanda-safari-cost.html"
+  },
+  "rw-vol": {
+    "name": "Dusk2Dawn Explorers: Volcanoes National Park, facts",
+    "url": "https://www.dusk2dawnexplorers.com/destination/rwanda/volcanoes-national-park/"
+  },
+  "rw-vol2": {
+    "name": "Visite Rwanda: Volcanoes National Park, activities and ages (2026)",
+    "url": "https://visiterwanda.org/en/volcanoes-national-park/"
+  },
+  "rw-acts": {
+    "name": "East Africa Safaris: everything to do in Volcanoes National Park, with fees (2026)",
+    "url": "https://eastafricasafaris.com/volcanoes-national-park/"
+  },
+  "rw-stay": {
+    "name": "East Africa Safaris: where to stay near Volcanoes National Park (December 2026)",
+    "url": "https://eastafricasafaris.com/where-to-stay-volcanoes-national-park/"
+  },
+  "rw-singita": {
+    "name": "Privata: Singita Kwitonda rates for 2026 and 2027",
+    "url": "https://www.privata.travel/properties/singita-kwitonda"
+  },
+  "rw-gm": {
+    "name": "Volcanoes Rwanda Gorilla Trekking: golden monkeys, facts",
+    "url": "https://www.volcanoesrwandagorillatrekking.com/information/golden-monkeys/"
+  },
+  "rw-gmug": {
+    "name": "Dusk2Dawn Explorers: golden monkeys in Rwanda and Uganda",
+    "url": "https://www.dusk2dawnexplorers.com/inspiration/golden-monkey-trekking/"
+  },
+  "rw-akfee": {
+    "name": "Akagera National Park guide: fees for 2026 and 2027",
+    "url": "https://akagera-national-park.org/park-fees/"
+  },
+  "rw-ak": {
+    "name": "Paramount Gorilla: Akagera National Park, animals, boat and roads (2026)",
+    "url": "https://www.paramountgorilla.com/journal/akagera-national-park-guide"
+  },
+  "rw-aklodge": {
+    "name": "Akagera National Park lodges: where to stay and prices",
+    "url": "https://akagera-nationalpark.com/blog/akagera-national-park-lodges/"
+  },
+  "rw-chimp": {
+    "name": "Nyungwe National Park guide: chimpanzee trekking, prices and ages (2026)",
+    "url": "https://nyungwe-national-park.org/chimpanzee-trekking/"
+  },
+  "rw-ny": {
+    "name": "Dusk2Dawn Explorers: Nyungwe National Park, facts",
+    "url": "https://www.dusk2dawnexplorers.com/destination/rwanda/nyungwe-national-park/"
+  },
+  "rw-ny2": {
+    "name": "Zamunda Travels: Nyungwe travel guide for 2027",
+    "url": "https://zamundatravels.com/nyungwe-forest-national-park-travel-guide/"
+  },
+  "rw-ny3": {
+    "name": "Nyungwe Forest Rwanda Tours: what to do in Nyungwe",
+    "url": "https://www.nyungweforestrwandatours.com/what-to-do/"
+  },
+  "rw-kig": {
+    "name": "East Africa Safaris: one day in Kigali, hours and rules (checked 21 December 2026)",
+    "url": "https://eastafricasafaris.com/one-day-in-kigali/"
+  },
+  "rw-kig2": {
+    "name": "Short Stay Guide: Kigali in two days",
+    "url": "https://shortstayguide.com/guides/kigali-in-2-days/"
+  },
+  "rw-kiv": {
+    "name": "Paramount Gorilla: Lake Kivu, towns, boats, gas and safety (2026)",
+    "url": "https://www.paramountgorilla.com/journal/lake-kivu-guide"
+  },
+  "rw-kiv2": {
+    "name": "Gorilla Trek Safaris: Lake Kivu, the towns and the trail",
+    "url": "https://www.gorillatreksafaris.com/lake-kivu.html"
+  },
+  "rw-kiv3": {
+    "name": "Magical Africa: Lake Kivu, size and travel times",
+    "url": "https://magicalafrica.com/rwanda-safaris/lake-kivu/"
+  },
+  "rw-rain": {
+    "name": "Climates to Travel: Rwanda, weather by month",
+    "url": "https://climatestotravel.com/climate/rwanda"
+  },
+  "rw-drive": {
+    "name": "Fuga Tours: Rwanda drive times and routes",
+    "url": "https://fugatoursandtravel.com/rwanda-national-parks/"
+  },
+  "rw-drive2": {
+    "name": "4x4 Car Rental Rwanda: drive times between the parks",
+    "url": "https://4x4carrentalrwanda.com/kigali-to-safari-destinations-planning-your-rental-car-journey/"
+  },
+  "rw-dress": {
+    "name": "Trek Gorillas in Rwanda: what to wear, and the question of blue",
+    "url": "https://trekgorillasinrwanda.com/guides/what-to-wear-gorilla-trekking/"
+  },
+  "rw-dress2": {
+    "name": "TA Safaris: what to pack for Rwanda",
+    "url": "https://www.tasafaris.com/blog/essential-travel-information-for-rwanda/"
+  },
+  "rw-drive3": {
+    "name": "4x4 Car Rental Rwanda: seven days behind the wheel",
+    "url": "https://4x4carrentalrwanda.com/rwanda-road-trip-itinerary-seven-days-behind-the-wheel/"
   }
 }

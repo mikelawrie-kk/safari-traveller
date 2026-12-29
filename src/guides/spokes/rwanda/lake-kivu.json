@@ -1,0 +1,254 @@
+{
+  "checked": "2026-12-29",
+  "order": 7,
+  "hero": "kivu-karongi",
+  "keyword": "lake kivu rwanda",
+  "title": "Lake Kivu, Rwanda: where to stay, swimming and safety",
+  "h1": "Lake Kivu",
+  "description": "Lake Kivu in Rwanda: which town to choose, which parts governments say to avoid, swimming, the gas in the lake, boats, coffee, the Congo Nile Trail and drive times.",
+  "card": "A rest for your legs, if you choose the right town.",
+  "answer": "Go to Karongi, also called Kibuye, in the middle of the lake. It has the islands and the boats, and it is about three hours by road from Kigali. Leave out Rubavu in the north and Rusizi in the south for now: both are on the Congo border, and governments warn against them. Two nights here after the gorillas is about right.",
+  "answerCite": [
+    "rw-kiv",
+    "rw-au",
+    "rw-uk"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "2,700 km²",
+          "of water, shared with the Congo"
+        ],
+        [
+          "1,460 m",
+          "above the sea"
+        ],
+        [
+          "3 hours",
+          "from Kigali to Karongi"
+        ],
+        [
+          "227 km",
+          "the trail along the shore"
+        ]
+      ],
+      "cite": [
+        "rw-kiv3",
+        "rw-kiv"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Read this before you choose a town"
+    },
+    {
+      "type": "table",
+      "caption": "The three towns and what governments said in December 2026",
+      "head": [
+        "Town",
+        "What it is",
+        "The warning"
+      ],
+      "rows": [
+        [
+          "Rubavu, or Gisenyi, in the north",
+          "Beach and big hotels, an hour or so from the gorillas",
+          "Australia: do not travel. The United States: do not go within 10 km of the Congo border, and the town is on it"
+        ],
+        [
+          "Karongi, or Kibuye, in the middle",
+          "Islands, boats, quiet",
+          "Not named in any of the three. Ask how far your hotel is from the border, which runs through the lake"
+        ],
+        [
+          "Rusizi, or Cyangugu, in the south",
+          "Near Nyungwe",
+          "Britain: only essential travel to parts within 10 km of the Congo, with the islands and Kamembe Airport. Australia: reconsider"
+        ]
+      ],
+      "cite": [
+        "rw-au",
+        "rw-us",
+        "rw-uk",
+        "rw-kiv"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Many trips still stop at Rubavu because it is on the way. In June 2023 a Congolese soldier crossed the border there and opened fire. You may decide to go anyway. Do it with your eyes open, and ask your insurer first.",
+      "cite": [
+        "rw-ukregion"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kivu-boat",
+      "caption": "A small boat on Lake Kivu, near Rubavu."
+    },
+    {
+      "type": "h2",
+      "text": "Can you swim?"
+    },
+    {
+      "type": "p",
+      "text": "People do, and most guides will tell you there are no crocodiles, no hippo and no bilharzia. One careful one says do ask about bilharzia, which is a worm you catch from the water. So ask your lodge where they swim, and tell your doctor at home that you did.",
+      "cite": [
+        "rw-kiv2",
+        "rw-kiv"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "You will read that the lake can explode. There is a great deal of gas dissolved in the deep water, hundreds of metres down. Scientists watch it, and a power station at Karongi burns some of it. It does nothing to swimmers at the top.",
+      "cite": [
+        "rw-kiv",
+        "rw-kiv2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to do for two days"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Take a boat to Napoleon Island.",
+          "d": "Fruit bats hang in the trees and fly out when the sun goes down."
+        },
+        {
+          "t": "Listen for the fishermen.",
+          "d": "They go out at dusk in long wooden boats and sing while they paddle."
+        },
+        {
+          "t": "Eat isambaza.",
+          "d": "Small lake fish, fried whole. With a cold beer you need nothing else."
+        },
+        {
+          "t": "See where coffee comes from.",
+          "d": "The harvest is about March to June. Book through a guide."
+        },
+        {
+          "t": "Do nothing.",
+          "d": "You have earned it."
+        }
+      ],
+      "cite": [
+        "rw-kiv"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Congo Nile Trail"
+    },
+    {
+      "type": "p",
+      "text": "A 227 km path along the shore from Rubavu to Rusizi. It takes about ten days on foot and five to eight by bicycle. Both ends are in the places the governments warn about, so if you want to walk, do a day or two from Karongi with a guide.",
+      "cite": [
+        "rw-kiv",
+        "rw-au"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kivu-trail",
+      "caption": "The Congo Nile Trail getting narrower."
+    },
+    {
+      "type": "h2",
+      "text": "Getting there"
+    },
+    {
+      "type": "table",
+      "caption": "By road",
+      "head": [
+        "From",
+        "To",
+        "Time"
+      ],
+      "rows": [
+        [
+          "Kigali",
+          "Karongi",
+          "About 3 hours"
+        ],
+        [
+          "Karongi",
+          "Nyungwe",
+          "2 to 3 hours"
+        ],
+        [
+          "Musanze, near the gorillas",
+          "Rubavu",
+          "About 1.5 hours"
+        ]
+      ],
+      "cite": [
+        "rw-kiv",
+        "rw-kiv2",
+        "rw-drive2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "p",
+      "text": "June to September is clearest, and December to February is good. April is the wettest month.",
+      "cite": [
+        "rw-kiv"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice is one line: there is a high risk of malaria in Rwanda. Ask a doctor about tablets before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "It fits between [Nyungwe](/countries/rwanda/nyungwe-national-park/) and [the gorillas](/countries/rwanda/gorilla-trekking/). See [the routes](/countries/rwanda/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I swim in Lake Kivu, Rwanda?",
+      "a": "Yes, people swim here. Ask your lodge for the right place and ask a travel clinic about bilharzia.",
+      "cite": [
+        "rw-kiv"
+      ]
+    },
+    {
+      "q": "What is special about Lake Kivu?",
+      "a": "The islands, the singing fishermen and the gas in the deep water, which Rwanda burns to make electricity.",
+      "cite": [
+        "rw-kiv"
+      ]
+    },
+    {
+      "q": "Are there crocs in Lake Kivu?",
+      "a": "No crocodiles and no hippo, by every guide we read.",
+      "cite": [
+        "rw-kiv2",
+        "rw-kiv3"
+      ]
+    },
+    {
+      "q": "Is Lake Kivu worth visiting?",
+      "a": "If you have a week or more, yes, for a rest at Karongi. If you have less, no. Spend them on the gorillas and Akagera.",
+      "cite": []
+    }
+  ]
+}

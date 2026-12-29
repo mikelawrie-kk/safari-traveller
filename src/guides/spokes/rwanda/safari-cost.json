@@ -1,0 +1,326 @@
+{
+  "checked": "2026-12-29",
+  "order": 9,
+  "hero": "volcanoes-gorilla-yawn",
+  "keyword": "rwanda safari cost",
+  "title": "Rwanda safari cost: permits, real trips, lodges and extras",
+  "h1": "What a Rwanda safari costs",
+  "description": "What a Rwanda safari costs: whole trips from one day to ten, the gorilla permit, park fees, cars, lodges from US$25 to US$3,780 a night, tips and how to pay less.",
+  "card": "One big bill and a lot of small ones.",
+  "answer": "The gorilla permit is US$1,500 and everything else is built around it. A day trip from Kigali starts at about US$1,750 a person. Three simple days cost US$2,100 to US$3,000, and a week in decent places from about US$3,570. Go between November and May with two nights in another park and the permit drops to US$1,050.",
+  "answerCite": [
+    "rw-cost",
+    "rw-permit"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "What a whole trip starts at, a person (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "1 day, gorillas from Kigali",
+          1750
+        ],
+        [
+          "3 days, simple",
+          2100
+        ],
+        [
+          "4 days, comfortable",
+          3600
+        ],
+        [
+          "7 days, package",
+          3570
+        ],
+        [
+          "10 days, package",
+          5660
+        ]
+      ],
+      "note": "Two people sharing, without international flights and insurance.",
+      "cite": [
+        "rw-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Real trips and what they were listed at"
+    },
+    {
+      "type": "table",
+      "caption": "Listed on SafariBookings on 29 December 2026, a person",
+      "head": [
+        "Trip",
+        "Type",
+        "Price"
+      ],
+      "rows": [
+        [
+          "3 days, Akagera",
+          "Private, mid-range",
+          "US$770"
+        ],
+        [
+          "3 days, Nyungwe and Lake Kivu",
+          "Private, budget",
+          "US$946"
+        ],
+        [
+          "3 days, Akagera and golden monkeys",
+          "Private, mid-range",
+          "US$1,793"
+        ],
+        [
+          "3 days, gorillas",
+          "Private, mid-range",
+          "US$3,175"
+        ],
+        [
+          "3 days, gorillas",
+          "Private, luxury",
+          "US$4,185 to US$4,540"
+        ],
+        [
+          "6 days, gorillas and chimpanzees",
+          "Private, mid-range",
+          "US$3,912 to US$6,850"
+        ]
+      ],
+      "cite": [
+        "rw-sbtours"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The list does not say whether the permit is in the price. Ask that first. If a gorilla trip looks cheap, that may be why.",
+      "cite": [
+        "rw-sbtours"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "volcanoes-chameleon",
+      "caption": "A rough chameleon in Volcanoes National Park."
+    },
+    {
+      "type": "h2",
+      "text": "Permits and park fees"
+    },
+    {
+      "type": "table",
+      "caption": "For a visitor from abroad",
+      "head": [
+        "What",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Gorillas",
+          "US$1,500"
+        ],
+        [
+          "Gorillas, November to May with two nights in Akagera or Nyungwe",
+          "US$1,050"
+        ],
+        [
+          "Golden monkeys",
+          "US$100"
+        ],
+        [
+          "A walk up Bisoke or to Dian Fossey's grave",
+          "US$75"
+        ],
+        [
+          "Chimpanzees in Nyungwe",
+          "US$150, plus the park fee"
+        ],
+        [
+          "Canopy walk in Nyungwe",
+          "US$40, plus the park fee"
+        ],
+        [
+          "Akagera or Nyungwe: one, two or three nights",
+          "US$100, US$150, US$200"
+        ]
+      ],
+      "cite": [
+        "rw-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sleeping"
+    },
+    {
+      "type": "table",
+      "caption": "A person a night near the gorillas, two sharing",
+      "head": [
+        "Style",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Simple, in Musanze",
+          "US$25 to US$60"
+        ],
+        [
+          "Hotel in Musanze",
+          "US$45 to US$120"
+        ],
+        [
+          "Comfortable, near Kinigi",
+          "US$120 to US$200"
+        ],
+        [
+          "The top lodges",
+          "US$1,000 to US$4,000 or more"
+        ],
+        [
+          "Singita Kwitonda in 2027, for example",
+          "US$2,830 to US$3,780"
+        ]
+      ],
+      "cite": [
+        "rw-stay",
+        "rw-singita"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "You do not need a top lodge to see gorillas. Everybody gets the same hour with the same animals."
+    },
+    {
+      "type": "h2",
+      "text": "What gets added"
+    },
+    {
+      "type": "table",
+      "caption": "Extras to budget for",
+      "head": [
+        "What",
+        "About how much"
+      ],
+      "rows": [
+        [
+          "Visa",
+          "US$50. Free for 30 days with a Commonwealth, African Union or Francophonie passport"
+        ],
+        [
+          "Visa for Rwanda, Uganda and Kenya",
+          "US$100"
+        ],
+        [
+          "Land Cruiser with a driver, a day",
+          "US$140 to US$250, fuel extra"
+        ],
+        [
+          "Car from Kigali to the gorillas and back",
+          "US$250 to US$350"
+        ],
+        [
+          "Porter",
+          "US$10 to US$20"
+        ],
+        [
+          "Tip for the driver, a day",
+          "US$10 to US$20"
+        ],
+        [
+          "Tip for the gorilla ranger",
+          "US$10 to US$20"
+        ],
+        [
+          "A meal in a restaurant",
+          "US$8 to US$15"
+        ]
+      ],
+      "cite": [
+        "rw-cost",
+        "rw-visa"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Bring clean US$100 notes printed after 2009. Smaller ones may be refused, and the cash machines do not always work with foreign cards.",
+      "cite": [
+        "rw-us"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Go between November and May.",
+          "d": "With two nights in Akagera or Nyungwe the permit is US$450 less."
+        },
+        {
+          "t": "Share a car.",
+          "d": "You pay for the car and not for the seat."
+        },
+        {
+          "t": "Sleep in Musanze.",
+          "d": "It is 20 minutes from the park office."
+        },
+        {
+          "t": "Go to Uganda.",
+          "d": "The permit is US$800 there."
+        }
+      ],
+      "cite": [
+        "rw-permit",
+        "rw-cost",
+        "rw-stay",
+        "ug-rw"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare it with [Uganda](/countries/uganda/uganda-or-rwanda-gorillas/), or go to [the routes](/countries/rwanda/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a 7-day safari in Rwanda cost?",
+      "a": "From about US$3,570 a person as a package. If you put it together yourself it can be about US$2,835 in the cheap months and US$3,315 in the busy ones.",
+      "cite": [
+        "rw-cost"
+      ]
+    },
+    {
+      "q": "Is it cheaper to see gorillas in Rwanda or Uganda?",
+      "a": "Uganda. The permit is US$800 against US$1,500. But you spend more days on the road to get to it.",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "Is Rwanda expensive for tourists?",
+      "a": "The gorillas and the top lodges are. The rest is not: local food costs US$2 to US$6 and a simple room in Musanze from about US$25 a person.",
+      "cite": [
+        "rw-cost",
+        "rw-stay"
+      ]
+    },
+    {
+      "q": "Is it worth seeing the gorillas in Rwanda?",
+      "a": "If you can pay for it without lying awake, yes. If not, see them in Uganda, where it is the same animal and the same hour.",
+      "cite": [
+        "ug-rw"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "country": "rwanda",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all.",
+  "guides": [
+    {
+      "guide": "gorilla-trekking",
+      "phrase": "gorilla trekking rwanda",
+      "searchesPerMonth": 3600,
+      "report": "https://app.thruuu.com/view/6b34150ee0ac0a056b4cee90",
+      "peopleAlsoAsk": [
+        "How much does a gorilla trek cost in Rwanda?",
+        "Is Rwanda gorilla trekking worth it?",
+        "Is it safe to go gorilla trekking in Rwanda right now?",
+        "How difficult is the gorilla trek in Rwanda?"
+      ]
+    },
+    {
+      "guide": "volcanoes-national-park",
+      "phrase": "volcanoes national park rwanda",
+      "searchesPerMonth": 2400,
+      "report": "https://app.thruuu.com/view/6b34155c0918585420b967d1",
+      "peopleAlsoAsk": [
+        "Is it safe to travel to Volcanoes National Park, Rwanda?",
+        "Is it worth visiting Volcanoes National Park?",
+        "How difficult is gorilla trekking in Rwanda?",
+        "What is the entrance fee for Volcanoes National Park in Rwanda?"
+      ]
+    },
+    {
+      "guide": "golden-monkeys",
+      "phrase": "golden monkey trekking rwanda",
+      "searchesPerMonth": 70,
+      "report": "https://app.thruuu.com/view/6b34152b2b3e700aeb4b9db7",
+      "peopleAlsoAsk": [
+        "Is Rwanda gorilla trekking worth it?",
+        "Can you wear white in Rwanda?",
+        "Is it safe to go gorilla trekking in Rwanda right now?",
+        "How much does it cost to trek with the golden monkeys in Mgahinga National Park?"
+      ]
+    },
+    {
+      "guide": "akagera-national-park",
+      "phrase": "akagera national park",
+      "searchesPerMonth": 1600,
+      "report": "https://app.thruuu.com/view/6b341520da625291b881e2ed",
+      "peopleAlsoAsk": [
+        "How much money to visit Akagera National Park?",
+        "Is Akagera National Park worth it?",
+        "How far is it from Kigali to Akagera National Park?",
+        "What animals are in Akagera National Park?"
+      ]
+    },
+    {
+      "guide": "nyungwe-national-park",
+      "phrase": "nyungwe national park",
+      "searchesPerMonth": 1000,
+      "report": "https://app.thruuu.com/view/6b34155e4adae962bbfbe1da",
+      "peopleAlsoAsk": [
+        "How much does it cost to visit Nyungwe National Park?",
+        "What is unique about Nyungwe National Park?",
+        "Can I go chimpanzee trekking in Nyungwe National Park?",
+        "How long is the Nyungwe canopy walk?"
+      ]
+    },
+    {
+      "guide": "kigali",
+      "phrase": "things to do in kigali",
+      "searchesPerMonth": 320,
+      "report": "https://app.thruuu.com/view/6b3415471b02a399bd59750e",
+      "peopleAlsoAsk": [
+        "Is Kigali worth visiting for tourists?",
+        "What do tourists do in Rwanda?",
+        "Can I wear shorts in Kigali?",
+        "Is it safe for US citizens to travel to Rwanda?"
+      ]
+    },
+    {
+      "guide": "lake-kivu",
+      "phrase": "lake kivu rwanda",
+      "searchesPerMonth": 390,
+      "report": "https://app.thruuu.com/view/6b34153d3c938d7043fa7cfe",
+      "peopleAlsoAsk": [
+        "Can I swim in Lake Kivu, Rwanda?",
+        "What is special about Lake Kivu?",
+        "Are there Crocs in Lake Kivu?",
+        "Is Lake Kivu worth visiting?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit rwanda",
+      "searchesPerMonth": 210,
+      "report": "https://app.thruuu.com/view/6b34151132301d578eca809a",
+      "peopleAlsoAsk": [
+        "Can you wear blue in Rwanda?",
+        "How many days do you need in Rwanda?",
+        "Is it safe for Americans to travel to Rwanda right now?",
+        "Is it better to go to Rwanda or Uganda to see gorillas?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "rwanda safari cost",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b341544511214301b091d40",
+      "peopleAlsoAsk": [
+        "How much does a 7 day African safari cost?",
+        "Is it cheaper to see gorillas in Rwanda or Uganda?",
+        "Is Rwanda expensive for tourists?",
+        "Is it worth seeing the gorillas in Rwanda?"
+      ]
+    },
+    {
+      "guide": "safari-itinerary",
+      "phrase": "rwanda safari itinerary",
+      "searchesPerMonth": 10,
+      "report": "https://app.thruuu.com/view/6b341659a49696680dfbd9d9",
+      "peopleAlsoAsk": [
+        "What is the typical cost of a safari in Rwanda?",
+        "Can you wear white in Rwanda?",
+        "Is it better to go to Rwanda or Uganda to see gorillas?",
+        "Is it safe to visit Rwanda right now?"
+      ]
+    }
+  ]
+}

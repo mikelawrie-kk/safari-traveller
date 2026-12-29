@@ -1,0 +1,625 @@
+{
+  "_note": "Country guide for the Rwanda page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. THE GOVERNMENT WARNINGS AND THE EBOLA PART MUST BE RE-READ BEFORE EVERY PUBLISH: US level 3 since May 2026 with a 10 km no-go zone along the Congo border, UK warning for parts of Rusizi, Australian do-not-travel for Rubavu, Rwanda's 30-day Congo entry rule. Then permit prices. Never say where rhino are. Outline from the thruuu analysis of 'rwanda safari' (US, google.com, 590 searches a month), 29 Dec 2026.",
+  "checked": "2026-12-29",
+  "keyword": "rwanda safari",
+  "title": "Rwanda safari guide: gorillas, cost, safety and best time",
+  "description": "A plain guide to a Rwanda safari: the travel warnings first, then gorillas, Akagera and Nyungwe compared, the permit and how to pay less, what it costs, visa and best months.",
+  "h1": "Rwanda safari guide",
+  "answer": "Rwanda is the quickest place to see mountain gorillas: the park is two to two and a half hours by road from Kigali. The permit is US$1,500, or US$1,050 from November to May if you also sleep two nights in another park. June to September is the driest time. In December 2026 the United States said reconsider travel, and stay 10 km from the Congo border. Safari Traveller lists {lodgeCount} places to stay in Rwanda.",
+  "answerCite": [
+    "rw-vol",
+    "rw-permit",
+    "rw-sbtime",
+    "rw-us"
+  ],
+  "facts": [
+    {
+      "label": "American advice",
+      "value": "Level 3 of 4, reconsider travel. Do not go within 10 km of the Congo border",
+      "cite": "rw-us"
+    },
+    {
+      "label": "British advice",
+      "value": "Only essential travel to parts of Rusizi, in the south-west, near the Congo",
+      "cite": "rw-uk"
+    },
+    {
+      "label": "Ebola",
+      "value": "No cases in Rwanda. If you were in the Congo in the last 30 days they do not let you in",
+      "cite": [
+        "rw-ebola",
+        "rw-ebola2",
+        "rw-au"
+      ]
+    },
+    {
+      "label": "Best months",
+      "value": "June to September",
+      "cite": "rw-sbtime"
+    },
+    {
+      "label": "How long",
+      "value": "3 days for the gorillas, 7 with Akagera, 10 for everything",
+      "cite": "rw-drive"
+    },
+    {
+      "label": "Gorilla permit",
+      "value": "US$1,500, or US$1,050 from November to May with two nights in another park",
+      "cite": "rw-permit"
+    },
+    {
+      "label": "What it costs",
+      "value": "Three simple days from about US$2,100 a person, a week from about US$3,570",
+      "cite": "rw-cost"
+    },
+    {
+      "label": "Visa",
+      "value": "When you land, US$50. Free for 30 days with a Commonwealth passport",
+      "cite": [
+        "rw-us",
+        "rw-entry"
+      ]
+    },
+    {
+      "label": "Malaria",
+      "value": "High risk",
+      "cite": "ke-ukmalaria"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Read this first: the travel warnings and Ebola",
+      "body": [
+        {
+          "text": "We checked this on 29 December 2026. It changes, so read your own government's page again before you pay for anything."
+        },
+        {
+          "text": "The United States has Rwanda at level 3, reconsider travel, because of crime, unrest and health. It raised the level in May 2026. It also says do not go within 10 km of the Congo border at all. The gorilla park is outside that zone.",
+          "cite": [
+            "rw-us",
+            "rw-open"
+          ]
+        },
+        {
+          "text": "The British government advises against all but essential travel to parts of Rusizi District within 10 km of the Congo. That takes in the islands in Lake Kivu there and Kamembe Airport. Australia calls the country normal, but says do not travel to Rubavu, the beach town in the north-west, and reconsider Rusizi.",
+          "cite": [
+            "rw-uk",
+            "rw-au"
+          ]
+        },
+        {
+          "text": "There is a big Ebola outbreak in the Congo. No case had been reported in Rwanda by 20 December. Rwanda checks people at the airport and turns away visitors who were in the Congo in the last 30 days.",
+          "cite": [
+            "rw-ebola",
+            "rw-ebola2",
+            "rw-entry"
+          ]
+        },
+        {
+          "text": "The treks were running at the end of November. Treks near the border can be stopped at short notice, so ask your operator what he does then, and ask your insurer whether he pays in a level 3 country.",
+          "cite": [
+            "rw-open",
+            "rw-uksafe"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Where to go on safari in Rwanda",
+      "body": [
+        {
+          "text": "It is a small country of hills. Everything starts in Kigali, and you go back through it more often than you expect."
+        }
+      ],
+      "table": {
+        "caption": "The main places in Rwanda",
+        "head": [
+          "Area",
+          "Best for",
+          "From Kigali",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Volcanoes",
+            "Mountain gorillas, golden monkeys",
+            "2 to 2.5 hours",
+            "Everything starts at seven in the morning"
+          ],
+          [
+            "Akagera",
+            "Lion, elephant, hippo, the boat",
+            "2.5 to 3 hours",
+            "Two nights here make the gorilla permit cheaper"
+          ],
+          [
+            "Nyungwe",
+            "Chimpanzees, the bridge in the trees",
+            "5 to 6 hours",
+            "The western edge is near the Congo border"
+          ],
+          [
+            "Lake Kivu",
+            "A rest, boats, coffee",
+            "About 3 hours to Karongi",
+            "Choose Karongi, not Rubavu"
+          ],
+          [
+            "Kigali",
+            "The Genocide Memorial",
+            "",
+            "Shut on the last Saturday morning of the month"
+          ]
+        ],
+        "cite": [
+          "rw-vol",
+          "rw-trek",
+          "rw-ak",
+          "rw-permit",
+          "rw-ny2",
+          "rw-uk",
+          "rw-kiv",
+          "rw-au",
+          "rw-kig"
+        ]
+      },
+      "more": [
+        "volcanoes-national-park",
+        "akagera-national-park",
+        "nyungwe-national-park",
+        "lake-kivu",
+        "kigali"
+      ],
+      "image": "akagera-impala"
+    },
+    {
+      "h2": "Gorillas: what you get for US$1,500",
+      "body": [
+        {
+          "text": "One hour, with one family, with seven other people at most. You must be 15 or older. You walk 30 minutes or four hours to find them, through bamboo and mud, high up on a volcano.",
+          "cite": [
+            "rw-trek"
+          ]
+        },
+        {
+          "text": "It is a lot of money for an hour. About 604 mountain gorillas live in these mountains, shared between three countries. That is more than half of all there are.",
+          "cite": [
+            "ug-census"
+          ]
+        }
+      ],
+      "more": [
+        "gorilla-trekking",
+        "golden-monkeys"
+      ]
+    },
+    {
+      "h2": "What else you will see",
+      "body": [
+        {
+          "text": "Golden monkeys in the bamboo, for US$100. Chimpanzees in Nyungwe, if you are lucky. In Akagera about 70 lions, 150 elephants, buffalo, giraffe, hippo and nearly 500 kinds of bird.",
+          "cite": [
+            "rw-acts",
+            "rw-chimp",
+            "rw-ak"
+          ]
+        },
+        {
+          "text": "Rwanda is not the place for a week of big game. If that is what you want, look at [Kenya](/countries/kenya/) or [Tanzania](/countries/tanzania/) and fly here for the gorillas at the end."
+        }
+      ]
+    },
+    {
+      "h2": "Is Rwanda safe for visitors?",
+      "body": [
+        {
+          "text": "Crime is relatively low, the British say. Bags get snatched in Kigali, so do not walk at night. The trouble is on the edges: the war in the Congo, and the border with Burundi, which has been closed since January 2024.",
+          "cite": [
+            "rw-uksafe",
+            "rw-ukregion"
+          ]
+        },
+        {
+          "text": "Bad things have happened near the border. In June 2023 gunmen killed two people on a bus on the road through Nyungwe. In 2022 shells from the Congo fell near Kinigi, close to the gorilla park.",
+          "cite": [
+            "rw-ukregion"
+          ]
+        },
+        {
+          "text": "Same-sex relationships are not a crime here, unlike next door in [Uganda](/countries/uganda/). People may still stare, and some have been harassed.",
+          "cite": [
+            "rw-uksafe",
+            "rw-us",
+            "ug-us"
+          ]
+        },
+        {
+          "text": "Some things you would not think of are banned: plastic bags, vapes and e-cigarettes. So are photographs of government buildings, soldiers and the airport.",
+          "cite": [
+            "rw-uksafe",
+            "rw-us"
+          ]
+        },
+        {
+          "text": "Hospitals often want cash before they help you, and there are few ambulances. Take insurance that flies you out.",
+          "cite": [
+            "rw-us"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Places to stay on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "June to September is dry and full. January and February are nearly as good and a lot cheaper. It is never really hot: 23 to 25°C by day near the gorillas and 11 to 13°C at night, all year.",
+          "cite": [
+            "rw-sbtime",
+            "rw-permit",
+            "rw-rain"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "January and February",
+            "Short dry time",
+            "Cheaper permit. Akagera at its best"
+          ],
+          [
+            "March to May",
+            "The long rains",
+            "Mud. April is the worst month"
+          ],
+          [
+            "June to September",
+            "Dry",
+            "The most visitors. Book the permit six to twelve months ahead"
+          ],
+          [
+            "October and November",
+            "Rain again",
+            "Quiet. Cheaper permit from November"
+          ],
+          [
+            "December",
+            "Drying out",
+            "Good, with the cheaper permit"
+          ]
+        ],
+        "cite": [
+          "rw-sbtime",
+          "rw-permit"
+        ]
+      },
+      "more": [
+        "best-time-to-visit"
+      ],
+      "image": "kinigi-fields"
+    },
+    {
+      "h2": "Getting there and getting around",
+      "body": [
+        {
+          "text": "You land in Kigali, 11 km from the centre of town. From there it is all by road, with a driver who is also your guide. A Land Cruiser with a driver costs about US$140 to US$250 a day.",
+          "cite": [
+            "rw-kig",
+            "rw-cost"
+          ]
+        },
+        {
+          "text": "Driving yourself works, because the main roads are tarred. Do not do it at night: many roads have no lights.",
+          "cite": [
+            "rw-drive2",
+            "rw-uksafe"
+          ]
+        },
+        {
+          "text": "Many people add Uganda. Kigali is 4 to 5 hours from the southern side of [Bwindi](/countries/uganda/bwindi-impenetrable-national-park/). Read the American rules about Uganda first.",
+          "cite": [
+            "ug-drive",
+            "ug-us"
+          ]
+        }
+      ],
+      "more": [
+        "safari-itinerary"
+      ]
+    },
+    {
+      "h2": "What a Rwanda safari costs",
+      "body": [
+        {
+          "text": "A day trip to the gorillas from Kigali starts at about US$1,750 a person, a simple three-day trip at US$2,100 and a week at about US$3,570. International flights are extra.",
+          "cite": [
+            "rw-cost"
+          ]
+        },
+        {
+          "text": "On 29 December 2026 a private three-day gorilla trip was listed at US$3,175 a person and three days in Akagera at US$770.",
+          "cite": [
+            "rw-sbtours"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ]
+    },
+    {
+      "h2": "Papers: visa, passport and yellow fever",
+      "body": [
+        {
+          "text": "You get a visa when you land. It costs US$50 for 30 days, or US$70 to come in more than once. With a passport from a Commonwealth, African Union or Francophonie country it is free for 30 days. The visa for Rwanda, Uganda and Kenya together is US$100.",
+          "cite": [
+            "rw-us",
+            "rw-visa",
+            "rw-cost"
+          ]
+        },
+        {
+          "text": "Your passport needs six months on it and an empty page. You only need a yellow fever certificate if you come from a country that has yellow fever, so check the last stop on your safari.",
+          "cite": [
+            "rw-entry"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Malaria",
+      "body": [
+        {
+          "text": "Official UK advice is short: there is a high risk of malaria in Rwanda. Take tablets, use repellent and sleep under the net. Ask a doctor which tablets.",
+          "cite": [
+            "ke-ukmalaria"
+          ]
+        },
+        {
+          "text": "If a fever starts while you are there or after you come home, phone a doctor that day and say where you were. This page is not medical advice."
+        }
+      ]
+    },
+    {
+      "h2": "What to pack",
+      "body": [
+        {
+          "text": "Waterproof boots, long trousers, gloves, a rain jacket and something warm for the mountains. For Akagera, light clothes, but not dark blue or black, because tsetse flies like those.",
+          "cite": [
+            "rw-day",
+            "rw-dress2"
+          ]
+        },
+        {
+          "text": "A soft bag and no plastic bags in it. US$100 notes printed after 2009.",
+          "cite": [
+            "rw-us"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Rwanda good for safari?",
+      "a": "For gorillas, very. For lion and elephant it is all right, in one park. Come for the forest and add Akagera.",
+      "cite": [
+        "rw-ak"
+      ]
+    },
+    {
+      "q": "What is the typical cost of a safari in Rwanda?",
+      "a": "From about US$2,100 a person for three simple days with the gorillas, and from about US$3,570 for a week. The permit is US$1,500 of that.",
+      "cite": [
+        "rw-cost"
+      ]
+    },
+    {
+      "q": "Is it safe to visit Rwanda right now?",
+      "a": "On 29 December 2026 the Americans said reconsider travel. The British warned only against parts of one district on the Congo border, and Australia against two. The parks were open.",
+      "cite": [
+        "rw-us",
+        "rw-uk",
+        "rw-au",
+        "rw-open"
+      ]
+    },
+    {
+      "q": "Can you wear white in Rwanda?",
+      "a": "Yes. It will be brown by lunch. There is no rule about colours, but in Akagera leave dark blue and black at the lodge.",
+      "cite": [
+        "rw-dress",
+        "rw-dress2"
+      ]
+    },
+    {
+      "q": "Is there Ebola in Rwanda?",
+      "a": "No case had been reported in Rwanda by 20 December 2026. The outbreak is next door, in the Congo.",
+      "cite": [
+        "rw-ebola"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Rwanda?",
+      "a": "Lion, leopard, elephant and buffalo, yes, in Akagera. We do not publish where rhino are kept, here or anywhere.",
+      "cite": [
+        "rw-ak"
+      ]
+    },
+    {
+      "q": "Is it better to see gorillas in Rwanda or Uganda?",
+      "a": "Rwanda if you have three days. Uganda if you have ten, or if US$700 matters. We put them [side by side](/countries/uganda/uganda-or-rwanda-gorillas/).",
+      "cite": [
+        "ug-rw"
+      ]
+    },
+    {
+      "q": "How long do you need in Rwanda?",
+      "a": "Three days for the gorillas. A week with Akagera, ten days for the whole loop.",
+      "cite": [
+        "rw-drive"
+      ]
+    },
+    {
+      "q": "Is Rwanda good for children?",
+      "a": "From 12 for golden monkeys and from 15 for gorillas and chimpanzees. Younger ones can go to Akagera, where they pay half.",
+      "cite": [
+        "rw-acts",
+        "rw-chimp",
+        "rw-akfee"
+      ]
+    }
+  ],
+  "sources": {
+    "rw-vol": {
+      "name": "Dusk2Dawn Explorers: Volcanoes National Park, facts",
+      "url": "https://www.dusk2dawnexplorers.com/destination/rwanda/volcanoes-national-park/"
+    },
+    "rw-permit": {
+      "name": "Rwanda gorilla permits: refunds, date changes and the low-season price",
+      "url": "https://www.bwindiforestnationalpark.com/rwanda-gorilla-permits.html"
+    },
+    "rw-sbtime": {
+      "name": "SafariBookings: best time to visit Rwanda",
+      "url": "https://www.safaribookings.com/rwanda/best-time"
+    },
+    "rw-us": {
+      "name": "US State Department: Rwanda travel advisory, level 3",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html"
+    },
+    "rw-uk": {
+      "name": "UK Government travel advice: Rwanda, where not to go",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda"
+    },
+    "rw-ebola": {
+      "name": "Telcomia: what four governments say about Rwanda (20 December 2026)",
+      "url": "https://www.telcomia.com/en/travel-safety/rwanda"
+    },
+    "rw-ebola2": {
+      "name": "Kuku Safaris: is Rwanda safe to visit in 2027, with the Ebola entry rule",
+      "url": "https://kukusafaris.com/is-rwanda-safe-to-visit-2027/"
+    },
+    "rw-au": {
+      "name": "Australian Government travel advice: Rwanda",
+      "url": "https://www.smartraveller.gov.au/destinations/africa/rwanda"
+    },
+    "rw-drive": {
+      "name": "Fuga Tours: Rwanda drive times and routes",
+      "url": "https://fugatoursandtravel.com/rwanda-national-parks/"
+    },
+    "rw-cost": {
+      "name": "Rwanda safari cost: fees, cars, lodges and tips",
+      "url": "https://www.bwindiforestnationalpark.com/rwanda-safari-cost.html"
+    },
+    "rw-entry": {
+      "name": "UK Government travel advice: Rwanda entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/entry-requirements"
+    },
+    "ke-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "rw-open": {
+      "name": "Five Volcanoes: is Rwanda open, reviewed 30 November 2026",
+      "url": "https://fivevolcanoesrwanda.com/is-rwanda-safe-to-visit"
+    },
+    "rw-uksafe": {
+      "name": "UK Government travel advice: Rwanda, safety and security",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/safety-and-security"
+    },
+    "rw-trek": {
+      "name": "Visite Rwanda: gorilla trekking, permits and rules (2026)",
+      "url": "https://visiterwanda.org/en/gorilla-trekking/"
+    },
+    "rw-ak": {
+      "name": "Paramount Gorilla: Akagera National Park, animals, boat and roads (2026)",
+      "url": "https://www.paramountgorilla.com/journal/akagera-national-park-guide"
+    },
+    "rw-ny2": {
+      "name": "Zamunda Travels: Nyungwe travel guide for 2027",
+      "url": "https://zamundatravels.com/nyungwe-forest-national-park-travel-guide/"
+    },
+    "rw-kiv": {
+      "name": "Paramount Gorilla: Lake Kivu, towns, boats, gas and safety (2026)",
+      "url": "https://www.paramountgorilla.com/journal/lake-kivu-guide"
+    },
+    "rw-kig": {
+      "name": "East Africa Safaris: one day in Kigali, hours and rules (checked 21 December 2026)",
+      "url": "https://eastafricasafaris.com/one-day-in-kigali/"
+    },
+    "ug-census": {
+      "name": "UC Davis: 459 mountain gorillas counted at Bwindi, 1,063 in the world",
+      "url": "https://www.ucdavis.edu/news/mountain-gorilla-numbers-rise"
+    },
+    "rw-acts": {
+      "name": "East Africa Safaris: everything to do in Volcanoes National Park, with fees (2026)",
+      "url": "https://eastafricasafaris.com/volcanoes-national-park/"
+    },
+    "rw-chimp": {
+      "name": "Nyungwe National Park guide: chimpanzee trekking, prices and ages (2026)",
+      "url": "https://nyungwe-national-park.org/chimpanzee-trekking/"
+    },
+    "rw-ukregion": {
+      "name": "UK Government travel advice: Rwanda, regional risks",
+      "url": "https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks"
+    },
+    "ug-us": {
+      "name": "US State Department: Uganda travel advisory, level 4",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/uganda.html"
+    },
+    "rw-rain": {
+      "name": "Climates to Travel: Rwanda, weather by month",
+      "url": "https://climatestotravel.com/climate/rwanda"
+    },
+    "rw-drive2": {
+      "name": "4x4 Car Rental Rwanda: drive times between the parks",
+      "url": "https://4x4carrentalrwanda.com/kigali-to-safari-destinations-planning-your-rental-car-journey/"
+    },
+    "ug-drive": {
+      "name": "Wild Safaris Uganda: drive times between the parks",
+      "url": "https://wildsafarisuganda.com/blog/uganda-drive-times-between-parks"
+    },
+    "rw-sbtours": {
+      "name": "SafariBookings: Rwanda safari tours and prices (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/rwanda"
+    },
+    "rw-visa": {
+      "name": "Visit Rwanda: immigration and visas",
+      "url": "https://visitrwanda.com/facts/immigration-visas/"
+    },
+    "rw-day": {
+      "name": "Dusk2Dawn Explorers: the gorilla day in Volcanoes National Park",
+      "url": "https://www.dusk2dawnexplorers.com/inspiration/gorilla-trekking-in-volcanoes-national-park/"
+    },
+    "rw-dress2": {
+      "name": "TA Safaris: what to pack for Rwanda",
+      "url": "https://www.tasafaris.com/blog/essential-travel-information-for-rwanda/"
+    },
+    "rw-dress": {
+      "name": "Trek Gorillas in Rwanda: what to wear, and the question of blue",
+      "url": "https://trekgorillasinrwanda.com/guides/what-to-wear-gorilla-trekking/"
+    },
+    "ug-rw": {
+      "name": "Get Safari Tours: Uganda or Rwanda for gorillas, costs compared (2026/2027)",
+      "url": "https://www.getsafaritours.com/uganda/guides/rwanda-vs-uganda-gorilla-trekking"
+    },
+    "rw-akfee": {
+      "name": "Akagera National Park guide: fees for 2026 and 2027",
+      "url": "https://akagera-national-park.org/park-fees/"
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "volcanoes-gorilla-leaves",
+  "keyword": "gorilla trekking rwanda",
+  "title": "Gorilla trekking in Rwanda: permit, rules and the day",
+  "h1": "Gorilla trekking in Rwanda",
+  "description": "Gorilla trekking in Rwanda: the US$1,500 permit and how to get it for US$1,050, the age limit, how hard the walk is, refunds, porters and what to wear.",
+  "card": "The permit, the walk and the hour itself.",
+  "answer": "You meet at Kinigi at seven in the morning, walk into the forest with a guide and get one hour with a family of gorillas. The permit costs US$1,500. From November to May it is US$1,050 if you also sleep two nights in Akagera or Nyungwe. You must be 15. The walk to the gorillas takes from 30 minutes to more than four hours.",
+  "answerCite": [
+    "rw-trek",
+    "rw-permit"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Before you book, read [what the governments say](/countries/rwanda/) about safety and Ebola. In December 2026 the United States told its citizens to reconsider travel to Rwanda and to stay 10 km away from the Congo border. Rwanda itself had no Ebola cases.",
+      "cite": [
+        "rw-us",
+        "rw-ebola"
+      ]
+    },
+    {
+      "type": "stats",
+      "items": [
+        [
+          "US$1,500",
+          "the permit"
+        ],
+        [
+          "US$1,050",
+          "November to May, with two nights in another park"
+        ],
+        [
+          "8",
+          "people at most with one family"
+        ],
+        [
+          "15",
+          "the youngest you may be"
+        ]
+      ],
+      "cite": [
+        "rw-trek",
+        "rw-permit"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the day looks like"
+    },
+    {
+      "type": "steps",
+      "title": "From dark to lunch",
+      "items": [
+        {
+          "t": "Leave at six",
+          "d": "You want to be at the park office in Kinigi by seven. If you sleep in Kigali that means a very early start, so sleep near the park."
+        },
+        {
+          "t": "Say how fit you are",
+          "d": "They put people in groups by how well they walk. This is not the morning to be brave."
+        },
+        {
+          "t": "Drive to the start",
+          "d": "It is 20 minutes to more than an hour from the office, on a rough road. Ask your operator who takes you."
+        },
+        {
+          "t": "Walk",
+          "d": "First through fields, then bamboo, then uphill."
+        },
+        {
+          "t": "One hour",
+          "d": "You put on a mask, you keep quiet and you look. Then you walk back."
+        }
+      ],
+      "cite": [
+        "rw-day",
+        "rw-trek"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "volcanoes-gorilla-yawn",
+      "caption": "A gorilla having a good yawn, Volcanoes National Park."
+    },
+    {
+      "type": "h2",
+      "text": "How hard is it?"
+    },
+    {
+      "type": "p",
+      "text": "It is steep, wet and muddy, between about 2,500 and 4,000 metres above the sea, so you will be short of breath even if you are fit at home. The walks here are often shorter than in Uganda. Nobody can promise you one of the short ones.",
+      "cite": [
+        "rw-trek",
+        "rw-day"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Hire a porter. It costs US$10 to US$20 for the day, plus a tip. He carries your bag and pulls you up the slippery parts.",
+      "cite": [
+        "rw-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to pay less for the permit"
+    },
+    {
+      "type": "p",
+      "text": "From November to May the park takes 30% off. For that you must pay for two nights in Akagera or Nyungwe, or one in each, and do one paid activity there. You upload the hotel receipt when you apply. A reservation is not enough: it has to show that you paid.",
+      "cite": [
+        "rw-permit",
+        "rw-trek"
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "The permit, a person (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "Uganda, for comparison",
+          800
+        ],
+        [
+          "Rwanda, November to May with two nights in another park",
+          1050
+        ],
+        [
+          "Rwanda, the rest of the time",
+          1500
+        ]
+      ],
+      "note": "For visitors from abroad.",
+      "cite": [
+        "rw-permit",
+        "ug-rw"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What if something goes wrong?"
+    },
+    {
+      "type": "table",
+      "caption": "What you get back",
+      "head": [
+        "What happens",
+        "What the park does"
+      ],
+      "rows": [
+        [
+          "You are late, ill or change your mind",
+          "Nothing. The permit is gone"
+        ],
+        [
+          "You search all day and find nothing",
+          "75% back"
+        ],
+        [
+          "The family has moved out of reach",
+          "Another chance, or all of it back"
+        ],
+        [
+          "You want another date",
+          "20% of the price. Ask more than seven days before"
+        ]
+      ],
+      "cite": [
+        "rw-permit"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "So fly in two days early and take insurance that covers the permit. A late plane costs you US$1,500.",
+      "cite": [
+        "rw-permit"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The rules"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Stay at least 7 metres away.",
+          "d": "Some guides ask for 10. If a gorilla comes to you, stand still."
+        },
+        {
+          "t": "No cough, no cold.",
+          "d": "They catch what we have. If you are ill you can be sent away."
+        },
+        {
+          "t": "Wear the mask.",
+          "d": "The whole hour."
+        },
+        {
+          "t": "No flash, no food, no smoking.",
+          "d": "Check the flash before you leave the lodge."
+        }
+      ],
+      "cite": [
+        "rw-trek"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to wear"
+    },
+    {
+      "type": "p",
+      "text": "Waterproof boots, long trousers, long sleeves, gloves for the nettles and a rain jacket. Take something warm as well, because it is cold in the morning at this height. Blue is allowed. There is no rule about colours for the gorillas.",
+      "cite": [
+        "rw-day",
+        "rw-acts",
+        "rw-dress"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the park and what else you can do there](/countries/rwanda/volcanoes-national-park/). Not sure about the country? Read [Uganda or Rwanda](/countries/uganda/uganda-or-rwanda-gorillas/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a gorilla trek cost in Rwanda?",
+      "a": "The permit is US$1,500, or US$1,050 from November to May with two nights in another park. A day trip from Kigali starts at about US$1,750 a person with the permit in it.",
+      "cite": [
+        "rw-permit",
+        "rw-cost"
+      ]
+    },
+    {
+      "q": "Is Rwanda gorilla trekking worth it?",
+      "a": "If you have few days, yes. You can land in Kigali, see the gorillas and be on the way home three days later. If you have a week or more, the same hour costs US$700 less in Uganda.",
+      "cite": [
+        "ug-rw",
+        "rw-permit"
+      ]
+    },
+    {
+      "q": "Is it safe to go gorilla trekking in Rwanda right now?",
+      "a": "The treks were running at the end of November 2026, and the park lies outside the zone that the Americans tell people to stay out of. But they rate the whole country level 3, reconsider travel. The British say treks near the border could be stopped at short notice.",
+      "cite": [
+        "rw-open",
+        "rw-us",
+        "rw-uksafe"
+      ]
+    },
+    {
+      "q": "How difficult is the gorilla trek in Rwanda?",
+      "a": "You must be able to walk uphill in mud for a few hours. The park tries to give slower walkers an easier family, but cannot promise it.",
+      "cite": [
+        "rw-trek"
+      ]
+    },
+    {
+      "q": "How far ahead must you book?",
+      "a": "Six to twelve months for June to September, three to six for December to February. In the wet months a few weeks can be enough. About 96 people a day get a permit.",
+      "cite": [
+        "rw-permit"
+      ]
+    },
+    {
+      "q": "Can children go?",
+      "a": "Not under 15. From 12 they can see the [golden monkeys](/countries/rwanda/golden-monkeys/).",
+      "cite": [
+        "rw-vol2"
+      ]
+    }
+  ]
+}
