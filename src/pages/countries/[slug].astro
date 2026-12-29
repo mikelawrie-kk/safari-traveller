@@ -28,7 +28,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
 const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schema, '@context': undefined, name: g.h1, description: g.description, dateModified: g.checked, author: person }, { '@type': 'FAQPage', mainEntity: g.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] } : schema;
 ---
 <Base title={pageTitle} description={pageDesc} image={`/media/${img}-1920.webp`} schema={fullSchema}>
-<section class="hero small"><img src={`/media/${img}-1920.webp`} alt="" width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay and {c.guideCount} guides. Start with the five we would look at first.</p></div></section>
+<section class="hero small"><img src={`/media/${img}-1920.webp`} alt="" width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay{c.guideCount > 0 ? ` and ${c.guideCount} guides` : ''}. Start with the five we would look at first.</p></div></section>
 {g && <CountryGuide g={g} c={c} part="top" />}
 <section class="sec"><div class="wrap">
   <h2>Five featured lodges in {c.name}</h2>
