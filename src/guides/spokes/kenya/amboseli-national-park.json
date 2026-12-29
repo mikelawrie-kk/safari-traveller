@@ -1,0 +1,242 @@
+{
+  "checked": "2026-12-29",
+  "order": 3,
+  "hero": "elephant-close",
+  "keyword": "amboseli national park",
+  "title": "Amboseli National Park: elephants, Kilimanjaro, fees and when",
+  "h1": "Visiting Amboseli National Park",
+  "description": "Amboseli National Park in Kenya: elephants under Kilimanjaro, when the mountain is clear, the entry fee, how to get there from Nairobi and Amboseli or Masai Mara.",
+  "card": "Elephants under Kilimanjaro. When the mountain shows itself.",
+  "answer": "Go to Amboseli for elephants, and go early in the morning if you want Mount Kilimanjaro behind them. The best months are June to October and January to February. It is a small park, 392 square kilometres, four to five hours by road or about 45 minutes by air from Nairobi. The fee is US$90 a day for an adult from abroad.",
+  "answerCite": [
+    "ke-amb2",
+    "ke-kili",
+    "ke-kwscourt",
+    "ke-kwsamb"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "392 km²",
+          "size of the park"
+        ],
+        [
+          "1,600 to 1,900",
+          "elephants in the area"
+        ],
+        [
+          "US$90",
+          "adult fee a day"
+        ],
+        [
+          "5,895 m",
+          "height of Kilimanjaro"
+        ]
+      ],
+      "cite": [
+        "ke-amb3",
+        "ke-kwscourt",
+        "ke-amb2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The mountain is in Tanzania"
+    },
+    {
+      "type": "p",
+      "text": "Kilimanjaro stands across the border, about 50 km away, and you look at it from Amboseli. It is often covered by cloud, so do your first drive at sunrise, before the cloud builds. Give it two mornings.",
+      "cite": [
+        "ke-kili",
+        "ke-amb2"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "Amboseli month by month",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Amboseli",
+          "332113333312"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ke-sbtime"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "elephant-close",
+      "caption": "An elephant up close. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "Why there are so many elephants"
+    },
+    {
+      "type": "p",
+      "text": "Water. The park has swamps that hold water all year while the country around it is dry. Researchers have followed the same elephant families here since 1972, so these are some of the best-known wild elephants anywhere.",
+      "cite": [
+        "ke-amb",
+        "ke-amb2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fees and getting there"
+    },
+    {
+      "type": "table",
+      "caption": "Amboseli for visitors from abroad",
+      "head": [
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Adult fee",
+          "US$90 for up to 24 hours"
+        ],
+        [
+          "Child fee",
+          "US$45"
+        ],
+        [
+          "Season",
+          "The same price all year"
+        ],
+        [
+          "Gates",
+          "06:00 to 18:00"
+        ],
+        [
+          "By road from Nairobi",
+          "204 to 240 km depending on the gate, 4 to 5 hours"
+        ],
+        [
+          "By air from Nairobi",
+          "About 45 minutes from Wilson Airport"
+        ],
+        [
+          "Driving yourself",
+          "Allowed, in a proper 4x4"
+        ]
+      ],
+      "cite": [
+        "ke-kwsamb",
+        "ke-kws",
+        "ke-kwscourt",
+        "ke-amb2",
+        "ke-selfdrive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Who runs the park is being argued about in court. In October 2026 the money still went to the Kenya Wildlife Service at the rates above. Check before you pay.",
+      "cite": [
+        "ke-kwscourt"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Amboseli or the Masai Mara?"
+    },
+    {
+      "type": "table",
+      "caption": "Which one suits you",
+      "head": [
+        "Choose Amboseli for",
+        "Choose the Mara for"
+      ],
+      "rows": [
+        [
+          "Elephants, up close",
+          "Lion, leopard and cheetah"
+        ],
+        [
+          "The mountain",
+          "The migration, July to October"
+        ],
+        [
+          "One or two nights",
+          "Three nights or more"
+        ],
+        [
+          "US$90 a day all year",
+          "US$100 or US$200 a day"
+        ]
+      ],
+      "cite": [
+        "ke-kili",
+        "ke-asm-mara",
+        "ke-marafees",
+        "ke-kws"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Many trips do both. Amboseli also joins up with [Tsavo](/countries/kenya/tsavo-national-park/) and then [the coast](/countries/kenya/safari-and-beach/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Amboseli places to stay on Safari Traveller",
+      "reserves": [
+        "Amboseli National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Kenya&q=Amboseli",
+        "text": "See every Amboseli listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which is better, the Masai Mara or Amboseli?",
+      "a": "The Mara for big cats and the migration. Amboseli for elephants and the view. If you have a week, do both.",
+      "cite": [
+        "ke-asm-mara",
+        "ke-kili"
+      ]
+    },
+    {
+      "q": "Is Mount Kilimanjaro in Amboseli National Park?",
+      "a": "No. The mountain is in Tanzania, about 50 km away. Amboseli has the view.",
+      "cite": [
+        "ke-kili"
+      ]
+    },
+    {
+      "q": "Is it worth going to Amboseli?",
+      "a": "Yes, for elephants. Two nights is enough for most people. If lion and leopard are the point of your trip, put your nights in the Mara.",
+      "cite": [
+        "ke-amb2",
+        "ke-asm-mara"
+      ]
+    },
+    {
+      "q": "How much is the entry fee for Amboseli National Park?",
+      "a": "US$90 for an adult and US$45 for a child from abroad, for up to 24 hours, at the rates in force in October 2026.",
+      "cite": [
+        "ke-kwsamb",
+        "ke-kwscourt",
+        "ke-kws"
+      ]
+    },
+    {
+      "q": "When can you see Kilimanjaro clearly?",
+      "a": "Early morning, in June to October or January and February.",
+      "cite": [
+        "ke-kili",
+        "ke-amb2"
+      ]
+    }
+  ]
+}

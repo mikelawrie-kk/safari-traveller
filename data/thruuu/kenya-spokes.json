@@ -1,0 +1,129 @@
+{
+  "country": "kenya",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all.",
+  "guides": [
+    {
+      "guide": "masai-mara-safari",
+      "phrase": "masai mara safari",
+      "searchesPerMonth": 3600,
+      "report": "https://app.thruuu.com/view/6b33c1c76c6c89b48abb9767",
+      "peopleAlsoAsk": [
+        "How much does Masai Mara Safari cost?",
+        "What is the 12 hour rule for Masai Mara?",
+        "Is it safe to visit Masai Mara now?",
+        "Is Masai Mara or Serengeti better?"
+      ]
+    },
+    {
+      "guide": "great-migration",
+      "phrase": "great migration kenya",
+      "searchesPerMonth": 390,
+      "report": "https://app.thruuu.com/view/6b33c167486367591188dd7e",
+      "peopleAlsoAsk": [
+        "Which month is the Great Migration in Kenya?",
+        "Is the Great Migration worth seeing?",
+        "What is the 12 hour rule for Masai Mara?",
+        "Is the Great Migration better in Kenya or Tanzania?"
+      ]
+    },
+    {
+      "guide": "amboseli-national-park",
+      "phrase": "amboseli national park",
+      "searchesPerMonth": 4400,
+      "report": "https://app.thruuu.com/view/6b33c19916acaa7d6af2e40a",
+      "peopleAlsoAsk": [
+        "Which is better, Masai Mara or Amboseli?",
+        "Is Mount Kilimanjaro in Amboseli National Park?",
+        "Is it worth going to Amboseli?",
+        "How much is the entry fee for Amboseli National Park?"
+      ]
+    },
+    {
+      "guide": "nairobi-national-park",
+      "phrase": "nairobi national park",
+      "searchesPerMonth": 4400,
+      "report": "https://app.thruuu.com/view/6b33c18635676d6ae81909e6",
+      "peopleAlsoAsk": [
+        "Is it worth going to Nairobi National Park?",
+        "How much is the entrance fee at Nairobi National Park?",
+        "Is Masai Mara better than Nairobi National Park?",
+        "Can I visit Nairobi National Park without a guide?"
+      ]
+    },
+    {
+      "guide": "samburu-national-reserve",
+      "phrase": "samburu national reserve",
+      "searchesPerMonth": 1600,
+      "report": "https://app.thruuu.com/view/6b33c14eed13f3edb7b1b51b",
+      "peopleAlsoAsk": [
+        "What is special about Samburu?",
+        "How far is Samburu from Nairobi?",
+        "What is the difference between Samburu and Maasai?",
+        "Is Samburu worth it?"
+      ]
+    },
+    {
+      "guide": "tsavo-national-park",
+      "phrase": "tsavo national park",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b33c1b08ae0c8065bf1bceb",
+      "peopleAlsoAsk": [
+        "Can you see the big 5 in Tsavo?",
+        "Why is Tsavo National Park famous?",
+        "Which animals are in Tsavo?",
+        "How much does it cost to visit Tsavo East National Park?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit kenya",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b33c19dadc758ee1608af36",
+      "peopleAlsoAsk": [
+        "Is it safe for Americans to travel to Kenya right now?",
+        "When to avoid Masai Mara?",
+        "Is 7 days in Kenya enough?",
+        "What is the cheapest month to go to Kenya?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "kenya safari cost",
+      "searchesPerMonth": 480,
+      "report": "https://app.thruuu.com/view/6b33c14a91e78865c65d7d9a",
+      "peopleAlsoAsk": [
+        "How much does a 7 day African safari cost?",
+        "What is the average budget for a Kenya safari?",
+        "Which safari is cheaper, Kenya or Tanzania?",
+        "What is the 12 hour rule for Masai Mara?"
+      ]
+    },
+    {
+      "guide": "kenya-vs-tanzania",
+      "phrase": "kenya vs tanzania safari",
+      "searchesPerMonth": 320,
+      "report": "https://app.thruuu.com/view/6b33c16cbc1bfda38431bf3c",
+      "peopleAlsoAsk": [
+        "Which African country has the best safaris?",
+        "Which safari is better, Masai Mara or Serengeti?",
+        "Is it cheaper to do a safari in Kenya or Tanzania?",
+        "Which is safer for tourists, Kenya or Tanzania?"
+      ]
+    },
+    {
+      "guide": "safari-and-beach",
+      "phrase": "kenya safari and beach",
+      "searchesPerMonth": 30,
+      "report": "https://app.thruuu.com/view/6b33c21cb68d878be6024acc",
+      "peopleAlsoAsk": [
+        "Is it safe for Americans to go to Kenya right now?",
+        "How much does a typical Kenyan safari cost?",
+        "What is the 12 hour rule for Masai Mara?",
+        "What is the nicest beach in Kenya?"
+      ]
+    }
+  ]
+}

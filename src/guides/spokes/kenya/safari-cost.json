@@ -1,0 +1,303 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "lion-male",
+  "keyword": "kenya safari cost",
+  "title": "Kenya safari cost: listed prices, park fees and hidden extras",
+  "h1": "What a Kenya safari costs",
+  "description": "What a Kenya safari costs: listed prices by type of trip, park fees for every main park, the compulsory US$44 insurance, and why a very cheap price needs a question.",
+  "card": "Listed prices, park fees, and the extras nobody mentions.",
+  "answer": "Plan on about US$200 a person a day at the low end and up to US$1,000 a day for luxury. Seven-day trips listed on 29 December 2026 ran from US$1,088 a person for a shared budget safari to US$3,465 for a private mid-range one. Add US$74 a person to get into the country: US$30 for the travel authorisation and US$44 for the compulsory insurance. Flights are extra.",
+  "answerCite": [
+    "ke-sbtours",
+    "ke-eta",
+    "ke-insurance"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Prices by type of trip"
+    },
+    {
+      "type": "table",
+      "caption": "Listed prices per person, 29 December 2026, without international flights",
+      "head": [
+        "Level",
+        "Trip",
+        "Listed price per person"
+      ],
+      "rows": [
+        [
+          "Budget, shared",
+          "3-day Masai Mara",
+          "US$481 to US$653"
+        ],
+        [
+          "Budget, shared",
+          "6-day Mara, Nakuru and Amboseli",
+          "US$906 to US$1,137"
+        ],
+        [
+          "Budget, shared",
+          "7-day Kenya parks",
+          "US$1,088 to US$1,317"
+        ],
+        [
+          "Mid-range, private",
+          "6-day Amboseli, Naivasha, Nakuru and Mara",
+          "US$1,718 to US$1,832"
+        ],
+        [
+          "Mid-range, private",
+          "7-day Kenya parks",
+          "US$2,275 to US$3,465"
+        ],
+        [
+          "Luxury, private",
+          "6-day Amboseli, Naivasha and Mara",
+          "US$2,239 to US$3,139"
+        ],
+        [
+          "Luxury, by air",
+          "4-day Samburu",
+          "US$2,794 to US$3,458"
+        ],
+        [
+          "Top end",
+          "4-day Masai Mara",
+          "US$3,467 to US$4,553"
+        ]
+      ],
+      "cite": [
+        "ke-sbtours"
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "What that works out to per person per day (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "6-day budget, three parks",
+          151
+        ],
+        [
+          "7-day budget, shared",
+          155
+        ],
+        [
+          "3-day budget Mara",
+          160
+        ],
+        [
+          "6-day mid-range, private",
+          286
+        ],
+        [
+          "7-day mid-range, private",
+          325
+        ],
+        [
+          "6-day luxury",
+          373
+        ],
+        [
+          "4-day Samburu by air",
+          699
+        ],
+        [
+          "4-day top-end Mara",
+          867
+        ]
+      ],
+      "note": "Our arithmetic: the lowest listed price divided by the number of days.",
+      "cite": [
+        "ke-sbtours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Park fees"
+    },
+    {
+      "type": "table",
+      "caption": "Fees for an adult and a child from abroad, a day",
+      "head": [
+        "Park",
+        "Adult",
+        "Child"
+      ],
+      "rows": [
+        [
+          "Masai Mara, January to June",
+          "US$100",
+          "US$50"
+        ],
+        [
+          "Masai Mara, July to December",
+          "US$200",
+          "US$50"
+        ],
+        [
+          "Amboseli and Lake Nakuru",
+          "US$90",
+          "US$45"
+        ],
+        [
+          "Tsavo East, Tsavo West",
+          "US$80",
+          "US$40"
+        ],
+        [
+          "Nairobi National Park",
+          "US$80",
+          "US$40"
+        ],
+        [
+          "Samburu",
+          "About US$85",
+          "About US$50"
+        ]
+      ],
+      "cite": [
+        "ke-marafees",
+        "ke-kws",
+        "ke-tsavofees",
+        "ke-sam"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The Kenya Wildlife Service rates have applied since 1 October 2025 and were challenged in court. They were still being charged in October 2026. Check them again when you book.",
+      "cite": [
+        "ke-tsavofees",
+        "ke-kwscourt"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When a cheap price needs a question"
+    },
+    {
+      "type": "p",
+      "text": "We found a four-day Mara trip listed at US$355. From July to December, two days of Mara fees alone come to US$400 for an adult. So ask one thing before you pay: are the park fees in the price, for my dates? Get the answer in writing.",
+      "cite": [
+        "ke-sbtours",
+        "ke-marafees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Extras to budget for"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Getting in.",
+          "d": "US$30 for the travel authorisation and about US$44 for Kenyan health insurance. The insurance has been compulsory since October 2026, and your own policy does not replace it."
+        },
+        {
+          "t": "Flights inside Kenya.",
+          "d": "One published fare from Nairobi to the Mara is US$260 one way."
+        },
+        {
+          "t": "Conservancy fees.",
+          "d": "Usually in the camp price. Ask."
+        },
+        {
+          "t": "Tips.",
+          "d": "About US$10 to US$20 a person a day for the driver-guide and US$5 to US$15 a night for the camp staff."
+        }
+      ],
+      "cite": [
+        "ke-eta",
+        "ke-insurance",
+        "ke-entry",
+        "ke-flycost",
+        "ke-conserv2",
+        "ke-tips"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "lion-male",
+      "caption": "A male lion. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "How to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Go in June, January or February.",
+          "d": "Good months, half the Mara fee."
+        },
+        {
+          "t": "Share a vehicle.",
+          "d": "Shared trips are the cheapest on the list above."
+        },
+        {
+          "t": "Drive, do not fly.",
+          "d": "It costs you most of a day and saves a fare."
+        },
+        {
+          "t": "Do fewer parks.",
+          "d": "Every park is another daily fee."
+        }
+      ],
+      "cite": [
+        "ke-sbtime",
+        "ke-marafees",
+        "ke-sbtours",
+        "ke-fly"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare it with [South Africa](/countries/south-africa/safari-cost/), [Botswana](/countries/botswana/safari-cost/) or [Tanzania](/countries/kenya/kenya-vs-tanzania/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a safari in Kenya cost?",
+      "a": "From about US$200 a person a day to US$1,000 a day for luxury. Shared budget trips come out lower, at about US$150 to US$160 a day on the prices we read.",
+      "cite": [
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "How much does a 7-day safari in Kenya cost?",
+      "a": "US$1,088 to US$1,317 a person shared and budget, US$2,275 to US$3,465 private and mid-range, on 29 December 2026.",
+      "cite": [
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "Is a safari cheaper in Kenya or Tanzania?",
+      "a": "Kenya, for the same kind of trip. Published comparisons put Tanzania about 15 to 30% higher. The exception is the Mara from July to December, where the daily fee is more than double the Serengeti’s.",
+      "cite": [
+        "ke-tz2",
+        "ke-tz",
+        "ke-tz3"
+      ]
+    },
+    {
+      "q": "What is included in a Kenya safari price?",
+      "a": "Most packages include transport, a place to stay, meals and game drives. Ask about park fees, drinks, tips, flights and the travel authorisation.",
+      "cite": [
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five on a budget safari?",
+      "a": "The animals are the same whatever you paid. A budget trip gives you a shared vehicle and a simpler bed, and less say over how long you stay at a sighting.",
+      "cite": [
+        "ke-sbtours",
+        "ke-marawiki"
+      ]
+    }
+  ]
+}

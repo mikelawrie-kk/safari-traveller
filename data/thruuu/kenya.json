@@ -1,0 +1,170 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "kenya safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b33c150b68d878be6024ab4",
+  "searchVolume": 5400,
+  "cpcUsd": 9.48,
+  "competition": "MEDIUM (38/100)",
+  "topPages": [
+    "safaribookings.com",
+    "masaimara.travel",
+    "masaimara.com",
+    "gadventures.com",
+    "tripadvisor.com",
+    "abercrombiekent.com",
+    "wildernesstravel.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Great Migration season",
+        "pattern": "great migration"
+      },
+      {
+        "item": "Cost tiers",
+        "pattern": "us\\$\\s?\\d"
+      },
+      {
+        "item": "Shared and private trips",
+        "pattern": "shared[\\s\\S]*private"
+      },
+      {
+        "item": "Fly-in",
+        "pattern": "flying|by air"
+      },
+      {
+        "item": "Seasons",
+        "pattern": "dry season"
+      },
+      {
+        "item": "Conservancies",
+        "pattern": "conservanc"
+      },
+      {
+        "item": "Balloon flights",
+        "pattern": "balloon"
+      },
+      {
+        "item": "Village visits",
+        "pattern": "village"
+      },
+      {
+        "item": "eTA",
+        "pattern": "\\beta\\b|travel authorisation"
+      },
+      {
+        "item": "Malaria",
+        "pattern": "malaria"
+      },
+      {
+        "item": "Drinking water",
+        "pattern": "tap water|bottled water"
+      },
+      {
+        "item": "Beach add-on",
+        "pattern": "diani|beach"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "How much does a safari in Kenya cost?",
+        "pattern": "how much does a safari in kenya cost"
+      },
+      {
+        "item": "Is it safe for Americans right now?",
+        "pattern": "safe for americans"
+      },
+      {
+        "item": "Can you wear red in Kenya?",
+        "pattern": "wear red in kenya"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "Can you self-drive?",
+        "pattern": "drive yourself"
+      },
+      {
+        "item": "Is Kenya safe?",
+        "pattern": "is it safe"
+      },
+      {
+        "item": "Kenya or Tanzania",
+        "pattern": "kenya or tanzania"
+      },
+      {
+        "item": "Plugs",
+        "pattern": "plug type"
+      },
+      {
+        "item": "Visa",
+        "pattern": "need a visa"
+      },
+      {
+        "item": "Currency",
+        "pattern": "what currency"
+      },
+      {
+        "item": "Best time",
+        "pattern": "best time to visit"
+      },
+      {
+        "item": "Vaccinations",
+        "pattern": "yellow fever|vaccin"
+      },
+      {
+        "item": "Washing clothes",
+        "pattern": "wash(ing)? (your )?clothes|laundry"
+      }
+    ],
+    "Places named": [
+      {
+        "item": "Masai Mara",
+        "pattern": "masai mara"
+      },
+      {
+        "item": "Amboseli",
+        "pattern": "amboseli"
+      },
+      {
+        "item": "Samburu",
+        "pattern": "samburu"
+      },
+      {
+        "item": "Tsavo",
+        "pattern": "tsavo"
+      },
+      {
+        "item": "Lake Nakuru",
+        "pattern": "nakuru"
+      },
+      {
+        "item": "Nairobi National Park",
+        "pattern": "nairobi national park"
+      },
+      {
+        "item": "Ol Pejeta or Laikipia",
+        "pattern": "ol pejeta|laikipia"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      },
+      {
+        "item": "Kenya Wildlife Service",
+        "pattern": "kws\\.go\\.ke",
+        "in": "sources"
+      },
+      {
+        "item": "Kenya eTA portal",
+        "pattern": "etakenya\\.go\\.ke",
+        "in": "sources"
+      }
+    ]
+  }
+}

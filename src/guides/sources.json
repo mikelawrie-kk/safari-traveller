@@ -558,5 +558,273 @@
   "businesstech": {
     "name": "BusinessTech: the biggest national parks in South Africa",
     "url": "https://businesstech.co.za/news/lifestyle/883311/the-biggest-national-parks-in-south-africa-and-what-it-costs-to-visit-them/"
+  },
+  "ke-entry": {
+    "name": "UK Government travel advice: Kenya entry requirements",
+    "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+  },
+  "ke-uk": {
+    "name": "UK Government travel advice: Kenya, areas to avoid",
+    "url": "https://www.gov.uk/foreign-travel-advice/kenya"
+  },
+  "ke-health": {
+    "name": "UK Government travel advice: Kenya health",
+    "url": "https://www.gov.uk/foreign-travel-advice/kenya/health"
+  },
+  "ke-us": {
+    "name": "US State Department: Kenya travel advisory, 19 October 2026",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/kenya.html"
+  },
+  "ke-ukmalaria": {
+    "name": "UK malaria prevention guidelines 2026: country recommendations",
+    "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+  },
+  "ke-insurance": {
+    "name": "Fragomen: Kenya travel health insurance requirement (9 October 2026)",
+    "url": "https://www.fragomen.com/insights/kenya-travel-health-insurance-requirement-implemented.html"
+  },
+  "ke-eta": {
+    "name": "Inside Kenya Safaris: Kenya eTA guide (checked 24 November 2026)",
+    "url": "https://insidekenyasafaris.com/kenya-eta-application-guide"
+  },
+  "ke-sbtours": {
+    "name": "SafariBookings: Kenya safari tours, prices and questions (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/kenya"
+  },
+  "ke-sbtime": {
+    "name": "SafariBookings: best time to visit Kenya",
+    "url": "https://www.safaribookings.com/kenya/best-time"
+  },
+  "ke-marafees": {
+    "name": "Nature Nest Safaris: Masai Mara entry fees 2027 (December 2026)",
+    "url": "https://www.naturenestsafaris.com/masai-mara-entry-fees/"
+  },
+  "ke-maraofficial": {
+    "name": "Mara Hilltop: Maasai Mara guide 2027, with the Narok County fee schedule",
+    "url": "https://marahilltop.com/blog/maasai-mara-guide/"
+  },
+  "ke-mararules": {
+    "name": "Masaimara.travel: reserve entry fees and park rules",
+    "url": "https://www.masaimara.travel/park-entry-fees.php"
+  },
+  "ke-marawiki": {
+    "name": "Wikipedia: Maasai Mara",
+    "url": "https://en.wikipedia.org/wiki/Maasai_Mara"
+  },
+  "ke-asm-mara": {
+    "name": "African Safari Mag: Masai Mara, reserve or conservancy (December 2026)",
+    "url": "https://www.africansafarimag.com/masai-mara-safari"
+  },
+  "ke-conserv": {
+    "name": "Maasaimaranationalreserve.org: the Mara conservancies",
+    "url": "https://maasaimaranationalreserve.org/conservancies/"
+  },
+  "ke-conserv2": {
+    "name": "Cherish Africa Safaris: Masai Mara conservancies guide",
+    "url": "https://cherishafricasafaris.com/blog/masai-mara-conservancies-guide/"
+  },
+  "ke-migration": {
+    "name": "Safari Stays: the migration in the Mara, month by month",
+    "url": "https://www.safaristays.com/kenya/blog/maasai-mara-great-migration-guide"
+  },
+  "ke-migration2": {
+    "name": "Marvels of Africa: the Great Migration in the Masai Mara",
+    "url": "https://marvelsofafrica.com/blogs/great-migration-masai-mara"
+  },
+  "ke-crossings": {
+    "name": "Trunktrails: conservancy or national reserve",
+    "url": "https://trunktrailssafaris.com/kenya-conservancy-vs-reserve/"
+  },
+  "ke-fly": {
+    "name": "Entice Africa Safaris: flying to the Masai Mara",
+    "url": "https://enticeafricasafaris.com/masai-mara-fly-in-safari/"
+  },
+  "ke-flycost": {
+    "name": "Mara Hilltop: fly or drive to the Mara, 2026 costs",
+    "url": "https://marahilltop.com/blog/fly-or-drive-masai-mara/"
+  },
+  "ke-kws": {
+    "name": "Klick Kenya: Kenya national park fees 2026, from the official tariff",
+    "url": "https://www.klickenya.com/journal/kenya-national-park-fees"
+  },
+  "ke-kwscourt": {
+    "name": "Kenya Geographic: Amboseli park fees while the handover sits in court (October 2026)",
+    "url": "https://www.kenyageographic.com/amboseli-park-fees-are-usd-90-while-the-handover-sits-in-court/"
+  },
+  "ke-tsavofees": {
+    "name": "Tsavo Trails: Kenya park fees 2026",
+    "url": "https://www.tsavotrails.com/travel-guides/kenya-park-fees/"
+  },
+  "ke-amb": {
+    "name": "Magical Africa: Amboseli National Park",
+    "url": "https://magicalafrica.com/kenya-safaris/amboseli-national-park/"
+  },
+  "ke-amb2": {
+    "name": "Trunktrails: Amboseli elephants",
+    "url": "https://trunktrailssafaris.com/amboseli-national-park-elephants/"
+  },
+  "ke-amb3": {
+    "name": "The Kenya Guide: Amboseli",
+    "url": "https://www.thekenyaguide.com/wildlife/amboseli/"
+  },
+  "ke-kili": {
+    "name": "Safari Kilimanjaro: Amboseli guide",
+    "url": "https://safarikilimanjaro.com/kenya-and-tanzania-safari/"
+  },
+  "ke-nnp": {
+    "name": "Nairobinationalpark.com: plan your visit",
+    "url": "https://nairobinationalpark.com/plan-your-visit"
+  },
+  "ke-nnp2": {
+    "name": "Cherish Africa Safaris: Nairobi National Park guide 2026",
+    "url": "https://cherishafricasafaris.com/blog/nairobi-national-park-guide/"
+  },
+  "ke-nnp3": {
+    "name": "Best Kenya: Nairobi National Park guide",
+    "url": "https://bestkenya.ke/blog/safari-wildlife/nairobi-national-park-guide"
+  },
+  "ke-nnp4": {
+    "name": "Valley Safaris: Nairobi National Park day trip",
+    "url": "https://valleysafaris.com/nairobi-national-park-day-trip-safari/"
+  },
+  "ke-sam": {
+    "name": "Cherish Africa Safaris: Samburu National Reserve guide 2026",
+    "url": "https://cherishafricasafaris.com/blog/samburu-national-reserve-guide/"
+  },
+  "ke-sam2": {
+    "name": "Trunktrails: the Samburu special five",
+    "url": "https://trunktrailssafaris.com/samburu-special-five-guide/"
+  },
+  "ke-sam3": {
+    "name": "Kenya Samburu Safaris: the reserve in brief",
+    "url": "https://www.kenyasamburusafaris.com/"
+  },
+  "ke-sam4": {
+    "name": "Nature Nest Safaris: Samburu 2026",
+    "url": "https://www.naturenestsafaris.com/samburu-national-reserve-2026-special-five-guide-uk-european-travellers/"
+  },
+  "ke-samwiki": {
+    "name": "Wikipedia: Samburu National Reserve",
+    "url": "https://en.wikipedia.org/wiki/Samburu_National_Reserve"
+  },
+  "ke-tsavo": {
+    "name": "Valley Safaris: Tsavo East and West",
+    "url": "https://valleysafaris.com/tsavo-east-west-underrated-safari/"
+  },
+  "ke-tsavo2": {
+    "name": "Touring Insights: Tsavo East or Tsavo West",
+    "url": "https://touringinsights.com/tsavo-east-vs-tsavo-west-guide/"
+  },
+  "ke-tsavo3": {
+    "name": "Nomad Earth: Tsavo East (December 2026)",
+    "url": "https://nomadearthcatalog.com/tsavo-east-safari/"
+  },
+  "ke-rain": {
+    "name": "Weather and Climate: Maasai Mara month by month (1991 to 2020)",
+    "url": "https://weatherandclimate.com/kenya/maasai-mara"
+  },
+  "ke-tz": {
+    "name": "Magical Africa: Kenya or Tanzania",
+    "url": "https://magicalafrica.com/journal/kenya-vs-tanzania-safari/"
+  },
+  "ke-tz2": {
+    "name": "Imara Africa Safaris: Kenya or Tanzania (December 2026)",
+    "url": "https://imaraafricasafaris.com/kenya-vs-tanzania-safari"
+  },
+  "ke-tz3": {
+    "name": "Get Safari Tours: Kenya or Tanzania 2026",
+    "url": "https://www.getsafaritours.com/tanzania/guides/kenya-vs-tanzania-safari"
+  },
+  "ke-tz4": {
+    "name": "Epic Uganda Vacations: Kenya or Tanzania 2026 to 2027",
+    "url": "https://www.epicugandavacation.com/blogs/kenya-vs-tanzania-safari/"
+  },
+  "ke-beach": {
+    "name": "African Safari Mag: which beach goes with which safari (December 2026)",
+    "url": "https://www.africansafarimag.com/safari-and-beach"
+  },
+  "ke-beach2": {
+    "name": "Majestic Safaris: safari to the coast by air, road or train",
+    "url": "https://www.majesticsafaris.co.uk/safari-to-coast-fly-drive-or-train/"
+  },
+  "ke-beach3": {
+    "name": "Kenya Luxury Safari: Diani Beach guide",
+    "url": "https://kenyaluxurysafari.co.uk/diani-beach-kenya/"
+  },
+  "ke-selfdrive": {
+    "name": "Entice Africa Safaris: self-drive in Kenya",
+    "url": "https://enticeafricasafaris.com/self-drive-safari-kenya/"
+  },
+  "ke-kids": {
+    "name": "The Kenya Guide: Kenya with kids",
+    "url": "https://www.thekenyaguide.com/practical/kenya-with-kids/"
+  },
+  "ke-laikipia": {
+    "name": "Private Tours Cape Town: family safaris in Kenya",
+    "url": "https://www.privatetourscapetown.com/blog/best-family-safari-kenya-packages-2026-2027"
+  },
+  "ke-tips": {
+    "name": "Divulge Adventures: tipping in Kenya",
+    "url": "https://divulgeadventures.com/tipping-in-kenya/"
+  },
+  "ke-faqs": {
+    "name": "Frame the Wild Moments: Kenya safari questions",
+    "url": "https://framethewildmoments.com/faqs/"
+  },
+  "ke-money": {
+    "name": "Safari Find: money in Kenya 2026",
+    "url": "https://safarifind.com/blog/money-in-kenya-currency-cards-atms-tipping-2026"
+  },
+  "ke-wear": {
+    "name": "Afar: what to know before a safari in Kenya",
+    "url": "https://www.afar.com/magazine/how-to-pack-for-a-safari-in-kenya"
+  },
+  "ke-wear2": {
+    "name": "Nathab: weather in Kenya",
+    "url": "https://www.nathab.com/know-before-you-go/african-safaris/east-africa/weather-climate/kenya/"
+  },
+  "ke-sam5": {
+    "name": "Gorilla Trackers: Samburu National Reserve",
+    "url": "https://www.gorillatrackers.com/samburu-national-reserve-2/"
+  },
+  "ke-sam6": {
+    "name": "Charming Safaris: Samburu 2026",
+    "url": "https://charmingsafariz.com/samburu-national-reserve-safari/"
+  },
+  "ke-beach4": {
+    "name": "Cherish Africa Safaris: bush and beach",
+    "url": "https://cherishafricasafaris.com/blog/kenya-safari-and-beach-holiday-diani-mombasa/"
+  },
+  "ke-beach5": {
+    "name": "Savannah Wood Safaris: Diani Beach guide",
+    "url": "https://savannahwoodsafaris.com/diani-beach/"
+  },
+  "ke-insurance2": {
+    "name": "VisasNews: Kenya and Tanzania travel insurance (October 2026)",
+    "url": "https://visasnews.com/en/kenya-eta-portal-now-requires-44-travel-insurance/"
+  },
+  "ke-selfdrive2": {
+    "name": "Kambu Campers: self-drive car hire in Kenya",
+    "url": "https://kambucampers.com/self-drive-car-hire-2/"
+  },
+  "ke-eta2": {
+    "name": "eVisa Kenya: guide to the eTA 2026",
+    "url": "https://evisa-kenya.info/"
+  },
+  "ke-ustz": {
+    "name": "US State Department: Tanzania travel advisory, 16 October 2026",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html"
+  },
+  "ke-kwsamb": {
+    "name": "Kenya Wildlife Service: Amboseli National Park, fees and access",
+    "url": "https://kws.go.ke/park/amboseli-national-park/"
+  },
+  "ke-kwsnnp": {
+    "name": "Kenya Wildlife Service: Nairobi National Park, fees and hours",
+    "url": "https://kws.go.ke/park/nairobi-national-park/"
+  },
+  "ke-etagov": {
+    "name": "Government of Kenya: electronic travel authorisation",
+    "url": "https://www.etakenya.go.ke/"
   }
 }

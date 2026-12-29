@@ -1,0 +1,229 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "leopard-dusk",
+  "keyword": "samburu national reserve",
+  "title": "Samburu National Reserve: the special five, fees and distance",
+  "h1": "Visiting Samburu National Reserve",
+  "description": "Samburu National Reserve in northern Kenya: the five animals you will not see in the Mara, the entry fee, how far it is from Nairobi, safety and the best months.",
+  "card": "Five animals the Mara does not have, in dry northern country.",
+  "answer": "Go to Samburu for animals you will not find in the Masai Mara: Grevy’s zebra, reticulated giraffe, gerenuk, beisa oryx and Somali ostrich. It is dry country in the north, on the Ewaso Nyiro River, about 310 to 350 km from Nairobi. The best months are June to September, January and February. The fee is about US$85 a day for an adult from abroad.",
+  "answerCite": [
+    "ke-sam",
+    "ke-sam2",
+    "ke-samwiki",
+    "ke-sbtime"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "165 km²",
+          "size of the reserve"
+        ],
+        [
+          "5",
+          "northern species to look for"
+        ],
+        [
+          "5 to 6 hours",
+          "by road from Nairobi"
+        ],
+        [
+          "US$85",
+          "adult fee, 24 hours"
+        ]
+      ],
+      "cite": [
+        "ke-sam",
+        "ke-sam2",
+        "ke-sam5"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The Samburu special five"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Grevy’s zebra.",
+          "d": "The largest zebra, with narrow stripes and big round ears. Only about 3,000 are left, most of them in northern Kenya."
+        },
+        {
+          "t": "Reticulated giraffe.",
+          "d": "Clean, sharp-edged patches, like a net."
+        },
+        {
+          "t": "Gerenuk.",
+          "d": "A long-necked antelope that stands on its back legs to eat."
+        },
+        {
+          "t": "Beisa oryx.",
+          "d": "Long straight horns, made for dry country."
+        },
+        {
+          "t": "Somali ostrich.",
+          "d": "The northern ostrich."
+        }
+      ],
+      "cite": [
+        "ke-sam",
+        "ke-sam2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The reserve is small and has one main river, so the animals come to the water in the dry months. Two or three drives is often enough to find all five. That is not a promise.",
+      "cite": [
+        "ke-sam2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "leopard-dusk",
+      "caption": "A leopard at dusk. Samburu has leopard too. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "months",
+      "title": "Samburu month by month",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Samburu",
+          "332113333212"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ke-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fees and getting there"
+    },
+    {
+      "type": "table",
+      "caption": "Samburu for visitors from abroad",
+      "head": [
+        "",
+        ""
+      ],
+      "rows": [
+        [
+          "Adult fee",
+          "About US$85 for 24 hours"
+        ],
+        [
+          "Child fee",
+          "About US$50"
+        ],
+        [
+          "By road from Nairobi",
+          "5 to 6 hours"
+        ],
+        [
+          "Who runs it",
+          "Samburu County, not the Kenya Wildlife Service"
+        ],
+        [
+          "Next door",
+          "Buffalo Springs and Shaba reserves"
+        ]
+      ],
+      "cite": [
+        "ke-sam",
+        "ke-sam3",
+        "ke-sam4",
+        "ke-samwiki",
+        "ke-sam5"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Published fees differ: we found US$80 and US$85 for 2026. Budget for the higher one.",
+      "cite": [
+        "ke-sam",
+        "ke-sam6"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Is it safe up there?"
+    },
+    {
+      "type": "p",
+      "text": "Samburu is not in the areas the British government told people to avoid when we read its advice on 28 December 2026. The places it does warn about are further north and east, near Somalia and Ethiopia. Read the advice again before you book, and use an operator who works in the north.",
+      "cite": [
+        "ke-uk",
+        "ke-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Most people pair Samburu with [the Masai Mara](/countries/kenya/masai-mara-safari/): two different sets of animals in one trip."
+    },
+    {
+      "type": "lodges",
+      "title": "Samburu places to stay on Safari Traveller",
+      "reserves": [
+        "Samburu National Reserve"
+      ],
+      "more": {
+        "href": "/search/?country=Kenya&q=Samburu",
+        "text": "See every Samburu listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is special about Samburu?",
+      "a": "Five dry-country animals that you do not see in the south: Grevy’s zebra, reticulated giraffe, gerenuk, beisa oryx and Somali ostrich. It is also quieter than the Mara.",
+      "cite": [
+        "ke-sam",
+        "ke-sam2"
+      ]
+    },
+    {
+      "q": "How far is Samburu from Nairobi?",
+      "a": "Between 310 and 350 km by road, depending on who you ask and which gate. Allow 5 to 6 hours, or fly.",
+      "cite": [
+        "ke-sam",
+        "ke-samwiki",
+        "ke-sam5"
+      ]
+    },
+    {
+      "q": "What is the difference between Samburu and the Masai Mara?",
+      "a": "The Mara is open grassland with the migration and a lot of lion. Samburu is dry bush on a river, with northern animals and fewer people. The Mara reserve is about nine times the size.",
+      "cite": [
+        "ke-marawiki",
+        "ke-sam",
+        "ke-sam2"
+      ]
+    },
+    {
+      "q": "Is Samburu worth it?",
+      "a": "Yes on a second safari, or on a first one of a week or more. If you have only three or four nights, spend them in the Mara.",
+      "cite": [
+        "ke-sam2",
+        "ke-asm-mara"
+      ]
+    },
+    {
+      "q": "How many days do you need in Samburu?",
+      "a": "Two or three nights. A four-day fly-in trip was listed at US$2,794 to US$3,458 a person on 29 December 2026.",
+      "cite": [
+        "ke-sam4",
+        "ke-sbtours"
+      ]
+    }
+  ]
+}

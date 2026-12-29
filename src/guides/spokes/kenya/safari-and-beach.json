@@ -1,0 +1,222 @@
+{
+  "checked": "2026-12-29",
+  "order": 10,
+  "hero": "bushveld-sunset",
+  "keyword": "kenya safari and beach",
+  "title": "Kenya safari and beach: how to combine the bush and Diani",
+  "h1": "How to combine a Kenya safari with the beach",
+  "description": "How to combine a Kenya safari with the beach: flying from the Masai Mara to Diani, driving from Tsavo, the months that suit both, seaweed season and what it costs.",
+  "card": "Mara by air or Tsavo by road, then the sea.",
+  "answer": "Do the bush first and the beach last. You have two good ways: fly from the Masai Mara straight to Diani in about two hours, or drive from Tsavo to the coast in half a day. January, February and July to October suit both. Allow at least a week: three or four nights on safari and three or more at the sea.",
+  "answerCite": [
+    "ke-beach",
+    "ke-beach2",
+    "ke-tsavo3",
+    "ke-beach4"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Two routes that work"
+    },
+    {
+      "type": "table",
+      "caption": "Masai Mara by air or Tsavo by road",
+      "head": [
+        "",
+        "Mara and Diani by air",
+        "Tsavo and Diani by road"
+      ],
+      "rows": [
+        [
+          "Getting to the beach",
+          "Direct flight, 1 hour 50 minutes on one published timetable",
+          "About 3.5 to 4 hours from Voi Gate"
+        ],
+        [
+          "Cost of that leg",
+          "US$435 one way on the same timetable",
+          "Usually part of the tour"
+        ],
+        [
+          "Best for",
+          "Big cats and the migration",
+          "Elephants, and a smaller budget"
+        ],
+        [
+          "Park fee a day",
+          "US$100 or US$200",
+          "US$80"
+        ]
+      ],
+      "cite": [
+        "ke-beach",
+        "ke-tsavo3",
+        "ke-marafees",
+        "ke-tsavofees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "By road from the Mara to the coast is about two days. Do not do it. There is also a train between Nairobi and Mombasa that takes 5 to 6 hours and stops at Voi, next to Tsavo East.",
+      "cite": [
+        "ke-beach2",
+        "ke-tsavo3"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "bushveld-sunset",
+      "caption": "Sunset over the bush. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "Which months suit both"
+    },
+    {
+      "type": "months",
+      "title": "Bush and beach through the year",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Best"
+      },
+      "rows": [
+        [
+          "Masai Mara",
+          "221123333311"
+        ],
+        [
+          "Tsavo",
+          "332113333312"
+        ],
+        [
+          "Diani beach",
+          "333112333223"
+        ]
+      ],
+      "note": "Parks as rated by SafariBookings. Beach: our reading of two published guides, which name December to March and June or July to October as the dry windows and April to June as the wettest.",
+      "cite": [
+        "ke-sbtime",
+        "ke-beach",
+        "ke-beach5"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "One thing the brochures leave out: seaweed. It washes up at Diani in about April to June and October to November.",
+      "cite": [
+        "ke-beach3"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Listed prices per person, 29 December 2026, without international flights",
+      "head": [
+        "Trip",
+        "Level",
+        "Price"
+      ],
+      "rows": [
+        [
+          "3-day Tsavo West and East, ending in Diani",
+          "Mid-range, private",
+          "US$1,031"
+        ],
+        [
+          "4-day Amboseli and Tsavo East, ending in Mombasa or Diani",
+          "Budget, private",
+          "US$859"
+        ],
+        [
+          "10-day parks and beach",
+          "Mid-range, private",
+          "US$2,778 to US$3,643"
+        ],
+        [
+          "10-day safari and beach",
+          "Luxury, private",
+          "US$4,499 to US$5,961"
+        ]
+      ],
+      "cite": [
+        "ke-sbtours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Before you book"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Your bag.",
+          "d": "The small aircraft takes 15 kg in a soft bag. Your beach things count."
+        },
+        {
+          "t": "Malaria.",
+          "d": "The coast is a high-risk area as well as the parks. Ask your doctor how long to keep taking your tablets."
+        },
+        {
+          "t": "Where on the coast.",
+          "d": "Diani is south of Mombasa. Government warnings cover parts of the coast further north, so check the map before you choose."
+        }
+      ],
+      "cite": [
+        "ke-fly",
+        "ke-ukmalaria",
+        "ke-uk",
+        "ke-us",
+        "ke-beach3"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read next: [Tsavo East or Tsavo West](/countries/kenya/tsavo-national-park/) and [the Masai Mara](/countries/kenya/masai-mara-safari/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you combine a Kenya safari with a beach holiday?",
+      "a": "Yes, and it is one of the easiest countries to do it in. Fly from the Masai Mara to Diani, or drive from Tsavo.",
+      "cite": [
+        "ke-beach",
+        "ke-tsavo3"
+      ]
+    },
+    {
+      "q": "How long do you need for a safari and beach trip?",
+      "a": "A week at least. Ten days is comfortable: many trips on sale are that length.",
+      "cite": [
+        "ke-beach4",
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "Which park is closest to Diani Beach?",
+      "a": "Of the big parks, Tsavo East. Voi Gate is about 3.5 to 4 hours from Diani by road.",
+      "cite": [
+        "ke-tsavo3"
+      ]
+    },
+    {
+      "q": "When is seaweed season at Diani?",
+      "a": "About April to June, and again in October and November.",
+      "cite": [
+        "ke-beach3"
+      ]
+    },
+    {
+      "q": "Is it better to do the safari or the beach first?",
+      "a": "Safari first. The early mornings are tiring and the beach is where you rest.",
+      "cite": [
+        "ke-beach4"
+      ]
+    }
+  ]
+}

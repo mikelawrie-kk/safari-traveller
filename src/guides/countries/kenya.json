@@ -1,0 +1,671 @@
+{
+  "_note": "Country guide for the Kenya page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. The safety answer, the US advisory level and the entry insurance change often: re-check those first. Outline from the thruuu analysis of 'kenya safari' (US, google.com, 5,400 searches a month), 29 Dec 2026.",
+  "checked": "2026-12-29",
+  "keyword": "kenya safari",
+  "title": "Kenya safari guide: where to go, cost, safety, best time",
+  "description": "A plain guide to a Kenya safari: the Masai Mara, Amboseli, Samburu and Tsavo compared, what it costs, whether it is safe now, the new entry insurance, malaria and the best months.",
+  "h1": "Kenya safari guide",
+  "answer": "A Kenya safari means open plains, big cats and, from July to October, the Great Migration in the Masai Mara. Add Amboseli for elephants under Kilimanjaro, or Samburu for northern animals. Go from June to October, or in January and February. Budget about US$200 a person a day at the low end and up to US$1,000 for luxury. Every visitor now needs an online travel authorisation and Kenyan health insurance before flying. Safari Traveller lists {lodgeCount} places to stay in Kenya.",
+  "answerCite": [
+    "ke-asm-mara",
+    "ke-sbtime",
+    "ke-sbtours",
+    "ke-entry"
+  ],
+  "facts": [
+    {
+      "label": "Best months",
+      "value": "June to October, January and February",
+      "cite": "ke-sbtime"
+    },
+    {
+      "label": "The Great Migration",
+      "value": "In the Masai Mara from about July to October",
+      "cite": [
+        "ke-asm-mara",
+        "ke-marawiki"
+      ]
+    },
+    {
+      "label": "What it costs",
+      "value": "About US$200 to US$1,000 a person a day",
+      "cite": "ke-sbtours"
+    },
+    {
+      "label": "Masai Mara fee, adult from abroad",
+      "value": "US$100 a day, US$200 from July to December",
+      "cite": "ke-marafees"
+    },
+    {
+      "label": "To get in",
+      "value": "Travel authorisation (US$30) and Kenyan health insurance (about US$44), both bought online before you fly",
+      "cite": [
+        "ke-eta",
+        "ke-insurance"
+      ]
+    },
+    {
+      "label": "Passport",
+      "value": "Six months left on it and 2 blank pages",
+      "cite": [
+        "ke-entry",
+        "ke-us"
+      ]
+    },
+    {
+      "label": "Malaria",
+      "value": "High-risk, except Nairobi and the highlands above 2,500 metres",
+      "cite": "ke-ukmalaria"
+    },
+    {
+      "label": "Money and plugs",
+      "value": "Kenyan shilling. Plug type G, the three-pin British one",
+      "cite": [
+        "ke-money",
+        "ke-faqs"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where to go on safari in Kenya",
+      "body": [
+        {
+          "text": "If this is your first time, start with the Masai Mara and add one other park that is different from it. Two parks in a week is comfortable. Four is a week in a car.",
+          "cite": [
+            "ke-asm-mara",
+            "ke-fly"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "The main safari areas in Kenya",
+        "head": [
+          "Area",
+          "Best for",
+          "Best months",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Masai Mara",
+            "Lion, leopard, cheetah and the migration",
+            "June to October",
+            "45 to 60 minutes by air from Nairobi, or 5 to 7 hours by road"
+          ],
+          [
+            "Amboseli",
+            "Elephants with Kilimanjaro behind them",
+            "June to October, January and February",
+            "Small, at 392 square kilometres"
+          ],
+          [
+            "Samburu",
+            "Grevy’s zebra, gerenuk and other northern animals",
+            "June to September, January and February",
+            "5 to 6 hours north of Nairobi"
+          ],
+          [
+            "Tsavo East and West",
+            "Red elephants, big open country",
+            "June to October, January and February",
+            "The easiest big parks from the coast"
+          ],
+          [
+            "Nairobi National Park",
+            "Half a day between flights",
+            "All year",
+            "7 to 10 km from the city centre, no elephants"
+          ],
+          [
+            "Lake Nakuru",
+            "A stop on the road to the Mara",
+            "June to February",
+            "Often sold together with the Mara"
+          ]
+        ],
+        "cite": [
+          "ke-asm-mara",
+          "ke-sbtime",
+          "ke-fly",
+          "ke-kili",
+          "ke-amb2",
+          "ke-sam",
+          "ke-sam2",
+          "ke-sam5",
+          "ke-tsavo2",
+          "ke-tsavo3",
+          "ke-nnp2",
+          "ke-nnp4",
+          "ke-sbtours",
+          "ke-kwsnnp"
+        ]
+      },
+      "more": [
+        "masai-mara-safari",
+        "amboseli-national-park",
+        "samburu-national-reserve",
+        "tsavo-national-park",
+        "nairobi-national-park"
+      ]
+    },
+    {
+      "h2": "Reserve or private conservancy",
+      "body": [
+        {
+          "text": "In Kenya you will keep hearing the word conservancy. It is land that Maasai or other communities own and lease out for wildlife and a few camps. The camps cap the number of beds and vehicles, and you may do night drives and walks, which the national reserve does not allow. It costs more. The money goes to the people whose land it is.",
+          "cite": [
+            "ke-conserv",
+            "ke-conserv2"
+          ]
+        },
+        {
+          "text": "Two things people like to add: a hot-air balloon flight over the Mara, and a couple of hours in a Maasai village. Ask who gets paid for the village visit before you go.",
+          "cite": [
+            "ke-ella"
+          ]
+        }
+      ],
+      "more": [
+        "masai-mara-safari"
+      ]
+    },
+    {
+      "h2": "Is it safe to go to Kenya right now?",
+      "body": [
+        {
+          "text": "Here is what the governments said when we read their pages at the end of December 2026. The United States rates Kenya level 3 of 4, \"reconsider travel\". It raised that from level 2 on 19 October 2026 because of health risks, and it also names crime, kidnapping, terrorism and unrest.",
+          "cite": [
+            "ke-us"
+          ]
+        },
+        {
+          "text": "The health risk was an Ebola outbreak. Kenya declared it over on 23 December 2026, after 42 days with no new case, and checks go on for another 90 days. The American rating had not changed when we looked.",
+          "cite": [
+            "ke-health",
+            "ke-us"
+          ]
+        },
+        {
+          "text": "Britain warns people off the Somali border, parts of the north-east and parts of the north coast. The Masai Mara, Amboseli, Samburu, Tsavo, Nairobi and Diani were not on that list. Read your own government’s page before you book and again before you fly, and check that your insurance is still good at the level it gives.",
+          "cite": [
+            "ke-uk"
+          ]
+        },
+        {
+          "text": "On the safari itself, the road is the bigger danger. Wear the seat belt, do not travel at night, and ask your operator about its insurance and licence.",
+          "cite": [
+            "ke-us",
+            "ke-sbtours"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Places to stay on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "By road, by air or in your own car",
+      "body": [
+        {
+          "text": "Most people go by road with a driver-guide, who stays with you for the whole trip. It is the cheapest way and you see the country. The distances are real: the Mara alone is 5 to 7 hours from Nairobi.",
+          "cite": [
+            "ke-sbtours",
+            "ke-fly"
+          ]
+        },
+        {
+          "text": "Flying saves a day each way. The small aircraft leave from Wilson Airport and you may bring 15 kg in a soft bag, hand luggage included.",
+          "cite": [
+            "ke-fly"
+          ]
+        },
+        {
+          "text": "Can you drive yourself? In Amboseli, Tsavo and Lake Nakuru, yes, in a proper 4x4. In the Masai Mara private cars are restricted and the reports do not agree, so ask before you hire. Kenya drives on the left.",
+          "cite": [
+            "ke-selfdrive",
+            "ke-selfdrive2"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "June to October is dry and has the best game viewing. It is also when prices and crowds are highest. January and February are the second dry season, with no migration and a Mara fee that is half as much.",
+          "cite": [
+            "ke-sbtime",
+            "ke-marafees"
+          ]
+        },
+        {
+          "text": "March to May brings the long rains. Prices drop, tracks get muddy and some camps close. The short rains come in November and December.",
+          "cite": [
+            "ke-sbtime"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "June to October",
+            "Dry season",
+            "Best game viewing, the migration from July, busy and dear"
+          ],
+          [
+            "January and February",
+            "Second dry season",
+            "Very good in Amboseli, Samburu and Tsavo, good in the Mara"
+          ],
+          [
+            "March to May",
+            "Long rains",
+            "Wet, green and cheap"
+          ],
+          [
+            "November and December",
+            "Short rains",
+            "Showers, often in the afternoon"
+          ]
+        ],
+        "cite": [
+          "ke-sbtime",
+          "ke-asm-mara"
+        ]
+      },
+      "more": [
+        "best-time-to-visit",
+        "great-migration"
+      ]
+    },
+    {
+      "h2": "What a Kenya safari costs",
+      "body": [
+        {
+          "text": "Kenya has something at every price. On 29 December 2026 a shared three-day Mara trip was listed at US$481 to US$653 a person, and a private seven-day mid-range safari at US$2,275 to US$3,465. International flights are extra.",
+          "cite": [
+            "ke-sbtours"
+          ]
+        },
+        {
+          "text": "Park fees are a big part of it. An adult from abroad pays US$200 a day in the Masai Mara from July to December, US$90 in Amboseli and US$80 in Tsavo. Always ask if they are in the price.",
+          "cite": [
+            "ke-marafees",
+            "ke-kws",
+            "ke-kwsamb"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ]
+    },
+    {
+      "h2": "Adding the beach, or Tanzania",
+      "body": [
+        {
+          "text": "The coast is close enough to make one trip of it. There is a direct flight from the Mara to Diani, and Tsavo is half a day’s drive from the sea.",
+          "cite": [
+            "ke-beach",
+            "ke-tsavo3"
+          ]
+        },
+        {
+          "text": "Tanzania is next door and shares the migration. Kenya is the easier and cheaper first safari; Tanzania has more space.",
+          "cite": [
+            "ke-tz",
+            "ke-tz2"
+          ]
+        }
+      ],
+      "more": [
+        "safari-and-beach",
+        "kenya-vs-tanzania"
+      ]
+    },
+    {
+      "h2": "Papers: the travel authorisation and the new insurance",
+      "body": [
+        {
+          "text": "There is no visa on arrival. You apply online for an electronic travel authorisation, the eTA, at etakenya.go.ke. It costs from US$30 and takes about three working days. Apply at least two weeks ahead.",
+          "cite": [
+            "ke-eta",
+            "ke-entry",
+            "ke-etagov"
+          ]
+        },
+        {
+          "text": "Since October 2026 you must also buy Kenyan travel health insurance, about US$44 a person, as part of the same application. It lasts a year. A policy from your own country is not accepted in its place. You still want your own policy for medical evacuation.",
+          "cite": [
+            "ke-entry",
+            "ke-insurance",
+            "ke-us"
+          ]
+        },
+        {
+          "text": "You need a yellow fever certificate only if you come from a country where it is a risk.",
+          "cite": [
+            "ke-entry",
+            "ke-us"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Malaria and children",
+      "body": [
+        {
+          "text": "Official UK advice treats Kenya as high-risk for malaria and recommends tablets, apart from the city of Nairobi and the highlands above 2,500 metres. You will see Laikipia sold as low-malaria for families. The official advice does not make that exception, so ask a doctor. This page is not medical advice.",
+          "cite": [
+            "ke-ukmalaria",
+            "ke-laikipia"
+          ]
+        },
+        {
+          "text": "Children do well on safari from about six. Each camp sets its own minimum age, and guided walks usually start at about 12.",
+          "cite": [
+            "ke-kids"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "What to wear and pack",
+      "body": [
+        {
+          "text": "Bring a warm jacket. The Mara is high, and an open vehicle at sunrise is cold in any month. Then neutral colours, a hat and long sleeves.",
+          "cite": [
+            "ke-marawiki",
+            "ke-wear2",
+            "ke-wear"
+          ]
+        },
+        {
+          "text": "Leave three things at home: plastic bags, which are banned; camouflage, which is not allowed for people outside the army; and the hard suitcase, if you are flying to camp.",
+          "cite": [
+            "ke-faqs",
+            "ke-wear",
+            "ke-fly"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a safari in Kenya cost?",
+      "a": "From about US$200 a person a day to US$1,000 a day for luxury, without international flights. Shared budget trips can come out lower.",
+      "cite": [
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "Is it safe for Americans to go to Kenya right now?",
+      "a": "The State Department says reconsider: level 3 of 4, since 19 October 2026. The Ebola outbreak that led to it was declared over on 23 December 2026. Read the current page, look at the areas it names, and check your insurance before you decide.",
+      "cite": [
+        "ke-us",
+        "ke-health"
+      ]
+    },
+    {
+      "q": "Can you wear red in Kenya?",
+      "a": "Yes. On a game drive the usual advice is neutral colours, and to leave out dark blue and black, because tsetse flies go for them. Camouflage is the one that is not allowed.",
+      "cite": [
+        "ke-wear",
+        "bw-tsetse2"
+      ]
+    },
+    {
+      "q": "Do I need a visa to visit Kenya?",
+      "a": "You need an electronic travel authorisation, the eTA, before you fly. It replaced the visa in January 2024. Children and babies need their own.",
+      "cite": [
+        "ke-eta",
+        "ke-eta2",
+        "ke-entry"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Kenya?",
+      "a": "Yes. Lion, leopard, elephant and buffalo are all in the Masai Mara, and Kenya has rhino. We do not publish where rhino are kept.",
+      "cite": [
+        "ke-marawiki"
+      ]
+    },
+    {
+      "q": "Which is better, Kenya or Tanzania?",
+      "a": "Kenya for a first safari, a week or less, or a smaller budget. Tanzania for space and a longer trip.",
+      "cite": [
+        "ke-tz2",
+        "ke-tz3"
+      ]
+    },
+    {
+      "q": "When is the best time to visit Kenya?",
+      "a": "June to October for the dry season and the migration. January and February if you want good game viewing at a lower Mara fee.",
+      "cite": [
+        "ke-sbtime",
+        "ke-marafees"
+      ]
+    },
+    {
+      "q": "How many days do you need for a Kenya safari?",
+      "a": "A week gives you two or three parks. If you have only three nights, spend them all in the Masai Mara.",
+      "cite": [
+        "ke-asm-mara",
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "Can you drive yourself in Kenya?",
+      "a": "In most national parks, yes, with a 4x4. The Masai Mara restricts private cars, so ask first.",
+      "cite": [
+        "ke-selfdrive",
+        "ke-selfdrive2"
+      ]
+    },
+    {
+      "q": "What currency is used in Kenya?",
+      "a": "The Kenyan shilling. Carry some for small things, and dollars or shillings for tips.",
+      "cite": [
+        "ke-money"
+      ]
+    },
+    {
+      "q": "How much do you tip on safari in Kenya?",
+      "a": "It is up to you. A usual guideline is US$10 to US$20 a person a day for the driver-guide and US$5 to US$15 a night for the camp staff.",
+      "cite": [
+        "ke-tips"
+      ]
+    }
+  ],
+  "sources": {
+    "ke-asm-mara": {
+      "name": "African Safari Mag: Masai Mara, reserve or conservancy (December 2026)",
+      "url": "https://www.africansafarimag.com/masai-mara-safari"
+    },
+    "ke-sbtime": {
+      "name": "SafariBookings: best time to visit Kenya",
+      "url": "https://www.safaribookings.com/kenya/best-time"
+    },
+    "ke-sbtours": {
+      "name": "SafariBookings: Kenya safari tours, prices and questions (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/kenya"
+    },
+    "ke-entry": {
+      "name": "UK Government travel advice: Kenya entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements"
+    },
+    "ke-marawiki": {
+      "name": "Wikipedia: Maasai Mara",
+      "url": "https://en.wikipedia.org/wiki/Maasai_Mara"
+    },
+    "ke-marafees": {
+      "name": "Nature Nest Safaris: Masai Mara entry fees 2027 (December 2026)",
+      "url": "https://www.naturenestsafaris.com/masai-mara-entry-fees/"
+    },
+    "ke-eta": {
+      "name": "Inside Kenya Safaris: Kenya eTA guide (checked 24 November 2026)",
+      "url": "https://insidekenyasafaris.com/kenya-eta-application-guide"
+    },
+    "ke-insurance": {
+      "name": "Fragomen: Kenya travel health insurance requirement (9 October 2026)",
+      "url": "https://www.fragomen.com/insights/kenya-travel-health-insurance-requirement-implemented.html"
+    },
+    "ke-us": {
+      "name": "US State Department: Kenya travel advisory, 19 October 2026",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/kenya.html"
+    },
+    "ke-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "ke-money": {
+      "name": "Safari Find: money in Kenya 2026",
+      "url": "https://safarifind.com/blog/money-in-kenya-currency-cards-atms-tipping-2026"
+    },
+    "ke-faqs": {
+      "name": "Frame the Wild Moments: Kenya safari questions",
+      "url": "https://framethewildmoments.com/faqs/"
+    },
+    "ke-fly": {
+      "name": "Entice Africa Safaris: flying to the Masai Mara",
+      "url": "https://enticeafricasafaris.com/masai-mara-fly-in-safari/"
+    },
+    "ke-kili": {
+      "name": "Safari Kilimanjaro: Amboseli guide",
+      "url": "https://safarikilimanjaro.com/kenya-and-tanzania-safari/"
+    },
+    "ke-amb2": {
+      "name": "Trunktrails: Amboseli elephants",
+      "url": "https://trunktrailssafaris.com/amboseli-national-park-elephants/"
+    },
+    "ke-sam": {
+      "name": "Cherish Africa Safaris: Samburu National Reserve guide 2026",
+      "url": "https://cherishafricasafaris.com/blog/samburu-national-reserve-guide/"
+    },
+    "ke-sam2": {
+      "name": "Trunktrails: the Samburu special five",
+      "url": "https://trunktrailssafaris.com/samburu-special-five-guide/"
+    },
+    "ke-sam5": {
+      "name": "Gorilla Trackers: Samburu National Reserve",
+      "url": "https://www.gorillatrackers.com/samburu-national-reserve-2/"
+    },
+    "ke-tsavo2": {
+      "name": "Touring Insights: Tsavo East or Tsavo West",
+      "url": "https://touringinsights.com/tsavo-east-vs-tsavo-west-guide/"
+    },
+    "ke-tsavo3": {
+      "name": "Nomad Earth: Tsavo East (December 2026)",
+      "url": "https://nomadearthcatalog.com/tsavo-east-safari/"
+    },
+    "ke-nnp2": {
+      "name": "Cherish Africa Safaris: Nairobi National Park guide 2026",
+      "url": "https://cherishafricasafaris.com/blog/nairobi-national-park-guide/"
+    },
+    "ke-nnp4": {
+      "name": "Valley Safaris: Nairobi National Park day trip",
+      "url": "https://valleysafaris.com/nairobi-national-park-day-trip-safari/"
+    },
+    "ke-health": {
+      "name": "UK Government travel advice: Kenya health",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya/health"
+    },
+    "ke-uk": {
+      "name": "UK Government travel advice: Kenya, areas to avoid",
+      "url": "https://www.gov.uk/foreign-travel-advice/kenya"
+    },
+    "ke-selfdrive": {
+      "name": "Entice Africa Safaris: self-drive in Kenya",
+      "url": "https://enticeafricasafaris.com/self-drive-safari-kenya/"
+    },
+    "ke-selfdrive2": {
+      "name": "Kambu Campers: self-drive car hire in Kenya",
+      "url": "https://kambucampers.com/self-drive-car-hire-2/"
+    },
+    "ke-kws": {
+      "name": "Klick Kenya: Kenya national park fees 2026, from the official tariff",
+      "url": "https://www.klickenya.com/journal/kenya-national-park-fees"
+    },
+    "ke-beach": {
+      "name": "African Safari Mag: which beach goes with which safari (December 2026)",
+      "url": "https://www.africansafarimag.com/safari-and-beach"
+    },
+    "ke-tz": {
+      "name": "Magical Africa: Kenya or Tanzania",
+      "url": "https://magicalafrica.com/journal/kenya-vs-tanzania-safari/"
+    },
+    "ke-tz2": {
+      "name": "Imara Africa Safaris: Kenya or Tanzania (December 2026)",
+      "url": "https://imaraafricasafaris.com/kenya-vs-tanzania-safari"
+    },
+    "ke-laikipia": {
+      "name": "Private Tours Cape Town: family safaris in Kenya",
+      "url": "https://www.privatetourscapetown.com/blog/best-family-safari-kenya-packages-2026-2027"
+    },
+    "ke-kids": {
+      "name": "The Kenya Guide: Kenya with kids",
+      "url": "https://www.thekenyaguide.com/practical/kenya-with-kids/"
+    },
+    "ke-wear2": {
+      "name": "Nathab: weather in Kenya",
+      "url": "https://www.nathab.com/know-before-you-go/african-safaris/east-africa/weather-climate/kenya/"
+    },
+    "ke-wear": {
+      "name": "Afar: what to know before a safari in Kenya",
+      "url": "https://www.afar.com/magazine/how-to-pack-for-a-safari-in-kenya"
+    },
+    "bw-tsetse2": {
+      "name": "Asilia Africa: what not to wear on safari",
+      "url": "https://www.asiliaafrica.com/blog/what-not-to-wear-on-safari-and-why-your-outfit-matters-more-than-you-think/"
+    },
+    "ke-eta2": {
+      "name": "eVisa Kenya: guide to the eTA 2026",
+      "url": "https://evisa-kenya.info/"
+    },
+    "ke-tz3": {
+      "name": "Get Safari Tours: Kenya or Tanzania 2026",
+      "url": "https://www.getsafaritours.com/tanzania/guides/kenya-vs-tanzania-safari"
+    },
+    "ke-tips": {
+      "name": "Divulge Adventures: tipping in Kenya",
+      "url": "https://divulgeadventures.com/tipping-in-kenya/"
+    },
+    "ke-kwsamb": {
+      "name": "Kenya Wildlife Service: Amboseli National Park, fees and access",
+      "url": "https://kws.go.ke/park/amboseli-national-park/"
+    },
+    "ke-kwsnnp": {
+      "name": "Kenya Wildlife Service: Nairobi National Park, fees and hours",
+      "url": "https://kws.go.ke/park/nairobi-national-park/"
+    },
+    "ke-etagov": {
+      "name": "Government of Kenya: electronic travel authorisation",
+      "url": "https://www.etakenya.go.ke/"
+    },
+    "ke-ella": {
+      "name": "Ella McKendrick: Kenya safari guide",
+      "url": "https://ellamckendrick.com/kenya-safari/"
+    },
+    "ke-conserv2": {
+      "name": "Cherish Africa Safaris: Masai Mara conservancies guide",
+      "url": "https://cherishafricasafaris.com/blog/masai-mara-conservancies-guide/"
+    },
+    "ke-conserv": {
+      "name": "Maasaimaranationalreserve.org: the Mara conservancies",
+      "url": "https://maasaimaranationalreserve.org/conservancies/"
+    }
+  }
+}

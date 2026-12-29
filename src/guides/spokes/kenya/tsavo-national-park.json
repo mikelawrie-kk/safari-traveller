@@ -1,0 +1,196 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "elephant-bull",
+  "keyword": "tsavo national park",
+  "title": "Tsavo National Park: East or West, red elephants and fees",
+  "h1": "Tsavo East or Tsavo West?",
+  "description": "Tsavo National Park in Kenya is two parks. What Tsavo East and Tsavo West each offer, the fees, drive times from Nairobi and the coast, and how long to stay.",
+  "card": "Two parks, one name. The easy safari from the coast.",
+  "answer": "Tsavo is two parks with a highway between them. Choose Tsavo East for open country and big herds of elephant covered in red dust. Choose Tsavo West for hills, lava and the clear water of Mzima Springs. They are the easiest big parks to reach from Mombasa and Diani. Each costs US$80 a day for an adult from abroad. Stay at least two nights in one of them.",
+  "answerCite": [
+    "ke-tsavo",
+    "ke-tsavo2",
+    "ke-tsavo3",
+    "ke-tsavofees"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "13,747 km²",
+          "Tsavo East, the largest park in Kenya"
+        ],
+        [
+          "9,065 km²",
+          "Tsavo West"
+        ],
+        [
+          "US$80",
+          "adult fee a day, each park"
+        ],
+        [
+          "2.5 hours",
+          "Mombasa to Voi Gate"
+        ]
+      ],
+      "cite": [
+        "ke-tsavo",
+        "ke-tsavo2",
+        "ke-tsavofees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "East and West side by side"
+    },
+    {
+      "type": "table",
+      "caption": "The two Tsavo parks",
+      "head": [
+        "",
+        "Tsavo East",
+        "Tsavo West"
+      ],
+      "rows": [
+        [
+          "The country",
+          "Flat, dry and open",
+          "Hills, old lava and springs"
+        ],
+        [
+          "Go for",
+          "Red elephants in large herds",
+          "Mzima Springs and the scenery"
+        ],
+        [
+          "Nairobi to the gate",
+          "Voi Gate, about 333 km, 4.5 to 5 hours",
+          "Mtito Andei Gate, about 233 km, 3.5 hours"
+        ],
+        [
+          "Mombasa to the gate",
+          "Voi Gate, about 160 km, 2.5 hours",
+          "Mtito Andei Gate, about 250 km, 3.5 hours"
+        ]
+      ],
+      "cite": [
+        "ke-tsavo",
+        "ke-tsavo2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Two parks means two tickets. If you do both, and Amboseli as well, ask for the combined ticket: US$215 for an adult for all three.",
+      "cite": [
+        "ke-kws"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "elephant-bull",
+      "caption": "An elephant bull. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "Why the elephants are red"
+    },
+    {
+      "type": "p",
+      "text": "It is the soil. The elephants dust themselves with it, and in Tsavo East it is red.",
+      "cite": [
+        "ke-tsavo2",
+        "ke-tsavo"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "Tsavo month by month",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Tsavo East and West",
+          "332113333312"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ke-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Tsavo from the beach"
+    },
+    {
+      "type": "p",
+      "text": "This is what Tsavo does best. From Diani the drive to Voi Gate takes about 3.5 to 4 hours. A day trip can be done, but you spend the best hours on the road and the middle of the day in the heat. Sleep one night and you get an afternoon drive and an early one.",
+      "cite": [
+        "ke-tsavo3"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "More on that in [Kenya safari and beach](/countries/kenya/safari-and-beach/). Coming from Nairobi, Tsavo joins up with [Amboseli](/countries/kenya/amboseli-national-park/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Tsavo places to stay on Safari Traveller",
+      "reserves": [
+        "Tsavo East National Park",
+        "Tsavo West National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Kenya&q=Tsavo",
+        "text": "See every Tsavo listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you see the Big Five in Tsavo?",
+      "a": "Elephant, buffalo and lion are the ones to expect, and leopard with luck. There are rhino in Tsavo too, under guard. We do not publish where rhino are kept, on any page.",
+      "cite": [
+        "ke-tsavo3",
+        "ke-tsavo2"
+      ]
+    },
+    {
+      "q": "Why is Tsavo National Park famous?",
+      "a": "For its size and its red elephants. East and West together cover about 22,800 square kilometres, the largest protected area in Kenya.",
+      "cite": [
+        "ke-tsavo",
+        "ke-tsavo2"
+      ]
+    },
+    {
+      "q": "Which animals are in Tsavo?",
+      "a": "Elephant, lion, buffalo, giraffe and zebra are the ones most visitors see. Hippo live at Mzima Springs in Tsavo West.",
+      "cite": [
+        "ke-tsavo3",
+        "ke-tsavo2"
+      ]
+    },
+    {
+      "q": "How much does it cost to visit Tsavo East National Park?",
+      "a": "US$80 a day for an adult and US$40 for a child from abroad. A three-day private trip through both parks, ending in Diani, was listed at US$1,031 a person on 29 December 2026.",
+      "cite": [
+        "ke-tsavofees",
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "Is Tsavo East or Tsavo West better?",
+      "a": "East for a first visit and for elephants. West if you like hills, old lava and Mzima Springs.",
+      "cite": [
+        "ke-tsavo2",
+        "ke-tsavo"
+      ]
+    }
+  ]
+}

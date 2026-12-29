@@ -1,0 +1,284 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "lionesses",
+  "keyword": "masai mara safari",
+  "title": "Masai Mara safari: cost, the 12-hour rule and where to stay",
+  "h1": "How to plan a Masai Mara safari",
+  "description": "How to plan a Masai Mara safari: reserve or conservancy, the entry fee and the 12-hour rule, flying or driving from Nairobi, the best months and what it costs.",
+  "card": "Reserve or conservancy, the 12-hour ticket, fly or drive.",
+  "answer": "Decide where you will sleep before you decide anything else. The Masai Mara National Reserve has the river and the migration, and no limit on how many vehicles come in. The private conservancies next to it cost more, but they cap the vehicles and allow night drives. Three nights is a good length. June to October is the best time, and a day in the reserve costs an adult US$100, or US$200 from July to December.",
+  "answerCite": [
+    "ke-asm-mara",
+    "ke-conserv2",
+    "ke-crossings",
+    "ke-sbtime",
+    "ke-marafees"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "1,510 km²",
+          "size of the reserve"
+        ],
+        [
+          "US$200",
+          "adult fee a day, July to December"
+        ],
+        [
+          "45 to 60 min",
+          "flight from Nairobi"
+        ],
+        [
+          "5 to 7 hours",
+          "by road from Nairobi"
+        ]
+      ],
+      "cite": [
+        "ke-marawiki",
+        "ke-marafees",
+        "ke-fly"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Reserve or conservancy?"
+    },
+    {
+      "type": "table",
+      "caption": "The reserve and the conservancies side by side",
+      "head": [
+        "",
+        "National reserve",
+        "Private conservancies"
+      ],
+      "rows": [
+        [
+          "Who may enter",
+          "Anyone who pays the daily fee",
+          "Guests of the camps inside"
+        ],
+        [
+          "Vehicles at a sighting",
+          "No cap at the gate; a 10-minute limit when more than five are waiting",
+          "Usually four or five at most"
+        ],
+        [
+          "Night drives and walks",
+          "No",
+          "Yes, in most of them"
+        ],
+        [
+          "Driving off the track",
+          "Fined KSh 10,000",
+          "Allowed for the guides"
+        ],
+        [
+          "River crossings",
+          "Yes, this is where they happen",
+          "You drive into the reserve for the day"
+        ],
+        [
+          "What you pay",
+          "US$100 or US$200 a day",
+          "A fee a night, usually inside the camp price; one 2026 example is US$130"
+        ]
+      ],
+      "cite": [
+        "ke-asm-mara",
+        "ke-conserv",
+        "ke-conserv2",
+        "ke-mararules",
+        "ke-marafees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The benefit of the reserve is that animals are easy to find, because so many people are looking. The cost is that you share them. If you want to sit with one pride for the morning, pay for a conservancy.",
+      "cite": [
+        "ke-crossings",
+        "ke-conserv2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "lionesses",
+      "caption": "Lionesses. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "p",
+      "text": "Mike has worked in the Masai Mara. He has been up on the Oloololo Escarpment, gone over the Mara in a hot-air balloon and seen cheetah coalitions of up to six there."
+    },
+    {
+      "type": "h2",
+      "text": "The entry fee and the 12-hour rule"
+    },
+    {
+      "type": "table",
+      "caption": "Masai Mara National Reserve fees for visitors from abroad, a person a day",
+      "head": [
+        "Visitor",
+        "1 January to 30 June",
+        "1 July to 31 December"
+      ],
+      "rows": [
+        [
+          "Adult",
+          "US$100",
+          "US$200"
+        ],
+        [
+          "Child aged 9 to 17",
+          "US$50",
+          "US$50"
+        ],
+        [
+          "Child aged 8 and under",
+          "Free",
+          "Free"
+        ]
+      ],
+      "cite": [
+        "ke-marafees",
+        "ke-maraofficial"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A ticket lasts 12 hours, from 06:00 to 18:00. It used to last 24. On the day you leave you must be out of the gate, or at the airstrip, by 10:00. Stay longer and you pay for another day. Plan your last game drive around that.",
+      "cite": [
+        "ke-mararules",
+        "ke-marafees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fly or drive from Nairobi"
+    },
+    {
+      "type": "table",
+      "caption": "Two ways to get to the Mara",
+      "head": [
+        "",
+        "Fly",
+        "Drive"
+      ],
+      "rows": [
+        [
+          "Time",
+          "45 to 60 minutes, longer with stops",
+          "5 to 7 hours"
+        ],
+        [
+          "From",
+          "Wilson Airport, not the main international airport",
+          "Your hotel"
+        ],
+        [
+          "Luggage",
+          "15 kg in a soft bag, hand luggage included",
+          "What fits in the car"
+        ],
+        [
+          "Cost",
+          "One published 2026 fare: US$260 one way, US$425 return",
+          "Often included in a road safari"
+        ]
+      ],
+      "cite": [
+        "ke-fly",
+        "ke-flycost",
+        "ke-sbtours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "The Masai Mara month by month",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Masai Mara",
+          "221123333311"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ke-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Look at June: it is rated excellent, and it comes before the herds and before the fee doubles on 1 July.",
+      "cite": [
+        "ke-sbtime",
+        "ke-marafees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For the herds, read [the Great Migration in Kenya](/countries/kenya/great-migration/). For the whole bill, read [what a Kenya safari costs](/countries/kenya/safari-cost/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Masai Mara places to stay on Safari Traveller",
+      "reserves": [
+        "Masai Mara National Reserve"
+      ],
+      "more": {
+        "href": "/search/?country=Kenya&q=Masai%20Mara",
+        "text": "See every Masai Mara listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the 12-hour rule for the Masai Mara?",
+      "a": "Your entry ticket is good for 12 hours, 06:00 to 18:00, not for 24. On your last day you must leave the reserve by 10:00 or pay for another day.",
+      "cite": [
+        "ke-mararules",
+        "ke-marafees"
+      ]
+    },
+    {
+      "q": "How much does a Masai Mara safari cost?",
+      "a": "Three-day shared budget trips were listed at US$481 to US$653 a person on 29 December 2026. A four-day top-end private trip was US$3,467 to US$4,553. Ask if the reserve fee is included, because at US$200 a day it can be a large part of the price.",
+      "cite": [
+        "ke-sbtours",
+        "ke-marafees"
+      ]
+    },
+    {
+      "q": "Is it safe to visit the Masai Mara now?",
+      "a": "The Mara is not in the areas the British government tells people to avoid. The United States rates all of Kenya level 3, \"reconsider travel\", since 19 October 2026. Read both before you book. The Ebola outbreak behind the change was declared over on 23 December 2026.",
+      "cite": [
+        "ke-uk",
+        "ke-us",
+        "ke-health"
+      ]
+    },
+    {
+      "q": "How many days do you need in the Masai Mara?",
+      "a": "Three nights. That gives you two full days, and you are not packing every morning.",
+      "cite": [
+        "ke-asm-mara"
+      ]
+    },
+    {
+      "q": "Is the Masai Mara or the Serengeti better?",
+      "a": "The Mara for a short trip and river crossings from July to October. The Serengeti for space and for the migration at other times of the year. It is nearly ten times the size.",
+      "cite": [
+        "ke-tz"
+      ]
+    }
+  ]
+}

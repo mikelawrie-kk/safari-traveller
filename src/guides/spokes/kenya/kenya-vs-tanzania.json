@@ -1,0 +1,156 @@
+{
+  "checked": "2026-12-29",
+  "order": 9,
+  "hero": "cheetah-lookout",
+  "keyword": "kenya vs tanzania safari",
+  "title": "Kenya vs Tanzania safari: cost, migration and which to choose",
+  "h1": "Kenya or Tanzania?",
+  "description": "Kenya or Tanzania for a safari: cost, park fees, the migration, size, driving time and who each one suits, with the sources behind every number.",
+  "card": "Cost, crowds, size and the migration, side by side.",
+  "answer": "Choose Kenya for a first safari, for a week or less, or on a tighter budget. Choose Tanzania for space, for a longer trip, or to see the migration outside July to October. The animals are the same: the Masai Mara and the Serengeti are one piece of country with a border through it.",
+  "answerCite": [
+    "ke-tz2",
+    "ke-tz3",
+    "ke-tz"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Kenya and Tanzania side by side",
+      "head": [
+        "",
+        "Kenya",
+        "Tanzania"
+      ],
+      "rows": [
+        [
+          "Main park",
+          "Masai Mara, 1,510 km²",
+          "Serengeti, 14,763 km²"
+        ],
+        [
+          "Main park fee, adult, a day",
+          "US$100, or US$200 from July to December",
+          "About US$71 to US$83"
+        ],
+        [
+          "Price of the same kind of trip",
+          "Lower",
+          "About 15 to 30% higher"
+        ],
+        [
+          "The migration",
+          "July to October",
+          "The rest of the year"
+        ],
+        [
+          "Driving",
+          "Shorter distances",
+          "Longer days in the vehicle"
+        ],
+        [
+          "US travel rating, December 2026",
+          "Level 3 of 4",
+          "Level 2 of 4"
+        ],
+        [
+          "Suits",
+          "First safari, short trips, families",
+          "Longer trips, people who want space"
+        ]
+      ],
+      "cite": [
+        "ke-tz",
+        "ke-tz2",
+        "ke-tz3",
+        "ke-tz4",
+        "ke-marafees",
+        "ke-conserv2",
+        "ke-us",
+        "ke-ustz"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The fee that catches people out"
+    },
+    {
+      "type": "p",
+      "text": "Tanzania has the name for being expensive, and overall it is. But the highest single day fee is Kenya’s. From July to December an adult pays US$200 a day in the Mara and about US$71 to US$83 in the Serengeti. If the river crossings are your reason for going, price both sides of the border.",
+      "cite": [
+        "ke-tz",
+        "ke-tz4",
+        "ke-marafees"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "cheetah-lookout",
+      "caption": "A cheetah on a lookout. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "The migration, and which side to be on"
+    },
+    {
+      "type": "p",
+      "text": "The herds spend about four months in Kenya and the rest in Tanzania. In February they are calving in the south of the Serengeti. In August they are in the Mara. In July and September they can be on either side of the river. Pick your month first and the country follows.",
+      "cite": [
+        "ke-tz",
+        "ke-migration",
+        "ke-migration2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Can you do both?"
+    },
+    {
+      "type": "p",
+      "text": "Yes, with ten days or more. A ten-day mid-range trip from Kenya into Tanzania was listed at US$5,479 to US$7,144 a person on 29 December 2026. You need papers for both countries, and both now ask for their own health insurance.",
+      "cite": [
+        "ke-sbtours",
+        "ke-insurance2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Start with [the Kenya safari guide](/countries/kenya/), [the Great Migration in Kenya](/countries/kenya/great-migration/) or [what a Kenya safari costs](/countries/kenya/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it cheaper to do a safari in Kenya or Tanzania?",
+      "a": "Kenya. Published comparisons put Tanzania about 15 to 30% higher for the same kind of trip.",
+      "cite": [
+        "ke-tz2",
+        "ke-tz3"
+      ]
+    },
+    {
+      "q": "Which safari is better, the Masai Mara or the Serengeti?",
+      "a": "The Mara is smaller, easier to reach and has a lot of cats close together. The Serengeti is nearly ten times the size, with longer drives and more room. For three nights, the Mara. For a week, the Serengeti.",
+      "cite": [
+        "ke-tz",
+        "ke-tz2"
+      ]
+    },
+    {
+      "q": "Which is safer for tourists, Kenya or Tanzania?",
+      "a": "By the American rating at the end of December 2026, Tanzania: level 2, \"exercise increased caution\", against level 3, \"reconsider travel\", for Kenya. Kenya’s went up in October because of an Ebola outbreak that has since been declared over. These ratings change, so read both pages before you book.",
+      "cite": [
+        "ke-us",
+        "ke-ustz",
+        "ke-health"
+      ]
+    },
+    {
+      "q": "Which is better for a first safari?",
+      "a": "Kenya. The drives are shorter, there is more choice at every price, and a week is enough.",
+      "cite": [
+        "ke-tz2",
+        "ke-tz3"
+      ]
+    }
+  ]
+}

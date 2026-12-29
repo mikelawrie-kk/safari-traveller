@@ -1,0 +1,258 @@
+{
+  "checked": "2026-12-29",
+  "order": 7,
+  "hero": "dam-at-dusk",
+  "keyword": "best time to visit kenya",
+  "title": "Best time to visit Kenya for a safari, month by month",
+  "h1": "The best time to visit Kenya",
+  "description": "The best time to visit Kenya by month and by park: the dry months, the two rainy seasons, Masai Mara rainfall and temperatures, crowds and the cheapest time to go.",
+  "card": "Every month rated for the Mara, Amboseli, Samburu and Tsavo.",
+  "answer": "June to October is the best time for a Kenya safari, with January and February close behind. Come in August or September for the migration. Come in June, January or February for good game viewing with a lower Masai Mara fee. Stay away in April and May unless price matters more than anything: that is the heavy rain, and some camps close.",
+  "answerCite": [
+    "ke-sbtime",
+    "ke-asm-mara",
+    "ke-marafees"
+  ],
+  "blocks": [
+    {
+      "type": "months",
+      "title": "Kenya month by month, by park",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Kenya overall",
+          "331113333322"
+        ],
+        [
+          "Masai Mara",
+          "221123333311"
+        ],
+        [
+          "Amboseli",
+          "332113333312"
+        ],
+        [
+          "Samburu",
+          "332113333212"
+        ],
+        [
+          "Tsavo East and West",
+          "332113333312"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "ke-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Two dry seasons, two wet ones"
+    },
+    {
+      "type": "table",
+      "caption": "The Kenyan year",
+      "head": [
+        "Months",
+        "Weather",
+        "What it means for you"
+      ],
+      "rows": [
+        [
+          "January and February",
+          "Dry and warm",
+          "Clear views in Amboseli, low Mara fee, no migration"
+        ],
+        [
+          "March to May",
+          "The long rains, heaviest in April",
+          "Lowest prices, wet tracks, some camps closed"
+        ],
+        [
+          "June to October",
+          "The long dry season",
+          "Best game viewing, the migration, highest prices and most people"
+        ],
+        [
+          "November and December",
+          "The short rains, often afternoon showers",
+          "Green, fewer people until Christmas"
+        ]
+      ],
+      "cite": [
+        "ke-sbtime",
+        "ke-kili",
+        "ke-marafees",
+        "ke-rain"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Rain and temperature in the Masai Mara"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain in the Masai Mara, by month (millimetres)",
+      "unit": "mm",
+      "items": [
+        [
+          "January",
+          81
+        ],
+        [
+          "February",
+          49
+        ],
+        [
+          "March",
+          98
+        ],
+        [
+          "April",
+          121
+        ],
+        [
+          "May",
+          64
+        ],
+        [
+          "June",
+          30
+        ],
+        [
+          "July",
+          8
+        ],
+        [
+          "August",
+          21
+        ],
+        [
+          "September",
+          26
+        ],
+        [
+          "October",
+          47
+        ],
+        [
+          "November",
+          115
+        ],
+        [
+          "December",
+          112
+        ]
+      ],
+      "note": "Averages for 1991 to 2020.",
+      "cite": [
+        "ke-rain"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The temperature hardly moves. Days in the Mara reach 27 to 30°C all year and nights average 15 to 17°C. The Mara is high, at 1,500 metres and more, so an open vehicle at sunrise is cold in any month. Bring a proper jacket.",
+      "cite": [
+        "ke-rain",
+        "ke-marawiki",
+        "ke-wear2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "dam-at-dusk",
+      "caption": "Water at dusk. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "When it is quiet, and when it is cheap"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Good, and before the rush:",
+          "d": "June, before the migration and before the Mara fee doubles."
+        },
+        {
+          "t": "Cheapest months:",
+          "d": "April and May. You take your chances with the rain."
+        },
+        {
+          "t": "Busiest months:",
+          "d": "July to October. The Mara and Amboseli get very crowded."
+        },
+        {
+          "t": "Best value in the dry:",
+          "d": "January and February."
+        }
+      ],
+      "cite": [
+        "ke-sbtime",
+        "ke-marafees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Malaria by season"
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice does not give Kenya a safe season. It treats the country as high-risk all year, apart from Nairobi and the highlands above 2,500 metres. See a doctor or travel clinic.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the Great Migration](/countries/kenya/great-migration/), [the Masai Mara](/countries/kenya/masai-mara-safari/) and [safari and beach](/countries/kenya/safari-and-beach/), because the coast has its own seasons."
+    }
+  ],
+  "faq": [
+    {
+      "q": "When should you avoid the Masai Mara?",
+      "a": "March and April for the rain, and November and December are weaker too. If you dislike crowds, also avoid August.",
+      "cite": [
+        "ke-sbtime",
+        "ke-rain",
+        "ke-crossings"
+      ]
+    },
+    {
+      "q": "Is 7 days in Kenya enough?",
+      "a": "Yes for two or three parks. Three nights in the Mara and two in Amboseli fits in a week without rushing. The split is our suggestion.",
+      "cite": [
+        "ke-asm-mara",
+        "ke-sbtours"
+      ]
+    },
+    {
+      "q": "What is the cheapest month to go to Kenya?",
+      "a": "April or May. Rates drop in the rains and the Mara fee is still US$100.",
+      "cite": [
+        "ke-sbtime",
+        "ke-marafees"
+      ]
+    },
+    {
+      "q": "When is the rainy season in Kenya?",
+      "a": "March to May, and again in November and December. April is the wettest month in the Mara, with about 121 mm.",
+      "cite": [
+        "ke-sbtime",
+        "ke-rain"
+      ]
+    },
+    {
+      "q": "Is January a good time for a Kenya safari?",
+      "a": "Yes. Amboseli, Samburu and Tsavo are all rated excellent in January, and the Mara good. You will not see the migration.",
+      "cite": [
+        "ke-sbtime",
+        "ke-asm-mara"
+      ]
+    }
+  ]
+}

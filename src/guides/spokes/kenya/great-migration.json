@@ -1,0 +1,200 @@
+{
+  "checked": "2026-12-29",
+  "order": 2,
+  "hero": "zebra-golden",
+  "keyword": "great migration kenya",
+  "title": "Great Migration in Kenya: which month, where and how to see it",
+  "h1": "The Great Migration in Kenya",
+  "description": "The Great Migration in Kenya: when the herds are in the Masai Mara, when they cross the river, how busy it gets, what it costs and how to give yourself a fair chance.",
+  "card": "Which month, what a crossing is really like, and how to plan for it.",
+  "answer": "Go in August or September. The wildebeest reach the Masai Mara from about July and leave around October, and most of the Mara River crossings are in those two months. Nobody can promise you one. Give yourself at least three nights close to the river, and book nine to twelve months ahead.",
+  "answerCite": [
+    "ke-asm-mara",
+    "ke-migration",
+    "ke-marawiki"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "1.3 million",
+          "wildebeest, more or less"
+        ],
+        [
+          "July to October",
+          "the herds are in the Mara"
+        ],
+        [
+          "August and September",
+          "most river crossings"
+        ],
+        [
+          "US$200",
+          "reserve fee a day in those months"
+        ]
+      ],
+      "cite": [
+        "ke-marawiki",
+        "ke-asm-mara",
+        "ke-marafees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Month by month"
+    },
+    {
+      "type": "table",
+      "caption": "Where the herds are",
+      "head": [
+        "Month",
+        "What usually happens"
+      ],
+      "rows": [
+        [
+          "June",
+          "Still in Tanzania, moving north through the Serengeti"
+        ],
+        [
+          "July",
+          "The first herds cross into Kenya, often from the middle of the month"
+        ],
+        [
+          "August",
+          "The most animals in the Mara, and the most crossings"
+        ],
+        [
+          "September",
+          "Still here, still crossing"
+        ],
+        [
+          "October",
+          "Crossings get rare and the herds drift south"
+        ],
+        [
+          "November",
+          "Back in Tanzania with the rain"
+        ]
+      ],
+      "cite": [
+        "ke-migration",
+        "ke-migration2",
+        "ke-asm-mara"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "This is a guide and not a timetable. The herds follow the rain and the grass, so it moves a few weeks from one year to the next.",
+      "cite": [
+        "ke-migration2",
+        "ke-asm-mara"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "zebra-golden",
+      "caption": "Plains zebra. Zebra travel with the wildebeest. Photo from the Safari Traveller library, taken in the Greater Kruger, South Africa."
+    },
+    {
+      "type": "h2",
+      "text": "What a crossing is really like"
+    },
+    {
+      "type": "p",
+      "text": "You wait. The herd stands on the bank, turns back, and comes again. It can take hours and it can come to nothing. In peak weeks there may be 50 to 80 vehicles at one crossing. If that is not for you, go for the herds on the plains and forget the river.",
+      "cite": [
+        "ke-crossings",
+        "ke-asm-mara"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to give yourself a fair chance"
+    },
+    {
+      "type": "steps",
+      "title": "Four decisions that matter",
+      "items": [
+        {
+          "t": "Nights",
+          "d": "Three at the very least. Four or five is better."
+        },
+        {
+          "t": "Where you sleep",
+          "d": "Near the Mara River if crossings are the point. In a conservancy if quiet matters more, with a day in the reserve."
+        },
+        {
+          "t": "When you book",
+          "d": "Nine to twelve months ahead for August."
+        },
+        {
+          "t": "What you expect",
+          "d": "Cats, plains and herds. Treat a crossing as a bonus."
+        }
+      ],
+      "cite": [
+        "ke-migration",
+        "ke-asm-mara",
+        "ke-conserv2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it adds to the bill"
+    },
+    {
+      "type": "p",
+      "text": "The reserve fee is US$200 a day for an adult from July to December, double what it is from January to June. Three days comes to US$600 before you have paid for a bed. Camps are at their dearest too.",
+      "cite": [
+        "ke-marafees",
+        "ke-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [how to plan a Masai Mara safari](/countries/kenya/masai-mara-safari/) and [Kenya or Tanzania](/countries/kenya/kenya-vs-tanzania/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which month is the Great Migration in Kenya?",
+      "a": "July to October. August and September are the best months for river crossings.",
+      "cite": [
+        "ke-asm-mara",
+        "ke-migration"
+      ]
+    },
+    {
+      "q": "Is the Great Migration worth seeing?",
+      "a": "Yes, if you can live with other vehicles and with waiting. If you want lion and leopard without the migration crowds, come in June, January or February instead.",
+      "cite": [
+        "ke-crossings",
+        "ke-sbtime"
+      ]
+    },
+    {
+      "q": "Is the Great Migration better in Kenya or Tanzania?",
+      "a": "Kenya has it for about four months and is the easier trip. Tanzania has it for the rest of the year, in different places, including the calving in the south around February.",
+      "cite": [
+        "ke-tz",
+        "ke-migration"
+      ]
+    },
+    {
+      "q": "Can you see the migration in June or November?",
+      "a": "Not in Kenya in a normal year. In June the herds are still in Tanzania, and by November they have gone back.",
+      "cite": [
+        "ke-migration",
+        "ke-migration2"
+      ]
+    },
+    {
+      "q": "How far ahead should I book for the migration?",
+      "a": "Nine to twelve months for August and September.",
+      "cite": [
+        "ke-migration"
+      ]
+    }
+  ]
+}
