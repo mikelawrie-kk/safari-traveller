@@ -15,6 +15,7 @@ const corr = read('data/reserve-corrections.json'); // made by tools/reserve_mat
 const hubs = read('settings/hubs.json'); // gateway towns where a night before or after a safari is conceivable
 const hubOf = (country, address) => { for (const [hub, words] of Object.entries(hubs[country] || {})) if (words.some((w) => new RegExp('(^|[^a-z])' + w + '([^a-z]|$)', 'i').test(address || ''))) return hub; return null; };
 const STAY = ['hotel', 'guesthouse', 'resort', 'beach_resort'];
+const named = read('settings/name-manual.json').ids; // names the site cut short
 const tman = read('settings/type-manual.json'); // type corrections read from each listing's own website
 
 const slugify = (s) => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -36,9 +37,9 @@ for (const [id, list] of Object.entries(db.images || {})) for (const u of list) 
 const seen = new Set();
 const norm = (r, extra = {}) => {
   const country = inCountry[r.id]?.country || countryById[r.country_id];
-  const isGuide = ['tour_operator', 'guide'].includes(r.property_type);
+  const isGuide = ['tour_operator', 'guide'].includes(r.property_type) || tman[r.id]?.type === 'tour_operator';
   const ptype = tman[r.id]?.type || r.property_type;
-  const name = cleanName(r.name);
+  const name = named[r.id]?.name || cleanName(r.name);
   let slug = slugify(name) || `listing-${r.id}`;
   if (seen.has(slug)) slug = `${slug}-${slugify(country || 'africa')}`;
   if (seen.has(slug)) slug = `${slug}-${r.id}`;

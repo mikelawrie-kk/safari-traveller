@@ -47,6 +47,18 @@
   "type": "country_lodge",
   "source": "Own website https://www.umutuzolodge.com: title \"Home | Umutuzo lodge\"; description \"We currently have two types of rooms, both double rooms, that vary in size while offering the utmost comfort with easy access to the swimming pool and Umutuzo R\""
  },
+ "4940": {
+  "name": "Rwanda Gorilla Trek",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://www.rwandagorillatrek.com, read 29 December 2026: sells gorilla treks and tours of 1 to 10 days. No rooms of its own."
+ },
+ "4958": {
+  "name": "Wild Wonders Africa",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://www.wildwondersafrica.com, read 29 December 2026: calls itself a Kigali safari company, founded in 2017 by a guide. No rooms of its own."
+ },
  "4965": {
   "name": "Mikeno Lodge",
   "was": "hotel",
@@ -65,17 +77,77 @@
   "type": "country_lodge",
   "source": "Own website https://umvamuhazi.com: title \"UMVA Muhazi\"; description \"UMVA Muhazi is Lake Muhazi's premier adventure lodge located in Rwamagana. UMVA brings together beautiful design, farm-to-table dining, and stunning views into \""
  },
+ "5136": {
+  "name": "Rwanda Gorilla Quest",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://rwandagorillaquest.com, read 29 December 2026: sells gorilla treks, safaris and car hire. No rooms of its own."
+ },
  "5178": {
   "name": "Umurobyi Lodge",
   "was": "hotel",
   "type": "country_lodge",
   "source": "Own website https://umurobyi-lodge.com: title \"Umurobyi Lodge - the perfect getaway at Kivu Lake, Rwanda\"; description \"Experience luxury at Umurobyi Lodge, nestled on the serene shores of Lake Kivu in Kibuye, Karongi, Rwanda. A perfect retreat, just 3 hours from Kigali, Nyungwe,\""
  },
+ "5188": {
+  "name": "Akagera Safari",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://akagerasafari.com, read 29 December 2026: sells 1 to 4 day Akagera safaris; the lodges on it belong to others. No rooms of its own."
+ },
+ "5206": {
+  "name": "Journey Africa Wild",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://journeyafricawild.com, read 29 December 2026: sells tours and packages in East Africa. No rooms of its own."
+ },
+ "5213": {
+  "name": "Let's Go There Africa",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://letsgothereafrica.com, read 29 December 2026: sells tours of Rwanda. No rooms of its own."
+ },
  "5264": {
   "name": "Forest of Hope Guest House/Shinehouse Gishwati Research Station",
   "was": "hotel",
   "type": "guesthouse",
   "source": "Own website https://www.fharwanda.org: title \"Forest of Hope Association (FHA)\"; description \"Forest of Hope and Communities Learn More . Plan a trip to Gishwati forest of the Gishwati-Mukura National Park Learn More . Learn about Forest of Hope Learn Mo\""
+ },
+ "5388": {
+  "name": "Camp & Explorer",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://campandexplorer.com, read 29 December 2026: sells tour packages and hires out camping gear. No rooms of its own."
+ },
+ "5395": {
+  "name": "Brighton Safari",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://brightonsafari.com, read 29 December 2026: sells tours and car hire. No rooms of its own."
+ },
+ "5422": {
+  "name": "Go Further Tours & Boutique",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://gofurther.tours, read 29 December 2026: sells tailored tours of Rwanda, Ethiopia and Uganda. No rooms of its own."
+ },
+ "5441": {
+  "name": "Trip To Rwanda -Gorilla treks Rwanda-luxury safari Rwanda-visit Rwanda",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://mytriprwanda.com, read 29 December 2026: sells 1 to 10 day tour packages. No rooms of its own."
+ },
+ "5506": {
+  "name": "Gorilla Trek Rwanda",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://www.kabiragorillasafaris.com, read 29 December 2026: the site is Kabira Gorilla Safaris, which sells tours. No rooms of its own."
+ },
+ "5510": {
+  "name": "PRIMATES AFRICA",
+  "was": "lodge",
+  "type": "tour_operator",
+  "source": "Own website https://www.primatesafrica.rw, read 29 December 2026: sells safari packages in five countries. No rooms of its own."
  },
  "5848": {
   "name": "Sigurwana Lodge",
