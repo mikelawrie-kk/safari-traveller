@@ -2498,5 +2498,24 @@
   "taken": "2015-12-26",
   "w": 1600,
   "h": 1232
+ },
+ {
+  "slug": "luangwa-leopard-night",
+  "countries": [
+   "zambia"
+  ],
+  "place": "South Luangwa National Park, Zambia",
+  "area": true,
+  "focus": 45,
+  "alt": "Leopard sitting in dry grass at night, lit by a spotlight, in South Luangwa National Park",
+  "caption": "A leopard in the spotlight, South Luangwa.",
+  "file": "Leopard, South Luangwa National Park (51866156066).jpg",
+  "by": "I've Got It On Film!",
+  "licence": "CC BY 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Leopard,_South_Luangwa_National_Park_(51866156066).jpg",
+  "taken": "2011-08-18 17:51:45",
+  "w": 1920,
+  "h": 1280
  }
 ]

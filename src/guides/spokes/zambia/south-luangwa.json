@@ -1,7 +1,7 @@
 {
   "checked": "2026-12-29",
   "order": 1,
-  "hero": "luangwa-leopard",
+  "hero": "luangwa-leopard-night",
   "keyword": "south luangwa national park",
   "title": "South Luangwa National Park: when to go, camps and costs",
   "h1": "South Luangwa National Park",
@@ -114,7 +114,7 @@
     },
     {
       "type": "p",
-      "text": "The best first visit is some of each. Do two or three nights near the gate for the drives and the night drives, then go out to a bush camp and walk.",
+      "text": "On a first visit, take some of each. Do two or three nights near the gate for the drives and the night drives, then go out to a bush camp and walk.",
       "cite": [
         "zm-slroute"
       ]
@@ -129,6 +129,11 @@
       "cite": [
         "zm-fly"
       ]
+    },
+    {
+      "type": "image",
+      "media": "luangwa-leopard",
+      "caption": "A leopard on a night drive in South Luangwa."
     },
     {
       "type": "h2",
