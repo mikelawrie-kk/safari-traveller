@@ -58,7 +58,7 @@
         [
           "February",
           "South, around Ndutu",
-          "The most calves, and the most hunting"
+          "The most calves, and the most lion, cheetah and hyena after them"
         ],
         [
           "March",
@@ -118,7 +118,8 @@
     },
     {
       "type": "image",
-      "media": "serengeti-wildebeest-mara"
+      "media": "serengeti-wildebeest-mara",
+      "caption": "Wildebeest on the bank of the Mara River, from a balloon."
     },
     {
       "type": "h2",
@@ -162,7 +163,7 @@
     },
     {
       "type": "p",
-      "text": "For a first visit, choose the calving. The herds stay put for weeks, the grass is short and the cats are working. A crossing is a gamble. You can sit at the river all day with a packed lunch and watch the whole herd change their minds.",
+      "text": "For a first visit, choose the calving. The herds stay put for weeks, the grass is short and the cats are working. A crossing is a gamble. You can sit at the river all day with a packed lunch and watch the whole herd change its mind.",
       "cite": [
         "tz-mig"
       ]

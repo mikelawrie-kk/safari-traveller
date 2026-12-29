@@ -1569,7 +1569,7 @@
   ],
   "place": "Kogatende, Serengeti, Tanzania",
   "area": false,
-  "focus": 45,
+  "focus": 22,
   "alt": "Path leading to a large safari tent at a camp at Kogatende in the northern Serengeti",
   "caption": "The path to a tent at a luxury camp at Kogatende.",
   "file": "Path Simba Ole Serai Kogatende Nov26 A7R 07553.jpg",
@@ -1587,7 +1587,7 @@
    "tanzania"
   ],
   "place": "Lake Manyara, Tanzania",
-  "area": false,
+  "area": true,
   "focus": 50,
   "alt": "View over Lake Manyara National Park from the top of the escarpment",
   "caption": "Lake Manyara from the top of the escarpment, on the road to the crater.",
@@ -1598,7 +1598,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Lake_Manyara_National_Park_seen_from_Escarpment_Lodge_(1)_(28581222315).jpg",
   "taken": "Taken on 5 June 2016, 16:19",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "only": true
  },
  {
   "slug": "zanzibar-beach",
@@ -1606,7 +1607,7 @@
    "tanzania"
   ],
   "place": "Kizimkazi, Zanzibar, Tanzania",
-  "area": false,
+  "area": true,
   "focus": 55,
   "alt": "Small beach with coconut palms and thatched huts near Kizimkazi in the south of Zanzibar",
   "caption": "A small beach south of Kizimkazi, Zanzibar.",
@@ -1617,7 +1618,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Beach_Coconut_Kizimkazi_Zanzibar_Nov26_A7CR_17906.jpg",
   "taken": "2026-11-13 08:01:54",
   "w": 1920,
-  "h": 1080
+  "h": 1080,
+  "only": true
  },
  {
   "slug": "zanzibar-dhow",
@@ -1625,7 +1627,7 @@
    "tanzania"
   ],
   "place": "Zanzibar, Tanzania",
-  "area": false,
+  "area": true,
   "focus": 55,
   "alt": "Sailing boat on the sea at sunset off Zanzibar",
   "caption": "Boats off Zanzibar at sunset.",
@@ -1636,7 +1638,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Sunset_on_zanzibar.jpg",
   "taken": "2015-08-30 18:12:41",
   "w": 1920,
-  "h": 1280
+  "h": 1280,
+  "only": true
  },
  {
   "slug": "zanzibar-dongwe",
@@ -1644,7 +1647,7 @@
    "tanzania"
   ],
   "place": "Dongwe, Zanzibar, Tanzania",
-  "area": false,
+  "area": true,
   "focus": 55,
   "alt": "Footprints on an empty white beach at Dongwe, Zanzibar",
   "caption": "The beach at Dongwe, Zanzibar.",
@@ -1655,7 +1658,8 @@
   "page": "https://commons.wikimedia.org/wiki/File:Following_the_footsteps_(43236732551).jpg",
   "taken": "2018-03-27 13:38",
   "w": 1920,
-  "h": 1282
+  "h": 1282,
+  "only": true
  },
  {
   "slug": "kilimanjaro-climb",

@@ -1042,7 +1042,7 @@
   "alt": "Path leading to a large safari tent at a camp at Kogatende in the northern Serengeti",
   "caption": "The path to a tent at a luxury camp at Kogatende.",
   "by": "Timothy A. Gonsalves",
-  "focus": 45
+  "focus": 22
  },
  {
   "slug": "manyara-view",
@@ -1051,11 +1051,12 @@
    "tanzania"
   ],
   "place": "Lake Manyara, Tanzania",
-  "area": false,
+  "area": true,
   "alt": "View over Lake Manyara National Park from the top of the escarpment",
   "caption": "Lake Manyara from the top of the escarpment, on the road to the crater.",
   "by": "Richard Mortel",
-  "focus": 50
+  "focus": 50,
+  "only": true
  },
  {
   "slug": "zanzibar-beach",
@@ -1064,11 +1065,12 @@
    "tanzania"
   ],
   "place": "Kizimkazi, Zanzibar, Tanzania",
-  "area": false,
+  "area": true,
   "alt": "Small beach with coconut palms and thatched huts near Kizimkazi in the south of Zanzibar",
   "caption": "A small beach south of Kizimkazi, Zanzibar.",
   "by": "Timothy A. Gonsalves",
-  "focus": 55
+  "focus": 55,
+  "only": true
  },
  {
   "slug": "zanzibar-dhow",
@@ -1077,11 +1079,12 @@
    "tanzania"
   ],
   "place": "Zanzibar, Tanzania",
-  "area": false,
+  "area": true,
   "alt": "Sailing boat on the sea at sunset off Zanzibar",
   "caption": "Boats off Zanzibar at sunset.",
   "by": "Thomas Fuhrmann",
-  "focus": 55
+  "focus": 55,
+  "only": true
  },
  {
   "slug": "zanzibar-dongwe",
@@ -1090,11 +1093,12 @@
    "tanzania"
   ],
   "place": "Dongwe, Zanzibar, Tanzania",
-  "area": false,
+  "area": true,
   "alt": "Footprints on an empty white beach at Dongwe, Zanzibar",
   "caption": "The beach at Dongwe, Zanzibar.",
   "by": "Roberto Faccenda",
-  "focus": 55
+  "focus": 55,
+  "only": true
  },
  {
   "slug": "kilimanjaro-climb",
