@@ -1,165 +1,169 @@
 {
- "checked": "2026-12-27",
- "order": 3,
- "hero": "zebra-golden",
- "keyword": "budget safari south africa",
- "title": "Budget safari in South Africa: how to do it for less",
- "h1": "Budget safari in South Africa",
- "description": "How to do a South Africa safari on a budget: self-drive in Kruger, the park camps, budget tours and tented camps, with listed prices and the daily park fee.",
- "card": "Self-drive, park camps, budget tours and tented camps, with prices.",
- "answer": "The cheapest safari in South Africa is to drive yourself in the Kruger National Park and stay in the government camps inside the park. Camping there can cost under US$100 a day for a couple. If you would rather not drive, a 3-day budget Kruger tour was listed at US$571 a person on 27 December 2026.",
- "answerCite": [
-  "audley",
-  "sb-tours"
- ],
- "blocks": [
-  {
-   "type": "h2",
-   "text": "Four ways to keep the cost down"
-  },
-  {
-   "type": "list",
-   "items": [
-    {
-     "t": "Drive yourself.",
-     "d": "Self-drive removes the biggest cost of a safari elsewhere, a private guide and vehicle. Car or 4x4 hire in Southern Africa runs at about US$100 to US$200 a day."
-    },
-    {
-     "t": "Stay in the park camps.",
-     "d": "Budget visitors can drive themselves and stay in the government camps inside Kruger. Food and drink are cheap by international standards."
-    },
-    {
-     "t": "Join a budget group tour.",
-     "d": "A shared tour splits the guide and vehicle. A budget safari in a ground tent, sharing the chores, costs about US$150 a person a day across Southern Africa."
-    },
-    {
-     "t": "Travel outside the peaks.",
-     "d": "Prices rise from about May or June to October and peak again in South African school holidays. Kruger's low season runs from April to mid-June and September to November."
-    }
-   ],
-   "cite": [
-    "inyourpocket",
-    "lp",
+  "checked": "2026-12-27",
+  "order": 3,
+  "hero": "zebra-golden",
+  "keyword": "budget safari south africa",
+  "title": "Budget safari in South Africa: how to do it for less",
+  "h1": "Budget safari in South Africa",
+  "description": "How to do a South Africa safari on a budget: self-drive in Kruger, the park camps, budget tours and tented camps, with listed prices and the daily park fee.",
+  "card": "Self-drive, park camps, budget tours and tented camps, with prices.",
+  "answer": "The cheapest safari in South Africa is to drive yourself in the Kruger National Park and stay in the government camps inside the park. Camping there can cost under US$100 a day for a couple. If you would rather not drive, a 3-day budget Kruger tour was listed at US$571 a person on 27 December 2026.",
+  "answerCite": [
     "audley",
-    "sb-tours",
-    "sb-besttime"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "What budget and mid-range trips were listed at"
-  },
-  {
-   "type": "bars",
-   "title": "Listed price per person per day, 27 December 2026 (US dollars)",
-   "prefix": "US$",
-   "items": [
-    [
-     "3-day Kruger self-drive",
-     129
-    ],
-    [
-     "3-day budget Kruger tour",
-     190
-    ],
-    [
-     "5-day tented camp",
-     178
-    ],
-    [
-     "3-day mid-range tented camp",
-     230
-    ],
-    [
-     "5-day Greater Kruger lodge",
-     292
-    ]
-   ],
-   "note": "Our arithmetic: the lowest listed price for each trip divided by its days. International flights not included.",
-   "cite": [
     "sb-tours"
-   ]
-  },
-  {
-   "type": "table",
-   "caption": "The listed prices behind the graph",
-   "head": [
-    "Trip",
-    "Listed price per person"
-   ],
-   "rows": [
-    [
-     "3-day Kruger self-drive",
-     "US$388 to US$423"
-    ],
-    [
-     "3-day budget Kruger tour",
-     "US$571"
-    ],
-    [
-     "5-day tented camp",
-     "US$891 to US$948"
-    ],
-    [
-     "3-day mid-range tented camp",
-     "US$690"
-    ],
-    [
-     "5-day Greater Kruger lodge",
-     "US$1,460 to US$1,620"
-    ]
-   ],
-   "cite": [
-    "sb-tours"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "The fee nobody can avoid"
-  },
-  {
-   "type": "p",
-   "text": "Every visitor to a national park pays a daily conservation fee. In Kruger, from 1 November 2026 to 31 October 2027, it is R692 a day for an international adult and R345 for a child aged 2 to 11. South African citizens and residents pay R140 and R70. The full breakdown is in [what a South Africa safari costs](/countries/south-africa/safari-cost/).",
-   "cite": [
-    "sanparks-fees"
-   ]
-  },
-  {
-   "type": "image",
-   "media": "zebra-golden",
-   "caption": "Zebra in evening light. Photo from the Safari Traveller library, taken in the Greater Kruger."
-  },
-  {
-   "type": "p",
-   "text": "Next: [how to plan a Kruger self-drive safari](/countries/south-africa/kruger-self-drive-safari/), and [the best months to go](/countries/south-africa/best-time-to-visit/)."
-  },
-  {
-   "type": "lodges",
-   "title": "Places to stay in and around Kruger on Safari Traveller",
-   "reserves": [
-    "Kruger National Park",
-    "Balule Nature Reserve"
-   ],
-   "more": {
-    "href": "/search/?country=South%20Africa&q=Kruger",
-    "text": "See everything listed for Kruger"
-   }
-  }
- ],
- "faq": [
-  {
-   "q": "What is the cheapest way to do a safari in South Africa?",
-   "a": "Drive yourself in Kruger and camp. That can cost under US$100 a day for a couple, plus the daily conservation fee.",
-   "cite": [
-    "sb-tours"
-   ]
-  },
-  {
-   "q": "How much are the Kruger park fees?",
-   "a": "From 1 November 2026 to 31 October 2027: R692 a day for an international adult, R296 for a national of a SADC country and R140 for a South African citizen or resident.",
-   "cite": [
-    "sanparks-fees"
-   ]
-  }
- ]
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Four ways to keep the cost down"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Drive yourself.",
+          "d": "Self-drive removes the biggest cost of a safari elsewhere, a private guide and vehicle. Car or 4x4 hire in Southern Africa runs at about US$100 to US$200 a day."
+        },
+        {
+          "t": "Stay in the park camps.",
+          "d": "Budget visitors can drive themselves and stay in the government camps inside Kruger. Food and drink are cheap by international standards."
+        },
+        {
+          "t": "Join a budget group tour.",
+          "d": "A shared tour splits the guide and vehicle. A budget safari in a ground tent, sharing the chores, costs about US$150 a person a day across Southern Africa."
+        },
+        {
+          "t": "Travel outside the peaks.",
+          "d": "Prices rise from about May or June to October and peak again in South African school holidays. Kruger's low season runs from April to mid-June and September to November."
+        }
+      ],
+      "cite": [
+        "inyourpocket",
+        "lp",
+        "audley",
+        "sb-tours",
+        "sb-besttime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What budget and mid-range trips were listed at"
+    },
+    {
+      "type": "bars",
+      "title": "Listed price per person per day, 27 December 2026 (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "3-day Kruger self-drive",
+          129
+        ],
+        [
+          "3-day budget Kruger tour",
+          190
+        ],
+        [
+          "5-day tented camp",
+          178
+        ],
+        [
+          "3-day mid-range tented camp",
+          230
+        ],
+        [
+          "5-day Greater Kruger lodge",
+          292
+        ]
+      ],
+      "note": "Our arithmetic: the lowest listed price for each trip divided by its days. International flights not included.",
+      "cite": [
+        "sb-tours"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "The listed prices behind the graph",
+      "head": [
+        "Trip",
+        "Listed price per person"
+      ],
+      "rows": [
+        [
+          "3-day Kruger self-drive",
+          "US$388 to US$423"
+        ],
+        [
+          "3-day budget Kruger tour",
+          "US$571"
+        ],
+        [
+          "5-day tented camp",
+          "US$891 to US$948"
+        ],
+        [
+          "3-day mid-range tented camp",
+          "US$690"
+        ],
+        [
+          "5-day Greater Kruger lodge",
+          "US$1,460 to US$1,620"
+        ]
+      ],
+      "cite": [
+        "sb-tours"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The fee nobody can avoid"
+    },
+    {
+      "type": "p",
+      "text": "Every visitor to a national park pays a daily conservation fee. In Kruger, from 1 November 2026 to 31 October 2027, it is R692 a day for an international adult and R345 for a child aged 2 to 11. South African citizens and residents pay R140 and R70. The full breakdown is in [what a South Africa safari costs](/countries/south-africa/safari-cost/).",
+      "cite": [
+        "sanparks-fees"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "zebra-golden",
+      "caption": "Zebra in evening light. Photo from the Safari Traveller library, taken in the Greater Kruger."
+    },
+    {
+      "type": "p",
+      "text": "To price your own dates, use our [Kruger trip planner](https://safari-traveller-kruger-planner.mikelaw1234.chatgpt.site/): it adds up the camp, the park fees and any guided drives."
+    },
+    {
+      "type": "p",
+      "text": "Next: [how to plan a Kruger self-drive safari](/countries/south-africa/kruger-self-drive-safari/), and [the best months to go](/countries/south-africa/best-time-to-visit/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Places to stay in and around Kruger on Safari Traveller",
+      "reserves": [
+        "Kruger National Park",
+        "Balule Nature Reserve"
+      ],
+      "more": {
+        "href": "/search/?country=South%20Africa&q=Kruger",
+        "text": "See everything listed for Kruger"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the cheapest way to do a safari in South Africa?",
+      "a": "Drive yourself in Kruger and camp. That can cost under US$100 a day for a couple, plus the daily conservation fee.",
+      "cite": [
+        "sb-tours"
+      ]
+    },
+    {
+      "q": "How much are the Kruger park fees?",
+      "a": "From 1 November 2026 to 31 October 2027: R692 a day for an international adult, R296 for a national of a SADC country and R140 for a South African citizen or resident.",
+      "cite": [
+        "sanparks-fees"
+      ]
+    }
+  ]
 }

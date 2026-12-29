@@ -84,6 +84,45 @@
     },
     {
       "type": "h2",
+      "text": "Kruger gate times, month by month"
+    },
+    {
+      "type": "table",
+      "caption": "Kruger entrance gates: opening and closing times",
+      "head": [
+        "Months",
+        "Open",
+        "Close"
+      ],
+      "rows": [
+        [
+          "November to February",
+          "05:30",
+          "18:30"
+        ],
+        [
+          "March and October",
+          "05:30",
+          "18:00"
+        ],
+        [
+          "April, August and September",
+          "06:00",
+          "18:00"
+        ],
+        [
+          "May to July",
+          "06:00",
+          "17:30"
+        ]
+      ],
+      "note": "Times can change. Go by the times printed on your gate permit.",
+      "cite": [
+        "sanparks-gates"
+      ]
+    },
+    {
+      "type": "h2",
       "text": "How far the gates are from Johannesburg"
     },
     {
@@ -175,6 +214,10 @@
     {
       "type": "h2",
       "text": "Planning a day"
+    },
+    {
+      "type": "p",
+      "text": "Work it out before you go with our [Kruger trip planner](https://safari-traveller-kruger-planner.mikelaw1234.chatgpt.site/). Choose your camps and dates, see what the stay and the park fees come to, and plan a drive on the map with the time you will be back. It is a planning estimate, not a booking."
     },
     {
       "type": "steps",
