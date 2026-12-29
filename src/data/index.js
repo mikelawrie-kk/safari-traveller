@@ -12,7 +12,10 @@ export const media = Object.fromEntries([...raw.media, ...credited].map((m) => [
 // and our Greater Kruger photos only for South Africa. Always labelled on the page as not being the property.
 const pool = ['elephant-bull', 'leopard-portrait', 'lionesses', 'zebra-golden', 'giraffe-road', 'buffalo', 'cheetah-lookout', 'kudu-bull', 'hippo-yawn', 'lion-male', 'lilac-breasted-roller', 'bushveld-sunset'];
 const word = (s) => String(s || '').toLowerCase().replace(/maasai/g, 'masai').replace(/\b(national|game|private|nature|reserve|park|conservancy|the|of|area)\b/g, '').trim().split(/[^a-z]+/).filter((w) => w.length > 3);
-const areaPool = (p) => { const here = credited.filter((m) => m.area && m.countries[0] === p.countrySlug); const w = word(p.reserve || p.hub); const near = here.filter((m) => w.some((x) => word(m.place).includes(x))); return near.length ? near : here; };
+const areaPool = (p) => { const here = credited.filter((m) => m.area && m.countries[0] === p.countrySlug); // A listing with no reserve or town is matched on its own name ("Lake Manyara Lodge"), leaving out words that fit anywhere.
+  const any = /^(lake|river|north|northern|south|southern|safari|safaris|lodge|camp|tented|hotel|villa)$/; const w = word(p.reserve || p.hub || p.name).filter((x) => !any.test(x) && !p.countrySlug.includes(x)); const near = here.filter((m) => w.some((x) => word(m.place).includes(x)));
+  // Photos marked `only` (a beach, say) are used only for places in that same area.
+  return near.length ? near : here.filter((m) => !m.only); };
 // Chosen once for the whole site, best known listings first, always taking the photo used least so far, so neighbours do not repeat
 const uses = {}; const areaChoice = {};
 for (const p of [...raw.listings].sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || (b.reviews || 0) - (a.reviews || 0))) {

@@ -26,7 +26,7 @@ def main():
     for k in picks:
         slug, have = k['slug'], old.get(k['slug'])
         files = [path('public', 'media', f'{slug}-{w}.webp') for w in (1920, 900)]
-        own = {'slug': slug, 'countries': k['countries'], 'place': k['place'], 'area': k.get('area', False), 'focus': k.get('focus', 50), 'alt': k['alt'], 'caption': k['caption']}
+        own = {'slug': slug, 'countries': k['countries'], 'place': k['place'], 'area': k.get('area', False), **({'only': True} if k.get('only') else {}), 'focus': k.get('focus', 50), 'alt': k['alt'], 'caption': k['caption']}
         if have and have['file'] == k['file'] and all(map(os.path.exists, files)) and '--all' not in sys.argv:
             out.append({**have, **own}); continue
         q = {'action': 'query', 'format': 'json', 'titles': 'File:' + k['file'], 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': 1920}
