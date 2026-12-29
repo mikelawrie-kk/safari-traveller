@@ -11,7 +11,8 @@
   "answerCite": [
     "rw-ny",
     "rw-ny2",
-    "rw-chimp"
+    "rw-chimp",
+    "ug-chimp"
   ],
   "blocks": [
     {
@@ -133,7 +134,7 @@
     },
     {
       "type": "p",
-      "text": "The canopy walk is 160 metres long and hangs up to 70 metres above the ground. You walk to it from Uwinka with a guide, and the whole outing takes two to three hours. It moves. If you do not like heights, you will know that by the third step.",
+      "text": "The canopy walk is 160 metres long and hangs up to 70 metres above the ground. You walk to it from Uwinka with a guide, and the whole outing takes two to three hours. It moves when you walk on it. If you are afraid of heights, stay on the path below.",
       "cite": [
         "rw-ny",
         "rw-ny3"
@@ -162,7 +163,7 @@
     },
     {
       "type": "p",
-      "text": "Most visits are quiet. You should still know this. In June 2023 gunmen fired at a bus on the road through the forest, between Nyamagabe and Rusizi, and killed two people. The British government advises against all but essential travel to parts of Rusizi, the district west of the forest, within 10 km of the Congo. Kamembe Airport, the quick way in, is inside that area.",
+      "text": "We would go, but you should know this first. In June 2023 gunmen fired at a bus on the road through the forest, between Nyamagabe and Rusizi, and killed two people. The British government advises against all but essential travel to parts of Rusizi, the district west of the forest, within 10 km of the Congo. Kamembe Airport, the quick way in, is inside that area.",
       "cite": [
         "rw-ukregion",
         "rw-uk"
