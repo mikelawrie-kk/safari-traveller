@@ -1,0 +1,6 @@
+---
+// Prints guide text with its links
+import { rich } from '../data/rich.js';
+const { text } = Astro.props;
+---
+{rich(text).map((x) => (x.href ? <a href={x.href}>{x.text}</a> : x.text))}

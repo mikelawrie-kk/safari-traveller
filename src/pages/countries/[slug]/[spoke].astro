@@ -7,6 +7,8 @@ import GuideBlocks from '../../../components/GuideBlocks.astro';
 import EnquiryForm from '../../../components/EnquiryForm.astro';
 import PhotoCredit from '../../../components/PhotoCredit.astro';
 import Byline from '../../../components/Byline.astro';
+import Rich from '../../../components/Rich.astro';
+import { plain } from '../../../data/rich.js';
 import NewsStrip from '../../../components/NewsStrip.astro';
 import { person } from '../../../data/author.js';
 import lib from '../../../guides/sources.json';
@@ -27,7 +29,7 @@ const pillar = `/countries/${c.slug}/`;
 const schema = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Article', headline: s.h1, description: s.description, url, dateModified: s.checked, image: imageObject(s.hero), isPartOf: { '@type': 'CollectionPage', url: `${settings.siteUrl}${pillar}` }, author: person, publisher: { '@type': 'Organization', name: 'Safari Traveller', url: settings.siteUrl } },
   { '@type': 'BreadcrumbList', itemListElement: [['Countries', '/countries/'], [`${c.name} safari guide`, pillar], [s.h1, `/countries/${c.slug}/${s.slug}/`]].map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${settings.siteUrl}${path}` })) },
-  ...(s.faq?.length ? [{ '@type': 'FAQPage', mainEntity: s.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) }] : []),
+  ...(s.faq?.length ? [{ '@type': 'FAQPage', mainEntity: s.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: plain(x.a) } })) }] : []),
 ] };
 ---
 <Base title={s.title} description={s.description} image={`/media/${s.hero}-1920.webp`} schema={schema}>
@@ -41,7 +43,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
   <p class="checked">Facts checked on {checked}. Part of the <a href={pillar}>{c.name} safari guide</a>.</p>
   <NewsStrip page={`${c.slug}/${s.slug}`} />
   <GuideBlocks blocks={s.blocks} nums={nums} country={c.name} />
-  {s.faq?.length > 0 && <div class="gsec"><h2>Questions people ask</h2>{s.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p>{f.a}{nums(f.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p></div>)}</div>}
+  {s.faq?.length > 0 && <div class="gsec"><h2>Questions people ask</h2>{s.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p><Rich text={f.a} />{nums(f.cite).map((n) => <sup><a href={`#src-${n}`}>{n}</a></sup>)}</p></div>)}</div>}
   <div class="gsec"><h2>More {c.name} safari guides</h2>
     <ul class="spokes">
       <li class="up"><a href={pillar}><b>{c.name} safari guide</b><span>The main guide: where to go, cost, best time, and lodges by reserve.</span></a></li>
