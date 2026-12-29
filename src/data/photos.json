@@ -1698,5 +1698,385 @@
   "taken": "2024-06-24 12:36:04",
   "w": 1920,
   "h": 1440
+ },
+ {
+  "slug": "etosha-elephants",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "focus": 60,
+  "alt": "Herd of elephants drinking at a waterhole in Etosha National Park",
+  "caption": "Elephants at the water in Etosha.",
+  "file": "079 Herd of African bush elephants drinking in Etosha National Park Photo by Giles Laurent.jpg",
+  "by": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:079_Herd_of_African_bush_elephants_drinking_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+  "taken": "2025-07-30 17:35:41",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "etosha-giraffes",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Chudop waterhole, Etosha National Park, Namibia",
+  "area": true,
+  "focus": 40,
+  "alt": "Two giraffes walking past a waterhole in Etosha National Park",
+  "caption": "Giraffe at Chudop waterhole, Etosha.",
+  "file": "Giraffa camelopardalis angolensis (courting).jpg",
+  "by": "Hans Hillewaert",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Giraffa_camelopardalis_angolensis_(courting).jpg",
+  "taken": "2007-06-30",
+  "w": 1920,
+  "h": 1439
+ },
+ {
+  "slug": "etosha-lion",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "focus": 60,
+  "alt": "Male lion and cub in front of an acacia bush in Etosha National Park with a lioness resting behind them",
+  "caption": "A male lion and a cub in Etosha.",
+  "file": "Lion (Panthera leo) male and cub Etosha.jpg",
+  "by": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_and_cub_Etosha.jpg",
+  "taken": "2018-03-05 16:45:33",
+  "w": 1920,
+  "h": 1272
+ },
+ {
+  "slug": "etosha-zebra",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "focus": 65,
+  "alt": "Zebra walking beside a waterhole in Etosha National Park with a dark storm sky and a rainbow behind",
+  "caption": "Zebra and a rain storm at Namutoni, Etosha.",
+  "file": "Equus quagga (Namutoni, 2012).jpg",
+  "by": "Yathin S Krishnappa",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Equus_quagga_(Namutoni,_2012).jpg",
+  "taken": "2012-02-08 18:57:15",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "etosha-land-cruiser",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "focus": 40,
+  "alt": "Safari vehicle driving away along a pale gravel road in Etosha National Park",
+  "caption": "A Land Cruiser on the gravel in Etosha.",
+  "file": "Etosha-Safari-photo en Land Cruiser (2).jpg",
+  "by": "Ji-Elle",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Etosha-Safari-photo_en_Land_Cruiser_(2).jpg",
+  "taken": "2016-11-08 17:52:45",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "deadvlei-trees",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Deadvlei, Namib-Naukluft National Park, Namibia",
+  "area": false,
+  "focus": 50,
+  "alt": "Dead camel thorn trees standing in the white clay pan at Deadvlei with red dunes behind",
+  "caption": "Dead camel thorn trees in Deadvlei.",
+  "file": "054b Dead camel thorn trees in Deadvlei Photo by Giles Laurent.jpg",
+  "by": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:054b_Dead_camel_thorn_trees_in_Deadvlei_Photo_by_Giles_Laurent.jpg",
+  "taken": "2025-07-24 09:38:53",
+  "w": 1920,
+  "h": 1281
+ },
+ {
+  "slug": "sossusvlei-plain",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Sossusvlei, Namibia",
+  "area": false,
+  "focus": 60,
+  "alt": "Single tree on a grassy plain with the red dunes of Sossusvlei on the horizon",
+  "caption": "One tree and a lot of room, Sossusvlei.",
+  "file": "123 Single tree in Sossusvlei Photo by Giles Laurent.jpg",
+  "by": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:123_Single_tree_in_Sossusvlei_Photo_by_Giles_Laurent.jpg",
+  "taken": "2025-07-24 06:50:04",
+  "w": 1920,
+  "h": 1281
+ },
+ {
+  "slug": "namibia-road",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Namibia",
+  "area": true,
+  "focus": 50,
+  "alt": "Pale gravel road running to distant mountains in Namibia with an 80 kilometre speed sign beside it",
+  "caption": "A gravel road in Namibia. The sign means it.",
+  "file": "Rural dirt road with traffic sign.jpg",
+  "by": "Julia Grahl",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rural_dirt_road_with_traffic_sign.jpg",
+  "taken": "2017-08-08 18:22:58",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "solitaire-road",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Solitaire, Namibia",
+  "area": false,
+  "focus": 55,
+  "alt": "Wide gravel road near Solitaire in Namibia with mountains on the horizon",
+  "caption": "The road at Solitaire, between the dunes and the coast.",
+  "file": "Route de Solitaire (Namibie).jpg",
+  "by": "Ji-Elle",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Route_de_Solitaire_(Namibie).jpg",
+  "taken": "2016-11-16 13:43:31",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "damaraland-elephant",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Damaraland, Namibia",
+  "area": true,
+  "focus": 55,
+  "alt": "Desert elephant throwing red dust over its back on a dry plain in Damaraland",
+  "caption": "A desert elephant having a dust bath in Damaraland.",
+  "file": "016b Desert-adapted elephant dust bathing in Damaraland Photo by Giles Laurent.jpg",
+  "by": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:016b_Desert-adapted_elephant_dust_bathing_in_Damaraland_Photo_by_Giles_Laurent.jpg",
+  "taken": "2025-07-28 10:24:00",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "twyfelfontein-engravings",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Twyfelfontein, Damaraland, Namibia",
+  "area": false,
+  "focus": 50,
+  "alt": "Ancient engravings of giraffe and other animals on a red rock at Twyfelfontein",
+  "caption": "Giraffe and other animals cut into the rock at Twyfelfontein.",
+  "file": "1999-08-03 008 (Twyfelfontein).jpg",
+  "by": "Joaquín Romero Redondo",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:1999-08-03_008_(Twyfelfontein).jpg",
+  "taken": "1999-08-03",
+  "w": 1920,
+  "h": 1155
+ },
+ {
+  "slug": "spitzkoppe",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Spitzkoppe, Namibia",
+  "area": true,
+  "focus": 50,
+  "alt": "Smooth granite hills of Spitzkoppe rising out of an orange desert plain",
+  "caption": "The Spitzkoppe hills.",
+  "file": "Spitzkoppe, Namibia, 2018-08-04, DD 43.jpg",
+  "by": "Diego Delso",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Spitzkoppe,_Namibia,_2018-08-04,_DD_43.jpg",
+  "taken": "2018-08-04 14:44:56",
+  "w": 1920,
+  "h": 817
+ },
+ {
+  "slug": "skeleton-coast-wreck",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Skeleton Coast, Namibia",
+  "area": false,
+  "focus": 50,
+  "alt": "Rusted fishing trawler lying in the surf on the Skeleton Coast of Namibia",
+  "caption": "The wreck of the Zeila, just off the beach.",
+  "file": "Shipwreck in Skeleton Coast (17303773975).jpg",
+  "by": "Domenico Convertini",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shipwreck_in_Skeleton_Coast_(17303773975).jpg",
+  "taken": "Taken on 31 October 2014, 10:54",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "cape-cross-seals",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Cape Cross, Namibia",
+  "area": false,
+  "focus": 50,
+  "alt": "Cape fur seals asleep on top of each other at Cape Cross",
+  "caption": "Seals at Cape Cross, using each other as pillows.",
+  "file": "133 Group of Cape fur seal sleeping together at Cape cross Photo by Giles Laurent.jpg",
+  "by": "Giles Laurent",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:133_Group_of_Cape_fur_seal_sleeping_together_at_Cape_cross_Photo_by_Giles_Laurent.jpg",
+  "taken": "2025-07-27 10:12:40",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "swakopmund-town",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Swakopmund, Namibia",
+  "area": false,
+  "focus": 60,
+  "alt": "Swakopmund from the air with its jetty in the green sea and the desert behind the town",
+  "caption": "Swakopmund, with the jetty in front and the desert behind.",
+  "file": "Seebrücke Swakopmund, Namibia.jpg",
+  "by": "Olga Ernst and Hp.Baumeler",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Seebr%C3%BCcke_Swakopmund,_Namibia.jpg",
+  "taken": "2017-05-03 11:21:51",
+  "w": 1920,
+  "h": 1272
+ },
+ {
+  "slug": "sandwich-harbour",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Sandwich Harbour, Namibia",
+  "area": false,
+  "focus": 55,
+  "alt": "Dunes running straight down into the sea on the beach road to Sandwich Harbour",
+  "caption": "The road to Sandwich Harbour. You can only drive it at low tide.",
+  "file": "Road to Sandwich Harbour.jpg",
+  "by": "Red Dune Safaris",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Road_to_Sandwich_Harbour.jpg",
+  "taken": "1970-01-01",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "popa-falls",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Popa Falls, Okavango River, Namibia",
+  "area": false,
+  "focus": 55,
+  "alt": "Rapids between rocks and golden reeds at Popa Falls on the Okavango River in Namibia",
+  "caption": "Popa Falls on the Okavango River.",
+  "file": "Popa Falls 2022 (04).jpg",
+  "by": "Hp.Baumeler",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Popa_Falls_2022_(04).jpg",
+  "taken": "2022-06-22 17:05:06",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "caprivi-bee-eater",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Linyanti River, Namibia",
+  "area": false,
+  "focus": 50,
+  "alt": "Little bee-eater perched on a papyrus stem beside the Linyanti River in Namibia",
+  "caption": "A little bee-eater on papyrus at the Linyanti River.",
+  "file": "Little bee-eater (Merops pusillus argutus) Namibia 2.jpg",
+  "by": "Charles J. Sharp",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Little_bee-eater_(Merops_pusillus_argutus)_Namibia_2.jpg",
+  "taken": "2018-03-11 10:29:16",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "namibia-plane",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Namib Desert Lodge, Namibia",
+  "area": false,
+  "focus": 60,
+  "alt": "Small red and white aircraft and an open safari vehicle parked on red sand in the Namib Desert",
+  "caption": "Somebody else drove. A light aircraft in the Namib Desert.",
+  "file": "V5-MAG Namib Desert Lodge (2018).jpg",
+  "by": "Cindy Heppelmann and Hp.Baumeler",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:V5-MAG_Namib_Desert_Lodge_(2018).jpg",
+  "taken": "2018-08-03 17:06:19",
+  "w": 1920,
+  "h": 1280
+ },
+ {
+  "slug": "desert-camp-moon",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Desert Camp, Namibia",
+  "area": false,
+  "focus": 50,
+  "alt": "Full moon rising over a red mountain wall at Desert Camp in Namibia",
+  "caption": "Moonrise at Desert Camp. This part is free.",
+  "file": "Moonrise at Desert Camp, Namibia.jpg",
+  "by": "Christoph Strässler",
+  "licence": "CC BY-SA 2.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Moonrise_at_Desert_Camp,_Namibia.jpg",
+  "taken": "Taken on 20 September 2021, 18:49:47",
+  "w": 1920,
+  "h": 1080
  }
 ]
