@@ -1,0 +1,279 @@
+{
+  "checked": "2026-12-29",
+  "order": 3,
+  "hero": "namibia-road",
+  "keyword": "namibia self drive",
+  "title": "Namibia self-drive: 4x4 or not, costs, roads and rules",
+  "h1": "Driving yourself in Namibia",
+  "description": "A Namibia self-drive explained: whether you need a 4x4, what it costs to hire, how fast to go on gravel, tyres, insurance, fuel, distances and why you stop at dark.",
+  "card": "Do you need a 4x4, how fast on gravel, and the insurance trap.",
+  "answer": "Namibia is one of the easiest countries in Africa to drive yourself, as long as you respect the gravel. Keep to 80 km/h, carry two spare tyres and be parked before dark. You only need a 4x4 for the last 5 km to Sossusvlei, Sandwich Harbour, the far north-west and most of the Caprivi parks. A higher car is more comfortable everywhere else.",
+  "answerCite": [
+    "na-drive",
+    "na-us",
+    "na-capr"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "80 km/h",
+          "the most to do on gravel"
+        ],
+        [
+          "2",
+          "spare tyres"
+        ],
+        [
+          "Left",
+          "the side of the road"
+        ],
+        [
+          "Sunset",
+          "when you stop"
+        ]
+      ],
+      "cite": [
+        "na-drive",
+        "na-us"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The gravel is the danger, not the lions"
+    },
+    {
+      "type": "p",
+      "text": "Accidents on gravel are common, and a lot of them have no other car in them. Somebody goes too fast, touches the loose edge, and rolls. The legal limit is 100. Forget it. Do 80 at the very most, less on bends, and brake before the corner and not in it.",
+      "cite": [
+        "na-uk",
+        "na-drive",
+        "na-us"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "etosha-land-cruiser",
+      "caption": "A Land Cruiser on the gravel in Etosha."
+    },
+    {
+      "type": "h2",
+      "text": "Do you need a 4x4?"
+    },
+    {
+      "type": "table",
+      "caption": "What each road needs",
+      "head": [
+        "Road",
+        "Normal car",
+        "4x4"
+      ],
+      "rows": [
+        [
+          "Windhoek to Etosha",
+          "Yes, tar",
+          "Not needed"
+        ],
+        [
+          "Windhoek to Sesriem",
+          "Yes, gravel at the end",
+          "More comfortable"
+        ],
+        [
+          "Last 5 km to Sossusvlei",
+          "No, take the shuttle",
+          "Yes"
+        ],
+        [
+          "Windhoek to Swakopmund",
+          "Yes, tar",
+          "Not needed"
+        ],
+        [
+          "Damaraland",
+          "Hard going",
+          "Advised"
+        ],
+        [
+          "Sandwich Harbour",
+          "No",
+          "Yes, or go with a guide"
+        ],
+        [
+          "Caprivi parks",
+          "Only the main river road at Mahango",
+          "Yes"
+        ]
+      ],
+      "cite": [
+        "na-drive",
+        "na-damara",
+        "na-capr"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs to hire"
+    },
+    {
+      "type": "table",
+      "caption": "Published rates, a day",
+      "head": [
+        "Car",
+        "Rate"
+      ],
+      "rows": [
+        [
+          "Small car",
+          "From about US$38"
+        ],
+        [
+          "4x4",
+          "US$110 to US$200"
+        ],
+        [
+          "4x4 with a roof tent and camping kit",
+          "US$150 to US$220"
+        ]
+      ],
+      "cite": [
+        "na-hire2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The rate climbs in the dry season. One company's camping 4x4 goes from N$2,700 a day to N$3,600 in July.",
+      "cite": [
+        "na-hire"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Read the insurance before you sign"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "One-car accidents.",
+          "d": "The British government warns that most policies do not pay if no other car or animal was involved. That is the most common accident here."
+        },
+        {
+          "t": "Speed.",
+          "d": "Several companies cancel your cover above 80 km/h on gravel. One sets it at 60 and tracks the car."
+        },
+        {
+          "t": "Tyres and glass.",
+          "d": "Often left out. Pay for them."
+        },
+        {
+          "t": "Night driving.",
+          "d": "Some companies forbid it outside towns."
+        }
+      ],
+      "cite": [
+        "na-uk",
+        "na-hire",
+        "na-us"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How far it really is"
+    },
+    {
+      "type": "table",
+      "caption": "Distances on the main loop",
+      "head": [
+        "Leg",
+        "Distance",
+        "Hours"
+      ],
+      "rows": [
+        [
+          "Windhoek to Sesriem",
+          "334 to 360 km",
+          "4.5 to 5.5"
+        ],
+        [
+          "Sesriem to Swakopmund",
+          "340 to 350 km",
+          "5 to 6.5"
+        ],
+        [
+          "Swakopmund to Twyfelfontein",
+          "330 km",
+          "4.5 to 5.5"
+        ],
+        [
+          "Twyfelfontein to Okaukuejo",
+          "300 km",
+          "4 to 5"
+        ],
+        [
+          "Namutoni to Windhoek",
+          "500 km",
+          "5.5 to 6.5"
+        ]
+      ],
+      "cite": [
+        "na-route",
+        "na-drive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Fill up at every pump you pass. Some of them will be empty. Carry water, cash and a paper map.",
+      "cite": [
+        "na-drive",
+        "na-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The route itself is in [Namibia itineraries](/countries/namibia/safari-itinerary/), and the bill is in [what a Namibia safari costs](/countries/namibia/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a 4x4 to drive in Namibia?",
+      "a": "Not for the main loop. A normal car reaches Etosha, Sesriem and Swakopmund. You want one for Damaraland, and you must have one for deep sand.",
+      "cite": [
+        "na-drive",
+        "na-damara"
+      ]
+    },
+    {
+      "q": "How difficult is driving in Namibia?",
+      "a": "The driving is easy. Staying awake and slow is the hard part. The roads are long, straight and empty, and that is when people speed up.",
+      "cite": [
+        "na-uk",
+        "na-us"
+      ]
+    },
+    {
+      "q": "Is it possible to travel solo in Namibia?",
+      "a": "Yes. Tell the next lodge when to expect you, do not drive after dark, and know that help is slow to come outside Windhoek. You also pay for the whole car.",
+      "cite": [
+        "na-us",
+        "na-cost"
+      ]
+    },
+    {
+      "q": "Is it safe for US citizens to travel to Namibia?",
+      "a": "The State Department rates it level 2 of 4, \"exercise increased caution\", for crime and health. It says to keep below 80 km/h on gravel and to stay off the roads outside towns at night.",
+      "cite": [
+        "na-us"
+      ]
+    },
+    {
+      "q": "What licence do you need?",
+      "a": "Your own, if it is in English and has your photo. If not, get an international permit before you leave. Many people carry both.",
+      "cite": [
+        "na-drive",
+        "na-us"
+      ]
+    }
+  ]
+}

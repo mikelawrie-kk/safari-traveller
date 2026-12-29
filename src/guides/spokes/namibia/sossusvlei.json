@@ -1,0 +1,232 @@
+{
+  "checked": "2026-12-29",
+  "order": 2,
+  "hero": "deadvlei-trees",
+  "keyword": "sossusvlei",
+  "title": "Sossusvlei and Deadvlei: gates, fees and which dune to climb",
+  "h1": "Visiting Sossusvlei and Deadvlei",
+  "description": "How to visit Sossusvlei and Deadvlei: where to sleep to beat the gate, the last 5 km of sand, park fees, which dune to climb, how long to stay and when to go.",
+  "card": "Beat the gate, cross the sand, pick a dune.",
+  "answer": "Stay two nights at Sesriem and be on the sand before nine. Sleep inside the park gate if you can get a place, because you may drive in about an hour before everybody else. The road is tarred for 60 km. The last 5 km is deep sand: use a 4x4 and let your tyres down, or take the shuttle. An adult from abroad pays N$280 a day.",
+  "answerCite": [
+    "na-soss",
+    "na-fees"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "325 m",
+          "Big Daddy, the highest dune here"
+        ],
+        [
+          "80 m",
+          "Dune 45"
+        ],
+        [
+          "60 km",
+          "of tar from the gate"
+        ],
+        [
+          "5 km",
+          "of deep sand after that"
+        ]
+      ],
+      "cite": [
+        "na-dunes",
+        "na-soss"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is what"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Sossusvlei",
+          "d": "is the clay pan at the end of the road, and the name people use for the whole area. Once in ten years or so it fills with water."
+        },
+        {
+          "t": "Deadvlei",
+          "d": "is the white pan with the dead camel thorn trees. They died several centuries ago and the air is too dry for them to rot."
+        },
+        {
+          "t": "Dune 45",
+          "d": "stands next to the tar road, 45 km from the gate. It is the easy one to climb."
+        },
+        {
+          "t": "Big Daddy",
+          "d": "stands over Deadvlei. It is the hard one."
+        },
+        {
+          "t": "Sesriem",
+          "d": "is the gate, the fuel, the shop and the campsite. It is not a town."
+        }
+      ],
+      "cite": [
+        "na-soss2",
+        "na-dunes",
+        "na-soss"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "sossusvlei-dunes",
+      "caption": "Dune 45 at Sossusvlei at sunrise."
+    },
+    {
+      "type": "h2",
+      "text": "A morning at the dunes"
+    },
+    {
+      "type": "steps",
+      "title": "Do it in this order",
+      "items": [
+        {
+          "t": "Before sunrise",
+          "d": "Be in the queue. Staying inside the park gets you through about an hour earlier."
+        },
+        {
+          "t": "First light",
+          "d": "Drive straight to the end. Most people stop at Dune 45, so Deadvlei is quieter."
+        },
+        {
+          "t": "The sand",
+          "d": "With a 4x4, let the tyres down to between 1.2 and 1.5 bar. Without one, park and take the shuttle."
+        },
+        {
+          "t": "Before nine",
+          "d": "Climb now. The sand gets too hot to walk on."
+        },
+        {
+          "t": "Midday",
+          "d": "Be gone, or be in the shade with a cold drink."
+        }
+      ],
+      "cite": [
+        "na-soss",
+        "na-climb"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which dune?"
+    },
+    {
+      "type": "table",
+      "caption": "Two climbs compared",
+      "head": [
+        "",
+        "Dune 45",
+        "Big Daddy"
+      ],
+      "rows": [
+        [
+          "Height",
+          "About 80 m",
+          "About 325 m"
+        ],
+        [
+          "Time up",
+          "20 to 30 minutes",
+          "45 minutes to 2 hours"
+        ],
+        [
+          "Good for",
+          "Sunrise, children, sore knees",
+          "Fit people who started early"
+        ],
+        [
+          "The way down",
+          "The way you came",
+          "Straight down the side into Deadvlei"
+        ]
+      ],
+      "cite": [
+        "na-dunes",
+        "na-climb",
+        "na-soss2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "months",
+      "title": "The Namib dunes through the year",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Namib-Naukluft",
+          "222233333222"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "na-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Winter mornings are bitterly cold in the desert. In December and January it can pass 40°C.",
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "From here the usual next stop is [Swakopmund](/countries/namibia/swakopmund/), 5 to 6.5 hours on gravel. See [the whole route](/countries/namibia/safari-itinerary/).",
+      "cite": [
+        "na-route"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Sossusvlei worth visiting?",
+      "a": "Yes. If you leave out one thing in Namibia, do not let it be this. It is not a place for big game, so put Etosha on the same trip.",
+      "cite": [
+        "na-soss2",
+        "na-route"
+      ]
+    },
+    {
+      "q": "How long should you spend at Sossusvlei?",
+      "a": "Two nights. You arrive in the afternoon, do the dunes the next morning and leave the day after. With one night you spend the visit looking at your watch.",
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "q": "Why is Sossusvlei famous?",
+      "a": "For red dunes that are among the highest in the world, and for the dead trees standing in the white pan at Deadvlei.",
+      "cite": [
+        "na-dunes",
+        "na-soss2"
+      ]
+    },
+    {
+      "q": "How do you pronounce Sossusvlei?",
+      "a": "Say SOSS-oos-flay. In Afrikaans the V sounds like an F. The first part is a Nama word that means something like \"blind river\", because the river here never reaches the sea.",
+      "cite": [
+        "na-soss2"
+      ]
+    },
+    {
+      "q": "Can you visit Sossusvlei without a 4x4?",
+      "a": "Yes. A normal car can drive the 60 km of tar. For the last 5 km there is a shuttle, listed at N$180 a person in the 2026/27 rates of Namibia Wildlife Resorts.",
+      "cite": [
+        "na-soss",
+        "na-drive"
+      ]
+    }
+  ]
+}

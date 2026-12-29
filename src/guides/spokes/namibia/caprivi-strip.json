@@ -1,0 +1,206 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "popa-falls",
+  "keyword": "caprivi strip",
+  "title": "Caprivi Strip, Namibia: parks, boats, malaria and best months",
+  "h1": "The Caprivi Strip: Namibia with rivers",
+  "description": "The Caprivi Strip, now the Zambezi Region: which parks to visit, elephants and buffalo, boat trips, roads, malaria all year, the best months and how to join it to Chobe.",
+  "card": "Rivers, buffalo and boats, on the way to Chobe.",
+  "answer": "Go to the Caprivi if you have already seen the desert, or if you are driving on to Chobe and Victoria Falls. It is a green strip with four rivers, and it has what the rest of Namibia does not: hippo, buffalo and boats. Come from June to October, stay at least five nights, and take malaria seriously, because it is there all year.",
+  "answerCite": [
+    "na-capr",
+    "na-capr2",
+    "ke-ukmalaria"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "450 km",
+          "long, roughly"
+        ],
+        [
+          "32 km",
+          "wide at its thinnest"
+        ],
+        [
+          "N$200",
+          "park fee for an adult from abroad"
+        ],
+        [
+          "12 months",
+          "of malaria risk"
+        ]
+      ],
+      "cite": [
+        "na-capr",
+        "na-caprwiki",
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which park?"
+    },
+    {
+      "type": "table",
+      "caption": "The three parks",
+      "head": [
+        "Park",
+        "What it has",
+        "Getting around"
+      ],
+      "rows": [
+        [
+          "Bwabwata",
+          "Elephant, buffalo, sable, roan, hippo and wild dog",
+          "The river road at Mahango suits a normal car in the dry season; the rest needs a 4x4"
+        ],
+        [
+          "Mudumu",
+          "Elephant on the Kwando River, birds",
+          "4x4 on most tracks"
+        ],
+        [
+          "Nkasa Rupara",
+          "The biggest buffalo herds in Namibia, lechwe, sitatunga, lion",
+          "Two 4x4s and recovery gear; it floods"
+        ]
+      ],
+      "cite": [
+        "na-capr2",
+        "na-capr"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "caprivi-bee-eater",
+      "caption": "A little bee-eater on papyrus at the Linyanti River."
+    },
+    {
+      "type": "h2",
+      "text": "Get on the water"
+    },
+    {
+      "type": "p",
+      "text": "Most lodges go out twice a day, early and then about two hours before sunset, for two or three hours. Do both. Birds in the morning, hippo and elephant in the evening. Do not swim. The rivers have crocodile and hippo, and Popa Falls is a set of rapids about four metres high, not a waterfall.",
+      "cite": [
+        "na-capr"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting there and going on"
+    },
+    {
+      "type": "table",
+      "caption": "Distances along the strip",
+      "head": [
+        "Leg",
+        "Distance",
+        "Hours"
+      ],
+      "rows": [
+        [
+          "Etosha (Namutoni) to Rundu",
+          "430 km",
+          "5"
+        ],
+        [
+          "Rundu to Divundu",
+          "200 km",
+          "2.5"
+        ],
+        [
+          "Divundu to Kongola",
+          "200 km",
+          "2.5"
+        ],
+        [
+          "Kongola to Katima Mulilo",
+          "110 km",
+          "1.5"
+        ],
+        [
+          "Katima Mulilo to Kasane in Botswana",
+          "125 km",
+          "2, plus the border"
+        ]
+      ],
+      "cite": [
+        "na-capr"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The main road is good tar. Elephants cross it, mostly at dawn and dusk. Drive it only in daylight, which is also what the American government says.",
+      "cite": [
+        "na-capr",
+        "na-us"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Victoria Falls is about 80 km past Kasane. So the Caprivi is not a dead end. It is the road out. Read [Victoria Falls and Botswana](/countries/botswana/victoria-falls-and-botswana/) for the next part.",
+      "cite": [
+        "na-capr"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Malaria"
+    },
+    {
+      "type": "p",
+      "text": "Official UK advice puts this part of Namibia at high risk in every month of the year and recommends tablets. Ask a doctor before you go. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Not sure it fits? See [Namibia itineraries](/countries/namibia/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Caprivi Strip worth visiting?",
+      "a": "Yes, if you have two weeks or more, or are going on to Chobe or Victoria Falls. On a first ten-day trip it is too far away.",
+      "cite": [
+        "na-capr",
+        "na-route"
+      ]
+    },
+    {
+      "q": "What is the new name for the Caprivi Strip?",
+      "a": "The region has been called Zambezi since 2013. Everybody still says Caprivi. The western part of the strip falls under another region, Kavango East.",
+      "cite": [
+        "na-zamwiki",
+        "na-capr"
+      ]
+    },
+    {
+      "q": "What was the purpose of the Caprivi Strip?",
+      "a": "Germany wanted a way to the Zambezi River. It got the strip from Britain in a treaty in 1890, and named it after its chancellor, Leo von Caprivi.",
+      "cite": [
+        "na-caprwiki"
+      ]
+    },
+    {
+      "q": "What was the Caprivi Strip war?",
+      "a": "On 2 August 1999 a separatist group attacked Katima Mulilo. Government forces ended it within a few days.",
+      "cite": [
+        "na-caprwiki"
+      ]
+    },
+    {
+      "q": "Is the Caprivi safe to drive now?",
+      "a": "Yes, by day. The American advice is to travel the highway between Rundu and Katima Mulilo in daylight only.",
+      "cite": [
+        "na-us"
+      ]
+    }
+  ]
+}

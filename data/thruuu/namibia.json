@@ -1,0 +1,157 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "namibia safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b33f7856c6c89b48abb97c0",
+  "searchVolume": 1300,
+  "cpcUsd": 10.62,
+  "competition": "MEDIUM (35/100)",
+  "topPages": [
+    "andbeyond.com",
+    "safaribookings.com",
+    "go2africa.com",
+    "horizonguides.com",
+    "abercrombiekent.com",
+    "adventure-life.com",
+    "nathab.com",
+    "wildernesstravel.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Self-drive road trip",
+        "pattern": "drive yourself|road trip"
+      },
+      {
+        "item": "Guided trips",
+        "pattern": "private guide"
+      },
+      {
+        "item": "Fly-in",
+        "pattern": "flying between|by air"
+      },
+      {
+        "item": "Waterholes with lights",
+        "pattern": "waterhole with lights"
+      },
+      {
+        "item": "Desert-adapted animals",
+        "pattern": "desert elephant"
+      },
+      {
+        "item": "Dry season",
+        "pattern": "dry season"
+      },
+      {
+        "item": "Green season",
+        "pattern": "green|birds"
+      },
+      {
+        "item": "Cost",
+        "pattern": "us\\$\\s?\\d"
+      },
+      {
+        "item": "Gravel roads",
+        "pattern": "gravel"
+      },
+      {
+        "item": "No night driving",
+        "pattern": "before dark|after dark"
+      },
+      {
+        "item": "Fuel before Etosha",
+        "pattern": "fuel inside etosha"
+      },
+      {
+        "item": "Visa and passport",
+        "pattern": "visa[\\s\\S]*passport|passport[\\s\\S]*visa"
+      },
+      {
+        "item": "Malaria in the north",
+        "pattern": "malaria"
+      },
+      {
+        "item": "Drinking water",
+        "pattern": "tap water"
+      },
+      {
+        "item": "Balloon at Sossusvlei",
+        "pattern": "balloon"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "How much does a safari in Namibia cost?",
+        "pattern": "how much does a safari in namibia cost"
+      },
+      {
+        "item": "What is the best safari in Namibia?",
+        "pattern": "best safari in namibia"
+      },
+      {
+        "item": "Is it safe right now?",
+        "pattern": "safe to visit namibia right now"
+      },
+      {
+        "item": "Top 3 safari destinations",
+        "pattern": "top 3 safari"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "How safe is Namibia?",
+        "pattern": "is it safe"
+      },
+      {
+        "item": "When to visit",
+        "pattern": "when to go"
+      },
+      {
+        "item": "Why go",
+        "pattern": "come for the country"
+      }
+    ],
+    "Places named": [
+      {
+        "item": "Etosha",
+        "pattern": "etosha"
+      },
+      {
+        "item": "Sossusvlei",
+        "pattern": "sossusvlei"
+      },
+      {
+        "item": "Deadvlei",
+        "pattern": "deadvlei"
+      },
+      {
+        "item": "Damaraland",
+        "pattern": "damaraland"
+      },
+      {
+        "item": "Skeleton Coast",
+        "pattern": "skeleton coast"
+      },
+      {
+        "item": "Swakopmund",
+        "pattern": "swakopmund"
+      },
+      {
+        "item": "Caprivi or Zambezi",
+        "pattern": "caprivi|zambezi"
+      },
+      {
+        "item": "Windhoek",
+        "pattern": "windhoek"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      }
+    ]
+  }
+}

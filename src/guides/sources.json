@@ -1026,5 +1026,145 @@
   "tz-water": {
     "name": "Private Tours Cape Town: Tanzania travel tips 2026",
     "url": "https://www.privatetourscapetown.com/blog/tanzania-travel-tips-things-to-know"
+  },
+  "na-entry": {
+    "name": "UK Government travel advice: Namibia entry requirements",
+    "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+  },
+  "na-uk": {
+    "name": "UK Government travel advice: Namibia, safety and driving",
+    "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security"
+  },
+  "na-us": {
+    "name": "US State Department: Namibia travel advisory, 15 May 2026",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/namibia.html"
+  },
+  "na-sbtime": {
+    "name": "SafariBookings: best time to visit Namibia",
+    "url": "https://www.safaribookings.com/namibia/best-time"
+  },
+  "na-sbtours": {
+    "name": "SafariBookings: Namibia safari tours and prices (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/namibia"
+  },
+  "na-fees": {
+    "name": "Deadvlei.org: Namibia park fees since 1 April 2026",
+    "url": "https://deadvlei.org/park-fees/"
+  },
+  "na-fees2": {
+    "name": "Safari Studio: Namibia park fees 2026, from Government Notice 115",
+    "url": "https://safari-studio.com/blog/namibia-park-fees-2026"
+  },
+  "na-etosha": {
+    "name": "Visit Namibia Guide: Etosha, gates, hours, fees and camps (November 2026)",
+    "url": "https://visitnamibiaguide.com/destinations/etosha-national-park"
+  },
+  "na-rain": {
+    "name": "Weather2Travel: Etosha weather by month",
+    "url": "https://weather2travel.com/namibia/etosha/climate/"
+  },
+  "na-kruger": {
+    "name": "African Budget Safaris: Kruger or Etosha",
+    "url": "https://www.africanbudgetsafaris.com/blog/kruger-vs-etosha/"
+  },
+  "na-soss": {
+    "name": "Partir en Liberté: Sossusvlei gates, fees and the sand road (2026)",
+    "url": "https://partirenliberte.fr/en/blog/sossusvlei-namibie-autonomie-portes-tarifs"
+  },
+  "na-soss2": {
+    "name": "Info Namibia: Sossusvlei and Deadvlei",
+    "url": "https://www.info-namibia.com/activities-and-places-of-interest/sossusvlei/sossusvlei-and-deadvlei"
+  },
+  "na-dunes": {
+    "name": "Deadvlei.org: facts about the trees and the dunes",
+    "url": "https://deadvlei.org/facts/"
+  },
+  "na-climb": {
+    "name": "Namibia Desert: which dune to climb, heights and times",
+    "url": "https://namibiadesert.com/sossusvlei-tours/"
+  },
+  "na-drive": {
+    "name": "Travel Africa Guide: self-drive Namibia, roads, fuel and rules (December 2026)",
+    "url": "https://travelafrica.guide/guides/namibia/self-drive-namibia/"
+  },
+  "na-hire": {
+    "name": "NamibiaReise.de: 4x4 rental companies compared (October 2026)",
+    "url": "https://www.namibiareise.de/en/car-hire/rental-companies/"
+  },
+  "na-hire2": {
+    "name": "Journeyfinder: car rental in Namibia 2026",
+    "url": "https://www.journeyfinder.net/car-rental/namibia"
+  },
+  "na-route": {
+    "name": "Solo Travel Pro: Namibia in 7, 10 or 14 days (December 2026)",
+    "url": "https://solotravelpro.com/namibia-travel-guide/"
+  },
+  "na-damara": {
+    "name": "Mirrors Beyond Africa: Damaraland and Twyfelfontein",
+    "url": "https://www.mirrorsbeyondafricatours.com/destinations/namibia/damaraland"
+  },
+  "na-damara2": {
+    "name": "Safarisync: Damaraland guide and prices (June 2026)",
+    "url": "https://safarisync.com/guides/damaraland"
+  },
+  "na-twy": {
+    "name": "Genius Travel Guru: Damaraland (November 2026)",
+    "url": "https://geniustravelguru.com/en/africa/namibia/damaraland/damaraland"
+  },
+  "na-twy2": {
+    "name": "Mat-Travel: main attractions in Damaraland",
+    "url": "https://mat-travel.com/namibia/damaraland/main-attractions/"
+  },
+  "na-capr": {
+    "name": "Namibia Safaris: Zambezi Region and Caprivi guide (November 2026)",
+    "url": "https://namibiasafaris.com/zambezi-region/"
+  },
+  "na-capr2": {
+    "name": "Safari Dispatch: Caprivi self-drive guide (December 2026)",
+    "url": "https://safaridispatch.com/caprivi-self-drive-guide/"
+  },
+  "na-caprwiki": {
+    "name": "Wikipedia: Caprivi Strip",
+    "url": "https://en.wikipedia.org/wiki/Caprivi_Strip"
+  },
+  "na-zamwiki": {
+    "name": "Wikipedia: Zambezi Region",
+    "url": "https://en.wikipedia.org/wiki/Zambezi_Region"
+  },
+  "na-skel": {
+    "name": "Visit Namibia Guide: Skeleton Coast permits, Cape Cross and wrecks (December 2026)",
+    "url": "https://visitnamibiaguide.com/destinations/skeleton-coast"
+  },
+  "na-skel2": {
+    "name": "Secret Namibia: is a Skeleton Coast safari worth it",
+    "url": "https://secretnamibia.com/safari-information/is-a-skeleton-coast-safari-worth-it"
+  },
+  "na-skelwiki": {
+    "name": "Wikipedia: Skeleton Coast",
+    "url": "https://en.wikipedia.org/wiki/Skeleton_Coast"
+  },
+  "na-lions": {
+    "name": "Cazenove and Loyd: Skeleton Coast",
+    "url": "https://cazloyd.com/namibia/places-to-visit/skeleton-coast/"
+  },
+  "na-swak": {
+    "name": "Hostelworld: Swakopmund guide, prices and history (October 2026)",
+    "url": "https://www.hostelworld.com/blog/africa/namibia/swakopmund/"
+  },
+  "na-walvis": {
+    "name": "Swakopmund Backpackers: a day at Walvis Bay (2026)",
+    "url": "https://swakopmund-backpackers.com/article/walvis-bay-day-trip"
+  },
+  "na-cost": {
+    "name": "Raba Tours: what a Namibia safari costs (October 2026)",
+    "url": "https://rabatours.com/inspiration/namibia-safari-cost/"
+  },
+  "na-bots": {
+    "name": "SafariFind: Namibia or Botswana (July 2026)",
+    "url": "https://safarifind.com/blog/namibia-vs-botswana-safari-2026-which-is-better"
+  },
+  "na-bots2": {
+    "name": "Private Tours Cape Town: Namibia or Botswana",
+    "url": "https://www.privatetourscapetown.com/es/blog/namibia-vs-botswana-safari"
   }
 }

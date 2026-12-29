@@ -1,0 +1,205 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "skeleton-coast-wreck",
+  "keyword": "skeleton coast namibia",
+  "title": "Skeleton Coast, Namibia: permits, gates, wrecks and seals",
+  "h1": "Visiting the Skeleton Coast",
+  "description": "The Skeleton Coast in Namibia: how far you can drive yourself, permits and gate times, the Zeila wreck, the Cape Cross seals, lions on the beach and what flying in costs.",
+  "card": "How far you can drive, and what only flying in will show you.",
+  "answer": "You can drive the southern part yourself, as far as Terrace Bay. Get your permit at the gate, be there by late morning, and pay N$280 for each adult from abroad. Everything north of that is closed to private cars, and most of the famous wrecks are up there. For a taste of it, the Zeila wreck and the Cape Cross seals make an easy day from Swakopmund, with no park permit.",
+  "answerCite": [
+    "na-skel",
+    "na-skel2"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "500 km",
+          "of coast in the park"
+        ],
+        [
+          "N$280",
+          "adult from abroad, each day"
+        ],
+        [
+          "13:00 to 15:00",
+          "last entry, sources differ"
+        ],
+        [
+          "120 km",
+          "from Swakopmund to the seals"
+        ]
+      ],
+      "cite": [
+        "na-skel",
+        "na-skel2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Three ways to see it"
+    },
+    {
+      "type": "table",
+      "caption": "How much of the Skeleton Coast do you want?",
+      "head": [
+        "",
+        "A day from Swakopmund",
+        "Drive through the park",
+        "Fly in"
+      ],
+      "rows": [
+        [
+          "What you see",
+          "The Zeila wreck and the seals",
+          "Empty coast, old wreckage, big sky",
+          "The far north, the wrecks, desert animals"
+        ],
+        [
+          "Time",
+          "One day",
+          "One day, or stay at Terrace Bay",
+          "Several days"
+        ],
+        [
+          "What you need",
+          "Any car in dry weather",
+          "A permit from the gate",
+          "A lot of money: published trips start at US$7,310 for 7 days"
+        ],
+        [
+          "Who it suits",
+          "Everyone",
+          "People driving on to Damaraland",
+          "People who have seen the rest"
+        ]
+      ],
+      "cite": [
+        "na-skel",
+        "na-skel2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "cape-cross-seals",
+      "caption": "Seals at Cape Cross, using each other as pillows."
+    },
+    {
+      "type": "h2",
+      "text": "Driving through the park"
+    },
+    {
+      "type": "steps",
+      "title": "How the permit works",
+      "items": [
+        {
+          "t": "Come in",
+          "d": "at Ugabmund on the coast, or at Springbokwasser from the Damaraland side."
+        },
+        {
+          "t": "Be early",
+          "d": "The gates open at about seven. The last entry is given as anything from 13:00 to 15:00, so aim for late morning at the latest."
+        },
+        {
+          "t": "Drive",
+          "d": "across the park, and leave by the other gate on the same day."
+        },
+        {
+          "t": "Or stay",
+          "d": "with a booking at Terrace Bay. You show it at the gate."
+        }
+      ],
+      "cite": [
+        "na-skel",
+        "na-skel2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The coast road is made of salt. It is as good as tar when it is dry and as good as soap when the fog wets it. Put your lights on, slow down, and do not overtake. Fill up at Henties Bay.",
+      "cite": [
+        "na-skel"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The seals at Cape Cross"
+    },
+    {
+      "type": "p",
+      "text": "Up to 210,000 of them, in November and December, when the pups are born. It is outside the national park, so you pay a separate fee at the reserve. You will smell it before you see it. Take a jersey you do not mind washing.",
+      "cite": [
+        "na-skel"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fog and cold"
+    },
+    {
+      "type": "p",
+      "text": "Come for the mood and not for the beach. There is fog in every month, thickest in the early morning, and the sea is cold all year.",
+      "cite": [
+        "na-skel"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "The Skeleton Coast through the year",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Skeleton Coast",
+          "333222222333"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "na-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "From the eastern gate the road runs on to [Damaraland](/countries/namibia/damaraland/). Going the other way, stay in [Swakopmund](/countries/namibia/swakopmund/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Skeleton Coast worth visiting?",
+      "a": "The day trip to the seals and the wreck, yes, for anyone. The drive through the park, yes, if it is on your way to Damaraland. It is a lot of nothing, and that is the point of it.",
+      "cite": [
+        "na-skel",
+        "na-skel2"
+      ]
+    },
+    {
+      "q": "Why is it called the Skeleton Coast?",
+      "a": "For the whale and seal bones that used to lie on the beaches, and for the ships that ended up there in the fog.",
+      "cite": [
+        "na-skelwiki"
+      ]
+    },
+    {
+      "q": "Are there lions on the Skeleton Coast?",
+      "a": "Yes, a few. A small number of desert lions live there and have been recorded killing seals on the beach. Very few visitors see them.",
+      "cite": [
+        "na-lions"
+      ]
+    },
+    {
+      "q": "Can you swim at the Skeleton Coast?",
+      "a": "No. The water is cold, the waves are heavy and the current is strong. In Swakopmund there is a sheltered spot called the Mole.",
+      "cite": [
+        "na-skel",
+        "na-swak"
+      ]
+    }
+  ]
+}

@@ -57,7 +57,7 @@ for (const r of rows.values()) {
   // 1. An existing tag in the wrong country is removed
   if (current && current.country !== country) clear[r.id] = { name: r.name, was: current.name, why: `reserve is in ${current.country}, listing is in ${country}` };
   // 2. Corrections made by hand, each with its source
-  if (manual[r.id]) { if (manual[r.id].reserve) set[r.id] = { name: r.name, reserve: manual[r.id].reserve, was: current?.name || null, evidence: 'checked by hand', source: manual[r.id].source }; continue; }
+  if (manual[r.id]) { if (manual[r.id].reserve) set[r.id] = { name: r.name, reserve: manual[r.id].reserve, was: current?.name || null, evidence: 'checked by hand', source: manual[r.id].source }; else if (current) clear[r.id] = { name: r.name, was: current.name, why: 'checked by hand: ' + manual[r.id].source }; continue; }
   if (isGuide) continue; // a guiding company named after a park is not necessarily based in it
   const hits = [];
   const site = own[r.id];

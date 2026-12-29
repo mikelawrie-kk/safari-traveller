@@ -1,0 +1,210 @@
+{
+  "checked": "2026-12-29",
+  "order": 9,
+  "hero": "namibia-plane",
+  "keyword": "namibia safari cost",
+  "title": "Namibia safari cost: self-drive, guided and fly-in prices",
+  "h1": "What a Namibia safari costs",
+  "description": "What a Namibia safari costs: self-drive, guided and fly-in prices a day, real trips and what they were listed at, car hire, fuel, park fees, the visa and tips.",
+  "card": "Self-drive, guided or by air, with real prices.",
+  "answer": "Driving yourself and sleeping in lodges costs about US$290 to US$350 a person a day. A private guide brings it to US$480 to US$590, and flying between lodges to US$700 to US$1,650. Camping with a hired 4x4 can come down to about US$175. International flights are extra. Two people share a car, so going alone costs a lot more.",
+  "answerCite": [
+    "na-cost",
+    "na-sbtours"
+  ],
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Lowest published price of each style, a person a day (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "Camping, own driving",
+          175
+        ],
+        [
+          "Lodges, own driving",
+          290
+        ],
+        [
+          "Private guide",
+          480
+        ],
+        [
+          "Flying in",
+          700
+        ]
+      ],
+      "note": "For two people sharing, without international flights. The three lodge prices leave out fuel, park fees and tips.",
+      "cite": [
+        "na-sbtours",
+        "na-cost"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Real trips and what they were listed at"
+    },
+    {
+      "type": "table",
+      "caption": "Listed on SafariBookings on 29 December 2026, a person",
+      "head": [
+        "Trip",
+        "Type",
+        "Price"
+      ],
+      "rows": [
+        [
+          "3 days, Etosha from Windhoek",
+          "Shared",
+          "US$678"
+        ],
+        [
+          "8 days, highlights",
+          "Self-drive, mid-range",
+          "US$1,201 to US$1,280"
+        ],
+        [
+          "7 days, Namibia in a nutshell",
+          "Private guide, mid-range",
+          "US$2,558 to US$2,877"
+        ],
+        [
+          "13 days, classic",
+          "Self-drive, mid-range",
+          "US$2,903 to US$3,562"
+        ],
+        [
+          "10 days, highlights",
+          "Private guide, luxury",
+          "US$5,754 to US$6,054"
+        ]
+      ],
+      "cite": [
+        "na-sbtours"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "desert-camp-moon",
+      "caption": "Moonrise at Desert Camp. This part is free."
+    },
+    {
+      "type": "h2",
+      "text": "What you pay on top"
+    },
+    {
+      "type": "table",
+      "caption": "Extras to budget for",
+      "head": [
+        "What",
+        "About how much"
+      ],
+      "rows": [
+        [
+          "Visa",
+          "N$1,600, about US$95. Half for ages 6 to 11, free under 6"
+        ],
+        [
+          "Park fees",
+          "N$280 a day in Etosha and at the dunes, N$200 in the Caprivi parks, plus N$60 for the car"
+        ],
+        [
+          "A hired 4x4",
+          "US$110 to US$200 a day, more with camping kit"
+        ],
+        [
+          "Fuel for two weeks",
+          "US$500 to US$700"
+        ],
+        [
+          "Tips",
+          "US$5 to US$10 a guest a day for the guide, US$4 to US$10 for the lodge staff"
+        ],
+        [
+          "Lunches and drinks",
+          "US$10 to US$20 a day if they are not included"
+        ]
+      ],
+      "cite": [
+        "na-entry",
+        "na-cost",
+        "na-fees",
+        "na-fees2",
+        "na-hire2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The parks are cheap. N$280 is about US$17. An adult pays US$82.60 for the same 24 hours in the Serengeti. What costs money here is distance.",
+      "cite": [
+        "na-cost",
+        "tz-fees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Share the car.",
+          "d": "Four people in one 4x4 pay half of what two do."
+        },
+        {
+          "t": "Camp some of the nights.",
+          "d": "A roof tent for the parks, a lodge with a hot shower in between."
+        },
+        {
+          "t": "Come in May or June.",
+          "d": "The rates go up in July."
+        },
+        {
+          "t": "Skip the Caprivi on a short trip.",
+          "d": "It is a long way in fuel."
+        }
+      ],
+      "cite": [
+        "na-cost",
+        "na-hire",
+        "na-hire2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare it with [what a Botswana safari costs](/countries/botswana/safari-cost/), or read [driving yourself in Namibia](/countries/namibia/self-drive-safari/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Namibia expensive for tourists?",
+      "a": "Less than Botswana or Tanzania if you drive yourself. It gets expensive when you fly between lodges.",
+      "cite": [
+        "na-bots",
+        "na-cost"
+      ]
+    },
+    {
+      "q": "How much does a 7-day safari in Namibia cost?",
+      "a": "A private guided week was listed at US$2,558 to US$2,877 a person on 29 December 2026. An eight-day self-drive was US$1,201 to US$1,280.",
+      "cite": [
+        "na-sbtours"
+      ]
+    },
+    {
+      "q": "Which African country is the cheapest for a safari?",
+      "a": "For most people it is South Africa, driving yourself in the Kruger. Namibia is close behind if you camp. See what we found for [South Africa](/countries/south-africa/budget-safari/).",
+      "cite": []
+    },
+    {
+      "q": "Which is better value, Botswana or Namibia?",
+      "a": "Namibia. One comparison puts it 30 to 40% below Botswana for a similar trip. You get fewer animals for it and more country.",
+      "cite": [
+        "na-bots",
+        "na-bots2"
+      ]
+    }
+  ]
+}

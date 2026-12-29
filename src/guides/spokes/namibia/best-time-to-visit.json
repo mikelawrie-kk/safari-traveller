@@ -1,0 +1,234 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "etosha-springbok",
+  "keyword": "best time to visit namibia",
+  "title": "Best time to visit Namibia: every month, park by park",
+  "h1": "The best time to visit Namibia",
+  "description": "The best time to visit Namibia: every month rated for Etosha, the dunes and the Skeleton Coast, with rain, heat, malaria months, crowds and which month suits which trip.",
+  "card": "Every month rated, with rain, heat and malaria.",
+  "answer": "May to September. It is dry, the days are mild and the animals are at the water. July to September is best for Etosha and also the busiest. May and June are the clever months: good weather, fewer people, lower prices. From November to March it is very hot, it rains in the north, and Etosha is at its weakest.",
+  "answerCite": [
+    "na-sbtime"
+  ],
+  "blocks": [
+    {
+      "type": "months",
+      "title": "Namibia month by month",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Namibia overall",
+          "111233333211"
+        ],
+        [
+          "Etosha",
+          "111122333211"
+        ],
+        [
+          "The Namib dunes",
+          "222233333222"
+        ],
+        [
+          "The Skeleton Coast",
+          "333222222333"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "na-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which month for which trip"
+    },
+    {
+      "type": "table",
+      "caption": "Pick your reason, then your month",
+      "head": [
+        "You want",
+        "Go in",
+        "Why"
+      ],
+      "rows": [
+        [
+          "The most animals",
+          "July to September",
+          "Etosha is dry and everything comes to drink"
+        ],
+        [
+          "The dunes in good weather",
+          "May to September",
+          "Dry, clear and not too hot"
+        ],
+        [
+          "Quiet roads and lower prices",
+          "May and June",
+          "The cold has come, the crowds have not"
+        ],
+        [
+          "Seal pups",
+          "November and December",
+          "The breeding season at Cape Cross"
+        ],
+        [
+          "Birds and green country",
+          "December to April",
+          "Rain in the north, rivers high in the Caprivi"
+        ],
+        [
+          "Desert elephants",
+          "May to October",
+          "Easier to find along the dry rivers"
+        ]
+      ],
+      "cite": [
+        "na-sbtime",
+        "na-skel",
+        "na-damara",
+        "na-route"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "etosha-zebra",
+      "caption": "Zebra and a rain storm at Namutoni, Etosha."
+    },
+    {
+      "type": "h2",
+      "text": "Rain in Etosha"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain in Etosha, by month (millimetres)",
+      "unit": "mm",
+      "items": [
+        [
+          "January",
+          95
+        ],
+        [
+          "February",
+          113
+        ],
+        [
+          "March",
+          79
+        ],
+        [
+          "April",
+          26
+        ],
+        [
+          "May",
+          3
+        ],
+        [
+          "June",
+          1
+        ],
+        [
+          "July",
+          0
+        ],
+        [
+          "August",
+          0
+        ],
+        [
+          "September",
+          2
+        ],
+        [
+          "October",
+          8
+        ],
+        [
+          "November",
+          43
+        ],
+        [
+          "December",
+          56
+        ]
+      ],
+      "note": "The dunes and the coast get almost nothing in any month.",
+      "cite": [
+        "na-rain",
+        "na-swak"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Heat and cold"
+    },
+    {
+      "type": "p",
+      "text": "Namibia does both, sometimes on the same day. In winter the desert is very cold before sunrise and pleasant by day. In December and January the dunes can pass 40°C. The coast ignores all of this and stays at about 20°C.",
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Malaria by month"
+    },
+    {
+      "type": "p",
+      "text": "The time of year matters here more than in most countries. Official UK advice gives a high risk from December to April in the northern regions, Etosha included, and all year in the Kavango and the Caprivi. The dunes, the coast and Windhoek are very low risk. Ask a doctor. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the route](/countries/namibia/safari-itinerary/) or [what it costs](/countries/namibia/safari-cost/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the best month to visit Namibia?",
+      "a": "August for animals. May or June if you would rather have space and a better price.",
+      "cite": [
+        "na-sbtime"
+      ]
+    },
+    {
+      "q": "Which is better, Botswana or Namibia?",
+      "a": "Botswana for animals and water. Namibia for scenery, for driving yourself, and for the price: one comparison puts it 30 to 40% below Botswana.",
+      "cite": [
+        "na-bots",
+        "na-bots2"
+      ]
+    },
+    {
+      "q": "Is it safe to travel to Namibia right now?",
+      "a": "The United States rates it level 2 of 4, \"exercise increased caution\", for crime and health. The road is the bigger risk for most visitors.",
+      "cite": [
+        "na-us",
+        "na-uk"
+      ]
+    },
+    {
+      "q": "Is Namibia expensive to visit?",
+      "a": "The park fees are low. The distances are not, and the car and the fuel are a big part of the bill. A self-drive trip with lodges runs at about US$290 to US$350 a person a day.",
+      "cite": [
+        "na-cost",
+        "na-fees"
+      ]
+    },
+    {
+      "q": "Is December a good time to visit Namibia?",
+      "a": "For the coast and the seals, yes. For Etosha, no. For the dunes, only if you are out before breakfast.",
+      "cite": [
+        "na-sbtime",
+        "na-route"
+      ]
+    }
+  ]
+}

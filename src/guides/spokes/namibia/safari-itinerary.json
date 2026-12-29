@@ -1,0 +1,215 @@
+{
+  "checked": "2026-12-29",
+  "order": 10,
+  "hero": "spitzkoppe",
+  "keyword": "namibia itinerary",
+  "title": "Namibia itinerary: 7, 10 and 14 days with real drive times",
+  "h1": "Namibia itineraries that work",
+  "description": "Namibia itineraries for 7, 10 and 14 days: the order of the stops, real distances and drive times, where to sleep each night, and what to leave out.",
+  "card": "The loop, night by night, with honest drive times.",
+  "answer": "Ten days is right for a first trip: the dunes, the coast, Damaraland and Etosha in one loop from Windhoek. Seven days is possible and tiring. With fourteen you can add the far south or the Caprivi, one and not both. Whichever you choose, sleep two nights in the same bed as often as you can.",
+  "answerCite": [
+    "na-route"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Ten days: the loop"
+    },
+    {
+      "type": "table",
+      "caption": "The route most people should start from",
+      "head": [
+        "Day",
+        "Where",
+        "On the road",
+        "Sleep"
+      ],
+      "rows": [
+        [
+          "1",
+          "Land in Windhoek, fetch the car",
+          "Under an hour",
+          "Windhoek"
+        ],
+        [
+          "2",
+          "Drive to the dunes",
+          "4.5 to 5.5 hours",
+          "Sesriem"
+        ],
+        [
+          "3",
+          "Dune 45 and Deadvlei at sunrise",
+          "In the park",
+          "Sesriem"
+        ],
+        [
+          "4",
+          "Over the passes to the coast",
+          "5 to 6.5 hours",
+          "Swakopmund"
+        ],
+        [
+          "5",
+          "Boat in the morning, Sandwich Harbour in the afternoon",
+          "With a guide",
+          "Swakopmund"
+        ],
+        [
+          "6",
+          "Past the seals at Cape Cross to Damaraland",
+          "4.5 to 5.5 hours, plus the stop",
+          "Twyfelfontein area"
+        ],
+        [
+          "7",
+          "Desert elephants, then the engravings",
+          "With a guide",
+          "Twyfelfontein area"
+        ],
+        [
+          "8",
+          "To Etosha",
+          "4 to 5 hours",
+          "Okaukuejo"
+        ],
+        [
+          "9",
+          "Across the park, from waterhole to waterhole",
+          "1.5 to 2 hours without stops",
+          "Halali"
+        ],
+        [
+          "10",
+          "Eastern waterholes, then south",
+          "5.5 to 6.5 hours",
+          "Windhoek"
+        ]
+      ],
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Keep day 1 short. You have just flown a long way. Do not pick up a strange car and drive five hours on gravel.",
+      "cite": [
+        "na-us"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "solitaire-road",
+      "caption": "The road at Solitaire, between the dunes and the coast."
+    },
+    {
+      "type": "h2",
+      "text": "Only seven days"
+    },
+    {
+      "type": "p",
+      "text": "Two nights at the dunes, one in Swakopmund, three in Etosha, and drive through Damaraland without stopping for long. It is about 1,900 km. Do not add anything.",
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Fourteen days: south or north-east"
+    },
+    {
+      "type": "table",
+      "caption": "Two ways to use the extra days",
+      "head": [
+        "",
+        "The far south",
+        "The Caprivi"
+      ],
+      "rows": [
+        [
+          "What you add",
+          "Fish River Canyon, Lüderitz and the ghost town at Kolmanskop",
+          "Rivers, buffalo and boats"
+        ],
+        [
+          "Whole trip",
+          "About 3,200 km",
+          "About 3,400 km"
+        ],
+        [
+          "Best if",
+          "You like empty country",
+          "You are going on to Chobe or Victoria Falls"
+        ],
+        [
+          "Malaria",
+          "Very low risk",
+          "High risk all year"
+        ]
+      ],
+      "cite": [
+        "na-route",
+        "na-capr",
+        "ke-ukmalaria"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which way round?"
+    },
+    {
+      "type": "p",
+      "text": "Dunes first, Etosha last, is the usual way. The animals make a good ending. Turn it around if the camps in Etosha only have beds in your first week. Book those first, and the beds at Sesriem second, and fit the rest around them.",
+      "cite": [
+        "na-route",
+        "na-soss",
+        "na-etosha"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read about each stop: [Sossusvlei](/countries/namibia/sossusvlei/), [Swakopmund](/countries/namibia/swakopmund/), [Damaraland](/countries/namibia/damaraland/) and [Etosha](/countries/namibia/etosha-national-park/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days is enough for Namibia?",
+      "a": "Ten for the main loop. Seven is the least. Fourteen lets you add the south or the Caprivi.",
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "q": "Which is better, Botswana or Namibia?",
+      "a": "Namibia for a road trip and for scenery. Botswana for a week of serious game viewing. With three weeks you can join them through the Caprivi.",
+      "cite": [
+        "na-bots2",
+        "na-capr"
+      ]
+    },
+    {
+      "q": "What is the best month to go to Namibia?",
+      "a": "July to September for Etosha, May and June for fewer people.",
+      "cite": [
+        "na-sbtime"
+      ]
+    },
+    {
+      "q": "Is it safe to visit Namibia right now?",
+      "a": "By the American rating it is level 2 of 4, for crime and health. Take care of your things in Windhoek and your speed on the gravel.",
+      "cite": [
+        "na-us",
+        "na-uk"
+      ]
+    },
+    {
+      "q": "Can you do Namibia without driving yourself?",
+      "a": "Yes. There are small group trips and private guides, and you can fly between lodges. A private guide costs from about US$480 a person a day.",
+      "cite": [
+        "na-cost",
+        "na-sbtours"
+      ]
+    }
+  ]
+}

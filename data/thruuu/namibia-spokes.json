@@ -1,0 +1,128 @@
+{
+  "country": "namibia",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all. \"namibia self drive\" and \"namibia safari cost\" have low demand (20 and 30 a month): kept because nearly every other search asks about them.",
+  "guides": [
+    {
+      "guide": "etosha-national-park",
+      "phrase": "etosha national park",
+      "searchesPerMonth": 5400,
+      "report": "https://app.thruuu.com/view/6b33f780f3c50c6b20bc9981",
+      "peopleAlsoAsk": [
+        "Is it worth going to Etosha National Park?",
+        "Can you see the Big 5 in Etosha?",
+        "Is Etosha a malaria zone?",
+        "What is better, Kruger or Etosha Park?"
+      ]
+    },
+    {
+      "guide": "sossusvlei",
+      "phrase": "sossusvlei",
+      "searchesPerMonth": 3600,
+      "report": "https://app.thruuu.com/view/6b33f78e8ae0c8065bf1bd30",
+      "peopleAlsoAsk": [
+        "Is Sossusvlei worth visiting?",
+        "How do you pronounce Sossusvlei in Namibia?",
+        "How long to spend at Sossusvlei?",
+        "Why is Sossusvlei famous?"
+      ]
+    },
+    {
+      "guide": "self-drive-safari",
+      "phrase": "namibia self drive",
+      "searchesPerMonth": 20,
+      "report": "https://app.thruuu.com/view/6b33f765d980f8456afc2d60",
+      "peopleAlsoAsk": [
+        "Is it safe for US citizens to travel to Namibia?",
+        "Is it possible to travel solo in Namibia?",
+        "How difficult is driving in Namibia?",
+        "Do I need a 4x4 to drive in Namibia?"
+      ]
+    },
+    {
+      "guide": "damaraland",
+      "phrase": "damaraland",
+      "searchesPerMonth": 480,
+      "report": "https://app.thruuu.com/view/6b33f78b9b67bb4c229d4586",
+      "peopleAlsoAsk": [
+        "What is Damaraland famous for?",
+        "What is Namibia famous for?",
+        "Where is Damaraland located?"
+      ]
+    },
+    {
+      "guide": "caprivi-strip",
+      "phrase": "caprivi strip",
+      "searchesPerMonth": 880,
+      "report": "https://app.thruuu.com/view/6b33f789b68d878be6024b67",
+      "peopleAlsoAsk": [
+        "Is Caprivi Strip worth visiting?",
+        "What was the purpose of the Caprivi Strip?",
+        "What is the new name for the Caprivi Strip?",
+        "What was the Caprivi Strip war?"
+      ]
+    },
+    {
+      "guide": "skeleton-coast",
+      "phrase": "skeleton coast namibia",
+      "searchesPerMonth": 2400,
+      "report": "https://app.thruuu.com/view/6b33f76519e655cbde130539",
+      "peopleAlsoAsk": [
+        "Is Skeleton Coast worth visiting?",
+        "Why is Namibia called the Skeleton Coast?",
+        "Are there lions on the Skeleton Coast of Namibia?",
+        "Can you swim at Skeleton Coast?"
+      ]
+    },
+    {
+      "guide": "swakopmund",
+      "phrase": "swakopmund namibia",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b33f8519b67bb4c229d459e",
+      "peopleAlsoAsk": [
+        "What is special about Swakopmund?",
+        "Is Swakopmund majority white?",
+        "Is Namibia a rich or poor country?",
+        "Why is Namibia so expensive?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit namibia",
+      "searchesPerMonth": 720,
+      "report": "https://app.thruuu.com/view/6b33f78716acaa7d6af2e47a",
+      "peopleAlsoAsk": [
+        "Is Namibia expensive to visit?",
+        "Is it safe to travel to Namibia right now?",
+        "Which is better, Botswana or Namibia?",
+        "What is the best month to visit Namibia?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "namibia safari cost",
+      "searchesPerMonth": 30,
+      "report": "https://app.thruuu.com/view/6b33f7554232d635aacbd920",
+      "peopleAlsoAsk": [
+        "How much does a 7 day African safari cost?",
+        "Which is better, Botswana or Namibia?",
+        "Which African country is the cheapest to visit for a safari?",
+        "Is Namibia expensive for tourists?"
+      ]
+    },
+    {
+      "guide": "safari-itinerary",
+      "phrase": "namibia itinerary",
+      "searchesPerMonth": 90,
+      "report": "https://app.thruuu.com/view/6b33f75691e78865c65d7de1",
+      "peopleAlsoAsk": [
+        "How many days is enough for Namibia?",
+        "Which is better, Botswana or Namibia?",
+        "Is it safe to visit Namibia right now?",
+        "What is the best month to go to Namibia?"
+      ]
+    }
+  ]
+}

@@ -383,6 +383,16 @@
    "name": "MAKUMUTU LODGE & CAMPSITE",
    "was": "Klaserie Private Nature Reserve",
    "why": "reserve is in South Africa, listing is in Botswana"
+  },
+  "7274": {
+   "name": "Gabus Safari Lodge",
+   "was": "Namib-Naukluft National Park",
+   "why": "checked by hand: Its own address is Farm Gabus, Otavi, in the north of Namibia. It was tagged Namib-Naukluft National Park, which is in the south-west."
+  },
+  "7277": {
+   "name": "Namushasha River Lodge",
+   "was": "Namib-Naukluft National Park",
+   "why": "checked by hand: Its own address is 20 km south of Kongola on the C49, in the Caprivi. It was tagged Namib-Naukluft National Park."
   }
  },
  "review": [

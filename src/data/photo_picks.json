@@ -1125,5 +1125,265 @@
   "caption": "Tents at Barafu Camp.",
   "by": "Markventure Tour Guide",
   "focus": 55
+ },
+ {
+  "slug": "etosha-elephants",
+  "file": "079 Herd of African bush elephants drinking in Etosha National Park Photo by Giles Laurent.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "alt": "Herd of elephants drinking at a waterhole in Etosha National Park",
+  "caption": "Elephants at the water in Etosha.",
+  "by": "Giles Laurent",
+  "focus": 60
+ },
+ {
+  "slug": "etosha-giraffes",
+  "file": "Giraffa camelopardalis angolensis (courting).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Chudop waterhole, Etosha National Park, Namibia",
+  "area": true,
+  "alt": "Two giraffes walking past a waterhole in Etosha National Park",
+  "caption": "Giraffe at Chudop waterhole, Etosha.",
+  "by": "Hans Hillewaert",
+  "focus": 40
+ },
+ {
+  "slug": "etosha-lion",
+  "file": "Lion (Panthera leo) male and cub Etosha.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "alt": "Male lion and cub in front of an acacia bush in Etosha National Park with a lioness resting behind them",
+  "caption": "A male lion and a cub in Etosha.",
+  "by": "Charles J. Sharp",
+  "focus": 60
+ },
+ {
+  "slug": "etosha-zebra",
+  "file": "Equus quagga (Namutoni, 2012).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "alt": "Zebra walking beside a waterhole in Etosha National Park with a dark storm sky and a rainbow behind",
+  "caption": "Zebra and a rain storm at Namutoni, Etosha.",
+  "by": "Yathin S Krishnappa",
+  "focus": 65
+ },
+ {
+  "slug": "etosha-land-cruiser",
+  "file": "Etosha-Safari-photo en Land Cruiser (2).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Etosha National Park, Namibia",
+  "area": true,
+  "alt": "Safari vehicle driving away along a pale gravel road in Etosha National Park",
+  "caption": "A Land Cruiser on the gravel in Etosha.",
+  "by": "Ji-Elle",
+  "focus": 40
+ },
+ {
+  "slug": "deadvlei-trees",
+  "file": "054b Dead camel thorn trees in Deadvlei Photo by Giles Laurent.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Deadvlei, Namib-Naukluft National Park, Namibia",
+  "area": false,
+  "alt": "Dead camel thorn trees standing in the white clay pan at Deadvlei with red dunes behind",
+  "caption": "Dead camel thorn trees in Deadvlei.",
+  "by": "Giles Laurent",
+  "focus": 50
+ },
+ {
+  "slug": "sossusvlei-plain",
+  "file": "123 Single tree in Sossusvlei Photo by Giles Laurent.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Sossusvlei, Namibia",
+  "area": false,
+  "alt": "Single tree on a grassy plain with the red dunes of Sossusvlei on the horizon",
+  "caption": "One tree and a lot of room, Sossusvlei.",
+  "by": "Giles Laurent",
+  "focus": 60
+ },
+ {
+  "slug": "namibia-road",
+  "file": "Rural dirt road with traffic sign.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Namibia",
+  "area": true,
+  "alt": "Pale gravel road running to distant mountains in Namibia with an 80 kilometre speed sign beside it",
+  "caption": "A gravel road in Namibia. The sign means it.",
+  "by": "Julia Grahl",
+  "focus": 50
+ },
+ {
+  "slug": "solitaire-road",
+  "file": "Route de Solitaire (Namibie).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Solitaire, Namibia",
+  "area": false,
+  "alt": "Wide gravel road near Solitaire in Namibia with mountains on the horizon",
+  "caption": "The road at Solitaire, between the dunes and the coast.",
+  "by": "Ji-Elle",
+  "focus": 55
+ },
+ {
+  "slug": "damaraland-elephant",
+  "file": "016b Desert-adapted elephant dust bathing in Damaraland Photo by Giles Laurent.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Damaraland, Namibia",
+  "area": true,
+  "alt": "Desert elephant throwing red dust over its back on a dry plain in Damaraland",
+  "caption": "A desert elephant having a dust bath in Damaraland.",
+  "by": "Giles Laurent",
+  "focus": 55
+ },
+ {
+  "slug": "twyfelfontein-engravings",
+  "file": "1999-08-03 008 (Twyfelfontein).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Twyfelfontein, Damaraland, Namibia",
+  "area": false,
+  "alt": "Ancient engravings of giraffe and other animals on a red rock at Twyfelfontein",
+  "caption": "Giraffe and other animals cut into the rock at Twyfelfontein.",
+  "by": "Joaquín Romero Redondo",
+  "focus": 50
+ },
+ {
+  "slug": "spitzkoppe",
+  "file": "Spitzkoppe, Namibia, 2018-08-04, DD 43.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Spitzkoppe, Namibia",
+  "area": true,
+  "alt": "Smooth granite hills of Spitzkoppe rising out of an orange desert plain",
+  "caption": "The Spitzkoppe hills.",
+  "by": "Diego Delso",
+  "focus": 50
+ },
+ {
+  "slug": "skeleton-coast-wreck",
+  "file": "Shipwreck in Skeleton Coast (17303773975).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Skeleton Coast, Namibia",
+  "area": false,
+  "alt": "Rusted fishing trawler lying in the surf on the Skeleton Coast of Namibia",
+  "caption": "The wreck of the Zeila, just off the beach.",
+  "by": "Domenico Convertini",
+  "focus": 50
+ },
+ {
+  "slug": "cape-cross-seals",
+  "file": "133 Group of Cape fur seal sleeping together at Cape cross Photo by Giles Laurent.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Cape Cross, Namibia",
+  "area": false,
+  "alt": "Cape fur seals asleep on top of each other at Cape Cross",
+  "caption": "Seals at Cape Cross, using each other as pillows.",
+  "by": "Giles Laurent",
+  "focus": 50
+ },
+ {
+  "slug": "swakopmund-town",
+  "file": "Seebrücke Swakopmund, Namibia.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Swakopmund, Namibia",
+  "area": false,
+  "alt": "Swakopmund from the air with its jetty in the green sea and the desert behind the town",
+  "caption": "Swakopmund, with the jetty in front and the desert behind.",
+  "by": "Olga Ernst and Hp.Baumeler",
+  "focus": 60
+ },
+ {
+  "slug": "sandwich-harbour",
+  "file": "Road to Sandwich Harbour.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Sandwich Harbour, Namibia",
+  "area": false,
+  "alt": "Dunes running straight down into the sea on the beach road to Sandwich Harbour",
+  "caption": "The road to Sandwich Harbour. You can only drive it at low tide.",
+  "by": "Red Dune Safaris",
+  "focus": 55
+ },
+ {
+  "slug": "popa-falls",
+  "file": "Popa Falls 2022 (04).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Popa Falls, Okavango River, Namibia",
+  "area": false,
+  "alt": "Rapids between rocks and golden reeds at Popa Falls on the Okavango River in Namibia",
+  "caption": "Popa Falls on the Okavango River.",
+  "by": "Hp.Baumeler",
+  "focus": 55
+ },
+ {
+  "slug": "caprivi-bee-eater",
+  "file": "Little bee-eater (Merops pusillus argutus) Namibia 2.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Linyanti River, Namibia",
+  "area": false,
+  "alt": "Little bee-eater perched on a papyrus stem beside the Linyanti River in Namibia",
+  "caption": "A little bee-eater on papyrus at the Linyanti River.",
+  "by": "Charles J. Sharp",
+  "focus": 50
+ },
+ {
+  "slug": "namibia-plane",
+  "file": "V5-MAG Namib Desert Lodge (2018).jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Namib Desert Lodge, Namibia",
+  "area": false,
+  "alt": "Small red and white aircraft and an open safari vehicle parked on red sand in the Namib Desert",
+  "caption": "Somebody else drove. A light aircraft in the Namib Desert.",
+  "by": "Cindy Heppelmann and Hp.Baumeler",
+  "focus": 60
+ },
+ {
+  "slug": "desert-camp-moon",
+  "file": "Moonrise at Desert Camp, Namibia.jpg",
+  "countries": [
+   "namibia"
+  ],
+  "place": "Desert Camp, Namibia",
+  "area": false,
+  "alt": "Full moon rising over a red mountain wall at Desert Camp in Namibia",
+  "caption": "Moonrise at Desert Camp. This part is free.",
+  "by": "Christoph Strässler",
+  "focus": 50
  }
 ]

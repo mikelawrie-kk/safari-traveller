@@ -1,0 +1,168 @@
+{
+  "checked": "2026-12-29",
+  "order": 4,
+  "hero": "damaraland-elephant",
+  "keyword": "damaraland",
+  "title": "Damaraland, Namibia: desert elephants and Twyfelfontein",
+  "h1": "Visiting Damaraland",
+  "description": "Damaraland in Namibia: how to see desert elephants, the rock engravings at Twyfelfontein, how many nights, what the roads are like and the best months to go.",
+  "card": "Desert elephants, old engravings and very few people.",
+  "answer": "Damaraland is the dry, rocky country between Swakopmund and Etosha. People come for two things: elephants that live in the desert, and more than 2,000 engravings on the rocks at Twyfelfontein. Stay two or three nights, go out for the elephants with a local tracker, and come between May and October.",
+  "answerCite": [
+    "na-damara"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "2,000 plus",
+          "engravings at Twyfelfontein"
+        ],
+        [
+          "2 or 3 nights",
+          "a good stay"
+        ],
+        [
+          "2,573 m",
+          "the Brandberg, highest in Namibia"
+        ],
+        [
+          "May to October",
+          "the best months"
+        ]
+      ],
+      "cite": [
+        "na-damara"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The elephants"
+    },
+    {
+      "type": "p",
+      "text": "They are not a separate kind of elephant. They have learned to live here. They walk long distances along dry riverbeds like the Ugab and the Huab, from one bit of water to the next, and can go for days without a drink.",
+      "cite": [
+        "na-damara"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Go with a guide from a lodge or a community camp. A tracker knows where they slept last night. Do not follow them up a riverbed in your hired car, and never on foot. A guided trip costs about US$50 to US$100 a person.",
+      "cite": [
+        "na-damara",
+        "na-damara2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "twyfelfontein-engravings",
+      "caption": "Giraffe and other animals cut into the rock at Twyfelfontein."
+    },
+    {
+      "type": "h2",
+      "text": "Twyfelfontein"
+    },
+    {
+      "type": "p",
+      "text": "Hunters and gatherers cut these animals into the rock over at least 2,000 years. It has been a World Heritage Site since 2007. You walk it with a local guide, who is included in the price. Go early or late: the rocks throw the heat back at you, and low light shows the cuts better.",
+      "cite": [
+        "na-damara",
+        "na-twy2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The published entry fees do not agree. We found N$150 in one guide and N$270 in another, so bring cash and ask.",
+      "cite": [
+        "na-twy",
+        "na-twy2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What else is here"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Spitzkoppe.",
+          "d": "Bald granite hills on the way up from Swakopmund. A favourite for camping and for stars."
+        },
+        {
+          "t": "The Brandberg.",
+          "d": "Rock paintings, the White Lady among them, on a guided walk."
+        },
+        {
+          "t": "Rhino.",
+          "d": "Black rhino live in this country and some camps track them on foot. We do not say where. Please keep it off your photos too."
+        }
+      ],
+      "cite": [
+        "na-damara"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Roads and seasons"
+    },
+    {
+      "type": "p",
+      "text": "The roads are gravel and sand. A 4x4 or a high car is the sensible choice. From November to April it is hot, and a summer storm can turn a dry river into a real one.",
+      "cite": [
+        "na-damara"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Coming from the coast? Read [the Skeleton Coast](/countries/namibia/skeleton-coast/). Going on north? [Etosha](/countries/namibia/etosha-national-park/) is 4 to 5 hours away.",
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "type": "lodges",
+      "title": "Damaraland places to stay on Safari Traveller",
+      "reserves": [
+        "Damaraland"
+      ],
+      "more": {
+        "href": "/search/?country=Namibia&q=Damaraland",
+        "text": "See every Damaraland listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is Damaraland famous for?",
+      "a": "Elephants that live in the desert, black rhino, and the engravings at Twyfelfontein.",
+      "cite": [
+        "na-damara"
+      ]
+    },
+    {
+      "q": "Where is Damaraland located?",
+      "a": "In the north-west of Namibia, between Swakopmund and Etosha. It is about a day's drive from either.",
+      "cite": [
+        "na-damara"
+      ]
+    },
+    {
+      "q": "How many days do you need in Damaraland?",
+      "a": "Two or three nights covers Twyfelfontein and a morning with the elephants. Add one for the Brandberg.",
+      "cite": [
+        "na-damara"
+      ]
+    },
+    {
+      "q": "Do you need a 4x4 for Damaraland?",
+      "a": "It is advised. In dry weather you can reach Twyfelfontein in a normal car if you go slowly.",
+      "cite": [
+        "na-damara",
+        "na-twy2"
+      ]
+    }
+  ]
+}

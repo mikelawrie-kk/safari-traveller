@@ -1,0 +1,492 @@
+{
+  "_note": "Country guide for the Namibia page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. The visa fee, park fees, US advisory level and fuel inside Etosha change often: re-check those first. Outline from the thruuu analysis of 'namibia safari' (US, google.com, 1,300 searches a month), 29 Dec 2026.",
+  "checked": "2026-12-29",
+  "keyword": "namibia safari",
+  "title": "Namibia safari guide: where to go, cost, safety, best time",
+  "description": "A plain guide to a Namibia safari: Etosha, the dunes at Sossusvlei, Damaraland, the coast and the Caprivi compared, what it costs, driving yourself, the visa, malaria and the best months.",
+  "h1": "Namibia safari guide",
+  "answer": "A Namibia safari is a road trip with animals in it. You drive a loop from Windhoek through the red dunes at Sossusvlei, the coast and Damaraland, and you finish at the waterholes in Etosha. Take ten days, and go from May to September. Driving yourself and sleeping in lodges costs about US$290 to US$350 a person a day. Safari Traveller lists {lodgeCount} places to stay in Namibia.",
+  "answerCite": [
+    "na-route",
+    "na-sbtime",
+    "na-cost"
+  ],
+  "facts": [
+    {
+      "label": "Best months",
+      "value": "May to September",
+      "cite": "na-sbtime"
+    },
+    {
+      "label": "How long",
+      "value": "10 days for the main loop, 7 at the least",
+      "cite": "na-route"
+    },
+    {
+      "label": "What it costs",
+      "value": "About US$290 to US$350 a person a day, own driving, with lodges",
+      "cite": "na-cost"
+    },
+    {
+      "label": "Park fee, adult from abroad",
+      "value": "N$280 a day in Etosha and at Sossusvlei, plus N$60 for the car",
+      "cite": "na-fees"
+    },
+    {
+      "label": "To get in",
+      "value": "A visa, N$1,600, online or on arrival",
+      "cite": [
+        "na-entry",
+        "na-us"
+      ]
+    },
+    {
+      "label": "Passport",
+      "value": "Six months left on it and 3 blank pages",
+      "cite": "na-entry"
+    },
+    {
+      "label": "Malaria",
+      "value": "High-risk in the north from December to April, and all year in the Kavango and Caprivi",
+      "cite": "ke-ukmalaria"
+    },
+    {
+      "label": "Driving",
+      "value": "On the left. No faster than 80 km/h on gravel, and not after dark",
+      "cite": "na-us"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where to go on safari in Namibia",
+      "body": [
+        {
+          "text": "Come for the country first and the animals second. If you only want lion and leopard, Botswana or the Kruger will give you more of them in less time. What Namibia has is space.",
+          "cite": [
+            "na-bots2",
+            "na-kruger"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "The main places in Namibia",
+        "head": [
+          "Area",
+          "Best for",
+          "Best months",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Etosha",
+            "Animals at the waterholes",
+            "July to September",
+            "Three camps have a waterhole with lights"
+          ],
+          [
+            "Sossusvlei and Deadvlei",
+            "Red dunes and dead trees",
+            "May to September",
+            "The last 5 km is deep sand"
+          ],
+          [
+            "Damaraland",
+            "Desert elephants and rock engravings",
+            "May to October",
+            "Go out with a tracker"
+          ],
+          [
+            "Skeleton Coast",
+            "Fog, wrecks and seals",
+            "October to March",
+            "You can drive as far as Terrace Bay"
+          ],
+          [
+            "Swakopmund and Walvis Bay",
+            "Boats, dunes at the sea and good fish",
+            "All year",
+            "Cool, 18 to 23°C by day"
+          ],
+          [
+            "Caprivi (Zambezi Region)",
+            "Rivers, buffalo and boats",
+            "June to October",
+            "On the way to Chobe and Victoria Falls"
+          ]
+        ],
+        "cite": [
+          "na-sbtime",
+          "na-etosha",
+          "na-soss",
+          "na-damara",
+          "na-skel",
+          "na-swak",
+          "na-capr"
+        ]
+      },
+      "more": [
+        "etosha-national-park",
+        "sossusvlei",
+        "damaraland",
+        "skeleton-coast",
+        "swakopmund",
+        "caprivi-strip"
+      ],
+      "image": "etosha-lion"
+    },
+    {
+      "h2": "Is it safe to visit Namibia right now?",
+      "body": [
+        {
+          "text": "The United States rates Namibia level 2 of 4, \"exercise increased caution\", for crime and health. The British page we read warned about no part of the country, only about Windhoek at street level: bags, cards and cars at petrol stations.",
+          "cite": [
+            "na-us",
+            "na-uk"
+          ]
+        },
+        {
+          "text": "The road is what hurts visitors. Accidents on gravel are common, and a lot of rental insurance does not pay if no other car was involved. Slow down, and be parked before dark.",
+          "cite": [
+            "na-uk",
+            "na-us"
+          ]
+        },
+        {
+          "text": "Outside the towns, clinics are few and far apart. Bring your own medicines, and travel insurance that will fly you out. Namibia asks for proof of travel and medical insurance when you apply for the visa.",
+          "cite": [
+            "na-us"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Places to stay on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "May to September is dry. The animals come to the water, the days are mild and the desert nights are cold. From November to March it is very hot, it rains in the north and the animals spread out.",
+          "cite": [
+            "na-sbtime",
+            "na-route"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "May and June",
+            "Early dry season",
+            "Good weather, fewer people"
+          ],
+          [
+            "July to September",
+            "Dry season",
+            "The best of Etosha, and the busiest"
+          ],
+          [
+            "October",
+            "Hot and dry",
+            "Still good at the water, very hot"
+          ],
+          [
+            "November to March",
+            "Hot, rain in the north",
+            "Seal pups on the coast, birds, Etosha at its weakest"
+          ],
+          [
+            "April",
+            "After the rain",
+            "Green, and getting better every week"
+          ]
+        ],
+        "cite": [
+          "na-sbtime",
+          "na-skel",
+          "na-route"
+        ]
+      },
+      "more": [
+        "best-time-to-visit"
+      ]
+    },
+    {
+      "h2": "Drive yourself, take a guide, or fly?",
+      "body": [
+        {
+          "text": "Most people drive themselves, and Namibia is one of the best countries in Africa to do it. The main loop is about 2,000 to 2,400 km. A normal car can manage most of it, a 4x4 is easier.",
+          "cite": [
+            "na-route",
+            "na-drive"
+          ]
+        },
+        {
+          "text": "A private guide costs more, from about US$480 a person a day. Flying between lodges starts at about US$700 a day.",
+          "cite": [
+            "na-cost"
+          ]
+        },
+        {
+          "text": "Do not count on fuel inside Etosha. In mid-December 2026 the pumps there were reported empty.",
+          "cite": [
+            "na-drive"
+          ]
+        }
+      ],
+      "more": [
+        "self-drive-safari",
+        "safari-itinerary"
+      ]
+    },
+    {
+      "h2": "What a Namibia safari costs",
+      "body": [
+        {
+          "text": "On 29 December 2026 an eight-day self-drive was listed at US$1,201 to US$1,280 a person, and a private seven-day trip with a guide at US$2,558 to US$2,877. International flights are extra.",
+          "cite": [
+            "na-sbtours"
+          ]
+        },
+        {
+          "text": "The parks are cheap by African standards: N$280 is about US$17. The car, the fuel and the distance are where the money goes.",
+          "cite": [
+            "na-cost",
+            "na-fees"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ],
+      "image": "sossusvlei-plain"
+    },
+    {
+      "h2": "Papers: the visa and children",
+      "body": [
+        {
+          "text": "Since 1 April 2025 most Western visitors need a visa. It is N$1,600, half that for children from 6 to 11 and free under 6. You can apply online first, which is quicker at the airport, or buy it when you land in Windhoek.",
+          "cite": [
+            "na-entry",
+            "na-us"
+          ]
+        },
+        {
+          "text": "Travelling with anyone of 17 or younger? Bring the full birth certificate with both parents on it. The short one is not accepted. If one parent stays at home, you also need a letter of consent.",
+          "cite": [
+            "na-entry"
+          ]
+        },
+        {
+          "text": "You need a yellow fever certificate only if you come from a country where it is a risk.",
+          "cite": [
+            "na-entry"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Malaria",
+      "body": [
+        {
+          "text": "Namibia is simple if you know the map. Official UK advice gives a high risk all year in the Kavango and Zambezi regions, and from December to April in the rest of the north, Etosha included. Everywhere else it is very low. So the dunes and the coast are the easy part for a family.",
+          "cite": [
+            "ke-ukmalaria"
+          ]
+        },
+        {
+          "text": "Ask a doctor about tablets for your dates and your route. This page is not medical advice."
+        }
+      ]
+    },
+    {
+      "h2": "What to pack",
+      "body": [
+        {
+          "text": "Warm things, more than you think. A desert morning in July is cold and Swakopmund is cool in every month. Then a hat, sunglasses, sun cream and closed shoes for the sand.",
+          "cite": [
+            "na-route",
+            "na-swak"
+          ]
+        },
+        {
+          "text": "In the car: water, a tyre pump, two spare wheels, a paper map and cash for fuel.",
+          "cite": [
+            "na-us",
+            "na-drive"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a safari in Namibia cost?",
+      "a": "About US$290 to US$350 a person a day if you drive yourself and sleep in lodges, US$480 to US$590 with a private guide, and US$700 or more by air. International flights are extra.",
+      "cite": [
+        "na-cost"
+      ]
+    },
+    {
+      "q": "What is the best safari in Namibia?",
+      "a": "For animals, three nights in Etosha between July and September. For a first trip, the ten-day loop with Etosha at the end of it.",
+      "cite": [
+        "na-sbtime",
+        "na-route"
+      ]
+    },
+    {
+      "q": "Is it safe to visit Namibia right now?",
+      "a": "The American rating is level 2 of 4, for crime and health, since 15 May 2026. Watch your bag in Windhoek and your speed on gravel.",
+      "cite": [
+        "na-us",
+        "na-uk"
+      ]
+    },
+    {
+      "q": "What are the top 3 safari destinations in Africa?",
+      "a": "There is no official list. For animals most people would say Tanzania, Kenya and Botswana, with South Africa for value. Namibia is the one to choose for scenery and for driving yourself. Read our guides to [Botswana](/countries/botswana/) and [Tanzania](/countries/tanzania/).",
+      "cite": []
+    },
+    {
+      "q": "Can you see the Big Five in Namibia?",
+      "a": "Yes, but not in one place. Etosha has lion, leopard, elephant and black rhino, and the buffalo are in the Caprivi. We do not publish where rhino are kept.",
+      "cite": [
+        "na-etosha",
+        "na-capr2"
+      ]
+    },
+    {
+      "q": "How many days do you need in Namibia?",
+      "a": "Ten for the main loop. Seven at the least, fourteen if you want the south or the Caprivi as well.",
+      "cite": [
+        "na-route"
+      ]
+    },
+    {
+      "q": "Do I need a visa for Namibia?",
+      "a": "Most visitors from Europe, Britain and America do. It costs N$1,600 for an adult, online or on arrival.",
+      "cite": [
+        "na-entry",
+        "na-us"
+      ]
+    },
+    {
+      "q": "Which is better, Botswana or Namibia?",
+      "a": "Botswana for animals and water. Namibia for scenery, driving yourself and price.",
+      "cite": [
+        "na-bots",
+        "na-bots2"
+      ]
+    },
+    {
+      "q": "Is Namibia good for children?",
+      "a": "For children who can sit in a car, yes. The dunes are the biggest sandpit they will ever see, and the south and the coast are very low risk for malaria. Bring their full birth certificates.",
+      "cite": [
+        "ke-ukmalaria",
+        "na-entry"
+      ]
+    },
+    {
+      "q": "Can you cross into Botswana?",
+      "a": "Yes. The Caprivi road leads to the Ngoma border and on to Kasane and Chobe. Ask your car company for the papers before you go.",
+      "cite": [
+        "na-capr",
+        "na-capr2"
+      ]
+    }
+  ],
+  "sources": {
+    "na-route": {
+      "name": "Solo Travel Pro: Namibia in 7, 10 or 14 days (December 2026)",
+      "url": "https://solotravelpro.com/namibia-travel-guide/"
+    },
+    "na-sbtime": {
+      "name": "SafariBookings: best time to visit Namibia",
+      "url": "https://www.safaribookings.com/namibia/best-time"
+    },
+    "na-cost": {
+      "name": "Raba Tours: what a Namibia safari costs (October 2026)",
+      "url": "https://rabatours.com/inspiration/namibia-safari-cost/"
+    },
+    "na-fees": {
+      "name": "Deadvlei.org: Namibia park fees since 1 April 2026",
+      "url": "https://deadvlei.org/park-fees/"
+    },
+    "na-entry": {
+      "name": "UK Government travel advice: Namibia entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements"
+    },
+    "na-us": {
+      "name": "US State Department: Namibia travel advisory, 15 May 2026",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/namibia.html"
+    },
+    "ke-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "na-bots2": {
+      "name": "Private Tours Cape Town: Namibia or Botswana",
+      "url": "https://www.privatetourscapetown.com/es/blog/namibia-vs-botswana-safari"
+    },
+    "na-kruger": {
+      "name": "African Budget Safaris: Kruger or Etosha",
+      "url": "https://www.africanbudgetsafaris.com/blog/kruger-vs-etosha/"
+    },
+    "na-etosha": {
+      "name": "Visit Namibia Guide: Etosha, gates, hours, fees and camps (November 2026)",
+      "url": "https://visitnamibiaguide.com/destinations/etosha-national-park"
+    },
+    "na-soss": {
+      "name": "Partir en Liberté: Sossusvlei gates, fees and the sand road (2026)",
+      "url": "https://partirenliberte.fr/en/blog/sossusvlei-namibie-autonomie-portes-tarifs"
+    },
+    "na-damara": {
+      "name": "Mirrors Beyond Africa: Damaraland and Twyfelfontein",
+      "url": "https://www.mirrorsbeyondafricatours.com/destinations/namibia/damaraland"
+    },
+    "na-skel": {
+      "name": "Visit Namibia Guide: Skeleton Coast permits, Cape Cross and wrecks (December 2026)",
+      "url": "https://visitnamibiaguide.com/destinations/skeleton-coast"
+    },
+    "na-swak": {
+      "name": "Hostelworld: Swakopmund guide, prices and history (October 2026)",
+      "url": "https://www.hostelworld.com/blog/africa/namibia/swakopmund/"
+    },
+    "na-capr": {
+      "name": "Namibia Safaris: Zambezi Region and Caprivi guide (November 2026)",
+      "url": "https://namibiasafaris.com/zambezi-region/"
+    },
+    "na-uk": {
+      "name": "UK Government travel advice: Namibia, safety and driving",
+      "url": "https://www.gov.uk/foreign-travel-advice/namibia/safety-and-security"
+    },
+    "na-drive": {
+      "name": "Travel Africa Guide: self-drive Namibia, roads, fuel and rules (December 2026)",
+      "url": "https://travelafrica.guide/guides/namibia/self-drive-namibia/"
+    },
+    "na-sbtours": {
+      "name": "SafariBookings: Namibia safari tours and prices (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/namibia"
+    },
+    "na-capr2": {
+      "name": "Safari Dispatch: Caprivi self-drive guide (December 2026)",
+      "url": "https://safaridispatch.com/caprivi-self-drive-guide/"
+    },
+    "na-bots": {
+      "name": "SafariFind: Namibia or Botswana (July 2026)",
+      "url": "https://safarifind.com/blog/namibia-vs-botswana-safari-2026-which-is-better"
+    }
+  }
+}

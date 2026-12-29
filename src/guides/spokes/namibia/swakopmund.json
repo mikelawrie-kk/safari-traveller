@@ -1,0 +1,169 @@
+{
+  "checked": "2026-12-29",
+  "order": 7,
+  "hero": "swakopmund-town",
+  "keyword": "swakopmund namibia",
+  "title": "Swakopmund, Namibia: what to do, prices and how long to stay",
+  "h1": "Swakopmund and Walvis Bay",
+  "description": "Swakopmund in Namibia: what to do and what it costs, Sandwich Harbour, seal kayaking and flamingos at Walvis Bay, the fog, how many nights to stay and where it is.",
+  "card": "Two nights by the cold sea, and what to do with them.",
+  "answer": "Stop here for two nights, between the dunes and Damaraland. It is a small seaside town with good fish, a cold sea and a lot of fog, and it is where you wash the dust off. Spend one day at Walvis Bay: a boat or a kayak with the seals in the morning, and Sandwich Harbour by 4x4 in the afternoon. Bring something warm, even in January.",
+  "answerCite": [
+    "na-route",
+    "na-swak",
+    "na-walvis"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "18 to 23°C",
+          "by day, all year"
+        ],
+        [
+          "350 km",
+          "from Windhoek, tar all the way"
+        ],
+        [
+          "30 minutes",
+          "to Walvis Bay"
+        ],
+        [
+          "2 nights",
+          "a good stop"
+        ]
+      ],
+      "cite": [
+        "na-swak",
+        "na-walvis",
+        "na-route"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to do, and what it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Published prices for 2026, each adult",
+      "head": [
+        "What",
+        "Price",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "Living Desert tour",
+          "N$1,000",
+          "Small animals in the dunes. Cash only"
+        ],
+        [
+          "Seal and dolphin cruise",
+          "N$1,450",
+          "About 3.5 hours from Walvis Bay"
+        ],
+        [
+          "Kayak with the seals",
+          "N$1,300 to N$1,450",
+          "About 2 hours on the water"
+        ],
+        [
+          "Sandwich Harbour, half a day",
+          "N$2,700 to N$3,600",
+          "Depends on the tide"
+        ],
+        [
+          "Flamingos in the lagoon",
+          "Free",
+          "Best on a calm morning"
+        ],
+        [
+          "Walk on the jetty",
+          "Free",
+          "Go at sunset, if there is one"
+        ]
+      ],
+      "cite": [
+        "na-swak",
+        "na-walvis"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "sandwich-harbour",
+      "caption": "The road to Sandwich Harbour. You can only drive it at low tide."
+    },
+    {
+      "type": "h2",
+      "text": "Sandwich Harbour: go with somebody who knows"
+    },
+    {
+      "type": "p",
+      "text": "The dunes come down to the sea here and the road is the beach. When the tide comes in, there is no beach. Pay for a guide and let him worry about it.",
+      "cite": [
+        "na-swak",
+        "na-drive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The fog"
+    },
+    {
+      "type": "p",
+      "text": "The sea is 13 to 18°C and the desert is hot, and where they meet you get fog. It comes in most mornings and may lift late in the morning, or not at all. Plan the boat for the morning anyway, before the wind.",
+      "cite": [
+        "na-swak",
+        "na-route",
+        "na-walvis"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "A hard history"
+    },
+    {
+      "type": "p",
+      "text": "Swakopmund looks like a German seaside town because it was built as one, in 1892. It also had a concentration camp. Between 1904 and 1908 the German army killed tens of thousands of Ovaherero and Nama people, and about 2,000 Herero prisoners died in this town. There is a small museum about it, run by the community. Go and see it.",
+      "cite": [
+        "na-swak"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the Skeleton Coast](/countries/namibia/skeleton-coast/) and its seals, or inland to [Damaraland](/countries/namibia/damaraland/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days do you need in Swakopmund?",
+      "a": "Two nights for most people. Three if you want both a boat and Sandwich Harbour without rushing, or if the fog costs you a day.",
+      "cite": [
+        "na-route",
+        "na-swak"
+      ]
+    },
+    {
+      "q": "What is special about Swakopmund?",
+      "a": "Old German buildings, fog, fish, and dunes at the edge of town.",
+      "cite": [
+        "na-swak"
+      ]
+    },
+    {
+      "q": "Is Swakopmund safe?",
+      "a": "It is calmer than Windhoek. Leave nothing in the car, stay on lit streets at night, and keep off the beach after dark.",
+      "cite": [
+        "na-swak"
+      ]
+    },
+    {
+      "q": "Can you swim in Swakopmund?",
+      "a": "Only at sheltered spots like the Mole, and only if you do not mind the cold. Elsewhere the current is strong.",
+      "cite": [
+        "na-swak"
+      ]
+    }
+  ]
+}

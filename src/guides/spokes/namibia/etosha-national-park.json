@@ -1,0 +1,254 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "etosha-elephants",
+  "keyword": "etosha national park",
+  "title": "Etosha National Park: when to go, gates, fees and camps",
+  "h1": "Visiting Etosha National Park",
+  "description": "Etosha National Park: the best months, gate times, fees since April 2026, the camps with floodlit waterholes, fuel, malaria and how it compares with the Kruger.",
+  "card": "Waterholes, gates, fees and which camps to sleep in.",
+  "answer": "Go from July to September and sleep inside the park. In the dry months the animals have to come to the waterholes, so you park, switch off and wait. Three of the camps have a waterhole with lights, so it carries on after dark. An adult from abroad pays N$280 a day and a car N$60. Give it two nights at least, and three if you can.",
+  "answerCite": [
+    "na-etosha",
+    "na-sbtime"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "22,270 km²",
+          "size of the park"
+        ],
+        [
+          "N$280",
+          "adult from abroad, each day"
+        ],
+        [
+          "60 km/h",
+          "the speed limit"
+        ],
+        [
+          "432 km",
+          "from Windhoek to Okaukuejo"
+        ]
+      ],
+      "cite": [
+        "na-etosha"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How Etosha works"
+    },
+    {
+      "type": "p",
+      "text": "You do not drive around looking for animals here. You pick a waterhole and let them come to you. That suits people with patience, a flask of coffee and nowhere else to be. An hour at one waterhole beats six waterholes in an hour.",
+      "cite": [
+        "na-etosha"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "etosha-giraffes",
+      "caption": "Giraffe at Chudop waterhole, Etosha."
+    },
+    {
+      "type": "h2",
+      "text": "Where to sleep inside"
+    },
+    {
+      "type": "table",
+      "caption": "The camps run by Namibia Wildlife Resorts",
+      "head": [
+        "Camp",
+        "From Windhoek",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "Okaukuejo",
+          "432 km",
+          "Floodlit waterhole"
+        ],
+        [
+          "Halali",
+          "451 km",
+          "Floodlit waterhole, in the middle of the park"
+        ],
+        [
+          "Namutoni",
+          "486 km",
+          "Floodlit waterhole, near the eastern gate"
+        ],
+        [
+          "Onkoshi",
+          "513 km",
+          "Small camp"
+        ],
+        [
+          "Olifantsrus",
+          "565 km",
+          "Camping only"
+        ],
+        [
+          "Dolomite",
+          "570 km",
+          "The quiet western side"
+        ]
+      ],
+      "cite": [
+        "na-etosha"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The dry months fill first. If the camps inside are full, there are lodges outside the gates. You lose the first hour of the morning and the lights at night.",
+      "cite": [
+        "na-etosha"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Gates, fees and fuel"
+    },
+    {
+      "type": "table",
+      "caption": "Etosha fees since 1 April 2026",
+      "head": [
+        "Who",
+        "A day"
+      ],
+      "rows": [
+        [
+          "Adult from abroad",
+          "N$280"
+        ],
+        [
+          "Child from abroad, 9 to 15",
+          "N$180"
+        ],
+        [
+          "Adult from a SADC country",
+          "N$180"
+        ],
+        [
+          "Child of 8 and under",
+          "Free"
+        ],
+        [
+          "Car with up to 10 seats",
+          "N$60"
+        ]
+      ],
+      "cite": [
+        "na-etosha",
+        "na-fees"
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Gates.",
+          "d": "They open at sunrise and close at sunset, and the times change every week. In the middle of November it was 06:11 to 19:09."
+        },
+        {
+          "t": "Fuel.",
+          "d": "Fill up before you go in. In mid-December 2026 a booking agent reported that none of the pumps inside had any."
+        },
+        {
+          "t": "Cars.",
+          "d": "A normal car can do it. The roads are gravel and 40 km/h is quite fast enough."
+        },
+        {
+          "t": "Night drives.",
+          "d": "Only with the park's own guides. You may not be on the road yourself after sunset."
+        }
+      ],
+      "cite": [
+        "na-etosha",
+        "na-drive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Month by month"
+    },
+    {
+      "type": "months",
+      "title": "Etosha through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Etosha",
+          "111122333211"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "na-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next, see how it fits in: [Namibia itineraries](/countries/namibia/safari-itinerary/) or [driving yourself in Namibia](/countries/namibia/self-drive-safari/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Etosha places to stay on Safari Traveller",
+      "reserves": [
+        "Etosha National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Namibia&q=Etosha",
+        "text": "See every Etosha listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it worth going to Etosha National Park?",
+      "a": "From June to October, yes, without a doubt. In January to March the animals spread out and it gets the lowest rating of the year. Then spend the days in the dunes instead.",
+      "cite": [
+        "na-sbtime",
+        "na-etosha"
+      ]
+    },
+    {
+      "q": "Can you see the Big 5 in Etosha?",
+      "a": "Four of them. There is lion, leopard, elephant and black rhino, and no buffalo. For buffalo in Namibia, go to the Caprivi.",
+      "cite": [
+        "na-etosha",
+        "na-capr2"
+      ]
+    },
+    {
+      "q": "Is Etosha a malaria zone?",
+      "a": "Yes, in the wet months. Official UK advice puts the regions around Etosha at high risk from December to April and very low risk for the rest of the year. You will read that Etosha is malaria-free. It is not. Ask a doctor. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria",
+        "na-etosha"
+      ]
+    },
+    {
+      "q": "What is better, Kruger or Etosha?",
+      "a": "Kruger for all of the Big Five, rivers and more kinds of animal. Etosha for open country, waterholes at night and black rhino. If it is your first safari and you must choose, take the Kruger.",
+      "cite": [
+        "na-kruger",
+        "na-etosha"
+      ]
+    },
+    {
+      "q": "How many days do you need in Etosha?",
+      "a": "Two nights at least, three is better. Sleep on two sides of the park, so that you drive through it once and not back and forth.",
+      "cite": [
+        "na-etosha"
+      ]
+    }
+  ]
+}
