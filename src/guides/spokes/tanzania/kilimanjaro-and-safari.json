@@ -1,0 +1,211 @@
+{
+  "checked": "2026-12-29",
+  "order": 10,
+  "hero": "kilimanjaro-climb",
+  "keyword": "kilimanjaro and safari",
+  "title": "Kilimanjaro and safari in one trip: days, cost and order",
+  "h1": "Kilimanjaro and a safari in one trip",
+  "description": "How to combine a Kilimanjaro climb with a Tanzania safari: how many days, which comes first, what both cost, the best months and how long to rest in between.",
+  "card": "Which comes first, how many days, and what both cost.",
+  "answer": "Climb first, then rest a day, then go on safari. You need 12 to 14 days for both without rushing either: seven or eight on the mountain, one or two in Arusha, and at least three on safari. Published prices for the two together run from about US$3,500 to US$9,000 a person. January to early March and June to October suit both.",
+  "answerCite": [
+    "tz-kili",
+    "tz-kili3",
+    "tz-kilitime",
+    "tz-kili2"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "5,895 m",
+          "the summit"
+        ],
+        [
+          "7 or 8 days",
+          "on the mountain"
+        ],
+        [
+          "12 to 14 days",
+          "for both"
+        ],
+        [
+          "1 full day",
+          "of rest between them, at least"
+        ]
+      ],
+      "cite": [
+        "tz-kili",
+        "tz-kili2",
+        "tz-kilipeak"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why the mountain goes first"
+    },
+    {
+      "type": "p",
+      "text": "You sit down for a safari. After a week of walking uphill and one very hard night, that is exactly what your legs want. Do it the other way round and you spend the safari worrying about the climb.",
+      "cite": [
+        "tz-kili",
+        "tz-kili2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There is one good reason to turn it around. If you have small children with you, or somebody has a small health worry, do the safari first.",
+      "cite": [
+        "tz-kili"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How the days add up"
+    },
+    {
+      "type": "table",
+      "caption": "A 13-day plan",
+      "head": [
+        "Days",
+        "What"
+      ],
+      "rows": [
+        [
+          "1",
+          "Land at Kilimanjaro Airport, sleep in Arusha or Moshi"
+        ],
+        [
+          "2 to 8",
+          "The climb, 7 days on the Machame route"
+        ],
+        [
+          "9",
+          "Rest in Arusha"
+        ],
+        [
+          "10",
+          "Tarangire"
+        ],
+        [
+          "11 and 12",
+          "Serengeti"
+        ],
+        [
+          "13",
+          "Ngorongoro Crater, then home"
+        ]
+      ],
+      "cite": [
+        "tz-kili",
+        "tz-kili2",
+        "tz-10day"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "That is a short safari. If the animals matter as much to you as the summit, add two nights in the Serengeti before you add anything else.",
+      "cite": [
+        "tz-mig"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "kilimanjaro-camp"
+    },
+    {
+      "type": "h2",
+      "text": "Do not save days on the mountain"
+    },
+    {
+      "type": "p",
+      "text": "One operator puts its success rate at 60 to 65% on a five or six-day climb and 85 to 90% on seven or eight days. Those are its own figures, not official ones. Everybody we read agrees on the reason: with more days, your body gets used to the height. Choose seven or eight. A five-day climb is cheaper for a reason.",
+      "cite": [
+        "tz-kili2",
+        "tz-kiliclimb"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Published prices, a person",
+      "head": [
+        "Part",
+        "Price"
+      ],
+      "rows": [
+        [
+          "A 7-day climb on the Machame route",
+          "US$1,800 to US$2,800"
+        ],
+        [
+          "A 3-day safari, Ngorongoro and Serengeti",
+          "US$1,200 to US$2,000"
+        ],
+        [
+          "Park fees, if they are not in the price",
+          "US$500 to US$900"
+        ],
+        [
+          "Tips for the mountain crew and the safari guide",
+          "US$250 to US$600"
+        ]
+      ],
+      "cite": [
+        "tz-kili",
+        "tz-kili2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "When to go"
+    },
+    {
+      "type": "p",
+      "text": "January to early March is warmer on the mountain and quieter, and the wildebeest are calving in the southern Serengeti. June to October is drier and busier. Leave out April and May.",
+      "cite": [
+        "tz-kilitime",
+        "tz-mig"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Choosing the safari part? Read [Tanzania safari itineraries](/countries/tanzania/safari-itinerary/) and [the best time to visit Tanzania](/countries/tanzania/best-time-to-visit/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a Kilimanjaro climb and safari worth it?",
+      "a": "If you are flying that far for the mountain, yes. The parks start 2 to 2.5 hours from Arusha, and you will be glad to sit down.",
+      "cite": [
+        "tz-tar",
+        "tz-kili"
+      ]
+    },
+    {
+      "q": "Can you do a safari on Kilimanjaro itself?",
+      "a": "Not really. You climb through forest and then rock. The animals people come for are in the parks to the west.",
+      "cite": [
+        "tz-10day"
+      ]
+    },
+    {
+      "q": "How long should I rest between the climb and the safari?",
+      "a": "One full day at least. Two is better.",
+      "cite": [
+        "tz-kili"
+      ]
+    },
+    {
+      "q": "Do I need malaria tablets if I am climbing Kilimanjaro?",
+      "a": "Official UK advice sees no malaria risk above 1,800 metres and a high risk below it. You sleep below that line before and after the climb, so ask a doctor, and ask about altitude too. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    }
+  ]
+}

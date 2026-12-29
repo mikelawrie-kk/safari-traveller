@@ -1,0 +1,246 @@
+{
+  "checked": "2026-12-29",
+  "order": 6,
+  "hero": "serengeti-calf",
+  "keyword": "best time to visit tanzania",
+  "title": "Best time to visit Tanzania: every month and park rated",
+  "h1": "The best time to visit Tanzania",
+  "description": "The best time to visit Tanzania for a safari: every month rated for the Serengeti, Ngorongoro, Tarangire and the south, with rain, temperatures, crowds and prices.",
+  "card": "Every month rated, park by park, with the rain figures.",
+  "answer": "June to October, if you want one answer. It is dry and every main park is at its best. January and February are the other good window, for the calves in the southern Serengeti and a warm sea at Zanzibar. April and May are the wettest and cheapest, and many camps in the south are shut.",
+  "answerCite": [
+    "tz-sbtime",
+    "tz-zan"
+  ],
+  "blocks": [
+    {
+      "type": "months",
+      "title": "Tanzania month by month",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Tanzania overall",
+          "221113333322"
+        ],
+        [
+          "Serengeti",
+          "331113333322"
+        ],
+        [
+          "Ngorongoro",
+          "332233333333"
+        ],
+        [
+          "Tarangire",
+          "111112333332"
+        ],
+        [
+          "Lake Manyara",
+          "221123333322"
+        ],
+        [
+          "Nyerere and Ruaha",
+          "111113333322"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "tz-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which month for which trip"
+    },
+    {
+      "type": "table",
+      "caption": "Pick your reason, then your month",
+      "head": [
+        "You want",
+        "Go in",
+        "Where"
+      ],
+      "rows": [
+        [
+          "The most animals for your money and time",
+          "June to October",
+          "Any of the main parks"
+        ],
+        [
+          "Wildebeest calves and cats hunting",
+          "February",
+          "Ndutu and the southern Serengeti"
+        ],
+        [
+          "Mara River crossings",
+          "August and September",
+          "Northern Serengeti"
+        ],
+        [
+          "Elephants in big herds",
+          "September and October",
+          "Tarangire"
+        ],
+        [
+          "Wild dogs and boats",
+          "June to August",
+          "Nyerere"
+        ],
+        [
+          "Safari and the beach",
+          "June to October, late December to February",
+          "Serengeti and Zanzibar"
+        ],
+        [
+          "The lowest prices",
+          "April and May",
+          "Northern parks; many southern camps close"
+        ]
+      ],
+      "cite": [
+        "tz-sbtime",
+        "tz-mig",
+        "tz-tar",
+        "tz-south2",
+        "tz-zan"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "serengeti-rocks"
+    },
+    {
+      "type": "h2",
+      "text": "Rain and temperature in the Serengeti"
+    },
+    {
+      "type": "bars",
+      "title": "Average rain at Seronera in the central Serengeti, by month (millimetres)",
+      "unit": "mm",
+      "items": [
+        [
+          "January",
+          81
+        ],
+        [
+          "February",
+          100
+        ],
+        [
+          "March",
+          121
+        ],
+        [
+          "April",
+          137
+        ],
+        [
+          "May",
+          68
+        ],
+        [
+          "June",
+          23
+        ],
+        [
+          "July",
+          9
+        ],
+        [
+          "August",
+          19
+        ],
+        [
+          "September",
+          34
+        ],
+        [
+          "October",
+          51
+        ],
+        [
+          "November",
+          100
+        ],
+        [
+          "December",
+          97
+        ]
+      ],
+      "note": "The south-east is drier than this and the far north is wetter.",
+      "cite": [
+        "tz-rain",
+        "tz-cold"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The heat hardly changes. Days in the Serengeti reach 26 to 29°C all year and nights fall to 14 to 16°C. The crater rim is another story: below 10°C at night in July. Pack a proper jacket whatever month you come.",
+      "cite": [
+        "tz-temp",
+        "tz-cold"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Crowds and prices"
+    },
+    {
+      "type": "p",
+      "text": "The northern parks are busy from July right through to March. In low season, March to May, a whole trip can come out around 20% cheaper, and the Serengeti entry fee drops to US$70.80 from 15 March to 15 May. You pay for that in mud and in animals that are harder to find.",
+      "cite": [
+        "tz-sbtime",
+        "tz-ella",
+        "tz-fees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next: [the Serengeti migration month by month](/countries/tanzania/serengeti-migration/) or [what a Tanzania safari costs](/countries/tanzania/safari-cost/). Still choosing a country? Read [Kenya or Tanzania](/countries/kenya/kenya-vs-tanzania/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is it safe for Americans to travel to Tanzania right now?",
+      "a": "The State Department rates Tanzania level 2 of 4, \"exercise increased caution\". It lowered it from level 3 on 16 October 2026. It names crime, terrorism, health and unrest, and puts the Mtwara region on the Mozambique border at level 3.",
+      "cite": [
+        "ke-ustz"
+      ]
+    },
+    {
+      "q": "Is 7 days in Tanzania enough?",
+      "a": "Yes, for the northern parks: Tarangire, the crater and three nights in the Serengeti. For Zanzibar as well, make it ten.",
+      "cite": [
+        "tz-10day",
+        "tz-zan"
+      ]
+    },
+    {
+      "q": "Is Tanzania or Zanzibar better?",
+      "a": "Zanzibar is part of Tanzania. The mainland has the safari and the island has the beach, and a flight of 1 hour 40 minutes joins the Serengeti to it.",
+      "cite": [
+        "tz-zan"
+      ]
+    },
+    {
+      "q": "Are safaris better in Kenya or Tanzania?",
+      "a": "Kenya is easier and cheaper for a first, short trip. Tanzania has more space and has the migration for most of the year.",
+      "cite": [
+        "ke-tz2",
+        "tz-mig2"
+      ]
+    },
+    {
+      "q": "What is the cheapest month for a Tanzania safari?",
+      "a": "April and May. Lodge rates are at their lowest and it rains the most.",
+      "cite": [
+        "tz-sbtime",
+        "tz-rain"
+      ]
+    }
+  ]
+}

@@ -826,5 +826,205 @@
   "ke-etagov": {
     "name": "Government of Kenya: electronic travel authorisation",
     "url": "https://www.etakenya.go.ke/"
+  },
+  "tz-entry": {
+    "name": "UK Government travel advice: Tanzania entry requirements",
+    "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements"
+  },
+  "tz-uk": {
+    "name": "UK Government travel advice: Tanzania, areas to avoid (current at 26 December 2026)",
+    "url": "https://www.gov.uk/foreign-travel-advice/tanzania"
+  },
+  "tz-embassy": {
+    "name": "Embassy of Tanzania, Washington: visa fees",
+    "url": "https://www.us.tzembassy.go.tz/services/visa-and-permits-fees"
+  },
+  "tz-ins": {
+    "name": "The Retreat at Ngorongoro: the US$44 insurance rule (December 2026)",
+    "url": "https://theretreatatngorongoro.co.tz/tanzania-mandatory-travel-insurance/"
+  },
+  "tz-ins2": {
+    "name": "Duma Explorer: Tanzania mandatory travel insurance 2026",
+    "url": "https://www.dumaexplorer.com/blog/tanzania-travel-insurance"
+  },
+  "tz-sbtime": {
+    "name": "SafariBookings: best time to visit Tanzania",
+    "url": "https://www.safaribookings.com/tanzania/best-time"
+  },
+  "tz-sbtours": {
+    "name": "SafariBookings: Tanzania safari tours and prices (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/tanzania"
+  },
+  "tz-fees": {
+    "name": "Get Safari Tours: Tanzania park fees 2026/2027 (checked December 2026)",
+    "url": "https://www.getsafaritours.com/tanzania/guides/tanzania-park-fees"
+  },
+  "tz-fees2": {
+    "name": "National Parks Atlas: safari park fees, from the park authorities' own tariffs (October 2026)",
+    "url": "https://nationalparksatlas.com/en/safari-park-fees"
+  },
+  "tz-ncfees": {
+    "name": "The Retreat at Ngorongoro: Ngorongoro fees explained (checked 18 December 2026)",
+    "url": "https://theretreatatngorongoro.co.tz/ngorongoro-fees-explained/"
+  },
+  "tz-ncrules": {
+    "name": "Ngorongorocrater.org: visitor regulations",
+    "url": "https://www.ngorongorocrater.org/regulations.html"
+  },
+  "tz-crater": {
+    "name": "Get Safari Tours: Ngorongoro Crater guide",
+    "url": "https://www.getsafaritours.com/tanzania/guides/ngorongoro-crater-safari-guide"
+  },
+  "tz-unesco": {
+    "name": "UNESCO: Ngorongoro Conservation Area",
+    "url": "https://whc.unesco.org/en/list/39/"
+  },
+  "tz-serwiki": {
+    "name": "Wikipedia: Serengeti National Park",
+    "url": "https://en.wikipedia.org/wiki/Serengeti_National_Park"
+  },
+  "tz-mig": {
+    "name": "Wild Chapter: Serengeti migration month by month",
+    "url": "https://wildchapter.com/serengeti-great-migration-guide/"
+  },
+  "tz-mig2": {
+    "name": "Dusk2Dawn Explorers: the Great Migration month by month",
+    "url": "https://www.dusk2dawnexplorers.com/the-great-migration-month-by-month/"
+  },
+  "tz-mig3": {
+    "name": "Safari Gulf: when to visit the Serengeti (November 2026)",
+    "url": "https://safarigulf.com/en/2026/11/16/best-time-to-visit-serengeti-great-migration/"
+  },
+  "tz-ndutu": {
+    "name": "Fitzroy Travel: Ndutu, and driving off the road there",
+    "url": "https://fitzroy-travel.com/tanzania/serengeti-national-park/ndutu-wilderness-camp/"
+  },
+  "tz-fly": {
+    "name": "Duma Explorer: flying or driving to the Serengeti (December 2026)",
+    "url": "https://www.dumaexplorer.com/blog/flying-vs-driving-serengeti"
+  },
+  "tz-drive": {
+    "name": "Duma Explorer: safari driving times in Tanzania (December 2026)",
+    "url": "https://www.dumaexplorer.com/blog/safari-driving-times-tanzania"
+  },
+  "tz-tar": {
+    "name": "The Retreat at Ngorongoro: Tarangire guide 2027",
+    "url": "https://theretreatatngorongoro.co.tz/tarangire-national-park-guide/"
+  },
+  "tz-tar2": {
+    "name": "Olympus Adventure: Tarangire safari guide",
+    "url": "https://olympusadventure.com/blog/tarangire-national-park-safari-guide"
+  },
+  "tz-tar3": {
+    "name": "Eas Guides: Tarangire National Park",
+    "url": "https://www.easguides.travel/destinations/tanzania/tarangire-national-park"
+  },
+  "tz-tar4": {
+    "name": "See Safari Adventure: Tarangire and Lake Manyara compared",
+    "url": "https://seesafariadventure.com/destinations/tarangire/"
+  },
+  "tz-south": {
+    "name": "Get Safari Tours: southern Tanzania safari guide",
+    "url": "https://www.getsafaritours.com/tanzania/guides/southern-tanzania-safari"
+  },
+  "tz-south2": {
+    "name": "Wild Chapter: Ruaha and Nyerere",
+    "url": "https://wildchapter.com/ruaha-nyerere-safari-guide/"
+  },
+  "tz-nyerere": {
+    "name": "Get Safari Tours: Nyerere National Park guide 2026",
+    "url": "https://www.getsafaritours.com/tanzania/guides/nyerere-national-park-safari"
+  },
+  "tz-south3": {
+    "name": "Get Safari Tours: Nyerere and Ruaha compared",
+    "url": "https://www.getsafaritours.com/tanzania/guides/best-selous-ruaha-lodges"
+  },
+  "tz-rain": {
+    "name": "Weather2Travel: Seronera, Serengeti, weather by month",
+    "url": "https://www.weather2travel.com/tanzania/seronera-serengeti/climate/"
+  },
+  "tz-temp": {
+    "name": "Climates to Travel: Serengeti monthly averages",
+    "url": "https://www.climatestotravel.com/climate/tanzania/serengeti"
+  },
+  "tz-cold": {
+    "name": "Savannah Explorers: Tanzania climate and seasons (June 2026)",
+    "url": "https://savannahexplorers.net/blog/2026/06/29/tanzania-climate-seasons/"
+  },
+  "tz-ella": {
+    "name": "Ella McKendrick: what a Tanzania safari costs 2026/27",
+    "url": "https://ellamckendrick.com/tanzania-safari-cost/"
+  },
+  "tz-cost": {
+    "name": "The Retreat at Ngorongoro: Tanzania safari cost 2027",
+    "url": "https://theretreatatngorongoro.co.tz/how-much-does-a-tanzania-safari-cost/"
+  },
+  "tz-10day": {
+    "name": "Get Safari Tours: 10-day Tanzania itineraries, three routes priced",
+    "url": "https://www.getsafaritours.com/tanzania/guides/10-day-tanzania-itinerary"
+  },
+  "tz-zan": {
+    "name": "Get Safari Tours: Tanzania safari and Zanzibar",
+    "url": "https://www.getsafaritours.com/tanzania/guides/tanzania-safari-and-zanzibar"
+  },
+  "tz-zan2": {
+    "name": "The Retreat at Ngorongoro: safari and Zanzibar 2027",
+    "url": "https://theretreatatngorongoro.co.tz/tanzania-safari-and-zanzibar/"
+  },
+  "tz-zan3": {
+    "name": "Snow Africa Adventure: safari and Zanzibar",
+    "url": "https://snowafricaadventure.com/zanzibar-safari-combo/"
+  },
+  "tz-kili": {
+    "name": "Safari Kilimanjaro: how to combine the climb and a safari",
+    "url": "https://www.safarikilimanjaro.com/combine-kilimanjaro-climb-safari-tanzania-guide/"
+  },
+  "tz-kili2": {
+    "name": "Serian Tarangire Camp: safari and Kilimanjaro in one trip",
+    "url": "https://seriantarangirecamp.com/blog/tanzania-safari-and-kilimanjaro-one-trip"
+  },
+  "tz-kili3": {
+    "name": "Private Tours Cape Town: Kilimanjaro climb and safari",
+    "url": "https://www.privatetourscapetown.com/blog/kilimanjaro-climb-and-safari-combo"
+  },
+  "tz-kilitime": {
+    "name": "Duma Explorer: when to climb Kilimanjaro, month by month",
+    "url": "https://www.dumaexplorer.com/blog/best-time-climb-kilimanjaro-month-by-month"
+  },
+  "tz-kilipeak": {
+    "name": "Wikipedia: Mount Kilimanjaro",
+    "url": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+  },
+  "tz-kiliclimb": {
+    "name": "Explore-Share: best time to climb Kilimanjaro",
+    "url": "https://www.explore-share.com/blog/best-time-to-climb-kilimanjaro/"
+  },
+  "tz-self": {
+    "name": "Paramount Gorilla: self-drive in East Africa, rules for 2027",
+    "url": "https://www.paramountgorilla.com/journal/self-drive-safari-east-africa"
+  },
+  "tz-info": {
+    "name": "Paramount Gorilla: Tanzania travel information",
+    "url": "https://www.paramountgorilla.com/travel-info/tanzania"
+  },
+  "tz-tips": {
+    "name": "Duma Explorer: tipping on a Tanzania safari 2026",
+    "url": "https://www.dumaexplorer.com/blog/tanzania-safari-tipping-guide-how-much-to-tip"
+  },
+  "tz-money": {
+    "name": "Kenya Tanzania Safari: Tanzania travel tips (December 2026)",
+    "url": "https://kenyatanzaniasafari.com/tanzania-travel-tips/"
+  },
+  "tz-pack": {
+    "name": "Get Safari Tours: Tanzania packing list 2026",
+    "url": "https://www.getsafaritours.com/tanzania/guides/tanzania-safari-packing-list"
+  },
+  "tz-kids": {
+    "name": "Duma Explorer: Tanzania with children 2026",
+    "url": "https://www.dumaexplorer.com/blog/best-safari-for-kids-in-tanzania"
+  },
+  "tz-water": {
+    "name": "Private Tours Cape Town: Tanzania travel tips 2026",
+    "url": "https://www.privatetourscapetown.com/blog/tanzania-travel-tips-things-to-know"
   }
 }

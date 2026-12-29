@@ -1,0 +1,225 @@
+{
+  "checked": "2026-12-29",
+  "order": 4,
+  "hero": "tarangire-waterhole",
+  "keyword": "tarangire national park",
+  "title": "Tarangire National Park: when to go, fees and elephants",
+  "h1": "Visiting Tarangire National Park",
+  "description": "Tarangire National Park: when the elephants are there, how it compares with the Serengeti and the Ngorongoro Crater, entry fees, tsetse flies and how long to stay.",
+  "card": "Elephants, baobabs, and why the month matters here.",
+  "answer": "Go between July and November and stay one or two nights. In the dry months the river is the only water for a long way, and elephants come to it in big herds between the old baobab trees. It is only 2 to 2.5 hours from Arusha, so it makes a good first stop. From January to May most of the animals are somewhere else.",
+  "answerCite": [
+    "tz-tar",
+    "tz-tar2",
+    "tz-sbtime"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "2,850 km²",
+          "size of the park"
+        ],
+        [
+          "2 to 2.5 hours",
+          "by road from Arusha"
+        ],
+        [
+          "US$59",
+          "adult fee for 24 hours"
+        ],
+        [
+          "1 or 2 nights",
+          "a good stay"
+        ]
+      ],
+      "cite": [
+        "tz-tar",
+        "tz-fees",
+        "tz-tar2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why the month matters"
+    },
+    {
+      "type": "p",
+      "text": "Tarangire has one river. When the country around it dries out, everything walks to it. When the rain comes, everything walks away again. So the same park can be excellent in September and quiet in March.",
+      "cite": [
+        "tz-tar",
+        "tz-tar3"
+      ]
+    },
+    {
+      "type": "months",
+      "title": "Tarangire through the year",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Tarangire",
+          "111112333332"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "tz-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "September and October are hot and dusty, and often the best for elephants.",
+      "cite": [
+        "tz-tar"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "tarangire-baobab"
+    },
+    {
+      "type": "h2",
+      "text": "Tarangire, the Serengeti or the crater?"
+    },
+    {
+      "type": "table",
+      "caption": "Three northern parks side by side",
+      "head": [
+        "",
+        "Tarangire",
+        "Serengeti",
+        "Ngorongoro Crater"
+      ],
+      "rows": [
+        [
+          "Best for",
+          "Elephants and baobabs",
+          "Big cats and the migration",
+          "A lot of animals in one morning"
+        ],
+        [
+          "Size",
+          "2,850 km²",
+          "14,763 km²",
+          "260 km² floor"
+        ],
+        [
+          "Best months",
+          "July to November",
+          "June to October, January and February",
+          "Most of the year"
+        ],
+        [
+          "Adult fee, 24 hours",
+          "US$59",
+          "US$82.60",
+          "US$70.80, plus US$295 a vehicle"
+        ],
+        [
+          "From Arusha",
+          "2 to 2.5 hours",
+          "7 to 9 hours",
+          "3 to 4 hours"
+        ]
+      ],
+      "cite": [
+        "tz-tar",
+        "tz-serwiki",
+        "tz-crater",
+        "tz-sbtime",
+        "tz-fees",
+        "tz-drive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "It is not one or the other. They lie along the same road, and most trips do Tarangire first.",
+      "cite": [
+        "tz-10day"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Good to know"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Fees.",
+          "d": "US$59 an adult for 24 hours, US$53.10 from 15 March to 15 May, and US$17.70 for a child aged 5 to 15."
+        },
+        {
+          "t": "Tsetse flies.",
+          "d": "They live in the wooded parts and they bite. Leave the dark blue and black clothes at home."
+        },
+        {
+          "t": "Night drives and walks.",
+          "d": "Night driving is not allowed in the park. Some camps on private land at the edge offer both."
+        },
+        {
+          "t": "A second day.",
+          "d": "By then your guide knows where the elephants cross and where the lions lie up."
+        }
+      ],
+      "cite": [
+        "tz-fees",
+        "tz-tar",
+        "tz-tar2",
+        "tz-tar3",
+        "tz-pack"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Next stop: [the Ngorongoro Crater](/countries/tanzania/ngorongoro-crater/). Or see the whole route in [Tanzania safari itineraries](/countries/tanzania/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Serengeti or Tarangire better?",
+      "a": "The Serengeti for big cats, the migration and a longer stay. Tarangire for elephants, baobabs and a short drive, from July to November. Outside those months, give the night to the Serengeti.",
+      "cite": [
+        "tz-sbtime",
+        "tz-tar",
+        "tz-serwiki"
+      ]
+    },
+    {
+      "q": "What is special about Tarangire National Park?",
+      "a": "The elephants and the baobabs. In the dry season the herds gather on the Tarangire River, which is the only lasting water for a long way around.",
+      "cite": [
+        "tz-tar",
+        "tz-tar3"
+      ]
+    },
+    {
+      "q": "Which is better, Tarangire or Ngorongoro?",
+      "a": "If you have one day, the crater. If you have two, do both. They are on the same road.",
+      "cite": [
+        "tz-crater",
+        "tz-10day"
+      ]
+    },
+    {
+      "q": "Can you visit Tarangire in one day?",
+      "a": "Yes, from Arusha. Leave early. A night there is better, because the evening and the early morning are when the animals move.",
+      "cite": [
+        "tz-tar2"
+      ]
+    },
+    {
+      "q": "Should I choose Tarangire or Lake Manyara?",
+      "a": "Tarangire, from July to November. Lake Manyara is smaller, at 649 km², with forest and a lot of birds, and it makes a good half day on the way past.",
+      "cite": [
+        "tz-tar4",
+        "tz-sbtime"
+      ]
+    }
+  ]
+}

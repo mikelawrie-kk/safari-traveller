@@ -861,5 +861,265 @@
   "alt": "A still dam with dead trees and low red hills in Madikwe Game Reserve",
   "caption": "A dam in Madikwe.",
   "by": "South African Tourism"
+ },
+ {
+  "slug": "serengeti-elephant-zebra",
+  "file": "Safari en Tanzanie.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Serengeti National Park, Tanzania",
+  "area": true,
+  "alt": "Zebras and an elephant on the Serengeti plains with acacia trees and safari vehicles behind them",
+  "caption": "Elephant, zebra and a few vehicles in the Serengeti.",
+  "by": "Sara-jade03",
+  "focus": 60
+ },
+ {
+  "slug": "serengeti-balloon",
+  "file": "Sunrise Balloon 5H-MYK Kogatende Nov26 A7CR 17403.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kogatende, Serengeti, Tanzania",
+  "area": true,
+  "alt": "Hot air balloon over the northern Serengeti at sunrise",
+  "caption": "A balloon at sunrise over Kogatende, in the north of the park.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 45
+ },
+ {
+  "slug": "ngorongoro-elephant",
+  "file": "Nature of Ngorongoro Conservation Area (129).jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ngorongoro Conservation Area, Tanzania",
+  "area": true,
+  "alt": "Elephant walking across a road in front of safari vehicles in the Ngorongoro Conservation Area",
+  "caption": "An elephant crossing the road at Ngorongoro. He has right of way.",
+  "by": "Zenith4237",
+  "focus": 55
+ },
+ {
+  "slug": "ngorongoro-view",
+  "file": "016 Divine light illuminating the Ngorongoro Crater Photo by Giles Laurent.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ngorongoro Crater, Tanzania",
+  "area": true,
+  "alt": "Rays of sun falling through cloud onto the floor of the Ngorongoro Crater",
+  "caption": "Sun through the cloud onto the crater floor.",
+  "by": "Giles Laurent",
+  "focus": 45
+ },
+ {
+  "slug": "ngorongoro-lions",
+  "file": "2024-06-09 Ngorongoro mammals 0076.JPG",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ngorongoro Crater, Tanzania",
+  "area": true,
+  "alt": "Lionesses resting beside the water on the floor of the Ngorongoro Crater with the crater wall behind",
+  "caption": "Lionesses at the water in the Ngorongoro Crater, with the wall behind them.",
+  "by": "Bärbel Miemietz",
+  "focus": 65
+ },
+ {
+  "slug": "serengeti-crossing",
+  "file": "Western white-bearded wildebeest (Connochaetes taurinus mearnsi) Mara River crossing 2c.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Mara River, Serengeti National Park, Tanzania",
+  "area": false,
+  "alt": "A large herd of wildebeest crossing the Mara River in the Serengeti National Park",
+  "caption": "Wildebeest crossing the Mara River on the Serengeti side.",
+  "by": "Charles J. Sharp",
+  "focus": 50
+ },
+ {
+  "slug": "serengeti-wildebeest-mara",
+  "file": "Herd Wildebeest Mara Bank Serengeti Nov26 A7R 07193.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Mara River, northern Serengeti, Tanzania",
+  "area": false,
+  "alt": "Wildebeest on the bank of the Mara River in the northern Serengeti seen from a hot air balloon",
+  "caption": "Wildebeest on the bank of the Mara River, from a balloon.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 50
+ },
+ {
+  "slug": "serengeti-calf",
+  "file": "039 Juvenile blue wildebeest covered in mud running in the Serengeti National Park Photo by Giles Laurent.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Serengeti National Park, Tanzania",
+  "area": false,
+  "alt": "Young blue wildebeest covered in mud running in the Serengeti National Park",
+  "caption": "A young wildebeest in the Serengeti, muddy and in a hurry.",
+  "by": "Giles Laurent",
+  "focus": 45
+ },
+ {
+  "slug": "tarangire-waterhole",
+  "file": "Zebras drinking in Tarangire National Park.JPG",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Tarangire National Park, Tanzania",
+  "area": true,
+  "alt": "Zebras drinking at a waterhole in Tarangire National Park",
+  "caption": "Zebra at the water in Tarangire.",
+  "by": "Jorge Láscar",
+  "focus": 60
+ },
+ {
+  "slug": "tarangire-baobab",
+  "file": "Baobab (Adansonia digitata), parque nacional de Tarangire, Tanzania, 2024-05-24, DD 78.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Tarangire National Park, Tanzania",
+  "area": true,
+  "alt": "Large baobab tree in Tarangire National Park",
+  "caption": "One of Tarangire’s baobabs.",
+  "by": "Diego Delso",
+  "focus": 50
+ },
+ {
+  "slug": "tarangire-plane",
+  "file": "Parked Right Regional Air 5H-BYO Kuro Tarangire Oct26 A7CR 15574.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kuro airstrip, Tarangire National Park, Tanzania",
+  "area": false,
+  "alt": "Small Cessna Caravan aircraft parked on the Kuro airstrip in Tarangire National Park",
+  "caption": "A light aircraft at Kuro airstrip in Tarangire. This is why the bag must be soft.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 50
+ },
+ {
+  "slug": "nyerere-lake",
+  "file": "Selous Game Reserve (3) (28986810231).jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Selous Game Reserve, now Nyerere National Park, Tanzania",
+  "area": false,
+  "alt": "Lake with dead tree trunks standing in the water in the Selous, now Nyerere National Park",
+  "caption": "Lake country in Nyerere, photographed when it was still called the Selous.",
+  "by": "Richard Mortel",
+  "focus": 55
+ },
+ {
+  "slug": "ruaha-baobab",
+  "file": "Baobab tree, Ruaha National Park (1) (28645686611).jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Ruaha National Park, Tanzania",
+  "area": true,
+  "alt": "Baobab tree in Ruaha National Park",
+  "caption": "A baobab in Ruaha.",
+  "by": "Richard Mortel",
+  "focus": 45
+ },
+ {
+  "slug": "serengeti-camp-tent",
+  "file": "Path Simba Ole Serai Kogatende Nov26 A7R 07553.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kogatende, Serengeti, Tanzania",
+  "area": false,
+  "alt": "Path leading to a large safari tent at a camp at Kogatende in the northern Serengeti",
+  "caption": "The path to a tent at a luxury camp at Kogatende.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 45
+ },
+ {
+  "slug": "manyara-view",
+  "file": "Lake Manyara National Park seen from Escarpment Lodge (1) (28581222315).jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Lake Manyara, Tanzania",
+  "area": false,
+  "alt": "View over Lake Manyara National Park from the top of the escarpment",
+  "caption": "Lake Manyara from the top of the escarpment, on the road to the crater.",
+  "by": "Richard Mortel",
+  "focus": 50
+ },
+ {
+  "slug": "zanzibar-beach",
+  "file": "Beach Coconut Kizimkazi Zanzibar Nov26 A7CR 17906.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Kizimkazi, Zanzibar, Tanzania",
+  "area": false,
+  "alt": "Small beach with coconut palms and thatched huts near Kizimkazi in the south of Zanzibar",
+  "caption": "A small beach south of Kizimkazi, Zanzibar.",
+  "by": "Timothy A. Gonsalves",
+  "focus": 55
+ },
+ {
+  "slug": "zanzibar-dhow",
+  "file": "Sunset on zanzibar.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Zanzibar, Tanzania",
+  "area": false,
+  "alt": "Sailing boat on the sea at sunset off Zanzibar",
+  "caption": "Boats off Zanzibar at sunset.",
+  "by": "Thomas Fuhrmann",
+  "focus": 55
+ },
+ {
+  "slug": "zanzibar-dongwe",
+  "file": "Following the footsteps (43236732551).jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Dongwe, Zanzibar, Tanzania",
+  "area": false,
+  "alt": "Footprints on an empty white beach at Dongwe, Zanzibar",
+  "caption": "The beach at Dongwe, Zanzibar.",
+  "by": "Roberto Faccenda",
+  "focus": 55
+ },
+ {
+  "slug": "kilimanjaro-climb",
+  "file": "Climbing toward the Lava Tower site, Kilimanjaro, -25 Aug. 2009 a.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Mount Kilimanjaro, Tanzania",
+  "area": false,
+  "alt": "Climbers with backpacks walking up the rocky slope of Kilimanjaro towards the Lava Tower",
+  "caption": "On the way up to the Lava Tower, Kilimanjaro.",
+  "by": "Masa Sakano",
+  "focus": 55
+ },
+ {
+  "slug": "kilimanjaro-camp",
+  "file": "DSCN8622 Barafu Camp.jpg",
+  "countries": [
+   "tanzania"
+  ],
+  "place": "Barafu Camp, Mount Kilimanjaro, Tanzania",
+  "area": false,
+  "alt": "Coloured tents on the rocks at Barafu Camp with the snowy top of Kilimanjaro behind",
+  "caption": "Tents at Barafu Camp.",
+  "by": "Markventure Tour Guide",
+  "focus": 55
  }
 ]

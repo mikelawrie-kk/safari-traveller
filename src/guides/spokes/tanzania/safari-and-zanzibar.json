@@ -1,0 +1,230 @@
+{
+  "checked": "2026-12-29",
+  "order": 9,
+  "hero": "zanzibar-beach",
+  "keyword": "tanzania safari and zanzibar",
+  "title": "Tanzania safari and Zanzibar: days, flights and best months",
+  "h1": "How to combine a Tanzania safari with Zanzibar",
+  "description": "Tanzania safari and Zanzibar in one trip: how many days, which flight from the Serengeti, the best months, what it costs, and the one insurance policy you need.",
+  "card": "How many days, which flight, and the insurance rule.",
+  "answer": "Safari first, beach last, ten days in all. Six days in the northern parks and four on the island is the split that works for most people. You fly from the Serengeti to Zanzibar in 1 hour 40 minutes on the direct plane, or about 3.5 hours with a stop. Go from June to October, or late December to February.",
+  "answerCite": [
+    "tz-zan",
+    "tz-10day"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "10 days",
+          "a good length"
+        ],
+        [
+          "1 hour 40",
+          "direct flight from the Serengeti"
+        ],
+        [
+          "US$44",
+          "insurance, bought once"
+        ],
+        [
+          "April",
+          "the month some beach hotels close"
+        ]
+      ],
+      "cite": [
+        "tz-zan",
+        "tz-ins2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why the beach goes last"
+    },
+    {
+      "type": "p",
+      "text": "A safari is early mornings and bumpy roads. You will want the rest at the end of it. And if a bush flight runs late, it eats a beach day and not your one morning in the crater.",
+      "cite": [
+        "tz-zan",
+        "tz-zan2"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Getting from the bush to the sea"
+    },
+    {
+      "type": "table",
+      "caption": "Flights to Zanzibar",
+      "head": [
+        "From",
+        "Time",
+        "Good to know"
+      ],
+      "rows": [
+        [
+          "Central Serengeti, direct",
+          "1 hour 40 minutes",
+          "US$250 to US$450 one way in published guides"
+        ],
+        [
+          "Central Serengeti, with a stop in Arusha",
+          "About 3.5 hours",
+          "More seats, longer day"
+        ],
+        [
+          "Kogatende, in the north",
+          "2 to 5 hours",
+          "US$575 to US$775"
+        ],
+        [
+          "Lake Manyara, near the crater",
+          "Leaves at midday",
+          "About US$347"
+        ],
+        [
+          "Arusha",
+          "Just over 1 hour",
+          "The easy one after a road safari"
+        ]
+      ],
+      "cite": [
+        "tz-zan",
+        "tz-zan3",
+        "tz-10day"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "It is a small plane, so 15 kg in a soft bag. Leave the beach suitcase at the hotel in Arusha only if you are coming back that way.",
+      "cite": [
+        "tz-fly"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "zanzibar-dhow"
+    },
+    {
+      "type": "h2",
+      "text": "Which months suit both"
+    },
+    {
+      "type": "table",
+      "caption": "Bush and beach together",
+      "head": [
+        "Months",
+        "Safari",
+        "Zanzibar"
+      ],
+      "rows": [
+        [
+          "June to October",
+          "Excellent",
+          "Dry"
+        ],
+        [
+          "Late December to February",
+          "Calves in the southern Serengeti",
+          "Hot, warm sea"
+        ],
+        [
+          "March to May",
+          "Fair, wet",
+          "The heaviest rain; some hotels close in April"
+        ],
+        [
+          "November",
+          "Good, short rains",
+          "Showers"
+        ]
+      ],
+      "cite": [
+        "tz-zan",
+        "tz-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "One insurance policy, not two"
+    },
+    {
+      "type": "p",
+      "text": "Every visitor must buy Tanzanian travel insurance, US$44 for an adult. The mainland and Zanzibar each have their own. You only buy the one for the place where you land first, and it covers the whole trip for up to 92 days. Fly into Kilimanjaro, buy the mainland one. Your policy from home does not count, and you still want it for the bigger things.",
+      "cite": [
+        "tz-entry",
+        "tz-ins",
+        "tz-zan"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Published prices for ten days, a person sharing, without international flights",
+      "head": [
+        "Level",
+        "Price"
+      ],
+      "rows": [
+        [
+          "Budget",
+          "US$2,800 to US$4,000"
+        ],
+        [
+          "Mid-range",
+          "US$4,100 to US$5,800"
+        ],
+        [
+          "Luxury",
+          "US$9,000 to US$18,000 and up"
+        ]
+      ],
+      "cite": [
+        "tz-zan"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Starting from the south instead? [Nyerere](/countries/tanzania/nyerere-and-ruaha/) is about an hour from Zanzibar by air. For the bush part, read [Tanzania safari itineraries](/countries/tanzania/safari-itinerary/).",
+      "cite": [
+        "tz-south"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can you do Tanzania and Zanzibar together?",
+      "a": "Yes, easily. It is one country and one visa. Seven days is the least, ten is better.",
+      "cite": [
+        "tz-zan"
+      ]
+    },
+    {
+      "q": "Is it safe for Americans to travel to Zanzibar right now?",
+      "a": "The American rating for Tanzania, Zanzibar included, is level 2 of 4 since 16 October 2026. Read the current page before you book.",
+      "cite": [
+        "ke-ustz"
+      ]
+    },
+    {
+      "q": "What is the best safari in Tanzania from Zanzibar?",
+      "a": "For a short one, Nyerere: about an hour by air, with boat trips. For the migration and the big cats, fly to the Serengeti and stay at least three nights.",
+      "cite": [
+        "tz-south",
+        "tz-mig"
+      ]
+    },
+    {
+      "q": "What should you be careful of in Zanzibar?",
+      "a": "Malaria, first. Official UK advice says there is a risk on the island too, so ask your doctor about tablets for the beach as well. Then dress: cover up in Stone Town and the villages.",
+      "cite": [
+        "ke-ukmalaria",
+        "tz-money"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "checked": "2026-12-29",
+  "order": 7,
+  "hero": "serengeti-camp-tent",
+  "keyword": "tanzania safari cost",
+  "title": "Tanzania safari cost: a day, a week, and the fees in it",
+  "h1": "What a Tanzania safari costs",
+  "description": "What a Tanzania safari costs a day and a week, budget to luxury, with the park fees, the crater vehicle fee, visas, the new insurance and tips added up.",
+  "card": "A day, a week, and the fees most quotes hide.",
+  "answer": "Plan on US$350 to US$600 a person a day for a private, mid-range safari for two, and US$250 to US$350 for camping. The top camps, with flights between them, start at about US$1,000. International flights are extra. A big part of it is park fees, which are the same whoever you book with. So compare quotes on the beds, the vehicle and the guide.",
+  "answerCite": [
+    "tz-cost",
+    "tz-ella",
+    "tz-fees"
+  ],
+  "blocks": [
+    {
+      "type": "bars",
+      "title": "Average price of a private safari, a person a day (US dollars)",
+      "prefix": "US$",
+      "items": [
+        [
+          "Budget",
+          370
+        ],
+        [
+          "Mid-range",
+          415
+        ],
+        [
+          "Luxury",
+          625
+        ]
+      ],
+      "note": "One writer's averages from operators' prices for 2026 to 2027, full board, without flights and tips. Shared camping trips start lower.",
+      "cite": [
+        "tz-ella"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Real trips and what they were listed at"
+    },
+    {
+      "type": "table",
+      "caption": "Listed on SafariBookings on 29 December 2026, a person",
+      "head": [
+        "Trip",
+        "Type",
+        "Price"
+      ],
+      "rows": [
+        [
+          "4 days, Tarangire, Serengeti and Ngorongoro",
+          "Shared, budget",
+          "US$768"
+        ],
+        [
+          "3 days, Serengeti and Ngorongoro",
+          "Private, mid-range",
+          "US$1,331"
+        ],
+        [
+          "7 days in Tanzania",
+          "Private, mid-range",
+          "US$2,445 to US$2,495"
+        ],
+        [
+          "8 days, the Great Migration",
+          "Private, mid-range",
+          "US$3,206 to US$3,319"
+        ],
+        [
+          "5 days with a Four Seasons stay",
+          "Private, luxury",
+          "US$4,208 to US$5,254"
+        ]
+      ],
+      "cite": [
+        "tz-sbtours"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "tarangire-plane"
+    },
+    {
+      "type": "h2",
+      "text": "The park fees inside the price"
+    },
+    {
+      "type": "table",
+      "caption": "What an adult from abroad pays, VAT included",
+      "head": [
+        "Where",
+        "Entry, 24 hours",
+        "Bed fee if you sleep inside"
+      ],
+      "rows": [
+        [
+          "Serengeti",
+          "US$82.60",
+          "US$59 to US$70.80"
+        ],
+        [
+          "Ngorongoro",
+          "US$70.80, plus US$295 a vehicle for the crater",
+          "US$59"
+        ],
+        [
+          "Tarangire and Lake Manyara",
+          "US$59",
+          "US$47.20"
+        ],
+        [
+          "Nyerere",
+          "US$82.60",
+          "US$59 to US$70.80"
+        ],
+        [
+          "Ruaha",
+          "US$35.40",
+          "US$35.40"
+        ]
+      ],
+      "cite": [
+        "tz-fees",
+        "tz-ncfees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Here is our own sum for a normal week in the north. One day in Tarangire, three in the Serengeti with nights inside the park, one in the crater with two people in the car, all in high season. It comes to about US$737 a person in fees. If a quote for a week is not much more than that, ask what is missing.",
+      "cite": [
+        "tz-fees",
+        "tz-ncfees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the quote leaves out"
+    },
+    {
+      "type": "table",
+      "caption": "Extras to budget for",
+      "head": [
+        "What",
+        "About how much"
+      ],
+      "rows": [
+        [
+          "Visa",
+          "US$50, or US$100 on an American passport"
+        ],
+        [
+          "Tanzanian travel insurance",
+          "US$44 an adult, US$22 a child aged 3 to 17"
+        ],
+        [
+          "Tips",
+          "US$20 to US$30 a person a day, guide and camp staff together"
+        ],
+        [
+          "A flight inside Tanzania",
+          "US$200 to US$450 one way to the Serengeti"
+        ],
+        [
+          "A balloon flight",
+          "US$600 to US$799"
+        ]
+      ],
+      "cite": [
+        "tz-embassy",
+        "tz-ins2",
+        "tz-tips",
+        "tz-fly",
+        "tz-kids"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How to spend less"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Fill the car.",
+          "d": "The vehicle, the guide and the crater fee cost the same for two people or six."
+        },
+        {
+          "t": "Sleep outside the gate.",
+          "d": "Karatu has no bed fee and the crater is still close."
+        },
+        {
+          "t": "Come in the rain.",
+          "d": "Around 20% less from March to May."
+        },
+        {
+          "t": "Drop a park before you drop a night.",
+          "d": "Every park you add is a new fee and another day on the road."
+        }
+      ],
+      "cite": [
+        "tz-ncfees",
+        "tz-ella",
+        "tz-fees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Compare it with [what a Kenya safari costs](/countries/kenya/safari-cost/), or see the route in [Tanzania safari itineraries](/countries/tanzania/safari-itinerary/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a Tanzania safari worth it?",
+      "a": "If space and the migration matter to you, yes. If you have less than a week or a tight budget, look at Kenya first.",
+      "cite": [
+        "ke-tz2"
+      ]
+    },
+    {
+      "q": "How much is a 7-day safari in Tanzania?",
+      "a": "A private mid-range week for two was listed at US$2,445 to US$2,495 a person on 29 December 2026. With flights from abroad and tips, one writer puts the whole trip at US$3,875 to US$4,325.",
+      "cite": [
+        "tz-sbtours",
+        "tz-ella"
+      ]
+    },
+    {
+      "q": "Are park fees included in safari quotes?",
+      "a": "They should be, and most operators do include them. Ask for the entry fees, the bed fees and the crater fee by name.",
+      "cite": [
+        "tz-fees",
+        "tz-ncfees"
+      ]
+    },
+    {
+      "q": "Can a woman wear shorts in Tanzania?",
+      "a": "On safari, yes. On Zanzibar and in towns, cover your shoulders and knees when you are away from the beach. It is polite, and people notice.",
+      "cite": [
+        "tz-money"
+      ]
+    },
+    {
+      "q": "Is a private or a shared safari cheaper?",
+      "a": "Shared, by about 12% for the same kind of bed in one comparison. You give up choosing when to leave a sighting.",
+      "cite": [
+        "tz-ella"
+      ]
+    }
+  ]
+}

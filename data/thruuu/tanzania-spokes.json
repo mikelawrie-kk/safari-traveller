@@ -1,0 +1,125 @@
+{
+  "country": "tanzania",
+  "measured": "2026-12-29",
+  "market": "United States, English, google.com, desktop, first page",
+  "creditsSpent": 20,
+  "note": "One phrase measured per supporting guide, 2 credits each. The main phrase cost 3 more: 23 in all. \"southern tanzania safari\" has low demand (20 a month): the subject is kept because it completes the country, and the guide is titled on Nyerere and Ruaha.",
+  "guides": [
+    {
+      "guide": "serengeti-safari",
+      "phrase": "serengeti safari",
+      "searchesPerMonth": 4400,
+      "report": "https://app.thruuu.com/view/6b33edf619e655cbde130523",
+      "peopleAlsoAsk": [
+        "How much does a safari in the Serengeti cost?",
+        "What are the best months for a safari in the Serengeti?",
+        "What is the top predator in the Serengeti?"
+      ]
+    },
+    {
+      "guide": "ngorongoro-crater",
+      "phrase": "ngorongoro crater",
+      "searchesPerMonth": 12100,
+      "report": "https://app.thruuu.com/view/6b33ee2d8ae0c8065bf1bd1a",
+      "peopleAlsoAsk": [
+        "What is special about the Ngorongoro Crater?",
+        "Why are there no giraffes in the Ngorongoro Crater?",
+        "Is Ngorongoro better than Serengeti?",
+        "Are there lions in the Ngorongoro Crater?"
+      ]
+    },
+    {
+      "guide": "serengeti-migration",
+      "phrase": "serengeti migration",
+      "searchesPerMonth": 590,
+      "report": "https://app.thruuu.com/view/6b33ee22f3c50c6b20bc9953",
+      "peopleAlsoAsk": [
+        "What month is the Serengeti migration?",
+        "Why is the Serengeti migration so famous?",
+        "Where will wildebeest migrate in 2026?",
+        "Is it safe to go to the Serengeti now?"
+      ]
+    },
+    {
+      "guide": "tarangire-national-park",
+      "phrase": "tarangire national park",
+      "searchesPerMonth": 3600,
+      "report": "https://app.thruuu.com/view/6b33ee1491e78865c65d7dc9",
+      "peopleAlsoAsk": [
+        "Is Serengeti or Tarangire better?",
+        "What is special about Tarangire National Park?",
+        "Is Tarangire or Ngorongoro better?"
+      ]
+    },
+    {
+      "guide": "nyerere-and-ruaha",
+      "phrase": "southern tanzania safari",
+      "searchesPerMonth": 20,
+      "report": "https://app.thruuu.com/view/6b33ee1d4232d635aacbd90a",
+      "peopleAlsoAsk": [
+        "What part of Tanzania is best for safari?",
+        "What is the typical cost of a Tanzania safari?",
+        "Can I wear black in Tanzania?"
+      ]
+    },
+    {
+      "guide": "best-time-to-visit",
+      "phrase": "best time to visit tanzania",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b33ede9b68d878be6024b51",
+      "peopleAlsoAsk": [
+        "Is it safe for Americans to go to Tanzania right now?",
+        "Is 7 days in Tanzania enough?",
+        "Is Tanzania or Zanzibar better?",
+        "Are safaris better in Kenya or Tanzania?"
+      ]
+    },
+    {
+      "guide": "safari-cost",
+      "phrase": "tanzania safari cost",
+      "searchesPerMonth": 480,
+      "report": "https://app.thruuu.com/view/6b33edfe9b67bb4c229d4570",
+      "peopleAlsoAsk": [
+        "Is a Tanzania safari worth it?",
+        "Can a woman wear shorts in Tanzania?",
+        "How much is a 7 day African safari?"
+      ]
+    },
+    {
+      "guide": "safari-itinerary",
+      "phrase": "tanzania safari itinerary",
+      "searchesPerMonth": 50,
+      "report": "https://app.thruuu.com/view/6b33eeedf3c50c6b20bc9969",
+      "peopleAlsoAsk": [
+        "How many days is enough for Tanzania safari?",
+        "Is it safe for Americans to go to Tanzania right now?",
+        "Why not wear white on safari?",
+        "How much does a typical Tanzania safari cost?"
+      ]
+    },
+    {
+      "guide": "safari-and-zanzibar",
+      "phrase": "tanzania safari and zanzibar",
+      "searchesPerMonth": 1300,
+      "report": "https://app.thruuu.com/view/6b33ee396c6c89b48abb9798",
+      "peopleAlsoAsk": [
+        "Can you do Tanzania and Zanzibar?",
+        "Is it safe for Americans to travel to Zanzibar right now?",
+        "What is the best safari in Tanzania from Zanzibar?",
+        "What to be careful of in Zanzibar?"
+      ]
+    },
+    {
+      "guide": "kilimanjaro-and-safari",
+      "phrase": "kilimanjaro and safari",
+      "searchesPerMonth": 110,
+      "report": "https://app.thruuu.com/view/6b33ee4ad980f8456afc2d48",
+      "peopleAlsoAsk": [
+        "Is Kilimanjaro climb and safari worth it?",
+        "Is Kilimanjaro harder than Machu Picchu?",
+        "What is the fatality rate on Kilimanjaro?",
+        "Is 50 too old to climb Kilimanjaro?"
+      ]
+    }
+  ]
+}

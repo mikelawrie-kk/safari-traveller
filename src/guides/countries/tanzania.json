@@ -1,0 +1,593 @@
+{
+  "_note": "Country guide for the Tanzania page. Every fact carries a source id from the sources list at the bottom. Tokens {lodgeCount} {guideCount} {stopoverCount} are filled from the listing data when the site is built. Unknown facts are left out, never guessed. Update 'checked' whenever the facts are re-checked. The US advisory level, the entry insurance, the health form and the park fees change often: re-check those first. Outline from the thruuu analysis of 'tanzania safari' (US, google.com, 9,900 searches a month), 29 Dec 2026.",
+  "checked": "2026-12-29",
+  "keyword": "tanzania safari",
+  "title": "Tanzania safari guide: where to go, cost, safety, best time",
+  "description": "A plain guide to a Tanzania safari: the Serengeti, Ngorongoro, Tarangire and the south compared, what it costs, park fees, safety now, the entry insurance, malaria and the best months.",
+  "h1": "Tanzania safari guide",
+  "answer": "A Tanzania safari usually means a week in the north: Tarangire, the Serengeti and the Ngorongoro Crater, with Zanzibar after it if you have the days. Go from June to October, or in January and February. Plan on US$350 to US$600 a person a day for a private, mid-range trip. Every visitor must now buy Tanzanian travel insurance, US$44 for an adult. Safari Traveller lists {lodgeCount} places to stay in Tanzania.",
+  "answerCite": [
+    "tz-10day",
+    "tz-sbtime",
+    "tz-cost",
+    "tz-ins2"
+  ],
+  "facts": [
+    {
+      "label": "Best months",
+      "value": "June to October, January and February",
+      "cite": "tz-sbtime"
+    },
+    {
+      "label": "The Great Migration",
+      "value": "Calves in the south around February, Mara River crossings in the north from July to October",
+      "cite": "tz-mig"
+    },
+    {
+      "label": "What it costs",
+      "value": "About US$350 to US$600 a person a day, private and mid-range",
+      "cite": "tz-cost"
+    },
+    {
+      "label": "Serengeti fee, adult from abroad",
+      "value": "US$82.60 for 24 hours",
+      "cite": "tz-fees"
+    },
+    {
+      "label": "To get in",
+      "value": "A visa, Tanzanian travel insurance (US$44) and an online health form",
+      "cite": [
+        "tz-entry",
+        "tz-ins2"
+      ]
+    },
+    {
+      "label": "Passport",
+      "value": "Six months left on it and 1 blank page",
+      "cite": "tz-entry"
+    },
+    {
+      "label": "Malaria",
+      "value": "High-risk below 1,800 metres, and a risk on Zanzibar",
+      "cite": "ke-ukmalaria"
+    },
+    {
+      "label": "Money and plugs",
+      "value": "Tanzanian shilling. Plug types D and G",
+      "cite": "tz-info"
+    }
+  ],
+  "sections": [
+    {
+      "h2": "Where to go on safari in Tanzania",
+      "body": [
+        {
+          "text": "If this is your first time, do the north. The three big parks lie along one road from Arusha, so you can see all of them in a week. The south is for the second trip, or for people who would rather have a boat and an empty road than a famous name.",
+          "cite": [
+            "tz-10day",
+            "tz-south"
+          ]
+        },
+        {
+          "text": "Chimpanzees are a trip of their own, far out in the west. A three-day one from Dar es Salaam to Gombe was listed at US$990 a person on 29 December 2026.",
+          "cite": [
+            "tz-sbtours"
+          ]
+        }
+      ],
+      "table": {
+        "caption": "The main safari areas in Tanzania",
+        "head": [
+          "Area",
+          "Best for",
+          "Best months",
+          "Good to know"
+        ],
+        "rows": [
+          [
+            "Serengeti",
+            "Big cats and the migration",
+            "June to October, January and February",
+            "7 to 9 hours by road from Arusha, so fly one way"
+          ],
+          [
+            "Ngorongoro Crater",
+            "A lot of animals in one morning",
+            "Most of the year",
+            "Each vehicle pays US$295 to go down, for about 6 hours"
+          ],
+          [
+            "Tarangire",
+            "Elephants and baobabs",
+            "July to November",
+            "2 to 2.5 hours from Arusha"
+          ],
+          [
+            "Lake Manyara",
+            "Birds, forest and half a day",
+            "June to October",
+            "On the road between Tarangire and the crater"
+          ],
+          [
+            "Nyerere, once the Selous",
+            "Boats, walking and wild dogs",
+            "June to October",
+            "45 minutes by air from Dar es Salaam"
+          ],
+          [
+            "Ruaha",
+            "Big lion prides and few people",
+            "June to October",
+            "90 minutes by air from Dar es Salaam"
+          ]
+        ],
+        "cite": [
+          "tz-sbtime",
+          "tz-drive",
+          "tz-ncfees",
+          "tz-tar",
+          "tz-tar4",
+          "tz-10day",
+          "tz-south",
+          "tz-south3"
+        ]
+      },
+      "more": [
+        "serengeti-safari",
+        "ngorongoro-crater",
+        "tarangire-national-park",
+        "nyerere-and-ruaha"
+      ],
+      "image": "ngorongoro-lions"
+    },
+    {
+      "h2": "Is it safe to go to Tanzania right now?",
+      "body": [
+        {
+          "text": "The United States rates Tanzania level 2 of 4, \"exercise increased caution\". That is one step better than before: it came down from level 3 on 16 October 2026. The page names crime, terrorism, health, unrest and unfair treatment by the authorities, and it warns that gay and lesbian travellers are targeted.",
+          "cite": [
+            "ke-ustz"
+          ]
+        },
+        {
+          "text": "Both the United States and Britain single out the border with Mozambique in the far south-east. Britain draws the line at 20 kilometres from it. The Serengeti, the crater, Tarangire, Arusha and Zanzibar are nowhere near there.",
+          "cite": [
+            "ke-ustz",
+            "tz-uk"
+          ]
+        },
+        {
+          "text": "Read your own government’s page before you book and again before you fly. This one has moved twice in just over a year.",
+          "cite": [
+            "ke-ustz"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Places to stay on Safari Traveller by area",
+      "body": [
+        {
+          "text": "This table is our own count. It shows how many of the places listed on Safari Traveller sit in each park or area. Follow a name to see them."
+        }
+      ],
+      "auto": "reserves"
+    },
+    {
+      "h2": "When to go",
+      "body": [
+        {
+          "text": "June to October is dry and every main park is at its best. January and February are the second window, with the wildebeest calves in the southern Serengeti. April and May are wet and cheap, and many camps in the south and west close.",
+          "cite": [
+            "tz-sbtime",
+            "tz-mig"
+          ]
+        }
+      ],
+      "table": {
+        "head": [
+          "Months",
+          "Season",
+          "What to expect"
+        ],
+        "rows": [
+          [
+            "June to October",
+            "Dry season",
+            "The best game viewing, river crossings from July, busy and dear"
+          ],
+          [
+            "November and December",
+            "Short rains",
+            "Showers, still good, the herds walk south"
+          ],
+          [
+            "January and February",
+            "Drier, green",
+            "Calves in the south of the Serengeti"
+          ],
+          [
+            "March to May",
+            "Long rains",
+            "Muddy, quiet and around 20% cheaper"
+          ]
+        ],
+        "cite": [
+          "tz-sbtime",
+          "tz-mig",
+          "tz-ella"
+        ]
+      },
+      "more": [
+        "best-time-to-visit",
+        "serengeti-migration"
+      ]
+    },
+    {
+      "h2": "What a Tanzania safari costs",
+      "body": [
+        {
+          "text": "A private mid-range week was listed at US$2,445 to US$2,495 a person on 29 December 2026. A shared four-day budget trip was US$768. International flights are extra.",
+          "cite": [
+            "tz-sbtours"
+          ]
+        },
+        {
+          "text": "A big share of that is park fees, and they are the same whoever you book with. An adult from abroad pays US$82.60 for 24 hours in the Serengeti and US$59 in Tarangire, plus more for each night you sleep inside a park. If one quote is far below the others, ask which fees are missing.",
+          "cite": [
+            "tz-fees"
+          ]
+        }
+      ],
+      "more": [
+        "safari-cost"
+      ]
+    },
+    {
+      "h2": "How many days, and in what order",
+      "body": [
+        {
+          "text": "Seven days for the north, ten if you add Zanzibar or the northern Serengeti. Start with Tarangire, go on to the Serengeti and do the crater on the way back.",
+          "cite": [
+            "tz-10day",
+            "tz-zan"
+          ]
+        },
+        {
+          "text": "Most people travel with a driver-guide in a 4x4 for the whole trip. Can you drive yourself? In the northern parks, yes. In the crater you must have a licensed guide with you. Tanzania drives on the left.",
+          "cite": [
+            "tz-self",
+            "tz-ncrules",
+            "tz-uk"
+          ]
+        }
+      ],
+      "more": [
+        "safari-itinerary"
+      ]
+    },
+    {
+      "h2": "Adding Zanzibar or Kilimanjaro",
+      "body": [
+        {
+          "text": "Do the beach last. The direct flight from the Serengeti to Zanzibar takes 1 hour 40 minutes.",
+          "cite": [
+            "tz-zan"
+          ]
+        },
+        {
+          "text": "Do the mountain first, and leave a full day to rest before the safari. For both you need about two weeks.",
+          "cite": [
+            "tz-kili"
+          ]
+        }
+      ],
+      "more": [
+        "safari-and-zanzibar",
+        "kilimanjaro-and-safari"
+      ],
+      "image": "zanzibar-dongwe"
+    },
+    {
+      "h2": "Papers: visa, insurance and the health form",
+      "body": [
+        {
+          "text": "You need a visa. Apply online at visa.immigration.go.tz before you go. American passport holders pay US$100 for the multiple-entry visa and most others pay US$50.",
+          "cite": [
+            "tz-entry",
+            "tz-embassy"
+          ]
+        },
+        {
+          "text": "You must also buy travel insurance from Tanzania itself, even if you have your own. It is US$44 for an adult and US$22 for a child aged 3 to 17, and it covers you for up to 92 days. The mainland and Zanzibar have separate ones. Buy only the one for the place where you land first.",
+          "cite": [
+            "tz-entry",
+            "tz-ins2"
+          ]
+        },
+        {
+          "text": "Then fill in the health form at afyamsafiri.moh.go.tz, before you leave or when you arrive. You need a yellow fever certificate only if you come from a country where it is a risk.",
+          "cite": [
+            "tz-entry"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "Malaria, water and children",
+      "body": [
+        {
+          "text": "Official UK advice treats everything in Tanzania below 1,800 metres as high-risk for malaria and recommends tablets. There is a risk on Zanzibar as well, so the beach days count too. Ask a doctor. This page is not medical advice.",
+          "cite": [
+            "ke-ukmalaria"
+          ]
+        },
+        {
+          "text": "Do not drink the tap water. Lodges and guides carry bottled or filtered water.",
+          "cite": [
+            "tz-water"
+          ]
+        },
+        {
+          "text": "Children are welcome in the parks, and under-fives get in free. Many camps set their own minimum age, so ask before you book.",
+          "cite": [
+            "tz-fees",
+            "tz-kids"
+          ]
+        }
+      ]
+    },
+    {
+      "h2": "What to wear and pack",
+      "body": [
+        {
+          "text": "Khaki, beige and olive, a hat, and a proper jacket for the crater rim, where July nights fall below 10°C.",
+          "cite": [
+            "tz-pack",
+            "tz-cold"
+          ]
+        },
+        {
+          "text": "Leave three things at home: plastic carrier bags, which are banned; camouflage, which is illegal for civilians; and the hard suitcase, because the small planes take 15 kg in a soft bag.",
+          "cite": [
+            "tz-pack",
+            "tz-fly"
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a Tanzania safari cost?",
+      "a": "About US$350 to US$600 a person a day for a private, mid-range trip, and US$250 to US$350 for camping. International flights are extra.",
+      "cite": [
+        "tz-cost"
+      ]
+    },
+    {
+      "q": "Which Tanzania safari is best?",
+      "a": "For a first visit, the northern route: Tarangire, the Serengeti and the Ngorongoro Crater in seven days. For a second, fly south to Nyerere and Ruaha.",
+      "cite": [
+        "tz-10day",
+        "tz-south"
+      ]
+    },
+    {
+      "q": "Is it safe for Americans to go to Tanzania right now?",
+      "a": "The State Department says level 2 of 4, \"exercise increased caution\", since 16 October 2026. It was level 3 before that. The Mtwara region on the Mozambique border is still level 3.",
+      "cite": [
+        "ke-ustz"
+      ]
+    },
+    {
+      "q": "Can you wear blue in Tanzania?",
+      "a": "Yes, but not dark blue on a game drive. Tsetse flies go for dark blue and black. Light, dull colours are the usual advice.",
+      "cite": [
+        "tz-pack"
+      ]
+    },
+    {
+      "q": "Is Tanzania or Kenya better for a safari?",
+      "a": "Tanzania for space, a longer trip and the migration in most months. Kenya for a shorter or cheaper first one.",
+      "cite": [
+        "ke-tz2",
+        "tz-mig2"
+      ]
+    },
+    {
+      "q": "How many days do you need for a Tanzania safari?",
+      "a": "Seven for the northern parks. Five is the least we would drive it for. Ten with Zanzibar.",
+      "cite": [
+        "tz-10day",
+        "tz-zan"
+      ]
+    },
+    {
+      "q": "Do I need a visa for Tanzania?",
+      "a": "Yes, most visitors do. You can apply online before you travel.",
+      "cite": [
+        "tz-entry"
+      ]
+    },
+    {
+      "q": "Can you see the Big Five in Tanzania?",
+      "a": "Yes. Lion, leopard, elephant and buffalo are all in the northern parks, and Tanzania has black rhino. We do not publish where rhino are kept.",
+      "cite": [
+        "tz-serwiki",
+        "tz-crater"
+      ]
+    },
+    {
+      "q": "What currency is used in Tanzania?",
+      "a": "The Tanzanian shilling. Prices in the country must be in shillings, though tour operators may still take foreign money. If you bring dollars, bring clean, recent notes. Old ones are often refused.",
+      "cite": [
+        "tz-info",
+        "tz-money"
+      ]
+    },
+    {
+      "q": "Are there cash machines in Tanzania?",
+      "a": "In the towns, yes. In the parks, hardly any, and small camps may not take cards. Draw your shillings in Arusha.",
+      "cite": [
+        "tz-info"
+      ]
+    },
+    {
+      "q": "What language do they speak in Tanzania?",
+      "a": "Swahili first, and English in hotels and on safari.",
+      "cite": [
+        "tz-info"
+      ]
+    },
+    {
+      "q": "How much do you tip on safari in Tanzania?",
+      "a": "It is up to you. A usual guideline is US$20 to US$30 a person a day in all, for the guide and the camp staff together.",
+      "cite": [
+        "tz-tips"
+      ]
+    }
+  ],
+  "sources": {
+    "tz-10day": {
+      "name": "Get Safari Tours: 10-day Tanzania itineraries, three routes priced",
+      "url": "https://www.getsafaritours.com/tanzania/guides/10-day-tanzania-itinerary"
+    },
+    "tz-sbtime": {
+      "name": "SafariBookings: best time to visit Tanzania",
+      "url": "https://www.safaribookings.com/tanzania/best-time"
+    },
+    "tz-cost": {
+      "name": "The Retreat at Ngorongoro: Tanzania safari cost 2027",
+      "url": "https://theretreatatngorongoro.co.tz/how-much-does-a-tanzania-safari-cost/"
+    },
+    "tz-ins2": {
+      "name": "Duma Explorer: Tanzania mandatory travel insurance 2026",
+      "url": "https://www.dumaexplorer.com/blog/tanzania-travel-insurance"
+    },
+    "tz-mig": {
+      "name": "Wild Chapter: Serengeti migration month by month",
+      "url": "https://wildchapter.com/serengeti-great-migration-guide/"
+    },
+    "tz-fees": {
+      "name": "Get Safari Tours: Tanzania park fees 2026/2027 (checked December 2026)",
+      "url": "https://www.getsafaritours.com/tanzania/guides/tanzania-park-fees"
+    },
+    "tz-entry": {
+      "name": "UK Government travel advice: Tanzania entry requirements",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania/entry-requirements"
+    },
+    "ke-ukmalaria": {
+      "name": "UK malaria prevention guidelines 2026: country recommendations",
+      "url": "https://www.gov.uk/government/publications/malaria-prevention-guidelines-for-travellers-from-the-uk-2026/country-recommendations"
+    },
+    "tz-info": {
+      "name": "Paramount Gorilla: Tanzania travel information",
+      "url": "https://www.paramountgorilla.com/travel-info/tanzania"
+    },
+    "tz-south": {
+      "name": "Get Safari Tours: southern Tanzania safari guide",
+      "url": "https://www.getsafaritours.com/tanzania/guides/southern-tanzania-safari"
+    },
+    "tz-sbtours": {
+      "name": "SafariBookings: Tanzania safari tours and prices (read 29 December 2026)",
+      "url": "https://www.safaribookings.com/tours/tanzania"
+    },
+    "tz-drive": {
+      "name": "Duma Explorer: safari driving times in Tanzania (December 2026)",
+      "url": "https://www.dumaexplorer.com/blog/safari-driving-times-tanzania"
+    },
+    "tz-ncfees": {
+      "name": "The Retreat at Ngorongoro: Ngorongoro fees explained (checked 18 December 2026)",
+      "url": "https://theretreatatngorongoro.co.tz/ngorongoro-fees-explained/"
+    },
+    "tz-tar": {
+      "name": "The Retreat at Ngorongoro: Tarangire guide 2027",
+      "url": "https://theretreatatngorongoro.co.tz/tarangire-national-park-guide/"
+    },
+    "tz-tar4": {
+      "name": "See Safari Adventure: Tarangire and Lake Manyara compared",
+      "url": "https://seesafariadventure.com/destinations/tarangire/"
+    },
+    "tz-south3": {
+      "name": "Get Safari Tours: Nyerere and Ruaha compared",
+      "url": "https://www.getsafaritours.com/tanzania/guides/best-selous-ruaha-lodges"
+    },
+    "ke-ustz": {
+      "name": "US State Department: Tanzania travel advisory, 16 October 2026",
+      "url": "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html"
+    },
+    "tz-uk": {
+      "name": "UK Government travel advice: Tanzania, areas to avoid (current at 26 December 2026)",
+      "url": "https://www.gov.uk/foreign-travel-advice/tanzania"
+    },
+    "tz-ella": {
+      "name": "Ella McKendrick: what a Tanzania safari costs 2026/27",
+      "url": "https://ellamckendrick.com/tanzania-safari-cost/"
+    },
+    "tz-zan": {
+      "name": "Get Safari Tours: Tanzania safari and Zanzibar",
+      "url": "https://www.getsafaritours.com/tanzania/guides/tanzania-safari-and-zanzibar"
+    },
+    "tz-self": {
+      "name": "Paramount Gorilla: self-drive in East Africa, rules for 2027",
+      "url": "https://www.paramountgorilla.com/journal/self-drive-safari-east-africa"
+    },
+    "tz-ncrules": {
+      "name": "Ngorongorocrater.org: visitor regulations",
+      "url": "https://www.ngorongorocrater.org/regulations.html"
+    },
+    "tz-kili": {
+      "name": "Safari Kilimanjaro: how to combine the climb and a safari",
+      "url": "https://www.safarikilimanjaro.com/combine-kilimanjaro-climb-safari-tanzania-guide/"
+    },
+    "tz-embassy": {
+      "name": "Embassy of Tanzania, Washington: visa fees",
+      "url": "https://www.us.tzembassy.go.tz/services/visa-and-permits-fees"
+    },
+    "tz-water": {
+      "name": "Private Tours Cape Town: Tanzania travel tips 2026",
+      "url": "https://www.privatetourscapetown.com/blog/tanzania-travel-tips-things-to-know"
+    },
+    "tz-kids": {
+      "name": "Duma Explorer: Tanzania with children 2026",
+      "url": "https://www.dumaexplorer.com/blog/best-safari-for-kids-in-tanzania"
+    },
+    "tz-pack": {
+      "name": "Get Safari Tours: Tanzania packing list 2026",
+      "url": "https://www.getsafaritours.com/tanzania/guides/tanzania-safari-packing-list"
+    },
+    "tz-cold": {
+      "name": "Savannah Explorers: Tanzania climate and seasons (June 2026)",
+      "url": "https://savannahexplorers.net/blog/2026/06/29/tanzania-climate-seasons/"
+    },
+    "tz-fly": {
+      "name": "Duma Explorer: flying or driving to the Serengeti (December 2026)",
+      "url": "https://www.dumaexplorer.com/blog/flying-vs-driving-serengeti"
+    },
+    "ke-tz2": {
+      "name": "Imara Africa Safaris: Kenya or Tanzania (December 2026)",
+      "url": "https://imaraafricasafaris.com/kenya-vs-tanzania-safari"
+    },
+    "tz-mig2": {
+      "name": "Dusk2Dawn Explorers: the Great Migration month by month",
+      "url": "https://www.dusk2dawnexplorers.com/the-great-migration-month-by-month/"
+    },
+    "tz-serwiki": {
+      "name": "Wikipedia: Serengeti National Park",
+      "url": "https://en.wikipedia.org/wiki/Serengeti_National_Park"
+    },
+    "tz-crater": {
+      "name": "Get Safari Tours: Ngorongoro Crater guide",
+      "url": "https://www.getsafaritours.com/tanzania/guides/ngorongoro-crater-safari-guide"
+    },
+    "tz-money": {
+      "name": "Kenya Tanzania Safari: Tanzania travel tips (December 2026)",
+      "url": "https://kenyatanzaniasafari.com/tanzania-travel-tips/"
+    },
+    "tz-tips": {
+      "name": "Duma Explorer: tipping on a Tanzania safari 2026",
+      "url": "https://www.dumaexplorer.com/blog/tanzania-safari-tipping-guide-how-much-to-tip"
+    }
+  }
+}

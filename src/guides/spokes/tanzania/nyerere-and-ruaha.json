@@ -1,0 +1,237 @@
+{
+  "checked": "2026-12-29",
+  "order": 5,
+  "hero": "nyerere-lake",
+  "keyword": "southern tanzania safari",
+  "title": "Nyerere or Ruaha: a southern Tanzania safari explained",
+  "h1": "Southern Tanzania: Nyerere or Ruaha?",
+  "description": "A southern Tanzania safari in Nyerere (once the Selous) and Ruaha: boats, walking and wild dogs, what the flights and lodges cost, when the camps close and who it suits.",
+  "card": "Boats, walking and wild dogs, a long way from the crowds.",
+  "answer": "Go south if you have done the Serengeti, or if you want to be left alone with the bush. Nyerere has boats on the Rufiji River and is the easier one to add to Zanzibar. Ruaha is drier, wilder and known for big lion prides. Go from June to October. It costs more than the north, because you fly.",
+  "answerCite": [
+    "tz-south",
+    "tz-south2",
+    "tz-south3",
+    "tz-sbtime"
+  ],
+  "blocks": [
+    {
+      "type": "table",
+      "caption": "Nyerere and Ruaha side by side",
+      "head": [
+        "",
+        "Nyerere",
+        "Ruaha"
+      ],
+      "rows": [
+        [
+          "Size",
+          "30,893 km²",
+          "20,226 km²"
+        ],
+        [
+          "The country",
+          "River, lakes and palms",
+          "Baobabs, sand rivers and rocky hills"
+        ],
+        [
+          "Known for",
+          "Wild dogs, hippo, birds, boats",
+          "Big lion prides, elephant, kudu"
+        ],
+        [
+          "On the water",
+          "Yes, boat trips on the Rufiji",
+          "No"
+        ],
+        [
+          "Flight from Dar es Salaam",
+          "About 45 minutes",
+          "About 90 minutes"
+        ],
+        [
+          "Adult fee, 24 hours",
+          "US$82.60",
+          "US$35.40"
+        ],
+        [
+          "Nights",
+          "3",
+          "3"
+        ]
+      ],
+      "cite": [
+        "tz-south3",
+        "tz-nyerere",
+        "tz-south",
+        "tz-south2",
+        "tz-fees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "You may know Nyerere by its old name, the Selous. The national park was cut from the northern part of the old reserve in 2019.",
+      "cite": [
+        "tz-mig2",
+        "tz-nyerere"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What you can do here that you cannot do in the north"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Go out in a boat.",
+          "d": "Hippo, crocodile and birds from the water in Nyerere. The channels get narrow by October."
+        },
+        {
+          "t": "Walk.",
+          "d": "With an armed ranger. In the north, walking is limited to private land."
+        },
+        {
+          "t": "See wild dogs.",
+          "d": "June to August is the best time, when the packs have pups at a den."
+        },
+        {
+          "t": "Have a sighting to yourself.",
+          "d": "Some parts of Ruaha see one or two vehicles a day."
+        }
+      ],
+      "cite": [
+        "tz-south",
+        "tz-south2",
+        "tz-south3"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "ruaha-baobab"
+    },
+    {
+      "type": "h2",
+      "text": "When to go, and when it is shut"
+    },
+    {
+      "type": "months",
+      "title": "Nyerere and Ruaha through the year",
+      "legend": {
+        "1": "Fair or poor",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Nyerere",
+          "111113333322"
+        ],
+        [
+          "Ruaha",
+          "111113333322"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "tz-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Many camps close in April and May, when the roads can be cut off. October is very hot in Ruaha.",
+      "cite": [
+        "tz-south2",
+        "tz-sbtime"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Published 2027 prices for the south, a person sharing",
+      "head": [
+        "What",
+        "Price"
+      ],
+      "rows": [
+        [
+          "A lodge, a night",
+          "US$600 to US$1,400"
+        ],
+        [
+          "Three nights in Nyerere",
+          "US$1,800 to US$4,000"
+        ],
+        [
+          "Seven days in both parks",
+          "From US$4,500"
+        ],
+        [
+          "Flights: Dar es Salaam, both parks and back",
+          "US$1,080 to US$1,230"
+        ]
+      ],
+      "cite": [
+        "tz-south"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "By comparison, the same operator puts a seven-day northern trip at US$3,800 to US$7,500.",
+      "cite": [
+        "tz-south"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Adding the sea? Read [Tanzania safari and Zanzibar](/countries/tanzania/safari-and-zanzibar/). First time in Tanzania? Start with [the Serengeti](/countries/tanzania/serengeti-safari/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Southern Tanzania places to stay on Safari Traveller",
+      "reserves": [
+        "Nyerere National Park",
+        "Ruaha National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Tanzania&q=National%20Park",
+        "text": "See every National Park listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "What part of Tanzania is best for a safari?",
+      "a": "The north for a first trip: the Serengeti, the Ngorongoro Crater and Tarangire. The south for a second one, or if you want boats, walking and quiet.",
+      "cite": [
+        "tz-south",
+        "tz-south2"
+      ]
+    },
+    {
+      "q": "Is Nyerere or Ruaha better?",
+      "a": "Nyerere if you want the boat trips or you are going on to Zanzibar. Ruaha if you want lions and an empty road. With a week, do three nights in each.",
+      "cite": [
+        "tz-south2",
+        "tz-south3"
+      ]
+    },
+    {
+      "q": "Can I wear black in Tanzania?",
+      "a": "You can. On a game drive it is a bad idea, and so is dark blue: tsetse flies go for both. Camouflage is illegal for civilians.",
+      "cite": [
+        "tz-pack"
+      ]
+    },
+    {
+      "q": "Do you need malaria tablets for southern Tanzania?",
+      "a": "Official UK advice treats all of Tanzania below 1,800 metres as high-risk and recommends tablets. Both parks are low country. Ask a doctor or a travel clinic. This page is not medical advice.",
+      "cite": [
+        "ke-ukmalaria"
+      ]
+    }
+  ]
+}

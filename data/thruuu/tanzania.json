@@ -1,0 +1,173 @@
+{
+  "_note": "Checklist taken from the thruuu analysis of this keyword. Used by tools/guide_score.mjs to score the country guide for coverage. Patterns are plain word patterns for the idea, not for any one wording.",
+  "keyword": "tanzania safari",
+  "market": "US, en, google.com, desktop, top 10",
+  "analysed": "2026-12-29",
+  "thruuu": "https://app.thruuu.com/view/6b33ee1b16acaa7d6af2e462",
+  "searchVolume": 9900,
+  "cpcUsd": 13.25,
+  "competition": "MEDIUM (38/100)",
+  "topPages": [
+    "safaribookings.com",
+    "wildernesstravel.com",
+    "gadventures.com",
+    "tripadvisor.com",
+    "nationalgeographic.com",
+    "tanzania-specialist.com",
+    "cntraveller.com"
+  ],
+  "groups": {
+    "Google AI Overview themes": [
+      {
+        "item": "Cost tiers",
+        "pattern": "us\\$\\s?\\d"
+      },
+      {
+        "item": "Northern and southern routes",
+        "pattern": "north[\\s\\S]*south"
+      },
+      {
+        "item": "Tarangire",
+        "pattern": "tarangire"
+      },
+      {
+        "item": "Lake Manyara",
+        "pattern": "manyara"
+      },
+      {
+        "item": "Mikumi",
+        "pattern": "mikumi"
+      },
+      {
+        "item": "Chimpanzees in the west",
+        "pattern": "chimp"
+      },
+      {
+        "item": "Kilimanjaro add-on",
+        "pattern": "kilimanjaro"
+      },
+      {
+        "item": "Zanzibar add-on",
+        "pattern": "zanzibar"
+      },
+      {
+        "item": "Seasons",
+        "pattern": "dry season"
+      },
+      {
+        "item": "How many days",
+        "pattern": "seven days|7 days"
+      },
+      {
+        "item": "What is not included",
+        "pattern": "flights are extra"
+      },
+      {
+        "item": "Drinking water",
+        "pattern": "tap water"
+      },
+      {
+        "item": "Packing",
+        "pattern": "pack"
+      },
+      {
+        "item": "Soft bags",
+        "pattern": "soft bag"
+      }
+    ],
+    "Google People Also Asked": [
+      {
+        "item": "How much does a Tanzania safari cost?",
+        "pattern": "how much does a tanzania safari cost"
+      },
+      {
+        "item": "Which Tanzania safari is best?",
+        "pattern": "which tanzania safari is best"
+      },
+      {
+        "item": "Is it safe for Americans right now?",
+        "pattern": "safe for americans"
+      },
+      {
+        "item": "Can you wear blue in Tanzania?",
+        "pattern": "wear blue in tanzania"
+      }
+    ],
+    "Questions the top pages answer": [
+      {
+        "item": "Is Tanzania safe?",
+        "pattern": "is it safe"
+      },
+      {
+        "item": "Weather",
+        "pattern": "rains"
+      },
+      {
+        "item": "Best time",
+        "pattern": "when to go|best months"
+      },
+      {
+        "item": "Tap water",
+        "pattern": "tap water"
+      },
+      {
+        "item": "Languages",
+        "pattern": "language"
+      },
+      {
+        "item": "ATMs",
+        "pattern": "\\batm|cash machine"
+      },
+      {
+        "item": "Tipping",
+        "pattern": "\\btip"
+      }
+    ],
+    "Places named": [
+      {
+        "item": "Serengeti",
+        "pattern": "serengeti"
+      },
+      {
+        "item": "Ngorongoro",
+        "pattern": "ngorongoro"
+      },
+      {
+        "item": "Tarangire",
+        "pattern": "tarangire"
+      },
+      {
+        "item": "Nyerere or Selous",
+        "pattern": "nyerere|selous"
+      },
+      {
+        "item": "Ruaha",
+        "pattern": "ruaha"
+      },
+      {
+        "item": "Arusha",
+        "pattern": "arusha"
+      },
+      {
+        "item": "Zanzibar",
+        "pattern": "zanzibar"
+      }
+    ],
+    "Official sources": [
+      {
+        "item": "Government travel advice",
+        "pattern": "gov\\.uk|state\\.gov",
+        "in": "sources"
+      },
+      {
+        "item": "Tanzania visa portal",
+        "pattern": "visa\\.immigration\\.go\\.tz"
+      },
+      {
+        "item": "Tanzanian embassy",
+        "pattern": "tzembassy\\.go\\.tz",
+        "in": "sources"
+      }
+    ]
+  }
+}

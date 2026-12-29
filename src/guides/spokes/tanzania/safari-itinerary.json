@@ -1,0 +1,230 @@
+{
+  "checked": "2026-12-29",
+  "order": 8,
+  "hero": "serengeti-elephant-zebra",
+  "keyword": "tanzania safari itinerary",
+  "title": "Tanzania safari itinerary: 5, 7 and 10 days that work",
+  "h1": "Tanzania safari itineraries that work",
+  "description": "Tanzania safari itineraries for 5, 7 and 10 days: the order of the parks, the real driving times, where to sleep each night and what to change for the migration.",
+  "card": "The order of the parks, the real drives, night by night.",
+  "answer": "Seven days is the right length for the north: one day in Tarangire, three nights in the Serengeti, one morning in the Ngorongoro Crater. Five days is the shortest that is worth the drive. Take ten if you want the northern Serengeti or a few days on Zanzibar. The mistake people make is adding parks when they should be adding nights.",
+  "answerCite": [
+    "tz-10day",
+    "tz-zan",
+    "tz-drive"
+  ],
+  "blocks": [
+    {
+      "type": "h2",
+      "text": "Seven days in the north"
+    },
+    {
+      "type": "table",
+      "caption": "The route most people should start from",
+      "head": [
+        "Day",
+        "Where",
+        "On the road",
+        "Sleep"
+      ],
+      "rows": [
+        [
+          "1",
+          "Land at Kilimanjaro Airport",
+          "About 1 hour",
+          "Arusha"
+        ],
+        [
+          "2",
+          "Tarangire, a full day",
+          "2.5 hours",
+          "Karatu"
+        ],
+        [
+          "3",
+          "Drive to the central Serengeti, looking for animals on the way in",
+          "4 to 5 hours",
+          "Central Serengeti"
+        ],
+        [
+          "4",
+          "Serengeti",
+          "Game drives",
+          "Central Serengeti"
+        ],
+        [
+          "5",
+          "Serengeti",
+          "Game drives",
+          "Central Serengeti"
+        ],
+        [
+          "6",
+          "Ngorongoro Crater",
+          "3 to 4 hours, then up to 6 on the floor",
+          "Karatu"
+        ],
+        [
+          "7",
+          "Back to Arusha, or fly on",
+          "132 km",
+          "Home or Zanzibar"
+        ]
+      ],
+      "cite": [
+        "tz-10day",
+        "tz-ncfees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Our lengths: this is the ten-day route published by a Tanzanian operator with the beach taken off. If you are here from July to November, Tarangire earns its day. From January to May, give that day to the Serengeti.",
+      "cite": [
+        "tz-10day",
+        "tz-sbtime"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "manyara-view"
+    },
+    {
+      "type": "h2",
+      "text": "Only five days"
+    },
+    {
+      "type": "p",
+      "text": "Skip Tarangire. Sleep in Karatu, drive to the Serengeti early, stay two nights, and do the crater on the way back. Or fly in and keep the time you save.",
+      "cite": [
+        "tz-drive",
+        "tz-fly"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ten days: north, or beach"
+    },
+    {
+      "type": "table",
+      "caption": "Two ways to use the extra days",
+      "head": [
+        "",
+        "Add the northern Serengeti",
+        "Add Zanzibar"
+      ],
+      "rows": [
+        [
+          "When",
+          "Mid-July to October",
+          "June to October, January and February"
+        ],
+        [
+          "What changes",
+          "Two nights at Kogatende, near the Mara River",
+          "Four days on the island at the end"
+        ],
+        [
+          "The hard part",
+          "6 to 7 hours from the centre, with game viewing",
+          "One flight, by midday"
+        ],
+        [
+          "Published price, a person",
+          "On request, and more than the beach route",
+          "About US$3,900 to US$5,500"
+        ]
+      ],
+      "cite": [
+        "tz-10day"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "In January to March, swap the north for Ndutu in the south. That is where the herds are.",
+      "cite": [
+        "tz-10day",
+        "tz-mig"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "The drives, honestly"
+    },
+    {
+      "type": "table",
+      "caption": "How long it really takes",
+      "head": [
+        "From",
+        "To",
+        "Hours"
+      ],
+      "rows": [
+        [
+          "Arusha",
+          "Tarangire",
+          "2 to 2.5"
+        ],
+        [
+          "Arusha",
+          "Karatu, for the crater",
+          "2.5 to 3"
+        ],
+        [
+          "Ngorongoro",
+          "Central Serengeti",
+          "4 to 6"
+        ],
+        [
+          "Central Serengeti",
+          "Arusha",
+          "7 to 8"
+        ],
+        [
+          "Central Serengeti",
+          "Kogatende in the north",
+          "3 to 8"
+        ]
+      ],
+      "cite": [
+        "tz-drive",
+        "tz-tar"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Read about each stop: [Tarangire](/countries/tanzania/tarangire-national-park/), [the Serengeti](/countries/tanzania/serengeti-safari/), [the Ngorongoro Crater](/countries/tanzania/ngorongoro-crater/)."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many days is enough for a Tanzania safari?",
+      "a": "Seven for the northern parks. Five if you must. Ten to fourteen if you add Zanzibar or the northern Serengeti.",
+      "cite": [
+        "tz-10day",
+        "tz-zan2"
+      ]
+    },
+    {
+      "q": "Why not wear white on safari?",
+      "a": "It gets dirty by breakfast. The usual advice is khaki, beige and olive, and to leave out dark blue and black because of the tsetse flies.",
+      "cite": [
+        "tz-pack"
+      ]
+    },
+    {
+      "q": "Which way round should I do the parks?",
+      "a": "Smallest first: Tarangire, then the Serengeti, with the crater on the way back. Your guide may turn it around to miss the crowds.",
+      "cite": [
+        "tz-10day"
+      ]
+    },
+    {
+      "q": "Can I do the Serengeti and Ngorongoro in three days?",
+      "a": "It is sold, and it was listed at US$1,331 a person in December 2026. You will spend a lot of it in the car. Fly one way if you can.",
+      "cite": [
+        "tz-sbtours",
+        "tz-drive"
+      ]
+    }
+  ]
+}

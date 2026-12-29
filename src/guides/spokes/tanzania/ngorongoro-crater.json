@@ -1,0 +1,242 @@
+{
+  "checked": "2026-12-29",
+  "order": 2,
+  "hero": "ngorongoro-elephant",
+  "keyword": "ngorongoro crater",
+  "title": "Ngorongoro Crater: fees, the 6-hour limit and is it worth it",
+  "h1": "Visiting the Ngorongoro Crater",
+  "description": "The Ngorongoro Crater: what you will see, what it costs per person and per vehicle, the six-hour limit, gate times, where to sleep and why there are no giraffes.",
+  "card": "What it costs, how long you get, and where to sleep.",
+  "answer": "Yes, go, and go down once. About 25,000 large animals live on the crater floor all year, lions included, and one morning is enough to see it. An adult pays US$70.80 for 24 hours, and each vehicle pays another US$295 to drive down. You get about six hours on the floor. Start early.",
+  "answerCite": [
+    "tz-crater",
+    "tz-ncfees"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "260 km²",
+          "the crater floor"
+        ],
+        [
+          "610 m",
+          "height of the walls"
+        ],
+        [
+          "US$295",
+          "a vehicle, each time it goes down"
+        ],
+        [
+          "6 hours",
+          "on the floor"
+        ]
+      ],
+      "cite": [
+        "tz-crater",
+        "tz-ncfees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What is special about it"
+    },
+    {
+      "type": "p",
+      "text": "It is the world's largest unbroken caldera, a volcano that fell in on itself. The walls keep the weather, the grass and most of the animals in one place. You can see buffalo, lion, hyena, zebra, wildebeest, hippo and elephant in one drive. That is also why it gets busy.",
+      "cite": [
+        "tz-unesco",
+        "tz-crater"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Black rhino live in the crater. We do not say where. Please do not put a location on your photos either.",
+      "cite": [
+        "tz-crater"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "ngorongoro-view"
+    },
+    {
+      "type": "h2",
+      "text": "What it costs"
+    },
+    {
+      "type": "table",
+      "caption": "Ngorongoro fees for visitors from abroad, VAT included",
+      "head": [
+        "Fee",
+        "Amount",
+        "Who pays"
+      ],
+      "rows": [
+        [
+          "Entry, each 24 hours",
+          "US$70.80",
+          "Each adult"
+        ],
+        [
+          "Entry, each 24 hours",
+          "US$23.60",
+          "Each child aged 5 to 15"
+        ],
+        [
+          "Crater service fee",
+          "US$295",
+          "Each vehicle, each time down"
+        ],
+        [
+          "Sleeping inside the area, a night",
+          "US$59",
+          "Each adult"
+        ]
+      ],
+      "cite": [
+        "tz-ncfees",
+        "tz-fees2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The vehicle fee is the one that changes your bill. Our arithmetic: with two people in the car the crater day is US$218 each in fees. With six it is US$120.",
+      "cite": [
+        "tz-ncfees"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The trap: the fee counts in blocks of 24 hours, and you pay it even if you only drive through on the way to the Serengeti. Ask your guide to plan the gate times around that.",
+      "cite": [
+        "tz-ncfees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "How the day works"
+    },
+    {
+      "type": "steps",
+      "title": "A crater day",
+      "items": [
+        {
+          "t": "06:00",
+          "d": "The gates open. Be there. The first hours are the best and the quietest."
+        },
+        {
+          "t": "Down",
+          "d": "A licensed guide must be with you. The way down at Seneto closes at 16:00."
+        },
+        {
+          "t": "On the floor",
+          "d": "Stay on the road. No more than five vehicles may stop at one animal, and the speed limit is 25 km/h."
+        },
+        {
+          "t": "18:00",
+          "d": "Everyone is out."
+        }
+      ],
+      "cite": [
+        "tz-ncrules",
+        "tz-crater"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Sleep on the rim or in Karatu?"
+    },
+    {
+      "type": "table",
+      "caption": "Two places to sleep",
+      "head": [
+        "",
+        "On the rim",
+        "In Karatu"
+      ],
+      "rows": [
+        [
+          "To the way down",
+          "10 to 15 minutes",
+          "30 to 60 minutes to the gate"
+        ],
+        [
+          "The view",
+          "The crater",
+          "Farmland"
+        ],
+        [
+          "Extra fee",
+          "US$59 an adult a night",
+          "None"
+        ],
+        [
+          "Nights",
+          "Cold, below 10°C in July",
+          "Milder"
+        ]
+      ],
+      "cite": [
+        "tz-crater",
+        "tz-ncfees",
+        "tz-cold"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "From here most people drive on to [the Serengeti](/countries/tanzania/serengeti-safari/) or back to [Tarangire](/countries/tanzania/tarangire-national-park/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Ngorongoro places to stay on Safari Traveller",
+      "reserves": [
+        "Ngorongoro Conservation Area"
+      ],
+      "more": {
+        "href": "/search/?country=Tanzania&q=Ngorongoro",
+        "text": "See every Ngorongoro listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why are there no giraffes in the Ngorongoro Crater?",
+      "a": "The walls are too steep for them, and the floor is mostly grass, without enough of the acacia trees they eat. You will see giraffe on the drive, up on the outside slopes and in the Serengeti.",
+      "cite": [
+        "tz-crater"
+      ]
+    },
+    {
+      "q": "Is Ngorongoro better than the Serengeti?",
+      "a": "They do different jobs. The crater is one full morning with a lot of animals close together. The Serengeti is three nights or more, with space and the migration. Most northern trips do both.",
+      "cite": [
+        "tz-crater",
+        "tz-10day"
+      ]
+    },
+    {
+      "q": "Are there lions in the Ngorongoro Crater?",
+      "a": "Yes. Lion, hyena, buffalo, zebra, wildebeest and hippo live there all year.",
+      "cite": [
+        "tz-crater"
+      ]
+    },
+    {
+      "q": "Can you visit the crater in a day from Arusha?",
+      "a": "It is about 180 km and 3 to 4 hours each way, so it is possible and it is long. Sleep in Karatu or on the rim and go down first thing.",
+      "cite": [
+        "tz-crater"
+      ]
+    },
+    {
+      "q": "When is the best time to visit the Ngorongoro Crater?",
+      "a": "It is rated excellent for most of the year and good in March and April. January and February are green and less crowded than June to October.",
+      "cite": [
+        "tz-sbtime",
+        "tz-crater"
+      ]
+    }
+  ]
+}

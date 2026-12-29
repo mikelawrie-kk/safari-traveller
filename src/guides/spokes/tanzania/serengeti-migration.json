@@ -1,0 +1,250 @@
+{
+  "checked": "2026-12-29",
+  "order": 3,
+  "hero": "serengeti-crossing",
+  "keyword": "serengeti migration",
+  "title": "Serengeti migration: where the herds are each month",
+  "h1": "The Serengeti migration, month by month",
+  "description": "Where the wildebeest are in the Serengeti each month, when they calve at Ndutu, when they cross the Mara River, how many nights to give it and how far ahead to book.",
+  "card": "Where the herds are each month, and which month to pick.",
+  "answer": "The wildebeest are in Tanzania for most of the year. Go to the south in February for the calves, or to the north in August and September for the river crossings. They walk in a loop after the rain, so the dates move by a few weeks each year and nobody can promise you a crossing. Stay at least three nights in the right part of the park.",
+  "answerCite": [
+    "tz-mig",
+    "tz-mig2"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "1.3 million",
+          "wildebeest, more or less"
+        ],
+        [
+          "200,000",
+          "zebra with them"
+        ],
+        [
+          "8,000",
+          "calves in a day at the February peak"
+        ],
+        [
+          "3 nights",
+          "the least to give it"
+        ]
+      ],
+      "cite": [
+        "tz-mig"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Where the herds are each month"
+    },
+    {
+      "type": "table",
+      "caption": "A normal year in the Serengeti",
+      "head": [
+        "Month",
+        "Where",
+        "What happens"
+      ],
+      "rows": [
+        [
+          "January",
+          "South, around Ndutu",
+          "The first calves"
+        ],
+        [
+          "February",
+          "South, around Ndutu",
+          "The most calves, and the most hunting"
+        ],
+        [
+          "March",
+          "South, starting to move",
+          "Young calves, predators still close"
+        ],
+        [
+          "April",
+          "Centre",
+          "Long rains, low prices"
+        ],
+        [
+          "May",
+          "Heading west",
+          "Long lines on the move"
+        ],
+        [
+          "June",
+          "West, the Grumeti River",
+          "The first river crossings"
+        ],
+        [
+          "July",
+          "North",
+          "The first Mara River crossings"
+        ],
+        [
+          "August",
+          "North, and over in Kenya",
+          "The most crossings"
+        ],
+        [
+          "September",
+          "North, and over in Kenya",
+          "Crossings both ways"
+        ],
+        [
+          "October",
+          "North, turning south",
+          "The last crossings"
+        ],
+        [
+          "November",
+          "East and centre, moving south",
+          "The short rains call them back"
+        ],
+        [
+          "December",
+          "South",
+          "They arrive for the calving"
+        ]
+      ],
+      "cite": [
+        "tz-mig",
+        "tz-mig2"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "serengeti-wildebeest-mara"
+    },
+    {
+      "type": "h2",
+      "text": "Calves in February or crossings in August?"
+    },
+    {
+      "type": "table",
+      "caption": "The two big moments",
+      "head": [
+        "",
+        "Calving",
+        "River crossings"
+      ],
+      "rows": [
+        [
+          "When",
+          "Late January to early March",
+          "July to October"
+        ],
+        [
+          "Where to sleep",
+          "Ndutu",
+          "Kogatende or Lamai"
+        ],
+        [
+          "Can you count on it",
+          "Yes, they are there for weeks",
+          "No. You wait, and it may not happen"
+        ],
+        [
+          "Other vehicles",
+          "Fewer",
+          "Many, though fewer than in Kenya"
+        ]
+      ],
+      "cite": [
+        "tz-mig",
+        "tz-mig3",
+        "tz-ndutu"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For me the calving is the better bet for a first visit. The herds stay put, the grass is short and the cats are working. The crossing is a gamble that sometimes pays off very well.",
+      "cite": [
+        "tz-mig"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Driving off the road at Ndutu: ask first"
+    },
+    {
+      "type": "p",
+      "text": "Many operators sell Ndutu on the promise that the guide can drive off the road there. The conservation area's published rules say vehicles must stay on the roads and tracks. Ask your operator to show you what is allowed now. A cheetah with cubs does not need five cars in the grass around her.",
+      "cite": [
+        "tz-ndutu",
+        "tz-ncrules"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Giving yourself a fair chance"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "t": "Nights.",
+          "d": "Three in one area at least. Five to seven in two areas is better."
+        },
+        {
+          "t": "Full days.",
+          "d": "Take a packed lunch and wait at the river."
+        },
+        {
+          "t": "Distance.",
+          "d": "Keep back from the bank. If cars block the way, the herd turns around."
+        },
+        {
+          "t": "Booking.",
+          "d": "Camps near the river fill 6 to 12 months ahead."
+        }
+      ],
+      "cite": [
+        "tz-mig",
+        "tz-mig3"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Going from July to October? Read [the Great Migration in Kenya](/countries/kenya/great-migration/) too. It is the same herd and the same river."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What month is the Serengeti migration?",
+      "a": "All of them. It is a loop, not an event. February is best for the calves, June for the Grumeti River, and August and September for the Mara River.",
+      "cite": [
+        "tz-mig",
+        "tz-mig2"
+      ]
+    },
+    {
+      "q": "Why is the Great Migration in the Serengeti so famous?",
+      "a": "About 1.3 million wildebeest and 200,000 zebra walk a loop through one piece of open country every year, with lion, cheetah, hyena and crocodile waiting for them along the way.",
+      "cite": [
+        "tz-mig",
+        "tz-mig3"
+      ]
+    },
+    {
+      "q": "Where will the wildebeest be in 2027?",
+      "a": "The same loop: the south from January to March, the north from July to October. Rain moves it by a few weeks. Anyone who gives you an exact date is guessing.",
+      "cite": [
+        "tz-mig",
+        "tz-mig2"
+      ]
+    },
+    {
+      "q": "Is it safe to go to the Serengeti now?",
+      "a": "The United States rates Tanzania level 2 of 4, \"exercise increased caution\". It came down from level 3 on 16 October 2026. The areas both governments warn about are on the Mozambique border, far from the Serengeti.",
+      "cite": [
+        "ke-ustz",
+        "tz-uk"
+      ]
+    }
+  ]
+}

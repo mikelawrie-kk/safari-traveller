@@ -1,0 +1,262 @@
+{
+  "checked": "2026-12-29",
+  "order": 1,
+  "hero": "serengeti-lion",
+  "keyword": "serengeti safari",
+  "title": "Serengeti safari: which part, how many nights and the cost",
+  "h1": "How to plan a Serengeti safari",
+  "description": "How to plan a Serengeti safari: which part of the park to stay in for your month, flying or driving from Arusha, park fees, how many nights you need and what it costs.",
+  "card": "Which part for your month, fly or drive, and how long.",
+  "answer": "Pick the month first, because it decides which part of the Serengeti you should sleep in. The south for January to March, the middle for any month, the north for July to October. Give it three nights at least. June to October is the best time overall, with January and February close behind. An adult pays US$82.60 for every 24 hours in the park for most of the year.",
+  "answerCite": [
+    "tz-mig",
+    "tz-sbtime",
+    "tz-fees"
+  ],
+  "blocks": [
+    {
+      "type": "stats",
+      "items": [
+        [
+          "14,763 km²",
+          "size of the park"
+        ],
+        [
+          "3,000 plus",
+          "lions in the wider area"
+        ],
+        [
+          "US$82.60",
+          "adult fee for 24 hours"
+        ],
+        [
+          "7 to 9 hours",
+          "by road from Arusha"
+        ]
+      ],
+      "cite": [
+        "tz-serwiki",
+        "tz-fees",
+        "tz-drive"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Which part of the Serengeti, and when"
+    },
+    {
+      "type": "p",
+      "text": "People say \"the Serengeti\" as if it is one place. It is nearly ten times the size of the Masai Mara reserve. Book the wrong end and you can spend a day driving to the animals you came for.",
+      "cite": [
+        "tz-serwiki",
+        "ke-tz2"
+      ]
+    },
+    {
+      "type": "table",
+      "caption": "The four parts of the Serengeti",
+      "head": [
+        "Part",
+        "Best months",
+        "Why go"
+      ],
+      "rows": [
+        [
+          "South and Ndutu",
+          "January to March",
+          "The wildebeest have their calves here, and the predators follow"
+        ],
+        [
+          "Centre, around Seronera",
+          "All year",
+          "Resident animals in any month, and the most places to stay"
+        ],
+        [
+          "West, the Grumeti River",
+          "May to July",
+          "The herds pass through on their way north"
+        ],
+        [
+          "North, Kogatende and Lamai",
+          "July to October",
+          "The Mara River crossings"
+        ]
+      ],
+      "cite": [
+        "tz-mig",
+        "tz-mig2",
+        "tz-mig3"
+      ]
+    },
+    {
+      "type": "image",
+      "media": "serengeti-balloon"
+    },
+    {
+      "type": "h2",
+      "text": "Fly or drive from Arusha"
+    },
+    {
+      "type": "table",
+      "caption": "Two ways to reach the Serengeti",
+      "head": [
+        "",
+        "Fly",
+        "Drive"
+      ],
+      "rows": [
+        [
+          "Time to the centre",
+          "About 1 to 1.5 hours",
+          "7 to 9 hours"
+        ],
+        [
+          "Time to the north",
+          "About 2 hours",
+          "Another 3 to 8 hours on from the centre"
+        ],
+        [
+          "Cost",
+          "US$200 to US$450 a person, one way",
+          "Usually part of the safari price"
+        ],
+        [
+          "Luggage",
+          "15 kg in a soft bag, hand luggage included",
+          "What fits in the vehicle"
+        ]
+      ],
+      "cite": [
+        "tz-fly",
+        "tz-drive"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Most people drive in and break the trip at Karatu, near the Ngorongoro Crater. Then they fly out. You see the country once and you save the second long day.",
+      "cite": [
+        "tz-drive",
+        "tz-10day"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What the park charges"
+    },
+    {
+      "type": "table",
+      "caption": "Serengeti fees for visitors from abroad, VAT included",
+      "head": [
+        "Fee",
+        "Adult",
+        "Child aged 5 to 15"
+      ],
+      "rows": [
+        [
+          "Entry, each 24 hours",
+          "US$82.60",
+          "US$23.60"
+        ],
+        [
+          "Entry, 15 March to 15 May",
+          "US$70.80",
+          "US$23.60"
+        ],
+        [
+          "Sleeping inside the park, a night",
+          "US$70.80 from July to September, US$59 in other months",
+          "US$11.80"
+        ]
+      ],
+      "cite": [
+        "tz-fees",
+        "tz-fees2"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "So a night in a camp inside the park adds up to US$153.40 a person in fees alone in August. That is our own sum: the entry plus the bed fee. Ask if both are in your quote.",
+      "cite": [
+        "tz-fees"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Month by month"
+    },
+    {
+      "type": "months",
+      "title": "The Serengeti through the year",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Serengeti",
+          "331113333322"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "tz-sbtime"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For the herds, read [the Serengeti migration](/countries/tanzania/serengeti-migration/). For the route, read [Tanzania safari itineraries](/countries/tanzania/safari-itinerary/)."
+    },
+    {
+      "type": "lodges",
+      "title": "Serengeti places to stay on Safari Traveller",
+      "reserves": [
+        "Serengeti National Park"
+      ],
+      "more": {
+        "href": "/search/?country=Tanzania&q=Serengeti",
+        "text": "See every Serengeti listing"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much does a safari in the Serengeti cost?",
+      "a": "Budget US$350 to US$600 a person a day for a private, mid-range trip. A private three-day Serengeti and Ngorongoro trip was listed at US$1,331 a person on 29 December 2026, without international flights.",
+      "cite": [
+        "tz-cost",
+        "tz-sbtours"
+      ]
+    },
+    {
+      "q": "What are the best months for a safari in the Serengeti?",
+      "a": "June to October, and January and February. March to May is the wettest time and gets the lowest rating.",
+      "cite": [
+        "tz-sbtime"
+      ]
+    },
+    {
+      "q": "What is the top predator in the Serengeti?",
+      "a": "The lion. More than 3,000 live in the wider Serengeti, the most of anywhere in Africa. Leopard, cheetah and hyena are there too.",
+      "cite": [
+        "tz-serwiki",
+        "tz-mig3"
+      ]
+    },
+    {
+      "q": "How many days do you need in the Serengeti?",
+      "a": "Three nights in one area at the very least. Five to seven, split between two areas, if the migration is your reason for going.",
+      "cite": [
+        "tz-mig"
+      ]
+    },
+    {
+      "q": "Can you drive yourself in the Serengeti?",
+      "a": "Yes, it is allowed, with a proper 4x4 and an international driving permit. It is a very big park to get lost in. The Ngorongoro Crater is different: there you must have a licensed guide with you.",
+      "cite": [
+        "tz-self",
+        "tz-ncrules"
+      ]
+    }
+  ]
+}
