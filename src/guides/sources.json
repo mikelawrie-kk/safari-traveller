@@ -230,5 +230,53 @@
   "worldstandards-za": {
     "name": "WorldStandards: plugs, sockets and voltage in South Africa (updated 12 July 2025)",
     "url": "https://www.worldstandards.eu/electricity/plug-voltage-by-country/south-africa/"
+  },
+  "kp-top10": {
+    "name": "KrugerPark.co.za: top 10 Kruger Park self-drives",
+    "url": "https://www.krugerpark.co.za/Krugerpark_Travel_Guide-travel/explore-kruger-top-10-kruger-park-self-drives.html"
+  },
+  "biz-roads": {
+    "name": "Bizcommunity: recommended roads for spotting game in Kruger",
+    "url": "https://www.bizcommunity.com/Article/196/444/97564.html"
+  },
+  "k2k-routes": {
+    "name": "Kruger-2-Kalahari: best routes in the Kruger Park",
+    "url": "https://www.kruger-2-kalahari.com/best-routes.html"
+  },
+  "sanparks-maincamps": {
+    "name": "South African National Parks: Kruger main rest camps",
+    "url": "https://www.sanparks.org/parks/kruger/camps/main-rest-camps"
+  },
+  "sanparks-fuel": {
+    "name": "South African National Parks: petrol and diesel in Kruger",
+    "url": "https://www.sanparks.org/parks/kruger/what-to-do/facilities/petrol-diesel"
+  },
+  "sanparks-camps": {
+    "name": "South African National Parks: Kruger camps",
+    "url": "https://www.sanparks.org/parks/kruger/camps"
+  },
+  "sanparks-fuelnews": {
+    "name": "South African National Parks: media release, fuel shortage in the Kruger National Park",
+    "url": "https://www.sanparks.org/news/media-release-fuel-shortage-in-knp"
+  },
+  "sanparks-regs": {
+    "name": "South African National Parks: rules and regulations",
+    "url": "https://www.sanparks.org/travel/plan/useful-information/rules-regulations"
+  },
+  "ctt-skukuza": {
+    "name": "Climates to Travel: Skukuza climate, averages 1991 to 2020",
+    "url": "https://climatestotravel.com/climate/south-africa/skukuza"
+  },
+  "safarinow-climate": {
+    "name": "SafariNow: Kruger Park and Lowveld climate",
+    "url": "https://www.safarinow.com/cms/kruger-park-and-lowveld/irie.aspx"
+  },
+  "sanparks-tips": {
+    "name": "South African National Parks: Kruger visitor tips",
+    "url": "https://www.sanparks.org/parks/kruger/useful-information/visitor-tips"
+  },
+  "sb-7day": {
+    "name": "SafariBookings: 7-day South Africa safari tours (read 29 December 2026)",
+    "url": "https://www.safaribookings.com/tours/south-africa/7-day"
   }
 }

@@ -1,178 +1,186 @@
 {
- "checked": "2026-12-27",
- "order": 6,
- "hero": "dam-at-dusk",
- "keyword": "best time to visit south africa for safari",
- "title": "Best time for a South Africa safari: month by month",
- "h1": "Best time for a South Africa safari, month by month",
- "description": "A month-by-month guide to a South Africa safari: game viewing in Kruger rated for every month, the busy and quiet seasons, and when to add Cape Town or the Eastern Cape.",
- "card": "Every month rated, with the busy and quiet seasons.",
- "answer": "The best time for a safari in South Africa is May to September, the dry winter. The bush thins out, animals gather at water, the weather is dry and sunny, and early mornings are cold. December to February is the weakest time in Kruger: hot, humid and busy.",
- "answerCite": [
-  "sb-besttime"
- ],
- "blocks": [
-  {
-   "type": "months",
-   "title": "Game viewing in the Kruger National Park, month by month",
-   "legend": {
-    "1": "Fair",
-    "2": "Good",
-    "3": "Excellent"
-   },
-   "rows": [
-    [
-     "Game viewing",
-     "112233333221"
-    ]
-   ],
-   "note": "Ratings as published by SafariBookings.",
-   "cite": [
+  "checked": "2026-12-27",
+  "order": 6,
+  "hero": "dam-at-dusk",
+  "keyword": "best time to visit south africa for safari",
+  "title": "Best time for a South Africa safari: month by month",
+  "h1": "Best time for a South Africa safari, month by month",
+  "description": "A month-by-month guide to a South Africa safari: game viewing in Kruger rated for every month, the busy and quiet seasons, and when to add Cape Town or the Eastern Cape.",
+  "card": "Every month rated, with the busy and quiet seasons.",
+  "answer": "The best time for a safari in South Africa is May to September, the dry winter. The bush thins out, animals gather at water, the weather is dry and sunny, and early mornings are cold. December to February is the weakest time in Kruger: hot, humid and busy.",
+  "answerCite": [
     "sb-besttime"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "What each part of the year is like"
-  },
-  {
-   "type": "table",
-   "caption": "Kruger through the year",
-   "head": [
-    "Months",
-    "Rating",
-    "What to expect"
-   ],
-   "rows": [
-    [
-     "December to February",
-     "Fair",
-     "Wet season: hot and humid in the middle of the day, and busy"
-    ],
-    [
-     "March and April",
-     "Good",
-     "Green scenery, many baby animals, excellent birding"
-    ],
-    [
-     "May to September",
-     "Excellent",
-     "Dry and sunny, thin bush, animals at water, cold early mornings; September mornings are milder"
-    ],
-    [
-     "October and November",
-     "Good",
-     "Game viewing weaker than in the dry season; main camps get busier as the rains begin"
-    ]
-   ],
-   "cite": [
-    "sb-besttime"
-   ]
-  },
-  {
-   "type": "image",
-   "media": "dam-at-dusk",
-   "caption": "A dam at dusk. Photo from the Safari Traveller library, taken in the Greater Kruger."
-  },
-  {
-   "type": "h2",
-   "text": "Busy and quiet seasons"
-  },
-  {
-   "type": "list",
-   "ordered": false,
-   "items": [
+  ],
+  "blocks": [
     {
-     "t": "High season:",
-     "d": "December to January and July to August, most of all in the school holidays."
+      "type": "months",
+      "title": "Game viewing in the Kruger National Park, month by month",
+      "legend": {
+        "1": "Fair",
+        "2": "Good",
+        "3": "Excellent"
+      },
+      "rows": [
+        [
+          "Game viewing",
+          "112233333221"
+        ]
+      ],
+      "note": "Ratings as published by SafariBookings.",
+      "cite": [
+        "sb-besttime"
+      ]
     },
     {
-     "t": "Low season:",
-     "d": "April to mid-June and September to November, apart from the October school holidays."
+      "type": "h2",
+      "text": "What each part of the year is like"
     },
     {
-     "t": "Crowds:",
-     "d": "Avoid South African school holidays and long weekends. The crowding is worst south of the Sabie River."
+      "type": "table",
+      "caption": "Kruger through the year",
+      "head": [
+        "Months",
+        "Rating",
+        "What to expect"
+      ],
+      "rows": [
+        [
+          "December to February",
+          "Fair",
+          "Wet season: hot and humid in the middle of the day, and busy"
+        ],
+        [
+          "March and April",
+          "Good",
+          "Green scenery, many baby animals, excellent birding"
+        ],
+        [
+          "May to September",
+          "Excellent",
+          "Dry and sunny, thin bush, animals at water, cold early mornings; September mornings are milder"
+        ],
+        [
+          "October and November",
+          "Good",
+          "Game viewing weaker than in the dry season; main camps get busier as the rains begin"
+        ]
+      ],
+      "cite": [
+        "sb-besttime"
+      ]
     },
     {
-     "t": "Prices:",
-     "d": "Across Southern Africa prices rise from about May or June to October."
+      "type": "image",
+      "media": "dam-at-dusk",
+      "caption": "A dam at dusk. Photo from the Safari Traveller library, taken in the Greater Kruger."
+    },
+    {
+      "type": "h2",
+      "text": "Busy and quiet seasons"
+    },
+    {
+      "type": "list",
+      "ordered": false,
+      "items": [
+        {
+          "t": "High season:",
+          "d": "December to January and July to August, most of all in the school holidays."
+        },
+        {
+          "t": "Low season:",
+          "d": "April to mid-June and September to November, apart from the October school holidays."
+        },
+        {
+          "t": "Crowds:",
+          "d": "Avoid South African school holidays and long weekends. The crowding is worst south of the Sabie River."
+        },
+        {
+          "t": "Prices:",
+          "d": "Across Southern Africa prices rise from about May or June to October."
+        }
+      ],
+      "cite": [
+        "sb-besttime",
+        "lp"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Other parts of the country run on a different calendar"
+    },
+    {
+      "type": "table",
+      "head": [
+        "Area",
+        "Best months",
+        "Why"
+      ],
+      "rows": [
+        [
+          "Kruger and the reserves beside it",
+          "May to September",
+          "Dry winter, best game viewing"
+        ],
+        [
+          "KwaZulu-Natal reserves",
+          "May to September",
+          "The dry months"
+        ],
+        [
+          "Eastern Cape reserves",
+          "October to March",
+          "The best weather"
+        ],
+        [
+          "Cape Town and the beaches",
+          "November to March",
+          "Beach season"
+        ]
+      ],
+      "cite": [
+        "sb-besttime",
+        "audley",
+        "sb-tours"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The bush and the beach peak at opposite ends of the year. If you want both, go in April to May or September to October. See [how to combine a safari with Cape Town](/countries/south-africa/safari-and-cape-town/). Malaria season in the north-east runs from September to May; see [malaria-free safari reserves](/countries/south-africa/malaria-free-safari/).",
+      "cite": [
+        "mba",
+        "govza"
+      ]
     }
-   ],
-   "cite": [
-    "sb-besttime",
-    "lp"
-   ]
-  },
-  {
-   "type": "h2",
-   "text": "Other parts of the country run on a different calendar"
-  },
-  {
-   "type": "table",
-   "head": [
-    "Area",
-    "Best months",
-    "Why"
-   ],
-   "rows": [
-    [
-     "Kruger and the reserves beside it",
-     "May to September",
-     "Dry winter, best game viewing"
-    ],
-    [
-     "KwaZulu-Natal reserves",
-     "May to September",
-     "The dry months"
-    ],
-    [
-     "Eastern Cape reserves",
-     "October to March",
-     "The best weather"
-    ],
-    [
-     "Cape Town and the beaches",
-     "November to March",
-     "Beach season"
-    ]
-   ],
-   "cite": [
-    "sb-besttime",
-    "audley",
-    "sb-tours"
-   ]
-  },
-  {
-   "type": "p",
-   "text": "The bush and the beach peak at opposite ends of the year. If you want both, go in April to May or September to October. See [how to combine a safari with Cape Town](/countries/south-africa/safari-and-cape-town/). Malaria season in the north-east runs from September to May; see [malaria-free safari reserves](/countries/south-africa/malaria-free-safari/).",
-   "cite": [
-    "mba",
-    "govza"
-   ]
-  }
- ],
- "faq": [
-  {
-   "q": "What is the best month for a safari in South Africa?",
-   "a": "Any month from May to September. September is especially pleasant because the mornings are milder than in midwinter.",
-   "cite": [
-    "sb-besttime"
-   ]
-  },
-  {
-   "q": "What is the worst time to visit Kruger?",
-   "a": "December to February, which is hot and humid, with high crowds.",
-   "cite": [
-    "sb-besttime"
-   ]
-  },
-  {
-   "q": "Is the wet season worth it?",
-   "a": "For some travellers, yes. March and April bring green scenery, baby animals and excellent birding.",
-   "cite": [
-    "sb-besttime"
-   ]
-  }
- ]
+  ],
+  "faq": [
+    {
+      "q": "What is the best month for a safari in South Africa?",
+      "a": "Any month from May to September. September is especially pleasant because the mornings are milder than in midwinter.",
+      "cite": [
+        "sb-besttime"
+      ]
+    },
+    {
+      "q": "What is the worst time to visit Kruger?",
+      "a": "December to February, which is hot and humid, with high crowds.",
+      "cite": [
+        "sb-besttime"
+      ]
+    },
+    {
+      "q": "Is the wet season worth it?",
+      "a": "For some travellers, yes. March and April bring green scenery, baby animals and excellent birding.",
+      "cite": [
+        "sb-besttime"
+      ]
+    },
+    {
+      "q": "How hot and how cold does Kruger get?",
+      "a": "At Skukuza the average temperature is 26.9Â°C in February, the warmest month, and 16.6Â°C in June and July, the coldest. Those are averages across day and night: one guide gives midwinter figures of about 23Â°C by day and 6Â°C at night, which is why the early drive needs a jacket.",
+      "cite": [
+        "ctt-skukuza",
+        "safarinow-climate"
+      ]
+    }
+  ]
 }

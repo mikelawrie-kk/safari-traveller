@@ -125,6 +125,49 @@
       ]
     },
     {
+      "type": "h2",
+      "text": "Three roads to start with"
+    },
+    {
+      "type": "table",
+      "caption": "Roads that published Kruger guides recommend most often",
+      "head": [
+        "Road",
+        "Length",
+        "What the guides say"
+      ],
+      "rows": [
+        [
+          "H4-1, Skukuza to Lower Sabie",
+          "46 km",
+          "Tar, along the Sabie River. Perhaps the busiest road in the park, and popular with good reason"
+        ],
+        [
+          "H1-2 and H1-3, Skukuza to Satara",
+          "93 km",
+          "Tar, climbing out of the Sabie River basin into the central grasslands. Rated the best chance of seeing lion. Allow at least five hours, with a stop at Tshokwane"
+        ],
+        [
+          "S28, in the far south",
+          "24 km",
+          "Gravel. Short enough for an early-morning drive with breakfast at the end"
+        ]
+      ],
+      "note": "Lengths as published; other sources give 43 to 45 km for the H4-1.",
+      "cite": [
+        "kp-top10",
+        "biz-roads",
+        "k2k-routes"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "No road comes with a promise of a sighting. Pick one and drive it slowly: the park's own advice is not to try to cover too great a distance.",
+      "cite": [
+        "sanparks-tips"
+      ]
+    },
+    {
       "type": "image",
       "media": "giraffe-road",
       "caption": "A giraffe on a bush road. Photo from the Safari Traveller library, taken in the Greater Kruger."
@@ -216,6 +259,24 @@
         "tb-selfdrive",
         "sb-besttime",
         "lp"
+      ]
+    },
+    {
+      "q": "What are the best self-drive routes in Kruger?",
+      "a": "The two named most often are the H4-1 from Skukuza to Lower Sabie, 46 km along the Sabie River, and the H1-2 and H1-3 from Skukuza to Satara, 93 km, rated the best chance of seeing lion. Allow at least five hours for the second.",
+      "cite": [
+        "kp-top10",
+        "biz-roads"
+      ]
+    },
+    {
+      "q": "Is there fuel inside Kruger?",
+      "a": "Yes. All the main rest camps have a petrol station, a shop and a restaurant or cafeteria, and the fuel stations take cards or cash. The small bushveld camps have no shop or restaurant. Camps have run out of fuel before, so fill up when you can.",
+      "cite": [
+        "sanparks-maincamps",
+        "sanparks-fuel",
+        "sanparks-camps",
+        "sanparks-fuelnews"
       ]
     }
   ]
