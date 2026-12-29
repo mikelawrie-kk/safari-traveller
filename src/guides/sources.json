@@ -278,5 +278,13 @@
   "sb-7day": {
     "name": "SafariBookings: 7-day South Africa safari tours (read 29 December 2026)",
     "url": "https://www.safaribookings.com/tours/south-africa/7-day"
+  },
+  "govza-school": {
+    "name": "South African Government: school calendar, 2027 terms for public schools",
+    "url": "https://www.gov.za/about-sa/school-calendar"
+  },
+  "go2africa-parks": {
+    "name": "Go2Africa: best national parks and reserves in South Africa",
+    "url": "https://www.go2africa.com/african-travel-blog/best-national-parks-and-reserves-in-south-africa"
   }
 }
