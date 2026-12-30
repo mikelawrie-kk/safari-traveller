@@ -22,6 +22,20 @@ for (const c of site.countries) { const root = path.join(dist, 'countries', c.sl
     for (const slug of new Set([...html.matchAll(/\/media\/([a-z0-9-]+)-(?:1920|900)\.webp/g)].map((m) => m[1]))) { shots++; const m = photos[slug];
       if (m ? !m.countries.includes(c.slug) : !(ownPhotos.has(slug) && c.slug === 'south-africa')) { console.log(`FAIL photo "${slug}" was not taken in ${c.name}: ${rel}`); fail++; }
       if (m && html.includes(`/media/${slug}-1920.webp" alt`) && !html.includes(m.page.replaceAll('&', '&#38;')) && !html.includes(m.page) && !html.includes(m.page.replaceAll("'", '&#39;'))) { console.log(`FAIL photo "${slug}" has no credit: ${rel}`); fail++; } } } }
+// Search and AI rules, added 30 December 2026: what every page open to search must carry
+const seen = {}; let open = 0; const guideText = (c, s) => fs.readFileSync(new URL(`../src/guides/spokes/${c}/${s}.json`, import.meta.url), 'utf8');
+for (const p of pages) { const html = fs.readFileSync(p, 'utf8'); const rel = p.replace(dist, '/').replaceAll('\\', '/'); const say = (t) => { console.log('FAIL', t + ':', rel); fail++; };
+  for (const m of html.matchAll(/srcset="([^"]+)"/g)) for (const u of m[1].split(',').map((x) => x.trim().split(' ')[0])) if (!exists(u)) say('missing photo ' + u);
+  if (/content="noindex/.test(html) || rel.endsWith('404.html')) continue; open++;
+  const title = html.match(/<title>([^<]*)/)[1]; const desc = html.match(/name="description" content="([^"]*)/)[1].replace(/&#?\w+;/g, '-');
+  if (!html.includes('max-image-preview:large')) say('no permission for large photos in results'); if (desc.length > 172) say(`description ${desc.length} characters`);
+  if ((html.match(/<h1/g) || []).length !== 1) say('needs exactly one h1'); if (seen[title]) say('same title as ' + seen[title]); seen[title] = rel;
+  const og = html.match(/og:image" content="https:\/\/safari-traveller\.com(\/[^"]*)/)?.[1]; if (og && !exists(og)) say('share picture missing ' + og);
+  for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) try { JSON.parse(m[1]); } catch { say('structured data does not parse'); }
+  if (/^\/countries\/./.test(rel.replace('/index.html', '/').slice(0, -1)) && !html.includes('/share/')) say('guide without a share picture'); }
+const pg = JSON.parse(fs.readFileSync(new URL('../settings/park-guides.json', import.meta.url))); for (const [c, parks] of Object.entries(pg)) if (c !== 'note') for (const [r, gs] of Object.entries(parks)) for (const g of gs) { const word = r.split(' ')[0].replace('Hluhluwe-iMfolozi', 'Hluhluwe'); if (!guideText(c, g).includes(word)) { console.log(`FAIL park-guides: ${g} never mentions ${r}`); fail++; } }
+if (!fs.existsSync(path.join(dist, '_headers')) || !fs.readFileSync(path.join(dist, '_headers'), 'utf8').includes('pages.dev/*')) { console.log('FAIL the staging address is not kept out of search engines'); fail++; }
+console.log(`search rules: ${open} pages open to search checked`);
 console.log(`photos: ${shots} uses on country pages checked for the right country and a credit`);
 console.log(`indexing: ${idx} listing pages open to search engines, ${hid} hidden`);
 console.log(`${pages.length} pages checked, ${fail} problem(s)`); process.exit(fail ? 1 : 0);

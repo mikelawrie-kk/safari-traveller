@@ -106,7 +106,7 @@ textarea{min-height:120px}
 .foot h2{font:600 .78rem var(--label);letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:.9em} .foot ul{list-style:none;margin:0;padding:0} .foot li{margin:0;padding:.22em 0;break-inside:avoid} .foot ul.split2{columns:2;column-gap:32px} .foot p{margin:0 0 .9em}
 .foot a{color:var(--ivory);text-decoration:none} .foot a:hover{text-decoration:underline} .foot img{height:46px;width:auto;margin-bottom:14px}
 .foot .legal{border-top:1px solid var(--lead-3);margin-top:28px;padding-top:16px;font-size:.85rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.wa{position:fixed;right:16px;bottom:16px;z-index:50;background:#1f8f4e;color:#fff;border-radius:999px;padding:.75rem 1.1rem;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)} .wa:hover{background:#17703d;color:#fff}
+.wa{position:fixed;right:16px;bottom:16px;z-index:50;background:#17703d;color:#fff;border-radius:999px;padding:.75rem 1.1rem;font-weight:600;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25)} .wa:hover{background:#115a30;color:#fff}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .pic img{transition:none}}
 
 /* Country guide */
@@ -167,3 +167,8 @@ textarea{min-height:120px}
 .creditlist{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:22px 16px} .creditlist li{margin:0;font-size:.92rem;line-height:1.45} .creditlist img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);display:block;margin-bottom:8px} .creditlist b,.creditlist span{display:block}
 .spokes img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .credit:not(.over){display:block;margin-top:2px}
+
+.reading{margin:28px 0} .reading ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--sand)} .reading li{padding:12px 0;border-bottom:1px solid var(--sand)} .reading a{font-weight:600} .reading span{display:block;font-size:.93rem;color:var(--stone)}
+.enq .small{font-size:.86rem;margin:4px 0 0}
+.scroll{overflow-x:auto} .scroll .gtable{min-width:720px}
+.parks{columns:2;column-gap:36px;list-style:none;padding:0;margin:14px 0} .parks li{break-inside:avoid;padding:.3em 0} .parks small{color:var(--stone)} @media (max-width:700px){.parks{columns:1}}

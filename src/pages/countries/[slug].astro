@@ -1,5 +1,5 @@
 ---
-import { person } from '../../data/author.js';
+import { author, publisher, crumbs } from '../../data/org.js';
 import { plain } from '../../data/rich.js';
 import Base from '../../layouts/Base.astro';
 import Card from '../../components/Card.astro';
@@ -27,10 +27,10 @@ const spokes = Object.entries(spokeFiles).filter(([p]) => p.split('/').at(-2) ==
 const pageTitle = g?.title || `Safari lodges and guides in ${c.name}`;
 const pageDesc = g?.description || `Five featured safari lodges and the leading safari guides in ${c.name}, plus ${rest.length} more listings. Send one enquiry and we help you choose.`;
 const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Safari lodges and guides in ${c.name}`, url: `${settings.siteUrl}/countries/${c.slug}/`, mainEntity: { '@type': 'ItemList', itemListElement: lodges.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${settings.siteUrl}/lodges/${p.slug}/` })) } };
-const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schema, '@context': undefined, name: g.h1, description: g.description, dateModified: g.checked, author: person, primaryImageOfPage: imageObject(img) }, { '@type': 'FAQPage', mainEntity: g.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: plain(x.a) } })) }] } : schema;
+const fullSchema = g ? { '@context': 'https://schema.org', '@graph': [{ ...schema, '@context': undefined, name: g.h1, description: g.description, dateModified: g.checked, author, publisher, primaryImageOfPage: imageObject(img) }, crumbs([['Countries', '/countries/'], [g.h1, `/countries/${c.slug}/`]]), { '@type': 'FAQPage', mainEntity: g.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: plain(x.a) } })) }] } : schema;
 ---
-<Base title={pageTitle} description={pageDesc} image={`/media/${img}-1920.webp`} schema={fullSchema}>
-<section class="hero small place"><img style={focus(img)} src={`/media/${img}-1920.webp`} alt={media[img]?.alt || ''} width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay{c.guideCount > 0 ? ` and ${c.guideCount} guides` : ''}. Start with the five we would look at first.</p></div><PhotoCredit slug={img} over /></section>
+<Base title={pageTitle} description={pageDesc} image={`/media/${img}-1920.webp`} schema={fullSchema} article={!!g} modified={g?.checked}>
+<section class="hero small place"><img style={focus(img)} src={`/media/${img}-1920.webp`} alt={media[img]?.alt || ''} srcset={`/media/${img}-900.webp 900w, /media/${img}-1920.webp 1920w`} sizes="100vw" fetchpriority="high" width="1920" height="1280" /><div class="wrap"><h1>{g?.h1 || `Safari lodges and guides in ${c.name}`}</h1><p class="lead">{c.lodgeCount} places to stay{c.guideCount > 0 ? ` and ${c.guideCount} guides` : ''}. Start with the five we would look at first.</p></div><PhotoCredit slug={img} over /></section>
 {g && <CountryGuide g={g} c={c} part="top" />}
 <section class="sec"><div class="wrap">
   <h2>Five featured lodges in {c.name}</h2>

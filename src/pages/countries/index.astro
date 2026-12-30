@@ -1,10 +1,40 @@
 ---
+// The page that joins the nine country guides: a comparison, which country suits which trip, and questions that cross borders.
 import Base from '../../layouts/Base.astro';
-import { countries, countryImage, media } from '../../data/index.js';
+import Byline from '../../components/Byline.astro';
+import Rich from '../../components/Rich.astro';
+import hub from '../../guides/hub.json';
+import { plain } from '../../data/rich.js';
+import { countries, countryImage, media, settings, focus } from '../../data/index.js';
+import { fact, pillars, spokes, spokeHref } from '../../data/guides.js';
+import { author, publisher, crumbs } from '../../data/org.js';
+const checked = new Date(hub.checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const rows = countries.map((c) => ({ c, best: fact(c.slug, /^Best months/), cost: fact(c.slug, /^What it costs/), malaria: fact(c.slug, /^Malaria$/) }));
+const url = `${settings.siteUrl}/countries/`;
+const schema = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'CollectionPage', name: 'African safari countries compared', url, dateModified: hub.checked, author, publisher, mainEntity: { '@type': 'ItemList', numberOfItems: countries.length, itemListElement: countries.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: pillars[c.slug]?.h1 || c.name, url: `${settings.siteUrl}/countries/${c.slug}/` })) } },
+  crumbs([['Home', '/'], ['Safari countries', '/countries/']]),
+  { '@type': 'FAQPage', mainEntity: hub.faq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: plain(x.a) } })) } ] };
 ---
-<Base title="Safari countries" description={`Safari lodges and guides by country: ${countries.map((c) => c.name).join(', ')}.`}>
-<section class="sec"><div class="wrap">
-  <h1>Safari countries</h1><p class="sub">Each country page shows five featured lodges, five featured guides and every other listing we hold.</p>
-  <div class="grid">{countries.map((c) => <a class="cat" href={`/countries/${c.slug}/`}><img src={`/media/${countryImage[c.slug]}-900.webp`} alt={media[countryImage[c.slug]]?.alt} loading="lazy" width="900" height="675" /><span class="t">{c.name}<small>{c.lodgeCount} places to stay{c.guideCount > 0 ? `, ${c.guideCount} guides` : ''}</small></span></a>)}</div>
+<Base title="Best African safari countries compared" description="Nine African safari countries side by side: best months, what a safari costs and malaria, with the country that suits each kind of trip." image="/media/lion-male-1920.webp" schema={schema} modified={hub.checked}>
+<section class="sec guide"><div class="wrap">
+  <h1>African safari countries compared</h1>
+  <p class="answer">{hub.answer}</p>
+  <Byline />
+  <p class="checked">Facts checked on {checked}. The figures come from the country guides, where every source is listed.</p>
+  <div class="gsec"><h2>Nine safari countries side by side</h2>
+    <div class="scroll"><table class="gtable"><caption>Best months, cost and malaria by country</caption><thead><tr><th scope="col">Country</th><th scope="col">Best months</th><th scope="col">What it costs</th><th scope="col">Malaria</th></tr></thead>
+    <tbody>{rows.map((r) => <tr><th scope="row"><a href={`/countries/${r.c.slug}/`}>{r.c.name}</a></th><td>{r.best}</td><td>{r.cost}</td><td>{r.malaria || 'See the guide'}</td></tr>)}</tbody></table></div>
+  </div>
+  <div class="gsec"><h2>Which country for which trip</h2>
+    <ol class="glist plain">{hub.choose.map(([want, where, why, links]) => <li><b>{want}: {where}</b><span>{why} {links.map(([t, h], i) => <>{i > 0 && ' · '}<a href={h}>{t}</a></>)}</span></li>)}</ol>
+  </div>
+</div></section>
+<section class="sec tint"><div class="wrap"><h2>Open a country guide</h2>
+  <div class="grid">{countries.map((c) => <a class="cat" href={`/countries/${c.slug}/`}><img style={focus(countryImage[c.slug])} src={`/media/${countryImage[c.slug]}-900.webp`} alt={media[countryImage[c.slug]]?.alt} loading="lazy" width="900" height="675" /><span class="t">{c.name}<small>{c.lodgeCount} places to stay{c.guideCount > 0 ? `, ${c.guideCount} guides` : ''}</small></span></a>)}</div>
+</div></section>
+<section class="sec guide"><div class="wrap">
+  <div class="gsec"><h2>Every planning guide, by country</h2>{countries.map((c) => <div><h3>{c.name}</h3><ul class="parks">{spokes.filter((s) => s.country === c.slug).map((s) => <li><a href={spokeHref(s)}>{s.h1}</a></li>)}</ul></div>)}</div>
+  <div class="gsec"><h2>Questions people ask about safaris in Africa</h2>{hub.faq.map((f) => <div class="qa"><h3>{f.q}</h3><p><Rich text={f.a} /></p></div>)}</div>
 </div></section>
 </Base>

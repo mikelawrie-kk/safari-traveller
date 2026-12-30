@@ -14,6 +14,8 @@ const { subject = 'Plan my safari', propertyId = '', propertySlug = '', button =
   </div>
   <div><label for={`g-${propertySlug}`}>Guests</label><select id={`g-${propertySlug}`} name="guests">{Array.from({ length: 12 }, (_, i) => <option value={i + 1} selected={i === 1}>{i + 1}</option>)}</select></div>
   <div><label for={`m-${propertySlug}`}>What would you like to know?</label><textarea id={`m-${propertySlug}`} name="message"></textarea></div>
+  <div><label for={`h-${propertySlug}`}>How did you find us? (optional)</label><select id={`h-${propertySlug}`} name="heard"><option value="">Choose one</option>{['Google or another search engine', 'ChatGPT or another AI assistant', 'Facebook or Instagram', 'YouTube or TikTok', 'A podcast', 'A friend', 'A lodge or guide', 'Somewhere else'].map((x) => <option value={x}>{x}</option>)}</select></div>
   <button class="btn" type="submit">{button}</button>
+  <p class="small">We use your details to answer you and nothing else. <a href="/privacy/">Privacy</a>.</p>
   <p class="msg" role="status" aria-live="polite"></p>
 </form>

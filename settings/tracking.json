@@ -1,0 +1,6 @@
+{
+ "note": "Empty means nothing is loaded. cloudflareAnalytics is the token of Cloudflare Web Analytics, which sets no cookies. google and bing are the ownership codes for Search Console and Bing Webmaster Tools.",
+ "cloudflareAnalytics": "",
+ "google": "",
+ "bing": ""
+}

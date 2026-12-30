@@ -1,0 +1,176 @@
+{
+ "note": "Words of /countries/. Every figure here is repeated from a country guide, where its source is listed. Change it there first.",
+ "checked": "2026-12-29",
+ "answer": "No single country has the best safari: it depends on what you want to see. South Africa is the one to drive yourself, Kenya and Tanzania have the Great Migration, Botswana has the Okavango Delta, Uganda and Rwanda have the gorillas, Zambia is known for walking, and Namibia for desert. June and July are among the best months in all nine. Costs run from under US$100 a day for two people camping in Kruger to about US$3,000 a person a night in the Okavango Delta.",
+ "choose": [
+  [
+   "A first safari, or driving yourself",
+   "South Africa and Namibia",
+   "You can book your own camps in Kruger, and Namibia is a road trip by design.",
+   [
+    [
+     "Driving yourself in Kruger",
+     "/countries/south-africa/kruger-self-drive-safari/"
+    ],
+    [
+     "Driving yourself in Namibia",
+     "/countries/namibia/self-drive-safari/"
+    ]
+   ]
+  ],
+  [
+   "The Great Migration",
+   "Tanzania and Kenya",
+   "Calves in the southern Serengeti around February, and the Mara River crossings from about July to October.",
+   [
+    [
+     "The migration in the Serengeti",
+     "/countries/tanzania/serengeti-migration/"
+    ],
+    [
+     "The migration in Kenya",
+     "/countries/kenya/great-migration/"
+    ],
+    [
+     "Kenya or Tanzania",
+     "/countries/kenya/kenya-vs-tanzania/"
+    ]
+   ]
+  ],
+  [
+   "Gorillas and chimpanzees",
+   "Uganda and Rwanda",
+   "The permit is US$800 in Uganda and US$1,500 in Rwanda, less in the quiet months. Read the travel warnings first.",
+   [
+    [
+     "Uganda or Rwanda for gorillas",
+     "/countries/uganda/uganda-or-rwanda-gorillas/"
+    ],
+    [
+     "Chimpanzee trekking",
+     "/countries/uganda/chimpanzee-trekking/"
+    ]
+   ]
+  ],
+  [
+   "Water: canoes, boats and islands",
+   "Botswana, and Zambia on the Zambezi",
+   "The Okavango Delta is at its best from July to October.",
+   [
+    [
+     "The Okavango Delta",
+     "/countries/botswana/okavango-delta-safari/"
+    ],
+    [
+     "The Lower Zambezi",
+     "/countries/zambia/lower-zambezi/"
+    ]
+   ]
+  ],
+  [
+   "Walking in the bush",
+   "Zambia",
+   "With a guide and an armed scout, from camp to camp in the South Luangwa.",
+   [
+    [
+     "How a walking safari works",
+     "/countries/zambia/walking-safari/"
+    ],
+    [
+     "South Luangwa",
+     "/countries/zambia/south-luangwa/"
+    ]
+   ]
+  ],
+  [
+   "No malaria",
+   "Parts of South Africa",
+   "Madikwe and Pilanesberg are both Big Five and both free of malaria.",
+   [
+    [
+     "Malaria-free safaris",
+     "/countries/south-africa/malaria-free-safari/"
+    ]
+   ]
+  ],
+  [
+   "Desert and dunes",
+   "Namibia",
+   "Sossusvlei, Damaraland and the Skeleton Coast, with Etosha for the animals.",
+   [
+    [
+     "Sossusvlei",
+     "/countries/namibia/sossusvlei/"
+    ],
+    [
+     "Etosha",
+     "/countries/namibia/etosha-national-park/"
+    ]
+   ]
+  ],
+  [
+   "A safari and Victoria Falls",
+   "Zimbabwe, Zambia or Botswana",
+   "The falls sit between Zimbabwe and Zambia, and Chobe in Botswana is a day trip away.",
+   [
+    [
+     "Victoria Falls from Zimbabwe",
+     "/countries/zimbabwe/victoria-falls/"
+    ],
+    [
+     "Victoria Falls from Zambia",
+     "/countries/zambia/victoria-falls/"
+    ],
+    [
+     "Victoria Falls and Botswana",
+     "/countries/botswana/victoria-falls-and-botswana/"
+    ]
+   ]
+  ],
+  [
+   "A safari and a beach",
+   "Kenya or Tanzania",
+   "The Kenyan coast or Zanzibar, both a short flight from the parks.",
+   [
+    [
+     "Kenya: safari and beach",
+     "/countries/kenya/safari-and-beach/"
+    ],
+    [
+     "Tanzania: safari and Zanzibar",
+     "/countries/tanzania/safari-and-zanzibar/"
+    ]
+   ]
+  ]
+ ],
+ "faq": [
+  {
+   "q": "Which African country has the best safaris?",
+   "a": "There is no single best one. For driving yourself and a first trip, look at [South Africa](/countries/south-africa/). For the Great Migration, [Tanzania](/countries/tanzania/) or [Kenya](/countries/kenya/). For water and boats, [Botswana](/countries/botswana/). For gorillas, [Uganda](/countries/uganda/) or [Rwanda](/countries/rwanda/). For walking, [Zambia](/countries/zambia/)."
+  },
+  {
+   "q": "What are the top three safari destinations in Africa?",
+   "a": "The three parks we would put first for a first trip are the [Kruger National Park](/countries/south-africa/kruger-self-drive-safari/) in South Africa, the [Serengeti](/countries/tanzania/serengeti-safari/) in Tanzania and the [Masai Mara](/countries/kenya/masai-mara-safari/) in Kenya. That is our choice, not a ranking anyone has measured."
+  },
+  {
+   "q": "How much does a 7 day African safari cost?",
+   "a": "Before flights, count on about US$1,400 a person for a simple week in Kenya or a camping week in Botswana, at about US$200 a day. A private, mid-range week in Tanzania comes to about US$2,450 to US$4,200. A week in Rwanda starts at about US$3,570, mostly because of the gorilla permit. Fly-in camps in Botswana and Zimbabwe cost from about US$650 to US$3,000 a night."
+  },
+  {
+   "q": "What is the cheapest country for a safari?",
+   "a": "South Africa, if you drive yourself: two people camping in Kruger can do it for under US$100 a day. Our [budget safari guide](/countries/south-africa/budget-safari/) shows how."
+  },
+  {
+   "q": "What is the best month for an African safari?",
+   "a": "July and August are inside the best months of eight of the nine countries, because it is dry, the grass is short and animals come to water. Uganda is the exception: there it is January, February, June and July."
+  },
+  {
+   "q": "Which safari countries have no malaria?",
+   "a": "None of the nine is free of it everywhere. In South Africa you can stay in reserves with no malaria, such as [Madikwe and Pilanesberg](/countries/south-africa/malaria-free-safari/). In the others most safari areas carry a risk, so ask your doctor about tablets before you go."
+  },
+  {
+   "q": "Which safari countries have travel warnings now?",
+   "a": "When we checked on 29 December 2026, the United States told its citizens not to travel to Uganda (level 4) and to reconsider travel to Rwanda (level 3). The British advice differs. Our [Uganda](/countries/uganda/) and [Rwanda](/countries/rwanda/) guides start with this. Read your own government’s page before you pay for anything."
+  }
+ ]
+}

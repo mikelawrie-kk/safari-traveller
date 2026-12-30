@@ -1,0 +1,30 @@
+---
+// Every park and reserve we list places to stay in, by country. Links to the guide for a park where there is one.
+import Base from '../../layouts/Base.astro';
+import Card from '../../components/Card.astro';
+import { countries, listings, bySlug, settings } from '../../data/index.js';
+import { parkGuidesFor, spokeHref } from '../../data/guides.js';
+import { publisher, crumbs } from '../../data/org.js';
+const all = listings.filter((p) => p.kind === 'lodge');
+const groups = countries.map((c) => { const here = all.filter((p) => p.country === c.name); const by = {}; for (const p of here) if (p.reserve) by[p.reserve] = (by[p.reserve] || 0) + 1; return { c, n: here.length, parks: Object.entries(by).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])), feat: c.lodges.map((s) => bySlug[s]).filter(Boolean) }; });
+const parkCount = groups.reduce((n, g) => n + g.parks.length, 0);
+const find = (c, r) => `/search/?kind=lodge&country=${encodeURIComponent(c.name)}&q=${encodeURIComponent(r.replace(/ (Private |Game |Nature |National )+(Reserve|Park)$/, ''))}`;
+const schema = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'CollectionPage', name: 'Safari lodges in Africa by country and park', url: `${settings.siteUrl}/lodges/`, publisher, mainEntity: { '@type': 'ItemList', itemListElement: groups.flatMap((g) => g.feat).map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.name, url: `${settings.siteUrl}/lodges/${p.slug}/` })) } },
+  crumbs([['Home', '/'], ['Safari lodges', '/lodges/']]) ] };
+---
+<Base title="Safari lodges in Africa by country and park" description={`${all.length} safari lodges, camps and hotels in ${countries.length} African countries, listed by park and reserve, with the guide to each park. Free to use.`} image="/media/lion-male-1920.webp" schema={schema}>
+<section class="sec"><div class="wrap">
+  <h1>Safari lodges by country and park</h1>
+  <p class="sub">We list {all.length} places to stay in {countries.length} countries and {parkCount} parks and reserves. Start with the park: it decides what you see, what you pay and how you get there. Then choose the lodge.</p>
+  <p><a class="btn ghost" href="/search/?kind=lodge">Search all lodges</a> <a class="btn ghost" href="/map/">See them on the map</a></p>
+  <p>{countries.map((c, i) => <>{i > 0 && ' · '}<a href={`#${c.slug}`}>{c.name}</a></>)}</p>
+</div></section>
+{groups.map((g, i) => <section class={`sec ${i % 2 ? '' : 'tint'}`} id={g.c.slug}><div class="wrap">
+  <h2>{g.c.name}: {g.n} places to stay</h2>
+  <ul class="parks">{g.parks.map(([r, n]) => { const guide = parkGuidesFor(g.c.slug, r)[0]; return <li><a href={find(g.c, r)}>{r}</a> <small>{n} {n === 1 ? 'place' : 'places'}</small>{guide && <> · <a href={spokeHref(guide)}>{guide.h1}</a></>}</li>; })}</ul>
+  <h3>Five to look at first</h3>
+  <div class="grid five" style="margin-top:14px">{g.feat.map((p) => <Card p={p} badge="FEATURED" />)}</div>
+  <p style="margin-top:18px"><a href={`/countries/${g.c.slug}/`}>{g.c.name} safari guide</a></p>
+</div></section>)}
+</Base>

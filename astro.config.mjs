@@ -9,6 +9,6 @@ if (fs.existsSync(dataFile)) for (const p of JSON.parse(fs.readFileSync(dataFile
 export default defineConfig({
   site: settings.siteUrl,
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  build: { format: 'directory', inlineStylesheets: 'always' },
   integrations: [sitemap({ filter: (page) => !hidden.has(new URL(page).pathname) })],
 });

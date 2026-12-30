@@ -1,0 +1,64 @@
+{
+ "note": "Which supporting guides belong to a park whose name is not in the guide address. Every guide named here must mention the park: npm test checks it.",
+ "south-africa": {
+  "Kruger National Park": [
+   "kruger-self-drive-safari",
+   "kruger-vs-private-reserve"
+  ],
+  "Sabi Sands Game Reserve": [
+   "greater-kruger-private-reserves",
+   "kruger-vs-private-reserve"
+  ],
+  "Balule Nature Reserve": [
+   "greater-kruger-private-reserves",
+   "kruger-vs-private-reserve"
+  ],
+  "Thornybush Game Reserve": [
+   "greater-kruger-private-reserves",
+   "kruger-vs-private-reserve"
+  ],
+  "Klaserie Private Nature Reserve": [
+   "greater-kruger-private-reserves",
+   "kruger-vs-private-reserve"
+  ],
+  "Timbavati Private Nature Reserve": [
+   "greater-kruger-private-reserves",
+   "kruger-vs-private-reserve"
+  ],
+  "Manyeleti Game Reserve": [
+   "greater-kruger-private-reserves",
+   "kruger-vs-private-reserve"
+  ],
+  "Kapama Private Game Reserve": [
+   "greater-kruger-private-reserves"
+  ],
+  "Madikwe Game Reserve": [
+   "malaria-free-safari",
+   "beyond-kruger-reserves"
+  ],
+  "Pilanesberg National Park": [
+   "malaria-free-safari",
+   "beyond-kruger-reserves"
+  ],
+  "Addo Elephant National Park": [
+   "malaria-free-safari",
+   "beyond-kruger-reserves"
+  ],
+  "Shamwari Private Game Reserve": [
+   "malaria-free-safari",
+   "beyond-kruger-reserves"
+  ],
+  "Amakhala Game Reserve": [
+   "malaria-free-safari"
+  ],
+  "Welgevonden Game Reserve": [
+   "beyond-kruger-reserves"
+  ],
+  "Hluhluwe-iMfolozi Park": [
+   "beyond-kruger-reserves"
+  ],
+  "Tswalu Kalahari Reserve": [
+   "beyond-kruger-reserves"
+  ]
+ }
+}

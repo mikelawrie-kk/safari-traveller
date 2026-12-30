@@ -1,14 +1,32 @@
 ---
 import Base from '../layouts/Base.astro';
-import { countries, listings } from '../data/index.js';
+import { countries, listings, settings } from '../data/index.js';
+import { spokes, pillars } from '../data/guides.js';
+import { organization, author, orgId, crumbs } from '../data/org.js';
+import me from '../../settings/author.json';
+const guideCount = spokes.length + Object.keys(pillars).length;
+const schema = { '@context': 'https://schema.org', '@graph': [ { '@type': 'AboutPage', name: 'About Safari Traveller', url: `${settings.siteUrl}/about/`, mainEntity: { '@id': orgId } }, organization, author, crumbs([['Home', '/'], ['About', '/about/']]) ] };
 ---
-<Base title="About Safari Traveller" description="Safari Traveller is a directory of safari lodges, camps and guides across Africa, run from Hoedspruit on the edge of the Greater Kruger.">
+<Base title="About Safari Traveller" description="Who runs Safari Traveller, how its safari guides are researched and checked, how lodges are listed, and how the site earns money." image="/media/lion-male-1920.webp" schema={schema}>
 <section class="sec"><div class="wrap split">
   <div><h1>About Safari Traveller</h1>
-    <p>Safari Traveller lists {listings.length} safari lodges, camps and guides in {countries.length} African countries. It is run from Hoedspruit, South Africa, by Mike Lawrie, who has worked in the Greater Kruger safari industry for more than 20 years.</p>
-    <p>The site is free for travellers. Where a lodge or guide is a featured partner, we earn a commission from them when you book. That never changes the price you pay.</p>
-    <p>Ratings shown on listings are Google review scores. Photos belong to each property unless a photo is marked as coming from our own library.</p>
+    <p>Safari Traveller lists {listings.length} safari lodges, camps and guides in {countries.length} African countries, with {guideCount} planning guides to go with them. It is run from Hoedspruit, South Africa, by Mike Lawrie, who has worked in the Greater Kruger safari industry for more than 20 years.</p>
+    <p>You can use it to choose a country, a park and a month, find a place to stay, and send one enquiry. A person in Hoedspruit answers it.</p>
     <a class="btn" href="/enquire/">Plan my safari</a></div>
-  <img src="/media/lion-male-1920.webp" alt="Male lion resting in the Greater Kruger" loading="lazy" width="1920" height="1280" />
+  <img src="/media/lion-male-1920.webp" srcset="/media/lion-male-900.webp 900w, /media/lion-male-1920.webp 1920w" sizes="(min-width: 900px) 560px, 100vw" alt="Male lion resting in the Greater Kruger" width="1920" height="1280" />
+</div></section>
+<section class="sec guide"><div class="wrap">
+  <div class="gsec" id="mike-lawrie"><h2>Who writes it</h2><p><a href={me.url} rel="author noopener">{me.name}</a>. {me.bio} More about him on <a href={me.sameAs[1]} rel="me noopener">LinkedIn</a>.</p></div>
+  <div class="gsec"><h2>How the guides are researched</h2>
+    <ul>
+      <li>Park fees, visas, health and safety come from the park authority or the government concerned, wherever they publish them.</li>
+      <li>Each figure carries a small number that links to its source. The sources are listed at the end of the guide.</li>
+      <li>Each guide shows the date its facts were last checked. Prices and rules change, so look at the source again before you pay.</li>
+      <li>If two sources disagree, the guide says so. If we could not find something out, we leave it out.</li>
+      <li>Photos show the real place. Where the photographer is not us, the name and licence are next to the photo and in the <a href="/photo-credits/">photo credits</a>.</li>
+    </ul></div>
+  <div class="gsec"><h2>How lodges and guides are listed</h2><p>A listing is free. We feature at most {settings.featuredPerCountry} lodges and {settings.featuredPerCountry} guides in each country, and those carry the word "featured". The scores on listings are Google review scores, not ours. Lodge photos belong to the lodge, unless a photo is marked as an area or library photo.</p></div>
+  <div class="gsec"><h2>How the site earns money</h2><p>The site is free for travellers. Where a lodge or guide is a featured partner, we earn a commission from them when you book. That never changes the price you pay.</p></div>
+  <div class="gsec"><h2>Found a mistake?</h2><p>Write to <a href={`mailto:${settings.email}`}>{settings.email}</a> or WhatsApp {settings.phoneDisplay}, with the page and what is wrong. If you own a listing, you can <a href="/list-your-property/">update or claim it</a>.</p></div>
 </div></section>
 </Base>

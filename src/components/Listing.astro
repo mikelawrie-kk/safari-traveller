@@ -4,15 +4,23 @@ import Card from './Card.astro';
 import PhotoCredit from './PhotoCredit.astro';
 import EnquiryForm from './EnquiryForm.astro';
 import { listings, libraryFor, settings } from '../data/index.js';
+import { guidesFor, spokeHref, pillars } from '../data/guides.js';
+import { crumbs } from '../data/org.js';
 const { p } = Astro.props;
 const lib = libraryFor(p);
 const pics = p.images.length ? p.images.slice(0, 3) : [];
 const where = [p.reserve || p.hub, p.country].filter(Boolean).join(', ');
 const near = listings.filter((x) => x.country === p.country && x.kind === p.kind && x.slug !== p.slug).sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || (b.reviews || 0) - (a.reviews || 0)).slice(0, 4);
 const base = p.kind === 'guide' ? 'guides' : 'lodges';
-const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ? 'TravelAgency' : 'LodgingBusiness', name: p.name, url: `${settings.siteUrl}/${base}/${p.slug}/`, sameAs: p.website || undefined, telephone: p.phone || undefined, image: pics[0], address: p.address ? { '@type': 'PostalAddress', streetAddress: p.address, addressCountry: p.country } : undefined, geo: p.lat ? { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } : undefined };
+// "Safari lodge in X. Rated 4.7..." becomes a sentence that names the place, so it makes sense when quoted on its own
+const first = p.summary.split('. ')[0].replace(/\.$/, ''); const rest = p.summary.slice(p.summary.split('. ')[0].length + 2);
+const kindFirst = first.startsWith(p.typeLabel); const lead = kindFirst ? `${p.name} is ${/^[aeiou]/i.test(first) ? 'an' : 'a'} ${first[0].toLowerCase()}${first.slice(1)}. ${rest}`.trim() : p.summary;
+const desc = `${lead} Send one enquiry through Safari Traveller.`;
+const reading = guidesFor(p); const pillar = pillars[p.countrySlug];
+const place = { '@type': p.kind === 'guide' ? 'TravelAgency' : 'LodgingBusiness', name: p.name, url: `${settings.siteUrl}/${base}/${p.slug}/`, sameAs: p.website || undefined, telephone: p.phone || undefined, image: pics[0], address: p.address ? { '@type': 'PostalAddress', streetAddress: p.address, addressCountry: p.country } : undefined, geo: p.lat ? { '@type': 'GeoCoordinates', latitude: p.lat, longitude: p.lng } : undefined };
+const schema = { '@context': 'https://schema.org', '@graph': [place, crumbs([['Home', '/'], [`${p.country} safari guide`, `/countries/${p.countrySlug}/`], [p.name, `/${base}/${p.slug}/`]])] };
 ---
-<Base title={`${p.name}, ${where}`} description={`${p.summary} Send an enquiry through Safari Traveller.`} image={pics[0] || lib.src} schema={schema} noindex={!p.indexable}>
+<Base title={`${p.name}, ${where}`} description={desc.length > 165 ? lead : desc} image={pics[0] || lib.src} schema={schema} noindex={!p.indexable}>
 <div class="wrap">
   <p class="crumbs"><a href="/">Home</a> / <a href={`/countries/${p.countrySlug}/`}>{p.country}</a> / {p.name}</p>
   <h1 style="margin-top:10px">{p.name}</h1>
@@ -23,7 +31,7 @@ const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ?
         : <div class="gallery one" style="position:relative"><img src={pics[0] || lib.src} alt={pics[0] ? `${p.name}, ${where}` : lib.alt} data-fallback={lib.src} data-note={lib.note} width="1200" height="675" />{!pics[0] && <span class="note">{lib.note}</span>}</div>}
       {!pics[0] && <PhotoCredit slug={lib.slug} />}
       <h2 style="margin-top:28px">About {p.name}</h2>
-      <p>{p.summary}</p>
+      <p>{lead}</p>
       <ul class="facts">
         <li><b>Type</b>{p.typeLabel}</li>
         <li><b>Country</b><a href={`/countries/${p.countrySlug}/`}>{p.country}</a></li>
@@ -34,6 +42,7 @@ const schema = { '@context': 'https://schema.org', '@type': p.kind === 'guide' ?
         {p.rating && <li><b>Google rating</b>{p.rating.toFixed(1)} out of 5{p.reviews ? ` (${p.reviews.toLocaleString('en')} reviews)` : ''}</li>}
         {p.mapsUrl && <li><b>Location</b><a href={p.mapsUrl} rel="noopener nofollow">Open in Google Maps</a></li>}
       </ul>
+      {pillar && <div class="reading"><h2>Read before you book</h2><ul>{reading.map((s) => <li><a href={spokeHref(s)}>{s.h1}</a><span>{s.card}</span></li>)}<li><a href={`/countries/${p.countrySlug}/`}>{pillar.h1}</a><span>Where to go, cost, best time, papers and malaria, on one page.</span></li></ul></div>}
       <p style="font-size:.9rem;color:var(--stone)">Listing details are checked against public sources and may change. Photos belong to the property unless marked as an area or library photo (<a href="/photo-credits/">photo credits</a>). <a href="/list-your-property/">Is this your business? Update or claim it.</a></p>
     </div>
     <aside class="panel"><h2 style="font-size:1.35rem">Enquire about {p.name}</h2><p style="font-size:.95rem">Free, no obligation. We check availability and come back with prices.</p><EnquiryForm subject={p.name} propertyId={p.id} propertySlug={p.slug} button="Check availability" /></aside>

@@ -1,16 +1,19 @@
 ---
 import Base from '../layouts/Base.astro';
 import Card from '../components/Card.astro';
-import { settings, countries, bySlug, listings, countryImage, media } from '../data/index.js';
+import { spokes, spokeHref } from '../data/guides.js';
+import { organization, orgId } from '../data/org.js';
+import { focus, settings, countries, bySlug, listings, countryImage, media } from '../data/index.js';
 const featuredLodges = countries.map((c) => bySlug[c.lodges[0]]).filter(Boolean).slice(0, 6);
 const allGuides = countries.flatMap((c) => c.guides.map((s) => bySlug[s] || c.extraGuides.find((g) => g.slug === s)));
 const featuredGuides = [...countries.map((c) => bySlug[c.guides[0]] || c.extraGuides.find((g) => g.slug === c.guides[0])).filter(Boolean)].slice(0, 5);
 const total = listings.length;
-const schema = { '@context': 'https://schema.org', '@type': 'WebSite', name: settings.siteName, url: settings.siteUrl, potentialAction: { '@type': 'SearchAction', target: `${settings.siteUrl}/search/?q={q}`, 'query-input': 'required name=q' } };
+const pick = ['kenya/masai-mara-safari', 'south-africa/kruger-vs-private-reserve', 'tanzania/serengeti-migration', 'botswana/okavango-delta-safari', 'uganda/uganda-or-rwanda-gorillas', 'namibia/etosha-national-park', 'zambia/walking-safari', 'zimbabwe/victoria-falls'].map((k) => spokes.find((s) => `${s.country}/${s.slug}` === k)).filter(Boolean);
+const schema = { '@context': 'https://schema.org', '@graph': [organization, { '@type': 'WebSite', '@id': `${settings.siteUrl}/#website`, publisher: { '@id': orgId }, inLanguage: 'en', name: settings.siteName, url: `${settings.siteUrl}/`, potentialAction: { '@type': 'SearchAction', target: `${settings.siteUrl}/search/?q={q}`, 'query-input': 'required name=q' } }] };
 ---
-<Base description={`Find and enquire about ${total} safari lodges, camps and guides across ${countries.length} African countries. Free to use, with help from people who work in the bush.`} schema={schema}>
+<Base description={`Find and enquire about ${total} safari lodges, camps and guides across ${countries.length} African countries. Free to use, with help from people who work in the bush.`} schema={schema} preload="/media/hero-elephants-poster.webp">
 <section class="hero">
-  <video autoplay muted loop playsinline poster="/media/hero-elephants-poster.jpg" aria-hidden="true"><source src="/media/hero-elephants.mp4" type="video/mp4" /></video>
+  <video autoplay muted loop playsinline preload="none" poster="/media/hero-elephants-poster.webp" aria-hidden="true"><source media="(min-width: 800px)" src="/media/hero-elephants.mp4" type="video/mp4" /></video>
   <div class="wrap">
     <h1>{settings.tagline}</h1>
     <p class="lead">{total} lodges, camps and guides in {countries.length} countries. Search, compare and send one enquiry. We answer it ourselves.</p>
@@ -33,6 +36,12 @@ const schema = { '@context': 'https://schema.org', '@type': 'WebSite', name: set
   <div class="grid">{featuredLodges.map((p) => <Card p={p} badge="FEATURED" />)}</div>
 </div></section>
 
+<section class="sec tint2"><div class="wrap guides">
+  <h2>Plan it: start with these guides</h2>
+  <p class="sub">What it costs, when to go and what to expect, with the source of every figure. Not sure where to go? <a href="/countries/">Compare the nine countries</a>.</p>
+  <div class="grid four">{pick.map((s) => <a class="cat" href={spokeHref(s)}><img style={focus(s.hero)} src={`/media/${s.hero}-900.webp`} alt={media[s.hero]?.alt} loading="lazy" width="900" height="675" /><span class="t">{s.h1}</span></a>)}</div>
+</div></section>
+
 <section class="sec tint"><div class="wrap">
   <div class="split">
     <div>
@@ -41,7 +50,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'WebSite', name: set
       <p>Enquiries come to a small team in Hoedspruit, on the edge of the Greater Kruger, with more than 20 years in the safari business. Ask us which camp suits your dates, your budget and the animals you most want to see.</p>
       <a class="btn" href="/enquire/">Plan my safari</a>
     </div>
-    <video controls muted playsinline preload="none" poster="/media/game-drive-elephant-poster.jpg"><source src="/media/game-drive-elephant.mp4" type="video/mp4" /></video>
+    <video controls muted playsinline preload="none" poster="/media/game-drive-elephant-poster.webp"><source src="/media/game-drive-elephant.mp4" type="video/mp4" /></video>
   </div>
   <h2 style="margin-top:48px">Choose a country</h2>
   <div class="grid">{countries.map((c) => <a class="cat" href={`/countries/${c.slug}/`}><span class="badge fav">FAVOURITE</span><img src={`/media/${countryImage[c.slug]}-900.webp`} alt={media[countryImage[c.slug]]?.alt} loading="lazy" width="900" height="675" /><span class="t">{c.name}<small>{c.lodgeCount} places to stay{c.guideCount > 0 ? `, ${c.guideCount} guides` : ''}</small></span></a>)}</div>
