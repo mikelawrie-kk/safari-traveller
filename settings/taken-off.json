@@ -1,5 +1,5 @@
 {
- "_note": "Listings taken off the site, each with Mike's yes: nine parks on 29 December 2026, and eight more later that day (see \"why\"). They stay in the database export. To put one back, delete its line and rebuild. \"slug\" is the slug on the live site. \"goesTo\" is where its old address on the live site will point after the move.",
+ "_note": "Listings taken off the site, each with Mike's yes: nine parks on 29 December 2026, eight more later that day and two on 30 December (see \"why\"). They stay in the database export. To put one back, delete its line and rebuild. \"slug\" is the slug on the live site. \"goesTo\" is where its old address on the live site will point after the move.",
  "ids": {
   "3829": {
    "name": "Murchison Falls Safari Packages - Safari Uganda Murchison Falls - Murchison Falls Tours & Holidays - Travelmonke Limited",
@@ -31,6 +31,12 @@
    "goesTo": "/countries/rwanda/",
    "why": "in the Congo, not in Rwanda"
   },
+  "5107": {
+   "name": "Wilderness Rwanda",
+   "slug": "wilderness-rwanda",
+   "goesTo": "/countries/rwanda/",
+   "why": "a company address in Kigali, not a place to stay; its camps have their own listings"
+  },
   "5190": {
    "name": "Nyungwe National Park",
    "slug": "nyungwe-national-park",
@@ -53,6 +59,12 @@
    "name": "Volcanoes National Park",
    "slug": "volcanoes-national-park",
    "goesTo": "/countries/rwanda/"
+  },
+  "5328": {
+   "name": "Bwindi National Park Lodges",
+   "slug": "bwindi-national-park-lodges",
+   "goesTo": "/countries/uganda/bwindi-impenetrable-national-park/",
+   "why": "its website is a park guide that sells tours, not a lodge"
   },
   "5793": {
    "name": "Timbavati Private Nature Reserve",
