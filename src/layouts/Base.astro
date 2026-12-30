@@ -42,7 +42,7 @@ const socials = Object.entries(settings.social).filter(([, v]) => v);
     <div><img src="/brand/logo-horizontal-reversed.svg" alt="Safari Traveller" width="335" height="46" /><p>Safari lodges, camps and guides across {countries.length} African countries, with a real person to help you choose.</p><p><a href={`tel:${settings.phoneDisplay.replace(/\s/g, '')}`}>{settings.phoneDisplay}</a><br /><a href={`mailto:${settings.email}`}>{settings.email}</a></p></div>
     <div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/enquire/">Plan my safari</a></li><li><a href="/list-your-property/">List your property</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/photo-credits/">Photo credits</a></li></ul></div>
     <div><h2>Countries</h2><ul class="split2">{countries.map((c) => <li><a href={`/countries/${c.slug}/`}>{c.name}</a></li>)}</ul></div>
-    <div><h2>Find</h2><ul><li><a href="/lodges/">Safari lodges</a></li><li><a href="/guides/">Safari guides</a></li><li><a href="/map/">Explore by map</a></li><li><a href="/search/">Search everything</a></li></ul></div>
+    <div><h2>Find</h2><ul><li><a href="/trip-builder/">Trip builder</a></li><li><a href="/lodges/">Safari lodges</a></li><li><a href="/guides/">Safari guides</a></li><li><a href="/map/">Explore by map</a></li><li><a href="/search/">Search everything</a></li></ul></div>
   </div>
   <div class="legal"><span>© {new Date().getFullYear()} Safari Traveller, Hoedspruit, South Africa</span><span>Built by <a href="https://safariweb.online" rel="noopener">Safari Web Online</a></span></div>
 </div></footer>

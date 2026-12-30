@@ -26,7 +26,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
     <div class="scroll"><table class="gtable"><caption>Best months, cost and malaria by country</caption><thead><tr><th scope="col">Country</th><th scope="col">Best months</th><th scope="col">What it costs</th><th scope="col">Malaria</th></tr></thead>
     <tbody>{rows.map((r) => <tr><th scope="row"><a href={`/countries/${r.c.slug}/`}>{r.c.name}</a></th><td data-l="Best months">{r.best}</td><td data-l="Cost">{r.cost}</td><td data-l="Malaria">{r.malaria || 'See the guide'}</td></tr>)}</tbody></table></div>
   </div>
-  <div class="gsec"><h2>Which country for which trip</h2>
+  <div class="gsec"><h2>Which country for which trip</h2><p>Know more or less where you want to go? <a href="/trip-builder/">Build the trip</a> and see the park fees and travel times for your own dates.</p>
     <ol class="glist plain">{hub.choose.map(([want, where, why, links]) => <li><b>{want}: {where}</b><span>{why} {links.map(([t, h], i) => <>{i > 0 && ' · '}<a href={h}>{t}</a></>)}</span></li>)}</ol>
   </div>
 </div></section>

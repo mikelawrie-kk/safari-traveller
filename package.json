@@ -8,7 +8,7 @@
     "dev": "npm run data && astro dev",
     "build": "npm run data && astro build",
     "preview": "astro preview",
-    "test": "node scripts/check-site.mjs",
+    "test": "node scripts/check-trip.mjs && node scripts/check-site.mjs",
     "check:guides": "node tools/check_sources.mjs --all",
     "share": "node tools/share_images.mjs"
   },
