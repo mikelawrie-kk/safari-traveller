@@ -24,7 +24,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [
   <p class="checked">Facts checked on {checked}. The figures come from the country guides, where every source is listed.</p>
   <div class="gsec"><h2>Nine safari countries side by side</h2>
     <div class="scroll"><table class="gtable"><caption>Best months, cost and malaria by country</caption><thead><tr><th scope="col">Country</th><th scope="col">Best months</th><th scope="col">What it costs</th><th scope="col">Malaria</th></tr></thead>
-    <tbody>{rows.map((r) => <tr><th scope="row"><a href={`/countries/${r.c.slug}/`}>{r.c.name}</a></th><td>{r.best}</td><td>{r.cost}</td><td>{r.malaria || 'See the guide'}</td></tr>)}</tbody></table></div>
+    <tbody>{rows.map((r) => <tr><th scope="row"><a href={`/countries/${r.c.slug}/`}>{r.c.name}</a></th><td data-l="Best months">{r.best}</td><td data-l="Cost">{r.cost}</td><td data-l="Malaria">{r.malaria || 'See the guide'}</td></tr>)}</tbody></table></div>
   </div>
   <div class="gsec"><h2>Which country for which trip</h2>
     <ol class="glist plain">{hub.choose.map(([want, where, why, links]) => <li><b>{want}: {where}</b><span>{why} {links.map(([t, h], i) => <>{i > 0 && ' · '}<a href={h}>{t}</a></>)}</span></li>)}</ol>

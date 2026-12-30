@@ -170,5 +170,5 @@ textarea{min-height:120px}
 
 .reading{margin:28px 0} .reading ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--sand)} .reading li{padding:12px 0;border-bottom:1px solid var(--sand)} .reading a{font-weight:600} .reading span{display:block;font-size:.93rem;color:var(--stone)}
 .enq .small{font-size:.86rem;margin:4px 0 0}
-.scroll{overflow-x:auto} .scroll .gtable{min-width:720px}
+@media (max-width:700px){.scroll thead{display:none} .scroll tr,.scroll th,.scroll td{display:block} .scroll .gtable th{font-size:1.1rem;border:0;padding:14px 12px 4px} .scroll .gtable td{border:0;padding:2px 12px 6px} .scroll .gtable tr{border-bottom:1px solid var(--sand)} .scroll td::before{content:attr(data-l) ": ";font-weight:600}}
 .parks{columns:2;column-gap:36px;list-style:none;padding:0;margin:14px 0} .parks li{break-inside:avoid;padding:.3em 0} .parks small{color:var(--stone)} @media (max-width:700px){.parks{columns:1}}

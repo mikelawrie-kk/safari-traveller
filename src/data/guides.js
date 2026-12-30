@@ -9,7 +9,7 @@ const filler = /^(national|private|game|nature|reserve|park|conservancy|conserva
 const words = (s) => String(s || '').toLowerCase().normalize('NFKD').replace(/maasai/g, 'masai').split(/[^a-z]+/).filter((w) => w.length > 3 && !filler.test(w));
 const belongs = (country, reserve, slug) => (parkGuides[country]?.[reserve] || []).includes(slug) || (country !== 'south-africa' && words(reserve).some((w) => slug.includes(w)));
 export const spokeHref = (s) => `/countries/${s.country}/${s.slug}/`;
-export const parkGuidesFor = (country, reserve) => (reserve ? spokes.filter((s) => s.country === country && belongs(country, reserve, s.slug)) : []);
+export const parkGuidesFor = (country, reserve) => (reserve ? spokes.filter((s) => s.country === country && belongs(country, reserve, s.slug)).sort((a, b) => { const o = parkGuides[country]?.[reserve] || []; return o.indexOf(a.slug) - o.indexOf(b.slug); }) : []);
 // For a listing page: the guides to its park, then when to go and what it costs
 export const guidesFor = (p) => { const general = ['best-time-to-visit', 'safari-cost'].map((x) => spokes.find((s) => s.country === p.countrySlug && s.slug === x)).filter(Boolean); return [...parkGuidesFor(p.countrySlug, p.reserve), ...general]; };
 // For a guide page: places to stay in the park the guide is about
