@@ -8,7 +8,7 @@ import tracking from '../../settings/tracking.json';
 import { settings, countries, media } from '../data/index.js';
 const { title, description, image = '/og-default.png', schema, noindex = false, article = false, modified, preload } = Astro.props;
 // Long titles drop the site name, so the words people search for are not cut off
-const full = title ? (`${title} | ${settings.siteName}`.length > 62 ? title : `${title} | ${settings.siteName}`) : `${settings.siteName} | Safari lodges and guides in Africa`;
+const full = title ? (`${title} | ${settings.siteName}`.length > 62 || title.includes(settings.siteName) ? title : `${title} | ${settings.siteName}`) : `${settings.siteName} | Safari lodges and guides in Africa`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 // Share pictures: a 1200 by 630 JPG made by tools/share_images.mjs. WhatsApp and some networks do not show webp.
 const shot = String(image).match(/^\/media\/(.+)-(?:900|1920)\.webp$/)?.[1];
